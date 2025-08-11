@@ -1,0 +1,49 @@
+﻿l_english:
+ councillor_spouse_intrigue.0001.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] és a ravasz [spymaster.GetCouncilTitle|l] együttműködik"
+
+ councillor_spouse_intrigue.0002.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] felfedez egy összeesküvést"
+
+ councillor_spouse_intrigue.0003.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] felfedez egy titkot"
+
+ councillor_spouse_intrigue.0004.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] támogat egy összeesküvést"
+
+ councillor_spouse_intrigue.0005.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] befolyásol egy alattvalót"
+
+ councillor_spouse_intrigue.0006.message:0 "Elveszett ártatlanság"
+
+ councillor_spouse_intrigue.0007.message:0 "Fondorlatos praktikák"
+
+ councillor_spouse_intrigue.1001.t:1 "Házastárs — Ne bízz senkiben!"
+ councillor_spouse_intrigue.1001.desc:0 " — Jobb ha nagyon vigyázol, milyen emberekkel veszed magadat körbe. [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] tekintete halálosan komolyan. — Rájöttem, hogy [spymaster.GetTitledFirstName][spymaster.Custom('HU_SHORT_TIER_ENDING')|L] most, ebben a pillanatban is ellened szervezkedik!\n\nLehetséges ez? Az az álnok [spymaster.GetCouncilTitle|l]!"
+ councillor_spouse_intrigue.1001.a:0 "A bolondomat járatták!"
+
+ councillor_spouse_intrigue.1002.t:1 "Házastárs — Pletykák és találgatások"
+ councillor_spouse_intrigue.1002.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] [councillor.Custom('quirk_pos_present')] mikor megtalál, ami legtöbbször annak a jele, hogy el akar valamit mondani. — Bizonyára hallottad már a pletykákat, amik [target.GetTitledFirstName][target.Custom('HU_SHORT_TIER_ENDING')|L] körül terjengenek, hogy valami szornyű dolgot próbál elrejteni a világ szeme elől. Közelebb hajolok, ahogy elkezd halkabban beszélni. — A szóbeszéd igaz. Az egész igaz. Már csak bizonyítékokra van szükségünk."
+ councillor_spouse_intrigue.1002.a:0 "Ideje alaposan utána járni ennek, [councillor.Custom('LoverPetName')]!"
+ councillor_spouse_intrigue.1002.b:0 "Meg kell tudnom mindent!"
+ councillor_spouse_intrigue.1002.c:0 "Én legalább jobban vigyázok a titkaimra, mint [target.GetFirstNameNoTooltip]."
+
+ councillor_spouse_intrigue.1003.t:1 "Házastárs — Leleplezett ügynök"
+ councillor_spouse_intrigue.1003.desc:0 "Már abból, ahogy [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] közeledik felém, tudom, hogy megint rábukkant egy titokra az udvarban.\n\n — [agent.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] részt vesz egy összeesküvésben — mondja nekem. — Még nem tudja, hogy tudom róla, így azt javaslom, ajánlj neki bűnbocsánatot cserébe a feltétel nélküli hűségéért..."
+ councillor_spouse_intrigue.1003.a:0 "Értesd meg vele, miről is van szó."
+ councillor_spouse_intrigue.1003.b:0 "Használd ki, hogy megtudjuk, ki áll az egész mögött!"
+ councillor_spouse_intrigue.1003.c:0 "Kövesd minden lépését és védj meg tőle!"
+
+ councillor_spouse_intrigue.1004.t:1 "Házastárs — Ellenfél-kutatás"
+ councillor_spouse_intrigue.1004.desc:1 "[secret_holder.GetTitledFirstName][secret_holder.Custom('HU_SHORT_TIER_ENDING')|L] sok fejfájást okozott mostanában azzal, hogy nyíltan támogatta a [faction.GetName] követeléseit. Szerencsére úgy tűnik, hogy sikerült fogást találni rajta.\n\n[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] okos mosollyal az arcán meséli, hogy megtudta az egyik féltve őrzött titkát.\n\n — Gondoltam, hogy ez érdekelni fog, kedvesem..."
+ councillor_spouse_intrigue.1004.a:0 "Egy kis zsarolással rá tudjuk venni, hogy csendesebb legyen."
+ councillor_spouse_intrigue.1004.b:0 "Ez felháborító! Mindenkinek tudnia kell róla!"
+ councillor_spouse_intrigue.1004.c:0 "Időnként hasznosabb, ha az ember vár, míg felfedi a lapjait."
+ councillor_spouse_intrigue.1004.c.tt:1 "Egyelőre nem használod ki, hogy tudsz [secret_holder.GetFirstNameNoTooltip] titkáról"
+
+ councillor_spouse_intrigue.1005.t:1 "Házastárs — Oszd meg és uralkodj"
+ councillor_spouse_intrigue.1005.desc:0 "[faction_member.GetTitledFirstName][faction_member.Custom('HU_SHORT_TIER_ENDING')|L] nyíltan kifejezte támogatását [leader.GetTitledFirstName][leader.Custom('HU_SHORT_TIER_ENDING')|L] és az általa vezetett [faction.GetName] iránt. Azonban [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))] már kitalált valamit, hogy ezen változtasson.\n\n — Bízd csak rám, [faction_member.GetTitledFirstName][faction_member.Custom('HU_SHORT_TIER_ENDING')|L] azonnal meg fogja gondolni magát [leader.GetFirstNameNoTooltip] párjával kapcsolatban, ha elmesélek neki egy pár dolgot róla."
+ councillor_spouse_intrigue.1005.a:0 "Kérlek gondoskodj róla, hogy [faction_member.GetFirstNameNoTooltip] soha többet nem támogatja [leader.GetFirstNameNoTooltip] mesterkedéseit!"
+ councillor_spouse_intrigue.1005.b:0 "Megpróbálnád úgy alakítani, hogy #EMP én#! tűnjek a jobb választásnak?"
+
+ councillor_spouse_intrigue.1006.t:1 "Házastárs — Egy megfelelő képviselő"
+ councillor_spouse_intrigue.1006.desc:0 "Mivel pontosan tudja, hogy milyen terveim vannak [target.GetTitledFirstName][target.Custom('HU_SHORT_TIER_ENDING')|L] jövőjével kapcsolatban, így [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))], [councillor.GetFirstName] egy tervvel állt elő.\n\n — Van néhány barátom [court_owner.GetTitledFirstName][court_owner.Custom('HU_SHORT_TIER_ENDING')|L] udvarában. Megkérhetem őket, hogy lássanak vendégül valaki a kedvemért egy időre. Egy kis ajándék, mely megerősítené hűségét és természetesen garancia a mi támogatásunkról elég lenne, hogy [plant.GetTitledFirstName][plant.Custom('HU_SHORT_TIER_ENDING')|L] csodákat tegyen a nevedben..."
+ councillor_spouse_intrigue.1006.a:0 "Nagyszerű ötlet, kedves [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))]!"
+ councillor_spouse_intrigue.1006.b:0 "Azt hiszem, nagyobb szükségünk van [plant.GetFirstNameNoTooltip] munkájára itt."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,10 @@
+﻿l_english:
+ #Created for 'historical_commander_trait_events' but feel free to use or expand upon these for anything you need.
+ reaction_custom_amazed:0 "meghökkenve"
+ reaction_custom_awed:0 "lenyűgözve"
+ reaction_custom_astonished:0 "elképedve"
+ reaction_custom_aghast:0 "megdöbbenve"
+ reaction_custom_horrified:0 "megborzadva"
+ reaction_custom_thrilled:0 "megrémülve"
+
+  #Druzsba fordítása 2020-2022

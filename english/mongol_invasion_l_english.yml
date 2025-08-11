@@ -1,0 +1,73 @@
+﻿l_english:
+ submit_to_the_great_khan_decision:0 "Behódolsz a Nagy Kánnak"
+ submit_to_the_great_khan_decision_confirm:0 "Hűségeskü tétele"
+ submit_to_the_great_khan_decision_opening_desc:0 "Ideje elismerni, hogy a mongolok valóban a világ urai. Inkább csatlakozom a soraikhoz, mintsem harcolok velük."
+ submit_to_the_great_khan_decision_tooltip:0 "A mongol khagán vazallusa leszel, és csatlakozol a Mongol Birodalomhoz"
+ submit_to_the_great_khan_effect_tooltip:0 "[mongol_emperor.GetTitledFirstName] vazallusa leszel"
+
+ mongol_invasion.1001.title:0 "A Kán Halott!"
+ mongol_invasion.1001.generic.desc:0 "Hála [ROOT.Char.GetFaith.HighGodName] nevének! Bár már kihirdették az új uralkodót - [new_khan.GetTitledFirstName] - ő biztosan nem lehet olyan borzasztó, mint [old_khan.GetFirstName] volt.\n\nTalán ezzel be is fejeződnek a mongol hadjáratok?"
+ mongol_invasion.1001.sympathetic.desc:0 "Egy nagyszerű [old_khan.GetWomanMan|l] hagyott el ma minket. [old_khan.GetFirstName] halálával [new_khan.GetFirstName] feladata lesz a súlyos [new_khan.GetTitleAsNameNoTooltip] cím viselése!\n\nMiközben [old_khan.GetFirstNameNoTooltip] az örökkévalóságba lovagol, büszkén gondolhat arra, hogy egy jobb világot hagyott hátra maga után."
+ mongol_invasion.1001.generic.oblivious.desc:0 "Bizonytalan pletykák és híresztelések szerint szerint valamilyen fontos nomád király elhalálozott."
+ mongol_invasion.1001.a:0 "Végre valahára!"
+ mongol_invasion.1001.b:0 "Kíváncsi vagyok, mit tartogat a jövő számunkra."
+ mongol_invasion.1001.c:0 "Dzsingisz ki?"
+
+ mongol_invasion.1002.t:0 "A mongolok felemelkedése"
+ mongol_invasion.1002.desc.close:0 "Egy új vezető, egy [temujin.GetTitledFirstName] emelkedett ki a szétszórt törzsek közül"
+ mongol_invasion.1002.desc.close_mongolia:0 "Mongólia vidékén"
+ mongol_invasion.1002.desc.close_steppes:0 "a sztyeppen "
+ mongol_invasion.1002.desc.close.end:0 "és Dzsingisz kánnak – a világegyetem uralkodójának – nyilvánította ki magát.\n\nEgy hatalmas nomád hadsereggel a háta mögött háborút indított, hogy elfoglalja az egész sztyeppet, majd az egész világot!"
+ mongol_invasion.1002.desc.far:0 "Eljutott hozzám a hír, hogy egy új vezető emelkedett ki a távoli sztyeppék barbár törzsei közül. Ez a híres "[temujin.GetTitledFirstName]" az Univerzum Uralkodójának – Dzsingisz kánnak – nevezi magát és megesküdött, hogy meghódítja az egész világot.\n\nNem ő az első, aki ilyesmivel fenyegetőzik, de az elmondottak szerint ez a [temujin.GetTitleAsNameNoTooltip|l] egy legyőzhetetlen harcosokból álló horda élén lovagol, akiket nem lehet megölni."
+ mongol_invasion.1002.a:0 "Egy újabb senkiházi, akit móresre kell tanítani!"
+ mongol_invasion.1002.b:0 "Meghódítani a világot? Persze, megpróbálhatja!"
+ mongol_invasion.1002.c:0 "Kétlem, hogy nagyon messzire fog jutni."
+ mongol_invasion.1002.craven:0 "És most erre tart?!"
+ mongol_invasion.1002.genghis_khan_tt:0 "Minden [county|El], amit a mongolok megszállnak elveszíti a [Concept('development','fejlettségének')|E] nagy részét"
+
+ mongol_invasion.1003.t:0 "A Bölcsességek Háza lángokban áll"
+ mongol_invasion.1003.desc:0 "Bagdad nagyszerű épülete, a tudásnak és ismereteknek szentelt Bölcsességek Háza tűz és pusztítás áldozata lett a város mongol ostroma alatt.\n\nCsak romok maradtak belőle, mintha jeleznék a régi tudás értékét az új, mongolok uralta világban."
+ mongol_invasion.1003.a:0 "Annyi minden elveszett..."
+ mongol_invasion.1003.b:0 "A pogányok megkapták, amit megérdemeltek!"
+ mongol_invasion.1003.c:0 "A mongolok elpusztítják a világot, ha nem állítjuk meg őket!"
+
+ mongol_invasion.1004.t:0 "A Birodalom összeomlása"
+ mongol_invasion.1004.desc:0 "[old_mongol_emperor.GetTitledFirstName] halála után többen is maguknak követelték a nagykán címét. Mivel egyikük sem ismeri el a többit, mint jogos uralkodót, így úgy tűnik, a mongolok többé nem alkotnak egy egységes, összetartó birodalmat.\n\nBár egyáltalán nem védtelenek, de legalább nem állnak egyetlen "mindenek felett álló méltóság" vezetése alatt."
+ mongol_invasion.1004.a:0 "A birodalom egy nap újra fel fog emelkedni..."
+ mongol_invasion.1004.b:0 "Köszönöm kegyelmed, jóságos [ROOT.Char.GetFaith.HighGodName]!"
+
+ mongol_invasion.1005.t:0 "A Kán Halott"
+ mongol_invasion.1005.desc:0 "Most hogy [old_khan.GetTitledFirstName] után [new_khan.GetTitledFirstName] került a trónusra a legszembetűnőbb különbség, hogy [new_khan.GetFirstNameNoTooltip] már nem nevezi magát az "Univerzum Uralkodójának".\n\nMég ha valamikor az is volt a célja a sztyeppe törzseinek, hogy az egész világot leigázzák, úgy tűnik, végre beismerték, hogy erre még ők sem képesek."
+ mongol_invasion.1005.a:0 "Ezzel egy korszak véget ért."
+ mongol_invasion.1005.a.tt:0 "A Mongol Birodalom mostantól kevésbé lesz agresszív"
+
+ mongol_invasion.2001.opening:0 "Elrendelt szolgám,"
+ mongol_invasion.2001.desc:0 "Mivel én vagyok a világegyetem uralkodója, elkerülhetetlen, hogy meghajolj előttem. Inkább ereszkedj térdre s tégy most hűségesküt, mint hogy egy torkodhoz szorított fejsze pengéje kényszerítsen erre."
+ mongol_invasion.2001.a:0 "Becsülettel leszek a [mongol_emperor.GetTitleAsNameNoTooltip] szolgája."
+ mongol_invasion.2001.a.tt:0 "[mongol_emperor.GetShortUIName] vazallusa leszel"
+ mongol_invasion.2001.b:0 "Nem tudsz megijeszteni, arrogáns ostoba!"
+ mongol_invasion.2001.b.tt:0 "[mongol_emperor.GetShortUIName|U] hadat üzen neked"
+
+ mongol_invasion.2002.opening:0 "Az Univerzum tisztelt Uralkodója,"
+ mongol_invasion.2002.desc:0 "Alávetem magam jogos és jóindulatú kegyelmednek. Veled tartok mindenki ellen, aki szembeszáll a sorsoddal."
+ mongol_invasion.2002.a:0 "Bölcs döntés, szolgám."
+
+ mongol_invasion.2003.opening:0 "Te [mongol_emperor.Custom('InsultAdjective')|l] árnyéka egy valódi [mongol_emperor.GetTitleAsNameNoTooltip] nagyságának,"
+ mongol_invasion.2003.desc:0 "Mered azt hinni, hogy a fenyegetéseiddel engedelmességre kényszeríthetsz? Majd én megmutatom neked, mit csinál egy igazi uralkodó az úgynevezett legyőzhetetlen lovasaiddal!"
+ mongol_invasion.2003.a:0 "Akkor háború és halál."
+
+ mongol_invasion.2101.desc:0 "Eddig jó barátom és szolgám voltál. Itt az ideje, hogy hivatalossá tegyük alávetettséged s hűséget esküdj az Univerzum Uralkodójának."
+ mongol_invasion.2101.a:0 "Természetesen, uram"
+ mongol_invasion.2101.b:0 "Azt hiszed, hogy a szolgálatodban állok? Nevetséges!"
+ mongol_invasion.2101.b.tt:0 "@warning_icon! [mongol_emperor.GetShortUIName] felbontotta szövetségét veled, és lehet hogy háborút fog indítani ellened!"
+
+ mongol_invasion.2103.a:0 "Így vagy úgy, de meg fogsz hajolni előttem!"
+ mongol_invasion.2103.b:0 "Csak várj, te szemtelen kutya..."
+
+ mongol_invasion.2111.b:0 "Nem tartasz engem magaddal egyenlőnek? Felháborító!"
+ mongol_invasion.2111.b.tt:0 "@warning_icon! [mongol_emperor.GetShortUIName] felbontotta szövetségét veled"
+
+ mongol_invasion.2112.desc:0 "Tényleg azt hiszed, hogy jobb vagy nálam? Még csak nem is vagy velem egyenlő! Nyilvánvaló, hogy a barátság, amelyet kedvesen felajánlottam neked, nem volt más, mint gyöngyök szórása a disznók elé."
+ mongol_invasion.2112.a:0 "Ó, meg fogod bánni még a szavaidat és a tetteidet..."
+
+#Druzsba fordítása 2020-2022

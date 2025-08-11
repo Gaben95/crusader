@@ -1,0 +1,21 @@
+﻿l_english:
+
+ ALL_LIVING_CHARACTERS:0 "Minden élő karakter:"
+ ANY_LIVING_CHARACTER:0 "Bármelyik élő karakter:"
+
+ ALL_POOL_CHARACTERS:0 "Minden rendelkezésre álló karakter:"
+ ANY_POOL_CHARACTER:0 "Bármelyik rendelkezésre álló karakter:"
+
+ ANY_OF_CHARACTERS_VASSALS:1 "[CHARACTER.GetShortUIName] bármelyik [Concept('vassals','hűbérese')|E]:"
+ ALL_OF_CHARACTERS_VASSALS:1 "[CHARACTER.GetShortUIName] összes [Concept('vassals','hűbérese')|E]:"
+ ANY_OF_CHARACTERS_VASSALS_PERCENT:0 "[CHARACTER.GetShortUIName] [Concept('vassals','hűbéreseinek')|E] $PARAMETERS$-a"
+ ANY_OF_CHARACTERS_VASSALS_COUNT:0 "[CHARACTER.GetShortUIName] [Concept('vassals','hűbéresei')|E] közül $PARAMETERS$"
+
+ ANY_DYNASTY_MEMBER_COUNT:0 "A neves [DYNASTY.GetBaseName]-[dynasty|El] $PARAMETERS$ tagja:"
+
+ ANY_IN_DE_JURE_ALL_GLOBAL:0 "Bármelyik de jure [title|El]"
+ NOT_ANY_IN_DE_JURE_ALL_GLOBAL:0 "Nem de jure [title|El]"
+ ANY_IN_DE_JURE_ALL_THIRD:0 "[TITLE.GetNameNoTier] bármelyik de jure [Concept('title','címe')|E]"
+ NOT_ANY_IN_DE_JURE_ALL_THIRD:0 "Nem de jure [title|El] [TITLE.GetNameNoTier] számára"
+
+ #Druzsba fordítása 2020-2022

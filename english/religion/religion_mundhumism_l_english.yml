@@ -1,0 +1,100 @@
+﻿l_english:
+ #Mundhumism
+ mundhum_religion:0 "Mundhumizmus"
+ mundhum_religion_adj:0 "Mundhum"
+ mundhum_religion_adherent:0 "mundhum"
+ mundhum_religion_adherent_plural:0 "mundhumok"
+ mundhum_religion_desc:0 "A mundhumizmus a Himalája lábainál élő kirati nép vallásos hagyománya, melynek középpontjában az általuk szentnek tartott ősi történetek és énekek, a mundhumok állnak. A mundhumizmus egy szinkretikus vallás, így az ősök tiszteletének hagyománya mellé több elemet és istenséget átemel a hinduizmusból is."
+ mundhumism_high_god_name:0 "Tagera Ningwaphuma"
+ mundhumism_high_god_name_2:0 "$mundhumism_high_god_name$" # Optional translation alt
+ mundhumism_high_god_name_possessive:0 "Tagera Ningwaphuma"
+ mundhumism_high_god_shehe:0 "It"
+ mundhumism_high_god_herselfhimself:0 "Itself"
+ mundhumism_high_god_herhis:0 "Its"
+ mundhumism_high_god_name_alternate:0 "a Legfelsőbb Létező"
+ mundhumism_high_god_name_alternate_possessive:0 "a Legfelsőbb Létező"
+ mundhumism_good_god_tegera_ningwaphuma:0 "Tagera Ningwaphuma"
+ mundhumism_good_god_yuma_sammang:0 "Yuma Sammang"
+ mundhumism_good_god_theba_sammang:0 "Theba Sammang"
+ mundhumism_good_god_birupakshya:0 "Birupakshya"
+ mundhumism_good_god_chandi:0 "Chandi"
+ mundhumism_house_of_worship:0 "templom"
+ mundhumism_house_of_worship_2:0 "$mundhumism_house_of_worship$" # Optional translation alt
+ mundhumism_house_of_worship_3:0 "$mundhumism_house_of_worship$" # Optional translation alt
+ mundhumism_house_of_worship_plural:0 "templomok"
+ mundhumism_religious_symbol:0 "lasari" #Holy water pot or vessel with water and flowers installed on the lift side at the time of worship
+ mundhumism_religious_symbol_2:0 "$mundhumism_religious_symbol$" # Optional translation alt
+ mundhumism_religious_symbol_3:0 "$mundhumism_religious_symbol$" # Optional translation alt
+ mundhumism_religious_text:0 "a Mundhum"
+ mundhumism_religious_text_2:0 "$mundhumism_religious_text$" # Optional translation alt
+ mundhumism_religious_text_3:0 "$mundhumism_religious_text$" # Optional translation alt
+ mundhumism_religious_head_title:0 "phejiri"
+ mundhumism_religious_head_title_name:0 "phejiri"
+ mundhumism_priest:0 "fedangma"
+ mundhumism_priest_plural:0 "fedangmák"
+ mundhumism_priest_term_plural:0 "fedangma"
+ mundhumism_bishop:0 "nakchhong"
+ mundhumism_bishop_plural:0 "nakchhongok"
+
+ mundhumism_creator_god_name:0 "Porokmi Yambhamiba"
+ mundhumism_creator_god_name_possessive:0 "Porokmi Yambhamiba"
+ mundhumism_health_god_name:0 "Yuma Sammang"
+ mundhumism_health_god_name_possessive:0 "Yuma Sammang"
+ mundhumism_fertility_god_name:0 "Muhikmang"
+ mundhumism_fertility_god_name_possessive:0 "Muhikmang"
+ mundhumism_wealth_god_name:0 "Theba Sammang"
+ mundhumism_wealth_god_name_possessive:0 "Theba Sammang"
+ mundhumism_household_god_name:0 "Birupakshya"
+ mundhumism_household_god_name_possessive:0 "Birupakshya"
+ mundhumism_fate_god_name:0 "karma"
+ mundhumism_fate_god_name_possessive:0 "karma"
+ mundhumism_knowledge_god_name:0 "Nisammang"
+ mundhumism_knowledge_god_name_possessive:0 "Nisammang"
+ mundhumism_war_god_name:0 "Mukkum"
+ mundhumism_war_god_name_possessive:0 "Mukkum"
+ mundhumism_trickster_god_name:0 "$mundhumism_war_god_name$"
+ mundhumism_trickster_god_name_possessive:0 "$mundhumism_war_god_name_possessive$"
+ mundhumism_night_god_name:0 "$mundhumism_health_god_name$"
+ mundhumism_night_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+ mundhumism_water_god_name:0 "$mundhumism_health_god_name$"
+ mundhumism_water_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+
+ #Kiratism
+ kiratism:0 "Kiratizmus"
+ kiratism_adj:0 "Kirati"
+ kiratism_adherent:0 "kirati"
+ kiratism_adherent_plural:0 "a"
+ kiratism_desc:0 "A kiratizmus a mundhumizmus leggyakoribb formája a kirati népcsoporton belül. Az ősök tisztelete mellett nagy hangsúlyt fektet Tagera Ningwaphuma, a Legfelsőbb Létező tiszteletére."
+
+ kiratism_old:0 "Őskiratizmus"
+ kiratism_old_adj:0 "Őskirati"
+ kiratism_old_adherent:0 "őskirati "
+ kiratism_old_adherent_plural:0 "az"
+
+ #Yumaism
+ yumaism:0 "Yumaizmus"
+ yumaism_adj:0 "Yumai"
+ yumaism_adherent:0 "yumai"
+ yumaism_adherent_plural:0 "a"
+ yumaism_desc:0 "A yumaik szokásainak középpontjában Yuma Sammang, Tagera Ningwaphuma női megfelelője, a Legfőbb Istennő tisztelet áll, akit egyben a Természet Édesanyjának is tekintenek."
+
+ yumaism_old:0 "Ősyumaizmus"
+ yumaism_old_adj:0 "Ősyumai"
+ yumaism_old_adherent:0 "ősyumai"
+ yumaism_old_adherent_plural:0 "az"
+
+ yumaism_high_god_name:0 "$mundhumism_health_god_name$"
+ yumaism_high_god_name_2:0 "$mundhumism_health_god_name$" # Optional translation alt
+ yumaism_high_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+ yumaism_creator_god_name:0 "$mundhumism_health_god_name$"
+ yumaism_creator_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+ yumaism_wealth_god_name:0 "$mundhumism_health_god_name$"
+ yumaism_wealth_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+ yumaism_household_god_name:0 "$mundhumism_health_god_name$"
+ yumaism_household_god_name_possessive:0 "$mundhumism_health_god_name_possessive$"
+ yumaism_war_god_name:0 "Chandi"
+ yumaism_war_god_name_possessive:0 "Chandi"
+ yumaism_water_god_name:0 "Kausiki"
+ yumaism_water_god_name_possessive:0 "Kausiki"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,71 @@
+﻿l_english:
+ SUGGESTION_TITLE:0 "#T $NAME$#!"
+
+ suggestion_recruit_maa_label:0 "Toborozz hivatásos katonákat!"
+ suggestion_recruit_maa:0 "Javaslat: Toborozz hivatásos katonákat"
+ suggestion_recruit_maa_desc:0 "Kevesebb [Concept('men_at_arms','hivatásos katonád')|E] van, mint amit egy veled azonos [Concept('rank','rangú')|E] [Concept('ruler','méltóságtól')|E] elvárnak.\n\nHa a szolgálatodba fogadnál néhány új egységet és ezzel növelnéd a [Concept('armies','hadsereged')|E] létszámát, ami egyszerre képes elrettenteni lehetséges ellenségeidet és leküzdeni azokat, akik ennek ellenére is a harcot választják."
+ suggestion_recruit_maa_click:0 "#I Kattints ide, hogy megnyisd a Hadviselés-ablakot!#!"
+
+ suggestion_declare_war_label:0 "Üzenj hadat!"
+ suggestion_declare_war:0 "Javaslat: Üzenj hadat [recipient.GetShortUINameNoTooltip][recipient.Custom('HU_SHORT_TIER_ENDING_NAK')|V]!"
+ suggestion_declare_war_desc:1 "Ha háborúban legyőzödnéd [recipient.GetShortUIName]#high [recipient.Custom('HU_SHORT_TIER_ENDING_NAK')|L]#! seregeit, akkor elfoglalhatnád a földjeinek egy részét, így növelve saját [Concept('realm','államod')|E] területét, ami hosszú távon nagyban hozzá fog járulni a [Concept('house','házad')|E] sikerességéhez."
+ suggestion_declare_war_click:1 "#I Kattints ide, hogy hadat üzenj!#!"
+
+ suggestion_construct_building_label:0 "Építkezz!"
+ suggestion_construct_building:0 "Javaslat: Építkezz [landed_title.GetNameNoTierNoTooltip] várában!"
+ suggestion_construct_building_desc:1 "Ha [landed_title.GetNameNoTooltip][landed_title.Custom('﻿HU_TITLE_ENDING_ABAN')] építkeznél, az számos hosszú távú előnnyel járna, s ezzel elősegítené későbbi terveidet."
+ suggestion_construct_building_click:1 "#I Kattints ide, hogy megnézd a települést!#!"
+
+ suggestion_fabricate_claim_label:0 "Hamisíts címigényeket!"
+ suggestion_fabricate_claim:0 "Javaslat: Hamisíttass magadnak címigényt [landed_title.GetNameNoTierNoTooltip] címére!"
+ suggestion_fabricate_claim_desc:1 "A szomszédos [landed_title.GetNameNoTier] gazdag, virágzó vidék, de [Concept('casus_belli','casus belli')|E] nélkül nem tudod elfoglalni.\n\nHa arra utasítod az [Concept('court_chaplain','udvari papot')|E] (vagy a [Concept('realm_priest','főpapot')|E]) hogy hamisítson egy [Concept('claim','címigényt')|E] az említett földekre, akkor az elég indok lesz, hogy [Concept('war','hadat')|E] üzenj és megszerezd magadnak azokat!"
+ suggestion_fabricate_claim_click:1 "#I Kattints ide, hogy megnézd a címet!#!"
+
+ suggestion_create_title_label:0 "Hozz létre egy címet!"
+ suggestion_create_title:0 "Javaslat: Hozd létre [landed_title.GetNameNoTooltip][landed_title.Custom('﻿HU_TITLE_ENDING_ANAK')] címét!"
+ suggestion_create_title_desc:1 "[landed_title.GetName][landed_title.Custom('﻿HU_TITLE_ENDING_ANAK')|L] elegendő [Concept('de_jure','de jure')|E] területét birtokolod ahhoz, hogy adott címet [Concept('create','létrehozd')|E] magadnak. Ha így teszel, akkor egyrészt jelentősen növekedik tőle a [Concept('prestige','tekintélyed')|E], másrészt Te leszel a [Concept('rightful_liege','törvényes hűbérura')|E] az összes alárendelt címnek."
+ suggestion_create_title_click:1 "#I Kattints ide, hogy megnézd a címet!#!"
+
+ SUGGESTIONS_DEBUG:0 "#D SUGGESTIONS DEBUG:#!"
+
+ suggestion_convert_county_label:0 "Térítsd meg egy grófság lakosságát!"
+ suggestion_convert_county:0 "Javaslat: Térítsd meg [landed_title.GetNameNoTierNoTooltip] lakosságát az igaz útra!"
+ suggestion_convert_county_desc:0 "Ha a jámbor [Concept( 'realm_priest', GetPlayer.GetCouncillorPosition( 'councillor_court_chaplain' ).GetPositionName )|E] a tanácsodban azt a feladatot kapná, hogy győzze meg [landed_title.GetName][landed_title.Custom('﻿HU_TITLE_ENDING_ANAK')|L] lakosságát, hogy térjenek meg az egyigaz hitre, az hosszú távon előnyös lenne a régió számára."
+ suggestion_convert_county_click:1 "#I Kattints ide, hogy megnézd a nemesi tanácsot!#!"
+
+ suggestion_increase_control_label:0 "Erősítsd meg a fennhatóságodat!"
+ suggestion_increase_control:0 "Javaslat: Erősítsd meg a fennhatóságodat [landed_title.GetNameNoTierNoTooltip] vidékén!"
+ suggestion_increase_control_desc:2 "Ha a hűséges [Concept( 'marshal', GetPlayer.GetCouncillorPosition( 'councillor_marshal' ).GetPositionName )|E] a tanácsodban azt a feladatot kapná, hogy erősítse meg a fennhatóságodat [landed_title.GetName][landed_title.Custom('﻿HU_TITLE_ENDING_ABAN')|L], akkor kevesebb esély lenne arra, hogy [Concept('county_corruption','züllöttség')|E] üti fel a fejét a területén, sőt más előnyös hatása is lehet a feladatnak."
+ suggestion_increase_control_click:1 "#I Kattints ide, hogy megnézd a nemesi tanácsot!#!"
+
+ suggestion_increase_opinion_label:0 "Javítsd az emberek véleményét magadról!"
+ suggestion_increase_opinion:0 "Javaslat: Javítsd [recipient.GetShortUINameNoTooltip][recipient.Custom('HU_SHORT_TIER_ENDING')|V] véleményét magadról!"
+ suggestion_increase_opinion_desc:0 "[actor.Custom2('RelationToYouPossessive', SCOPE.sC('recipient'))|U], [recipient.GetShortUIName]#high [recipient.Custom('HU_SHORT_TIER_ENDING')|L]#! nincs jó [Concept('opinion','véleménnyel')|E] rólad. Ha sikerülne ezen változtatnod egy [Concept('personal_scheme','személyes-cselszövéssel')|E], akkor eggyel kevesebb lehetséges problémával kellene számolnod."
+ suggestion_increase_opinion_click:1 "#I Kattints ide, hogy megkezd a célpont befolyásolását!#!"
+
+ suggestion_raid_label:0 "Fosztogass!"
+ suggestion_raid:0 "Javaslat: Fosztogass [landed_title.GetNameNoTierNoTooltip] területén!"
+ suggestion_raid_desc:0 "Küldd katonáidat [landed_title.GetNameNoTierNoTooltip] területére, hogy a helyi településeket [Concept('raid','fosztogassák')|E] majd a zsákmányt visszahozzák neked."
+ suggestion_raid_click:1 "#I Kattints ide, hogy megnyisd a Hadviselés-ablakot!#!"
+
+ suggestion_grant_title_label:0 "Ajándékozz el címeket!"
+ suggestion_grant_title:0 "Javaslat: [recipient.GetShortUINameNoTooltip][recipient.Custom('﻿HU_SHORT_TIER_ENDING')|V] kapja meg [landed_title.GetNameNoTierNoTooltip] címét!"
+ suggestion_grant_title_desc:0 "[recipient.GetShortUIName]#high [recipient.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! [landed_title.GetName][landed_title.Custom('HU_SHORT_TIER_ENDING_NAK')|L] [Concept('de_jure','de jure')|E] birtokosa. Törekedj arra, hogy az állam területén belül a de jure hierarchia legyen érvényben, így csökkentheted az annak hiányából fakadó hátrányokat."
+ suggestion_grant_title_click:1 "#I Kattints ide, hogy elajándékozzd a címet!#!"
+
+ suggestion_can_hire_court_positions:0 "Töltsd fel a pozíciókat az udvarodban!"
+ suggestion_can_hire_court_positions_label:0 "Javaslat: Bérelj fel karaktereket, hogy az udvarodban betöltsenek bizonyos pozíciókat!"
+ suggestion_can_hire_court_positions_desc:0 "Használd arra a vagyonodat, hogy felbérelsz karaktereket, hogy bizonyos feladatokat ellásanak az [Concept('court_positions','udvarodban')|E] s így megszerezd a kapcsolódó előnyöket."
+ suggestion_can_hire_court_positions_click:0 "#I Kattits ide és nézd meg a betöltetlen pozíciókat az udvarban!#!"
+
+ suggestion_request_war_aid_petition:0 "Kérj katonai segítséget!"
+ suggestion_request_war_aid_petition_label:0 "Javaslat: Kérj katonai segítséget!"
+ suggestion_request_war_aid_petition_desc:0 "Kérd meg a [Concept('liege','hűbéruradat')|E], hogy támogassa a [Concept('war','háborúdat')|E]. Elképzelhető, hogy csatlakozni fog vagy anyagilag támogat, hogy fel tudj bérelni katonákat."
+ suggestion_request_war_aid_petition_click:0 "#I Kattints ide és nézd meg a [Concept('lieges','hűbérurad')|E] [Concept('royal_court','királyi udvarát')|E]#!"
+
+ suggestion_create_nation_fracturing_faction:0 "Szervezz felbomlás-pártot"
+ suggestion_create_nation_fracturing_faction_label:0 "Javaslat: $suggestion_create_nation_fracturing_faction$"
+ suggestion_create_nation_fracturing_faction_desc:0 "Szállj szembe a [Concept('liege','hűbéruraddal')|E] és próbáld meg felbontani az állam egységét s így nyerj függetlenséget magadnak és a többi [Concept('vassals','hűbéresének')|E]"
+ suggestion_create_nation_fracturing_faction_click:0 "#I Kattints ide és nézd meg a [Concept('liege','hűbérurad')] ellen szervezkedő pártokat#!"
+
+ #Druzsba fordítása 2020-2022

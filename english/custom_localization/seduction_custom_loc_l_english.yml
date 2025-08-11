@@ -1,0 +1,44 @@
+﻿l_english:
+ seduction_object_rose:0 "a Rózsám"
+ seduction_object_a_rose:0 "Rózsám"
+ seduction_object_roses:0 "Rózsáim"
+ seduction_object_sea_shell:0 "az Igazgyöngyöm"
+ seduction_object_a_sea_shell:0 "Igazgyöngyöm"
+ seduction_object_sea_shells:0 "Igazgyöngyeim"
+
+ #SeductionGiftType
+ seduce_gift_tapestry:0 "a címeres falikárpit"
+ seduce_gift_horse:0 "a fajtiszta paripa"
+ seduce_gift_tailored_clothes:0 "a kiváló szabású ruha"
+ seduce_gift_rare_book:0 "a ritka könyv"
+ seduce_gift_embroidery:0 "a címeres hímzés"
+ seduce_gift_poem:0 "a vers az élet szépségéről"
+ seduce_gift_woodcarving:0 "a várat ábrázoló faragvány"
+ seduce_gift_object:0 "a legszebb [SCOPE.Custom('SeductionObjectIndefinite')|l]"
+ seduce_gift_jewelry:0 "az ezüst medalion"
+ seduce_gift_stuffed_animal:0 "a kitömött róka"
+ seduce_gift_flower_display:0 "a virágállvány"
+ seduce_gift_handkerchief:0 "a címeres keszkendő"
+ #SeductionGiftTypeIndefinite
+ seduce_gift_indefinite_tapestry:0 "címeres falikárpit"
+ seduce_gift_indefinite_horse:0 "fajtiszta paripa"
+ seduce_gift_indefinite_tailored_clothes:0 "kiváló szabású ruha"
+ seduce_gift_indefinite_rare_book:0 "ritka könyv"
+ seduce_gift_indefinite_embroidery:0 "címeres hímzés"
+ seduce_gift_indefinite_poem:0 "vers az élet szépségéről"
+ seduce_gift_indefinite_woodcarving:0 "várat ábrázoló faragvány"
+ seduce_gift_indefinite_object:0 "legszebb [SCOPE.Custom('SeductionObjectIndefinite')|l]"
+ seduce_gift_indefinite_jewelry:0 "ezüst medalion"
+ seduce_gift_indefinite_stuffed_animal:0 "kitömött róka"
+ seduce_gift_indefinite_flower_display:0 "virágállvány"
+ seduce_gift_indefinite_handkerchief:0 "címeres keszkendő"
+
+
+ book_in_question_religious:0 "[SCOPE.Custom('RandomReligiousTextName')]"
+ book_in_question_entertaining:0 "[SCOPE.Custom('RandomEntertainmentTextName')]"
+ book_in_question_informative:0 "[SCOPE.Custom('RandomInformativeTextName')]"
+ good_book_selection_religious:0 "[SCOPE.Custom('RandomReligiousTextName')]"
+ good_book_selection_entertaining:0 "[SCOPE.Custom('RandomEntertainmentTextName')]"
+ good_book_selection_informative:0 "[SCOPE.Custom('RandomInformativeTextName')]"
+
+#Druzsba fordítása 2020-2022

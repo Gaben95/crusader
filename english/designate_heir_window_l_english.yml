@@ -1,0 +1,8 @@
+﻿l_english:
+ DESIGNATE_HEIR_CHOOSE:0 "#I Válaszd ki, hogy melyik gyermeked legyen a [designated_heir|El]! #!"
+ DESIGNATE_HEIR_ENACT:0 "Örökös megnevezése"
+ DESIGNATE_HEIR_WINDOW_DESIGNATED_HEIR:0 "@warning_icon! Jelenlegi megnevezett örökös"
+ DESIGNATE_HEIR_COST_DESC:0 "Költség: @prestige_icon! $COST$"
+ DESIGNATE_HEIR_SELECT_TARGET:0 "@warning_icon!#X Nincs megnevezett örökösöd!#!"
+
+ #Druzsba fordítása 2020-2022

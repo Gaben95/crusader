@@ -1,0 +1,60 @@
+﻿l_english:
+ bm_867_northmen:0 "Észak haragja"
+ bm_867_northmen_desc:1 "Két évvel ezelőtt Ælla, Northumbria királya egy kígyókkal teli gödörbe vetette a híres viking kalandort, Ragnarr Loðbrókot. Amikor a hír eljutott Ragnarr fiaihoz, azok azonnal útra keltek, hogy megbosszúlják apjuk halálát.\n\nAz azóta eltelt időben a fivérek szilárdan megvetették lábukat Skócia keleti szigetein és York környékén. Az angolszász királyok egyik csatát vesztik el a másik után - kifejezetten reménytelennek tűnik a jövőjük.\n\nDe még nincs vége a háborúnak, egy hősnek még sikerülhet szembeszegülni a történelem viharával.\n\n#bold Dán fennhatóság alá veted egész Angliát, vagy kiűzöd a Nagy pogánysereget a Brit-szigetekről?#!"
+
+ #Halfdan Whiteshirt
+ bookmark_northmen_halfdan_whiteshirt:0 "Fehéringes Halfdan"
+ bookmark_northmen_halfdan_whiteshirt_desc:0 "Az invázió első hulláma kifejezetten szerencsésen alakult Fehéringes Halfdan számára. Fivére, Ivar segítségével legyőzte Ælla király seregeit és megszerezte York városát. És ez még csak a kezdet!\n\n#bold Követed a történelem valós fonalát és véres bosszút állsz apád gyilkosain? Vagy esetleg egészen más utat választasz Halfdan számára?#!"
+
+ bookmark_northmen_halfdan_whiteshirt_alt_gudfrid:0 "$GuT_friT_$"
+ bookmark_northmen_halfdan_whiteshirt_alt_saga:0 "$Saga$ $nick_the_truthspeaker$"
+
+ #Ivar the Boneless
+ bookmark_northmen_ivar_the_boneless:0 "Csonttalan Ivar"
+ bookmark_northmen_ivar_the_boneless_desc:0 "A legenda szerint Ivar teste törékeny és gyenge volt, ám senki sem mondhatja, hogy az akarata is gyenge lett volna. Ravasz magabiztosságának hála számtalan skandináv harcos csatlakozott hozzá az invázió előtt, akiket több döntő ütközben is sikerre vezetett ezeken az idegen partokon. De még a leghatalmasabb viking sem járhatott túl a halál eszén - I. sz. 870-ben Ivar végkép eltűnik a történelem színpadáról...\n\n#bold Meg tudod nyerni Ivar háborúit és életben tudod tartani, hogy uralkodhasson az elfoglalt földeken?#!"
+
+ bookmark_northmen_ivar_the_boneless_alt_barid:0 "$Barid$"
+ bookmark_northmen_ivar_the_boneless_alt_barid_desc:0 "alt desc"
+ bookmark_northmen_ivar_the_boneless_alt_sigfroth:0 "$SigfroT_$"
+ bookmark_northmen_ivar_the_boneless_alt_sigfroth_desc:0 "alt desc"
+
+
+ #Sigurdr Snake-in-the-eye
+ bookmark_northmen_sigurdr_snake_in_the_eye:0 "Kígyószemű Sigurd"
+ bookmark_northmen_sigurdr_snake_in_the_eye_desc:1 "Míg a fivérei elhajóztak Angliába, hogy bosszút álljanak apjukon, addig Kígyószemű Sigurd hátramaradt, hogy apja egykori földjein uralkodjon. Ragnarr Loðbrók után lesz könnyű feladat bebizonyítania rátermettségét.\n\n#bold Az elkövetkező több mint száz évben Sigurd leszármazottai Dánai, Norvégia és Anglia királyai lesznek. Képes vagy betölteni a dinasztiád sorsát?#!"
+
+ bookmark_northmen_sigurdr_snake_in_the_eye_alt_knud:0 "$Knud$"
+ bookmark_northmen_sigurdr_snake_in_the_eye_alt_knud_desc:0 "alt desc"
+ bookmark_northmen_sigurdr_snake_in_the_eye_alt_alof:0 "$Alof$"
+ bookmark_northmen_sigurdr_snake_in_the_eye_alt_alof_desc:0 "alt desc"
+
+ # Björn Ironside
+ bookmark_northmen_bjorn_ironside:0 "Vasbordájú Björn"
+ bookmark_northmen_bjorn_ironside_desc:0 "Björn egy igazi viking kalandos életét élte. Félelmetes fosztogatóként barátjával, Hæsteinnel végigrabolták a francia, az ibériai és az itáliai partvidékeket. Most pedig Skandinávia harcosai arra készülnek, hogy újra megtámadják és elfoglalják a Brit-szigeteket.\n\n#bold Bár Björn fogadalmat tett, hogy bosszút áll apja gyilkosain Angliában, a leszármazottai az elkövetkező két évszázadban a Svédország királyai lesznek. Az Északi-tenger melyik oldalán van a családod jövőve?#!"
+
+ bookmark_northmen_bjorn_ironside_alt_ingrid:0 "$Ingrid$"
+ bookmark_northmen_bjorn_ironside_alt_ingrid_desc:0 "alt desc"
+ bookmark_northmen_bjorn_ironside_alt_eirikr:0 "$Eirikr$"
+ bookmark_northmen_bjorn_ironside_alt_eirikr_desc:0 "alt desc"
+
+ #Earl Alfred (the great)
+ bookmark_northmen_earl_alfred:0 "Alfred"
+ bookmark_northmen_earl_alfred_desc:0 "Míg a dánok északról egyre délebbre nyomulnak, addig Alfréd, Dorset grófja igyekszik összegyűjteni a seregeit.\n\nAz elkövetkező években Alfréd számos ütközetet fog vívni a dánokkal, és végül sikeresen visszaveri az inváziójukat. Amikor megörökli a bátyja trónját, az angolszászok egyik legfontosabb királya lesz belőle.\n\n#bold Képes vagy betölteni Alfréd sorsát, vagy téged is elsöpör a Nagy pogánysereg?#!"
+
+ bookmark_northmen_earl_alfred_alt_aethelred:0 "$E_thelred$"
+ bookmark_northmen_earl_alfred_alt_aethelred_desc:0 "alt desc"
+
+ ##EVENTS##
+ bookmark.0002.t:0 "A Nagyszerű"
+ bookmark.0002.desc:0 "Rendkívül megtiszteltetve éreztem magam az első alkalommal, mikor egy hűbéresem úgy köszöntött, hogy "Éljen soká [ROOT.Char.GetFirstNameNoTooltip] a Nagyszerű!" Bár nem foglalkoztam vele akkor, azóta az új nevem mindenfelé elterjedt.\n\nBármerre járok [capital.GetNameNoTooltip] és [province.GetNameNoTooltip] között, az alattvalóim mindenütt úgy beszélnek rólam, mint "[ROOT.Char.GetFirstNameNoTooltip] a Nagyszerű"."
+ bookmark.0002.a:0 "Remélem, soha nem fogok nekik csalódást okozni."
+
+ bookmark.0004.t:1 "Bosszú"
+ bookmark.0004.desc_unknown:1 "Mikor elég vezetik, [prisoner.Custom2('MyCharacterIntroduction', ROOT.Char)] azonnal a földre veti magát és könyörög, hogy ne álljak rajta bosszút, amiért #EMP megölte [ROOT.GetCharacter.Custom2('RelationToMePossessive', SCOPE.sC('dead'))|l]#!!\n\n — Én... én azt hittem, már tudod! Nem is mondtam semmit — mondja, majd idegesen nevetni kezd. — Bizonyára bevertem a fejem, amikor fogságba ejtettek. Vagy valami hasonló. Azt sem tudom, mit beszélek már!\n\nAmikor megtudtam, hogy ő okozta [ROOT.GetCharacter.Custom2('RelationToMeShort' , SCOPE.sC('dead'))], [dead.GetName] halálát, megfogadtam, hogy bosszút állok érte. És én egy olyan [ROOT.Char.GetWomanMan] vagyok, aki tartja a szavát."
+ bookmark.0004.desc:0 "Végre, annyi várakozás után [prisoner.Custom('InsultAdjectiveArticle')] [prisoner.GetTitledFirstName][prisoner.Custom('HU_SHORT_TIER_ENDING')|L] élete a kezemben van! Amikor megtudtam, hogy ő okozta [ROOT.GetCharacter.Custom2('RelationToMeShort' , SCOPE.sC('dead'))], [dead.GetName] halálát, megfogadtam, hogy bosszút állok érte. És én egy olyan [ROOT.Char.GetWomanMan] vagyok, aki tartja a szavát."
+ bookmark.0004.a.custom:0 "[dead.GetShortUIName] minden [Concept('közeli rokona')|E]"
+ bookmark.0004.a:0 "A kitépett bordáiból véres szárnyak lesznek a hátán!"
+ bookmark.0004.b:0 "Ez [prisoner.GetWomanMan] a Tiéd, oh, mindenható [ROOT.Char.GetFaith.HighGodName]!"
+ bookmark.0004.c:0 "Más terveim vannak vele...."
+
+ #Druzsba fordítása 2020-2022

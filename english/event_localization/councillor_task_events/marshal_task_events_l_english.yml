@@ -1,0 +1,100 @@
+﻿l_english:
+ marshal_task.0301.t:0 "Feltörekvő tehetség"
+ marshal_task.0301.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a hűséges [councillor.GetCouncilTitle|l] a szolgálatomban, ma felhívta a figyelmemet egy tehetséges fiatal katonára.\n\n — Való igaz, nem olyan előkellő származású, mint méltóságos [councillor.Custom2('RelationToMe', ROOT.Char)], de nevemre mondom, [commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy olyan valaki, akit az ember a maga oldalán akar tudni egy csatában."
+ marshal_task.0301.a:0 "Ám legyen, [commander.GetFirstNameNoTooltip] a szolgálatomba állhat."
+ marshal_task.0301.b:0 "Ez a söpredék be ne tegye a lábát még egyszer ebbe [ROOT.Char.Custom('ResidenceBuilding')]ba!"
+
+ marshal_task.0302.opening:0 "[councillor.Custom2('AppropriateGreeting', ROOT.Char)]"
+ marshal_task.0302.desc:1 "Már többször észrevettem, hogy [commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] természetéből fakadóan, ösztönösen érzi [commander.Custom('CommanderTraitSkillDescription')] lényegét."
+ marshal_task.0302.desc.known:0 "Mivel a témához magam is elég jól értek, így szívesen megtanítanám, hogy hogyan használja ki legjobban a veleszületett tehetséget."
+ marshal_task.0302.desc.unknown:0 "Bár nem vagyok különösebben jártas a témában, mégis szívesen segítenék neki, hogy a legjobban ki tudja használni a veleszületett tehetségét."
+ marshal_task.0302.a:0 "Természetesen, segíts neki és támogasd."
+ marshal_task.0302.b:0 "Ne, [commander.GetFirstNameNoTooltip] inkább fejlessze magát a bajvívás területén."
+
+ marshal_task.1001.t:0 "Dezertáló besorozott katonák"
+ marshal_task.1001.desc:0 "A szolgálatomban álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] rendkívül szigorú és kíméletlen módszerei, amivel a frissen besorozott újoncokat betöri, sajnos pont a kívánt hatás ellenkezőjét éri el.\n\nBár a megszokottnál több hadrafogható embert gyűjtenek össze a falvakban és a városokban, rengetegen menekülnek [councillor.GetFirstName] katonái elől, hogy elkerüljök a kötelező szolgálatot!"
+ marshal_task.1001.a:0 "Több katonára van szükségem, nem kevesebbre!"
+ marshal_task.1001.notification:0 "Dezertáló besorozott katonák"
+
+ marshal_task.1002.t:0 "Parlagon hagyott termőföldek"
+ marshal_task.1002.desc:0 "A szolgálatomban álló [councillor.GetCouncilTitle|l] által alkalmazott sorozási technikáknak a sok újonc mellett más, előre nem látott hatásai is voltak.\n\nMivel [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] válogatás nélkül minden hadra fogható embert a seregbe kényszerített, így [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] területén több hektárnyi föld maradt műveletlenül parlagon."
+ marshal_task.1002.a:0 "Ez nem történhet meg újra."
+ marshal_task.1002.notification:0 "Parlagon hagyott termőföldek"
+
+ marshal_task.1003.t:0 "Elégtelen számú rendfenntartó"
+ marshal_task.1003.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U], [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] lelkes újoncozása miatt [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] területén alig maradtak erős, hadra fogható férfiak.\n\nMivel nincs elég ember, aki fenn tudná tartani a rendet, így a bűncselekmények száma jelentősen megugrott a régióban."
+ marshal_task.1003.a:0 "Mit tettél, [councillor.GetFirstNameNoTooltip]..."
+ marshal_task.1003.notification:0 "Besorozott helyi rendfenntartók"
+
+ marshal_task.1101.t:0 "Jól szervezett szolgálat"
+ marshal_task.1101.desc:0 "Az újoncok figyelmes megszervezett kiválasztásával és ellenőrzésével a szolgálatomban álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] sikeresen elérte, hogy [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] területén egyetlen gazdaság sem marad munkaerő nélkül.\n\nA feljegyzései akkor is különösen értékesek lesznek, amikor majd az adókat kell behajtanunk a helyieken..."
+ marshal_task.1101.a:0 "Nagyszerű munka, [councillor.GetFirstNameNoTooltip]."
+ marshal_task.1101.notification:0 "Jól szervezett katonai szolgálat"
+
+ marshal_task.1102.t:0 "Fokozott katonai jelenlét"
+ marshal_task.1102.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] munkája során újraszervezte a sorozást [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] a területén, ahol a fokozott katonai jelenlétnek nagyszerű következményei lettek.\n\nAz útonállókat sikerült elkergetni, a csempészek és az emberrablók pedig visszahúzódtak, félnek, hogy a törvény szigorú ökle lesúlyt rájuk."
+ marshal_task.1102.a:0 "Az alavalóim mindig biztonságban érezhetik magukat."
+ marshal_task.1102.notification:0 "Fokozott katonai jelenlét"
+ #### END (Jonas W)
+
+ marshal_task.2001.t:0 "Egy hadvezér megsebesült"
+ marshal_task.2001.opening:0 "[commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] a legutóbbi katonai gyakorlat alatt megsérült!"
+ marshal_task.2001.ending:0 "\n\n[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a szolgálatomban álló [councillor.GetCouncilTitle|l], sikeresen megállította a vérzést, de [commander.GetFirstName] most egy ideig kénytelen lesz pihenni, míg teljesen fel nem épül."
+ marshal_task.2001.a:0 "Valódi fegyvereket használtak?!"
+ marshal_task.2001.notification:0 "Hadvezér megsérül gyakorlás közben"
+
+ marshal_task.2101.notification:0 "[commander.GetShortUINameNoTooltip][commander.Custom('﻿HU_SHORT_TIER_ENDING')|V] mostantól [commander.Custom('CommanderTraitBeingTaught')]"
+ marshal_task.2102.notification:0 "Egy lovag ([commander.GetShortUIName]#high [commander.Custom('﻿HU_SHORT_TIER_ENDING')|L]#!) fejlődött"
+ marshal_task.0302.notification.a:0 "Egy hadvezér ([commander.GetShortUIName]#high [commander.Custom('﻿HU_SHORT_TIER_ENDING')|L]#!) jelentősen fejlődött"
+ marshal_task.0302.notification.b:0 "Egy hadvezér ([commander.GetShortUIName]#high [commander.Custom('﻿HU_SHORT_TIER_ENDING')|L]#!) fejlődött"
+ marshal_task.0303.notification.a:0 "Egy lovag ([commander.GetShortUIName]#high [commander.Custom('﻿HU_SHORT_TIER_ENDING')|L]#!) jelentősen fejlődött"
+ marshal_task.0303.notification.c:0 "Egy lovagból ([commander.GetShortUIName]#high [commander.Custom('﻿HU_SHORT_TIER_ENDING')|L]#!) bajvívó lett"
+
+ marshal_task.2002.t:0 "Egy hadvezér súlyosan megsebesült"
+ marshal_task.2002.eye:0 "\n\nA derék [councillor.GetCouncilTitle|l] azonnal orvost hivatott, de [commander.GetFirstNameNoTooltip] látását már nem lehetett megmenteni."
+ marshal_task.2002.leg:0 "\n\nA derék [councillor.GetCouncilTitle|l] azonnal orvost hivatott, de [commander.GetFirstNameNoTooltip] lábát már nem lehetett megmenteni."
+ marshal_task.2002.hand:0 "\n\nA derék [councillor.GetCouncilTitle|l] azonnal orvost hivatott, de [commander.GetFirstNameNoTooltip] karját már nem lehetett megmenteni."
+ marshal_task.2002.a:0 "Legalább az elméje sértetlen."
+ marshal_task.2002.b:0 "Majd a lova hátán megy a csatába."
+ marshal_task.2002.c:0 "Mondd, hogy a kardforgató karja megmaradt!"
+ marshal_task.2002.generic_title:0 "Egy harcos megsérült gyakorlás közben"
+ marshal_task.2002.notification_eye:0 "[commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] elvesztette az egyik szemét miközben a szolgálatomban álló [councillor.GetCouncilTitle|l] irányítása alatt gyakorolt!"
+ marshal_task.2002.notification_leg:0 "[commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] elvesztette az egyik lábát miközben a szolgálatomban álló [councillor.GetCouncilTitle|l] irányítása alatt gyakorolt!"
+ marshal_task.2002.notification_hand:0 "[commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] elvesztette az egyik karját miközben a szolgálatomban álló [councillor.GetCouncilTitle|l] irányítása alatt gyakorolt!"
+
+ marshal_task.2003.t:0 "Egy hadvezér halála"
+ marshal_task.2003.ending:0 "\n\nA derék [councillor.GetCouncilTitle|l] azonnal orvost hivatott, de [commander.GetFirstNameNoTooltip] néhány perc alatt elvérzett."
+ marshal_task.2003.a:0 "Hatalmas veszteség a hadsereg számára."
+
+ marshal_task.2101.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a szolgálatomban álló [councillor.GetCouncilTitle|l], egy javaslattal fordult ma hozzám.\n\n — Úgy látom, hogy [commander.GetTitledFirstName][commander.Custom('﻿HU_SHORT_TIER_ENDING')|L] hasonlóan ösztönösen érzi [commander.Custom('CommanderTraitSkillDescription')] lényegét, ahogy [teacher.GetTitledFirstName][teacher.Custom('﻿HU_SHORT_TIER_ENDING')|L] tette azt egykoron. Úgy vélem, hogy [commander.GetFirstName] rengeteget tanulhatna [teacher.GetFirstName] tapasztalataiból.""
+ marshal_task.2101.a:0 "Legyen így."
+ marshal_task.2101.b:0 "[commander.GetFirstName] inkább fejlessze magát a bajvívás területén!"
+
+ marshal_task.3001.t:0 "Helyi ellenállás"
+ marshal_task.3001.desc:0 "Nagyrebecsült [councillor.Custom2('RelationToMe', ROOT.Char)],\n Bár munkám [county.GetName][county.Custom('HU_TITLE_ENDING_ANAK')] átszervezésének során kiválóan halad, sajnos még nem sikerült mindenkit meggyőznöm annak előnyeiről.\nSajnos nagyon úgy tűnik, hogy megsértettem néhány helyi településvezetőt és elöljárót. Úgy értem, az összes helyi településvezetőt és elöljárót."
+ marshal_task.3001.a:0 "Mit tettél, [councillor.GetFirstNameNoTooltip]..."
+ marshal_task.3001.notification:0 "Méltóság tekintélye csökken a lakosság szemében"
+
+ marshal_task.3002.desc:0 "Nagyrebecsült [councillor.Custom2('RelationToMe', ROOT.Char)]...\n\nÚgy tűnik, elkövettem néhány komoly hibát és rossz döntéseket hoztam. A változtatások, amiket [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')] terveztem megvalósítani, azt a célt voltak hivatottak szolgálni, hogy megerősítsük a felügyeletedet a régióban, de sajnos az eredmény az lett, hogy az ottani népek már azt sem tudják, hogy melyik [ROOT.Char.GetTitleTierName] uralkodik felettük..."
+ marshal_task.3002.a:0 "Minden csak #EMP még rosszabb lett?!#!"
+ marshal_task.3002.notification:0 "Az ostoba [councillor.GetCouncilTitle|l] miatt csökken a fennhatóság"
+
+ marshal_task.3003.t:0 "Egy felháborodott báró"
+ marshal_task.3003.desc:0 "Üdvözöllek, nagyrabecsült [baron.Custom2('RelationToMe', ROOT.Char)],\n Kénytelen vagyok panaszt emelni a méltóságod szolgálatában álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] viselkedése miatt!\n\nMikor megjelent [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')], úgy kezdett el kénye-kedve szerint rendelkezni és megváltoztatni mindent, hogy közben semmiféle tiszteletet nem tanusított ősi hagyományaink és szokásaink iránt!"
+ marshal_task.3003.a:0 "C[councillor.GetFirstNameNoTooltip], nem tudnál kicsit körültekintőbb és tapintatosabb lenni?"
+ marshal_task.3003.notification:0 "Felháborodott báró"
+
+ marshal_task.3101.t:0 "Helyi előnyök"
+ marshal_task.3101.desc:0 "Nagyrebecsült [councillor.Custom2('RelationToMe', ROOT.Char)],\n Örömmel jelenthetem, hogy [county.GetName][county.Custom('HU_TITLE_ENDING_ANAK')] átszervezése jó ütemben halad.\n Ráadásul nem csak méltóságod látja használt a változásoknak! [county.GetNameNoTierwU] nép természetesen végtelenül hűséges a dicső [ROOT.Char.GetTitleTierName] személyéhez, de soha korábban nem voltak ennyire hálásak is."
+ marshal_task.3101.a:0 "Szép munka, [councillor.GetCouncilTitle|l]!"
+ marshal_task.3101.notification:0 "A derék [councillor.GetCouncilTitle|l] kivívja a helyiek tiszteletét"
+
+ marshal_task.3102.t:0 "Egy hálás báró"
+ marshal_task.3102.desc:0 "Nagyságos [baron.Custom2('RelationToMe', ROOT.Char)],\n A méltóságod szolgálatában álló derél [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L], fáradhatatlanul dolgozott, hogy [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')] a szükséges változásokat megvalósítsa és mi már most érezzük munkája eredményeit.\nSzerettem volna személyesen kifejezni hálánkat, amiért méltóságod egy ilyen rátermet [councillor.GetWomanMan]t küldött, hogy segítsen nekünk!"
+ marshal_task.3102.a:0 "Csak így tovább, [councillor.GetFirstNameNoTooltip]."
+ marshal_task.3102.notification:0 "A derék [councillor.GetCouncilTitle|l] lenyűgözi a hűbéreseket"
+
+ marshal_task.4002.notification:0 "Szervezetlen uralkodó testőrség"
+ task_manage_guards_disorganized_modifier:0 "$marshal_task.4002.notification$"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,51 @@
+﻿l_english:
+
+ I_HAS_ANY_CB_ON_TRIGGER:1 "Van egy [Concept('casus_belli','casus belli')|E], amire hivatkozhatsz [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ I_HAS_NOT_ANY_CB_ON_TRIGGER:1 "#bold Nincs#! olyan [Concept('casus_belli','casus belli')|E], amire hivatkozhatsz [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ THEY_HAS_ANY_CB_ON_TRIGGER:0 "Van egy [Concept('casus_belli','casus belli')|E], amire [CHARACTER.GetShortUIName|V] hivatkozhat [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ THEY_HAS_NOT_ANY_CB_ON_TRIGGER:0 "#bold Nincs#! olyan [Concept('casus_belli','casus belli')|E], amire [CHARACTER.GetShortUIName|V] hivatkozhat [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ HAS_ANY_CB_ON_TRIGGER:0 "Van egy [Concept('casus_belli','casus belli')|E], amire hivatkozhat [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ HAS_NOT_ANY_CB_ON_TRIGGER:0 "#bold Nincs#! olyan [Concept('casus_belli','casus belli')|E], amire hivatkozhat [TARGET_CHARACTER.GetShortUIName|V] ellen"
+
+ I_HAS_RAISED_ARMIES:1 "Már hadban szólítottad a [Concept('armies','seregeidet')|E]"
+ I_HAS_NOT_RAISED_ARMIES:1 "#bold Még nem#! szólítottad hadba a [Concept('armies','seregeidet')|E]"
+ THEY_HAS_RAISED_ARMIES:0 "[CHARACTER.GetShortUIName|V] már hadban szólította a [Concept('armies','seregeit')|E]"
+ THEY_HAS_NOT_RAISED_ARMIES:0 "[CHARACTER.GetShortUIName|V] #bold még nem#! szólította hadba a [Concept('armies','seregeit')|E]"
+ HAS_RAISED_ARMIES:0 "Már hadba szólította a [Concept('armies','seregeit')|E]"
+ HAS_NOT_RAISED_ARMIES:0 "#bold Még nem#! szólította hadba a [Concept('armies','seregeit')|E]"
+
+ IS_ATTACKER_TRIGGER:0 "A támadó fél oldalán harcol a következőben: [WAR.GetName|V]"
+ NOT_IS_ATTACKER_TRIGGER:0 "#bold Nem#! a támadó fél oldalán harcol a következőben: [WAR.GetName|V]"
+ IS_ATTACKER_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] a támadó fél oldalá harcol a következőben: [WAR.GetName|V]"
+ NOT_IS_ATTACKER_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] #bold nem#! a támadó fél oldalán harcol a következőben: [WAR.GetName|V]"
+
+ IS_DEFENDER_TRIGGER:0 "A védekező fél oldalán harcol a következőben: [WAR.GetName|V]"
+ NOT_IS_DEFENDER_TRIGGER:0 "#bold Nem#! a védekező fél oldalán harcol a következőben: [WAR.GetName|V]"
+ IS_DEFENDER_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] a védekező fél oldalán harcol a következőben: [WAR.GetName|V]"
+ NOT_IS_DEFENDER_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] #bold nem#! a védekező fél oldalán harcol a következőben: [WAR.GetName|V]"
+
+ IS_PARTICIPANT_TRIGGER:0 "Részt vesz a következőben: [WAR.GetName|V]"
+ NOT_IS_PARTICIPANT_TRIGGER:0 "#bold Nem#! vesz részt a következőben: [WAR.GetName|V]"
+ IS_PARTICIPANT_TRIGGER_FIRST:1 "Részt veszel a következőben: [WAR.GetName|V]"
+ NOT_IS_PARTICIPANT_TRIGGER_FIRST:1 "#bold Nem#! veszel részt a következőben: [WAR.GetName|V]"
+ IS_PARTICIPANT_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] részt vesz a következőben: [WAR.GetName|V]"
+ NOT_IS_PARTICIPANT_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] #bold nem#! vesz részt a következőben: [WAR.GetName|V]"
+
+ IS_WAR_LEADER_TRIGGER:2 "Az egyik [war_leader|El] a következőben: [WAR.GetName|V]"
+ NOT_IS_WAR_LEADER_TRIGGER:1 "#bold Nem#! az egyik [war_leader|El] a következőben: [WAR.GetName|V]"
+ IS_WAR_LEADER_TRIGGER_FIRST:2 "Az egyik [war_leader|E] vagy a következőben: [WAR.GetName|V]"
+ NOT_IS_WAR_LEADER_TRIGGER_FIRST:2 "#bold Nem#! vagy az egyik [war_leader|El] a következőben: [WAR.GetName|V]"
+ IS_WAR_LEADER_TRIGGER_THIRD:1 "[CHARACTER.GetShortUIName|U] az egyik [war_leader|El] a következőben: [WAR.GetName|V]"
+ NOT_IS_WAR_LEADER_TRIGGER_THIRD:1 "[CHARACTER.GetShortUIName|U] #bold nem#! az egyik [war_leader|El] a következőben: [WAR.GetName|V]"
+
+ WAS_CALLED_TRIGGER:0 "Fegyverbe szólították a következőben: [WAR.GetName|V]"
+ NOT_WAS_CALLED_TRIGGER:0 "#bold Nem#! szólították fegyverbe a következőben: [WAR.GetName|V]"
+ WAS_CALLED_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] karakterét fegyverbe szólították a következőben: [WAR.GetName|V]"
+ NOT_WAS_CALLED_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|U] karakterét #bold nem#! szólították fegyverbe a következőben: [WAR.GetName|V]"
+
+ HAS_VALID_CASUS_BELLI_TRIGGER:0 "Jogos [Concept('casus_belli','casus bellivel')|E] bír"
+ NOT_HAS_VALID_CASUS_BELLI_TRIGGER:0 "#bold Nem#! bír jogos [Concept('casus_belli','casus bellivel')|E]"
+
+ NOT_has_used_lifetime_subjugation:0 "Már indítottál egy olyan háborút ennek a karakternek az életében, melynek célja valakinek a teljes leigázása volt"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,21 @@
+﻿l_english:
+ ATTRITION_ICON_TITLE:1 "#T A katonák egy része le fog [Concept('attrition','morzsolódni')|E]#!"
+ ARMY_EMBARKED_PENALTY:0 "[embarked|E]: @advantage_icon!$EFFECT|0+=$ (még $DAYS_LEFT$ napig)"
+ ARMY_RECENTLY_DISEMBARKED_PENALTY:1 "[recently_disembarked|E]: @advantage_icon!$EFFECT|0+=$ (még $DAYS_LEFT$ napig)"
+ MAP_ICON_RECENTLY_DISEMBARKED_TOOLTIP:0 "#T Nemrégiben partraszállt#!\nA sereg harci képességeit még [UnitItem.GetArmy.GetDisembarkPenaltyDays]  napig befolyásolja, hogy nemrégiben [Concept('recently_disembarked','szállt partra')|E]"
+ COMMANDER_IS_LEADER:0 "#underline #TOOLTIP:COMMANDER_IS_LEADER_TOOLTIP Az uralkodó méltóság vezeti a sereget#!#!"
+ COMMANDER_IS_LEADER_TOOLTIP:0 "#T Az uralkodó méltóság vezeti a sereget#!\n[Character.GetName][Character.Custom('HU_TIER_ENDING')|L] személyesen vezeti ezt a sereget, jelenléte a következő előnyöket biztosítja:\n[GetLeadingTroopsBonus]"
+ POTENTIAL_COMMANDER_IS_LEADER_TOOLTIP:1 "#T Uralkodó méltóság#!\nHa a saját [Concept('army','seregeid')|E] élére állsz [Concept('commander','hadvezérként')|E] az a következő előnyökkel jár:\n[GetLeadingTroopsBonus]"
+ RP_TOOLTIP_CLICK:1 "#T [RallyPoint.GetName]#!\n$CLICK_TO_VIEW$"
+ ARMY_TOOLTIP_IS_GATHERING:1 "Gyülekeznek (még [Army.GetGatheringDaysLeft] napig)"
+ ARMY_TOOLTIP_IS_MOVEMENT_LOCKED:1 "[Concept('movement_locked','Mozgása rögzült')|E]"
+ UNIT_ITEMS:1 "([UnitMapIcon.GetShownCount])"
+ RAID_ARMY_TOOLTIP:0 "#T Fosztogatók#!\nEz a sereg idegen településeket [Concept('raid','fosztogat')|E].\nJeleneg [gold_i][Army.GetRaidLoot|V0] zsákmányt visznek magukkal."
+ ARMY_AT_LOOT_CAP:1 "$ARMY_LOOT_INFO$ Ennél több nem lehet!"
+ ARMY_AT_LOOT_CAP_TOOLTIP:0 "#T Ennél több zsákmány nem lehet#!\nEz a sereg már [gold_i][Army.GetRaidLoot|V0] zsákmányt visz magával és nem tud addig újra [Concept('raid','fosztogatni')|E] míg haza nem tér, hogy az elrabolt kincseket biztonságba helyezze."
+ MAP_RAID_TOOLTIP:0 "#T Fosztogatás#!\nVárható befejezés: [Raid.GetEta.GetString].\nVárható eredménye: [gold_i][Raid.GetProvince.GetProvinceLoot|0V] [raid_loot|El].\n\n#I Kattints ide a részletekért.#!"
+ RECENTLY_RAIDED_TOOLTIP:0 "#T Közelmúltban kifosztott#!\nEzt a települést nemrégiben kifosztották és így nincs értelme [Province.GetEndOfRecentlyLooted.GetString]. előtt újra megtámadni zsákmány reményében"
+ ARMY_LOOT_INFO:0 "Zsákmány: [gold_i][Army.GetRaidLoot|V0]/[Army.GetLootCap|V0]"
+ MAP_ICON_EMBARK_COST:0 "@gold_icon![FleetPredictionMapIcon.GetEmbarkCost|V0][Select_CString(FleetPredictionMapIcon.IsCostOverOwned, '@warning_icon!', '')]"
+
+ #Druzsba fordítása 2020-2022

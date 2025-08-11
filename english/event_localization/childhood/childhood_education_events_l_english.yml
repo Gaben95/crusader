@@ -1,0 +1,42 @@
+﻿l_english:
+ childhood_education.0004.t:0 "Szeszélyes ifjúság"
+ childhood_education.0004.opening:0 "A tanítványom, [ward.GetTitledFirstName][ward.Custom('HU_SHORT_TIER_ENDING')|L] érdeklődésének központjába egy új téma került.\n\n"
+ childhood_education.0004.desc1:0 "Boldogsággal és büszkeséggel tölt el a tudat, hogy [ward.GetFirstNameNoTooltip] mostantól [ward.Custom('education_focus_child')] tudományában — melynek magam is kiemelet figyelmet fordítok — igyekszik majd legjobban elmélyíteni ismereteit!"
+ childhood_education.0004.desc2:0 "Elszomorít a gondolat, hogy [ward.GetFirstNameNoTooltip] elfordult közös érdeklődésünk tárgyától és mostantól a jelentéktelen [ROOT.Char.Custom('education_focus')] művészetében igyekszik majd legjobban elmélyíteni ismereteit!"
+ childhood_education.0004.desc_fallback:0 "[ward.GetFirstNameNoTooltip|U] mostantól a jelentéktelen [ROOT.Char.Custom('education_focus')] művészetében igyekszik majd legjobban elmélyíteni ismereteit."
+ childhood_education.0004.a:0 "[ward.GetTitledFirstNameNoTooltip][ward.Custom('HU_SHORT_TIER_ENDING')|L] neveltetésének központjában [ward.Custom('education_focus_child')] áll mostantól!"
+
+ childhood_education.1011.t:0 "Ez vagyok én"
+ childhood_education.1011.desc:0 "[guardian.GetTitledFirstName][ward.Custom('HU_SHORT_TIER_ENDING')|L] rengeteget mesélt népének— #EMP népünknek#! szokásairól és hagyományairól, így nemcsak a nagyszerű [guardian.GetFaith.GetAdjective|l] vallást érzem magaménak, de emellett az gondolom, hogy igazi [guardian.GetCulture.GetName|l] lett belőlem."
+ childhood_education.1011.a:0 "Csak így akarok élni mostmár!"
+
+ childhood_education.1012.t:0 "Egy áldott nap"
+ childhood_education.1012.desc:0 "Hála annak, hogy tanulmányaiban nagy szerepe volt népem szokásainak és vallásának, [ward.GetTitledFirstName][ward.Custom('HU_SHORT_TIER_ENDING')|L] azt mondta ma, hogy úgy érzi, rendes [guardian.GetFaith.GetAdjective|l] [guardian.GetCulture.GetName|l] vált belőle."
+ childhood_education.1012.a:0 "Vére valahára, megértette, mi a legfontosabb!"
+
+ child_culture_and_faith_converted.parent.message:1 "[ward.Custom('RelationToYou')|U] [ward.GetTitledFirstName][ward.Custom('HU_SHORT_TIER_ENDING')|L] vallása, szokásai és nyelve megváltozott [guardian.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] gyámsága alatt"
+
+ childhood_education.1021.t:0 "Az egyigaz hit"
+ childhood_education.1021.desc:0 "[guardian.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] gyámsága alatt rengeteget tanultam és úgy érzem, hogy megértettem a világ működésének valódi természetét.\n\nHogyan is kételkedhettem abban valaha, hogy az igaz [guardian.GetFaith.GetName] minden kérdésemre képes választ adni?"
+ childhood_education.1021.a:0 "Rátaláltam a hitemre."
+
+ childhood_education.1022.t:0 "Az egyigaz hit"
+ childhood_education.1022.desc:0 "A renteg türelmes beszélgetéssel és bölcs magyarázattal töltött óra meghozta gyümölcsét, [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('ward'))], [ward.GetTitledFirstName][ward.Custom('HU_SHORT_TIER_ENDING')|L], mostmár őszintén magáénak tekinti az egyigaz vallást.\n\nMindig is tudtam, hogy egy napon derék [ROOT.Char.GetFaith.GetAdjective|l] válik belőle."
+ childhood_education.1022.a:1 "[ROOT.Char.GetFaith.KnowledgeGodName] támogatta üdvös munkámat."
+
+ child_faith_converted.parent.message:1 "[ward.Custom('RelationToYou')|U] [ward.GetTitledFirstNamePossessive][ward.Custom('HU_SHORT_TIER_ENDING')|L] vallása megváltozott [guardian.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] gyámsága alatt"
+
+ childhood_education.1031.t:0 "Akinek születtem és aki lettem"
+ childhood_education.1031.desc:0 "Lehet, hogy mikor megszülettem, még [ward.GetCulture.GetName|l] voltam, de nem szégyellem bevallani — ma már azt sem tudom, hogy mit is jelent az valójába. [guardian.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] gyámsága alatt, valódi [guardian.GetCulture.GetName|l] vált belőlem."
+ childhood_education.1031.a:0 "Ez vagyok valójában."
+
+ childhood_education.1032.t:0 "Akinek születtem és aki lettem"
+ childhood_education.1032.desc:0 "A számtalan óra, amit az ifjú [ward.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] tanítására fordítottam, végül meghozta gyümölcsét! Elmondhatatlanul boldoggá tett, amikor közölte velem, hogy úgy érzi, igazi [guardian.GetCulture.GetName|l] lett belőle!"
+ childhood_education.1032.a:0 "És valóban az is!"
+
+ child_culture_converted.parent.message:1 "[ward.Custom('RelationToYou')|U] [ward.GetTitledFirstNamePossessive][ward.Custom('HU_SHORT_TIER_ENDING')|L] szokásai és nyelve megváltozott [guardian.GetTitledFirstName][guardian.Custom('HU_SHORT_TIER_ENDING')|L] gyámsága alatt"
+
+ childhood_education.9004.child_message:0 "[guardian.GetTitledFirstNameNoTooltip] [GetPerk( 'pedagogy_perk' ).GetName( GetPlayer )|l] készsége"
+ childhood_education.9004.guardian_message:1 "[GetPerk( 'pedagogy_perk' ).GetName( GetPlayer )] készsége"
+
+ #Druzsba fordítása 2020-2022

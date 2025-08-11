@@ -1,0 +1,5 @@
+﻿l_english:
+ HAS_DLC_TRIGGER:0 "Rendelkezel a következő DLC-vel: $DLC|V$"
+ HAS_NOT_DLC_TRIGGER:0 "#bold Nem#! rendelkezel a következő DLC-vel: $DLC|V$"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,6 @@
+﻿l_english:
+ TARGET_IS_NOT_OF_MY_HOUSE:0 "[TARGET_CHARACTER.GetShortUIName|U] nem egy [bastard|El] a [Concept('house','házadból')|E]"
+ HOUSE_HEAD_DOES_NOT_APPROVE:0 "A [Concept('house_head','házad feje')|E], [CHARACTER.GetShortUIName], nem hagyja jóvá ezt a törvényesítést"
+ MOTHER_IS_MARRIED:0 "[TARGET_CHARACTER.GetShortUIName|U] házas és soha nem ismerné be a helytelen viselkedését"
+
+#Druzsba fordítása 2020-2022

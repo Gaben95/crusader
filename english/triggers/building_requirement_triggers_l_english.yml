@@ -1,0 +1,9 @@
+﻿l_english:
+
+ BUILDING_REQUIREMENT_TRIBAL_HOLDING_IN_COUNTY:0 "[PROVINCE.GetCounty.GetTitle.GetNameNoTier] területén van egy [tribal|El] település"
+
+ BUILDING_REQUIREMENT_CASTLE_CITY_CHURCH_FAILED:0 "[PROVINCE.GetName] vagy [castle|El] vagy [city|El] vagy [temple|El] kell hogy legyen"
+ NOT_BUILDING_REQUIREMENT_CASTLE_CITY_CHURCH_FAILED:0 "[PROVINCE.GetName] nem lehet [castle|El] vagy [city|El] vagy [temple|El]"
+ NOT_BUILDING_REQUIREMENT_HALL_OF_HEROES_FAILED:0 "A Hősök csarnokát csak balti, szláv és finn pogányok építhetik"
+
+#Druzsba fordítása 2020-2022

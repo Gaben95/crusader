@@ -1,0 +1,125 @@
+﻿l_english:
+ judaism_religion:0 "Judaizmus"
+ judaism_religion_adj:0 "Zsidó"
+ judaism_religion_adherent:0 "zsidó"
+ judaism_religion_adherent_plural:0 "zsidók"
+ judaism_religion_desc:0 "Az igaz, jámbor élet alapja az egyetlen és mindenható Isten és a héber nép között kötött szövetség szolgálata."
+ judaism_high_god_name:0 "az Úr"
+ judaism_high_god_name_2:0 "$judaism_high_god_name$" # Optional translation alt
+ judaism_high_god_name_3:0 "$judaism_high_god_name$" # Optional translation alt
+ judaism_high_god_name_possessive:0 "az Úr"
+ judaism_high_god_alternate:0 "az Örökkévaló"
+ judaism_high_god_alternate_possessive:0 "az Örökkévaló"
+ judaism_good_god_hashem:0 "HaShem"
+ judaism_good_god_el_shaddai:0 "Adonai"
+ judaism_devil_name:0 "Ba'al"
+ judaism_devil_name_possessive:0 "Ba'al"
+ judaism_evil_god_the_adversary:0 "az Ellenség"
+ judaism_house_of_worship:0 "zsinagóga"
+ judaism_house_of_worship_2:0 "$judaism_house_of_worship$" # Optional translation alt
+ judaism_house_of_worship_3:0 "$judaism_house_of_worship$" # Optional translation alt
+ judaism_house_of_worship_plural:0 "zsinagógák"
+ judaism_religious_symbol:0 "menóra"
+ judaism_religious_symbol_2:0 "$judaism_religious_symbol$" # Optional translation alt
+ judaism_religious_symbol_3:0 "$judaism_religious_symbol$" # Optional translation alt
+ judaism_religious_text:1 "a Tóra"
+ judaism_religious_text_2:0 "$judaism_religious_text$" # Optional translation alt
+ judaism_religious_text_3:0 "$judaism_religious_text$" # Optional translation alt
+ judaism_religious_head_title:1 "nászi"
+ judaism_religious_head_title_name:0 "kohen gadol"
+ judaism_devotee:0 "názir"
+ judaism_devotee_plural:0 "názirok"
+ judaism_priest:0 "rabbi"
+ judaism_priest_plural:0 "rabbik"
+ judaism_bishop:0 "semuchim"
+ judaism_bishop_plural:0 "semuchim"
+ judaism_divine_realm:0 "arábóth"
+ judaism_divine_realm_2:0 "$judaism_divine_realm$" # Optional translation alt
+ judaism_divine_realm_3:0 "$judaism_divine_realm$" # Optional translation alt
+ judaism_positive_afterlife:0 "az olám hábá"
+ judaism_positive_afterlife_2:0 "$judaism_positive_afterlife$" # Optional translation alt
+ judaism_positive_afterlife_3:0 "$judaism_positive_afterlife$" # Optional translation alt
+ judaism_negative_afterlife:0 "a seol"
+ judaism_negative_afterlife_2:0 "$judaism_negative_afterlife$" # Optional translation alt
+ judaism_negative_afterlife_3:0 "$judaism_negative_afterlife$" # Optional translation alt
+ judaism_death_deity_name:0 "a Halál Angyala"
+ judaism_death_deity_name_possessive:0 "a Halál Angyala"
+ judaism_witchgodname_raziel:0 "Raziel"
+ judaism_witchgodname_raziel_possessive:0 "Raziel"
+
+ judaism_creator_god_name:0 "$judaism_high_god_name$"
+ judaism_creator_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_health_god_name:0 "$judaism_high_god_name$"
+ judaism_health_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_fertility_god_name:0 "$judaism_high_god_name$"
+ judaism_fertility_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_wealth_god_name:0 "$judaism_high_god_name$"
+ judaism_wealth_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_household_god_name:0 "$judaism_high_god_name$"
+ judaism_household_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_fate_god_name:0 "$judaism_high_god_name$"
+ judaism_fate_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_knowledge_god_name:0 "$judaism_high_god_name$"
+ judaism_knowledge_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_war_god_name:0 "$judaism_high_god_name$"
+ judaism_war_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_trickster_god_name:0 "$christianity_trickster_god_name$"
+ judaism_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ judaism_night_god_name:0 "$judaism_high_god_name$"
+ judaism_night_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+ judaism_water_god_name:0 "$judaism_high_god_name$"
+ judaism_water_god_name_possessive:0 "$judaism_high_god_name_possessive$"
+
+ #Rabbinism
+ rabbinism:0 "Rabbinikus"
+ rabbinism_adj:0 "Rabbinikus"
+ rabbinism_adherent:0 "rabbinikus"
+ rabbinism_adherent_plural:0 "a"
+ rabbinism_desc:0 "A rabbinikus irányzat a rabbik azon feladatát hangsúlyozza, mely a háláchá, az isteni törvények értelmezését és tanítását foglalja magába. A törvények és a hagyományok biztosítják, hogy az Úrral kötött szövetség fennmarad, és a rabbik feladata ezeknek az törvényeknek őrzése."
+
+ #Karaite
+ karaism:0 "Karaita"
+ karaism_adj:0 "Karaita"
+ karaism_adherent:0 "karaita"
+ karaism_adherent_plural:0 "a"
+ karaism_desc:0 "A karaiták véleménye szerint a Tanakh a vallásos törvények egyetlen és megfellebbezhetetlen forrása. Tanításaik szerint a rabbiknak nem feladata a szövetség törvényeinek újraértelmezése, helyette az eredeti, szószerinti jelentést kell figyelembe venni."
+
+ #Haymanot
+ haymanot:0 "Haymanot"
+ haymanot_adj:0 "Haymanot"
+ haymanot_adherent:0 "haymanot"
+ haymanot_adherent_plural:0 "a"
+ haymanot_desc:0 "A rabbik, vagy más néven kahenek döntenek a vallási kérdésekben, de ami a hagyományokat és a mindennapi életet érinti, ott együtt kell működniük a közösség vénjeivel is."
+ haymanot_religious_text:0 "az Orit"
+ haymanot_religious_text_2:0 "$haymanot_religious_text$" # Optional translation alt
+ haymanot_religious_text_3:0 "$haymanot_religious_text$" # Optional translation alt
+ haymanot_religious_head_title:0 "liqa kahnet"
+ haymanot_devotee:0 "monkosa"
+ haymanot_devotee_plural:0 "monkosák"
+ haymanot_priest:0 "kahen"
+ haymanot_priest_plural:0 "kahenek"
+ haymanot_bishop:0 "shmagle"
+ haymanot_bishop_plural:0 "shmaglek"
+
+ #Malabar
+ malabarism:0 "Malabár"
+ malabarism_adj:0 "Malabár"
+ malabarism_adherent:0 "malabár"
+ malabarism_adherent_plural:0 "a"
+ malabarism_desc:1 "Ahogy izráel törzseinek leszármazottai kirajzottak a világba, úgy kisebb közösségeket hoztak létre nyugatról kelet felé haladva, melyek saját önálló törzsekké nőttek idővel. A cochin zsidóknak is nevezett malabárok Dél-Indiában, a Cochin királyság területlén telepedtek le, ahol a helyi a lakossággal keveredve sajátos hagyományokat és szokásokat hoztak létre."
+
+ #Samaritan
+ samaritan:0 "Szamaritánus"
+ samaritan_adj:0 "Szamaritánus"
+ samaritan_adherent:0 "szamaritánus"
+ samaritan_adherent_plural:0 "a"
+ samaritan_desc:0 "A Szamária közelében élt törzsekből származó szamaritánusok a Tórának egy eredeti, érintetlen változatát tisztelik. Ebben az értelemben ők követik Mózes valódi vallását és Isten ősi parancsainak megfelelően látják el kötelességüket."
+
+ #Kabarism
+ kabarism:0 "Kavar"
+ kabarism_adj:0 "Kavar"
+ kabarism_adherent:0 "kavar"
+ kabarism_adherent_plural:0 "a"
+ kabarism_desc:0 "A kavar irányzat a háláchá, az isteni törvények hagyományos értelmezését és a kabbalista hagyományokat hangsúlyozza."
+
+ #Druzsba fordítása 2020-2022 - frissítve 2021.03.16

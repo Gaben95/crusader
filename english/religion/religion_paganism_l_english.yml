@@ -1,0 +1,1566 @@
+﻿
+l_english:
+
+ #Generic Pagan/Common Pagan Localization
+ paganism_religion:0 "Pogány"
+ paganism_religion_adj:0 "Pogány"
+ paganism_religion_adherent:0 "pogány"
+ paganism_religion_adherent_plural:0 "pogányok"
+ paganism_religion_desc:0 "Olyan közös vonások miatt, mint a felmenők, a természeti erők, és a szellemek tisztele, több népcsoport szervezetlen vallását pogányságnak tekintjük."
+
+ paganism_high_god_name:0 "Földanya"
+ paganism_high_god_name_2:0 "$paganism_high_god_name$" # Optional translation alt
+ paganism_high_god_name_possessive:0 "Földanya"
+ paganism_high_god_name_alternate:0 "Gaia"
+ paganism_high_god_name_alternate_possessive:0 "Gaia"
+ paganism_good_god_father_sky:0 "$paganism_trickster_god_name$"
+ paganism_good_god_ancestors:0 "az ősök"
+ paganism_devil_name:0 "romlottság"
+ paganism_devil_name_possessive:0 "romlottság"
+ paganism_devil_shehe:0 "it"
+ paganism_devil_herselfhimself:0 "itself"
+ paganism_devil_herhis:0 "its"
+ paganism_evil_god_decay:0 "métely"
+ paganism_evil_god_decay_possessive:0 "métely"
+ paganism_evil_god_drought:0 "aszály"
+ paganism_death_deity_name:0 "a halál"
+ paganism_death_deity_name_possessive:0 "a halál"
+ paganism_death_deity_herhis:0 "its"
+ paganism_mother_earth_father_sky:0 "Földanya és Égatya"
+ paganism_mother_earth_father_sky_2:0 "$paganism_mother_earth_father_sky$" # Optional translation alt
+ paganism_mother_earth_father_sky_3:0 "$paganism_mother_earth_father_sky$" # Optional translation alt
+
+
+ paganism_creator_god_name:0 "$paganism_high_god_name$"
+ paganism_creator_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_health_god_name:0 "$paganism_high_god_name$"
+ paganism_health_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_fertility_god_name:0 "$paganism_high_god_name$"
+ paganism_fertility_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_wealth_god_name:0 "$paganism_high_god_name$"
+ paganism_wealth_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_household_god_name:0 "$paganism_high_god_name$"
+ paganism_household_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_fate_god_name:0 "sors"
+ paganism_fate_god_name_possessive:0 "sors"
+ paganism_knowledge_god_name:0 "$paganism_high_god_name$"
+ paganism_knowledge_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_war_god_name:0 "$paganism_high_god_name$"
+ paganism_war_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+ paganism_trickster_god_name:0 "Égatya"
+ paganism_trickster_god_name_possessive:0 "Égatya"
+ paganism_night_god_name:0 "$paganism_trickster_god_name$"
+ paganism_night_god_name_possessive:0 "$paganism_trickster_god_name_possessive$"
+ paganism_water_god_name:0 "$paganism_high_god_name$"
+ paganism_water_god_name_possessive:0 "$paganism_high_god_name_possessive$"
+
+ paganism_house_of_worship:0 "templom"
+ paganism_house_of_worship_2:0 "$paganism_house_of_worship$" # Optional translation alt
+ paganism_house_of_worship_3:0 "$paganism_house_of_worship$" # Optional translation alt
+ paganism_house_of_worship_plural:0 "templomok"
+ paganism_religious_symbol:0 "triquetra"
+ paganism_religious_symbol_2:0 "$paganism_religious_symbol$" # Optional translation alt
+ paganism_religious_symbol_3:0 "$paganism_religious_symbol$" # Optional translation alt
+ paganism_religious_text:0 "a szent történetek"
+ paganism_religious_text_2:0 "$paganism_religious_text$" # Optional translation alt
+ paganism_religious_text_3:0 "$paganism_religious_text$" # Optional translation alt
+ paganism_religious_head_title:0 "fősámán"
+ paganism_religious_head_title_name:0 "főtanács"
+ paganism_devotee:0 "hívő"
+ paganism_devoteeplural:0 "hívők"
+ paganism_priest:0 "sámán"
+ paganism_priest_plural:0 "sámánok"
+ paganism_priest_alternate_plural:1 "a vének"
+ paganism_divine_realm:0 "a mennyek"
+ paganism_divine_realm_2:0 "$paganism_divine_realm$" # Optional translation alt
+ paganism_divine_realm_3:0 "$paganism_divine_realm$" # Optional translation alt
+ paganism_afterlife:0 "az alvilág"
+ paganism_afterlife_2:0 "$paganism_afterlife$" # Optional translation alt
+ paganism_afterlife_3:0 "$paganism_afterlife$" # Optional translation alt
+ witchgodname_paganism_the_shadow:0 "az Árny"
+ witchgodname_paganism_the_shadow_possessive:0 "az Árny"
+
+
+ pagan:0 "pogány"
+ pagan_adj:0 "pogány"
+ pagan_adherent:0 "pogány"
+ pagan_adherent_plural:0 "a"
+
+ #Germanic/Ásatrú
+ germanic_religion:1 "Skandináv"
+ germanic_religion_adj:1 "Skandináv"
+ germanic_religion_adherent:1 "skandináv"
+ germanic_religion_adherent_plural:1 "skandinávok"
+ germanic_religion_desc:1 "Az észak-európai régió eredeti vallása, a skandináv pogányság központi eleme az istenek, az Æsir tisztelete. A követőkkel szemben elvárás, hogy becsületes, tiszteletre méltó életet éljnek és ha lehet így is haljanak meg."
+
+ germanic_high_god_name:0 "Odin"
+ germanic_high_god_name_2:0 "$germanic_high_god_name$" # Optional translation alt
+ germanic_high_god_name_possessive:0 "Odin"
+ germanic_high_god_she_he:0 "He"
+ germanic_high_god_alternate:0 "a Mindenek atyja"
+ germanic_high_god_alternate_possessive:0 "a Mindenek atyja"
+ germanic_good_god_thor:0 "Thor"
+ germanic_good_god_baldr:0 "Baldr"
+ germanic_good_god_freyja:0 "$germanic_fertility_god_name$"
+ germanic_good_god_freyja_possessive:0 "$germanic_fertility_god_name_possessive$"
+ germanic_good_god_tyr:0 "$germanic_war_god_name$"
+ germanic_good_god_sif:0 "Sif"
+ germanic_devil_name:0 "Loki"
+ germanic_devil_name_possessive:0 "Loki"
+ germanic_evil_god_surtr:0 "Surtr"
+ germanic_evil_god_ymir:0 "$germanic_creator_god_name$"
+ germanic_death_deity_name:0 "Hel"
+ germanic_death_deity_name_2:0 "$germanic_death_deity_name$" # Optional translation alt
+ germanic_death_deity_name_3:0 "$germanic_death_deity_name$" # Optional translation alt
+ germanic_death_deity_name_possessive:0 "Hel"
+ germanic_divine_realm:0 "asgard"
+ germanic_divine_realm_2:0 "$germanic_divine_realm$" # Optional translation alt
+ germanic_divine_realm_3:0 "$germanic_divine_realm$" # Optional translation alt
+ germanic_positive_afterlife:0 "valhalla"
+ germanic_positive_afterlife_2:0 "$germanic_positive_afterlife$" # Optional translation alt
+ germanic_positive_afterlife_3:0 "$germanic_positive_afterlife$" # Optional translation alt
+ germanic_religious_symbol:0 "valknut"
+ germanic_religious_symbol_2:0 "$germanic_religious_symbol$" # Optional translation alt
+ germanic_religious_symbol_3:0 "$germanic_religious_symbol$" # Optional translation alt
+ germanic_religious_text:0 "a hős sagák"
+ germanic_religious_text_2:0 "$germanic_religious_text$" # Optional translation alt
+ germanic_religious_text_3:0 "$germanic_religious_text$" # Optional translation alt
+ germanic_religious_head_title:0 "fylkir"
+ germanic_religious_head_title_name:0 "fylkiriátus"
+ germanic_priest_male:0 "goði"
+ germanic_priest_male_plural:0 "goðik"
+ germanic_priest_female:0 "goðja"
+ germanic_priest_female_plural:0 "goðják"
+ germanic_priest_neuter:0 "goði"
+ germanic_priest_neuter_plural:0 "goðik"
+ germanic_bishop_male:0 "hofgoði"
+ germanic_bishop_male_plural:0 "hofgoðik"
+ germanic_bishop_female:0 "hofgoðja"
+ germanic_bishop_female_plural:0 "hofgoðják"
+ germanic_bishop_neuter:0 "hofgoði"
+ germanic_bishop_neuter_plural:0 "hofgoðik"
+
+ germanic_creator_god_name:0 "Ymir"
+ germanic_creator_god_name_possessive:0 "Ymir"
+ germanic_health_god_name:0 "Eir"
+ germanic_health_god_name_possessive:0 "Eir"
+ germanic_fertility_god_name:0 "Freyja"
+ germanic_fertility_god_name_possessive:0 "Freyja"
+ germanic_wealth_god_name:0 "Njörðr"
+ germanic_wealth_god_name_possessive:0 "Njörðr"
+ germanic_household_god_name:0 "Frigg"
+ germanic_household_god_name_possessive:0 "Frigg"
+ germanic_fate_god_name:0 "a Nornák"
+ germanic_fate_god_name_possessive:0 "a Nornák"
+ germanic_knowledge_god_name:0 "$germanic_high_god_name$"
+ germanic_knowledge_god_name_possessive:0 "$germanic_high_god_name_possessive$"
+ germanic_war_god_name:0 "Tyr"
+ germanic_war_god_name_possessive:0 "Tyr"
+ germanic_trickster_god_name:0 "$germanic_devil_name$"
+ germanic_trickster_god_name_possessive:0 "$germanic_devil_name_possessive$"
+ germanic_night_god_name:0 "Nótt"
+ germanic_night_god_name_possessive:0 "Nótt"
+ germanic_water_god_name:0 "$germanic_wealth_god_name$"
+ germanic_water_god_name_possessive:0 "$germanic_wealth_god_name_possessive$"
+
+ norse_pagan:0 "Ásatrú"
+ norse_pagan_adj:0 "Ásatrú"
+ norse_pagan_adherent:0 "ásatrú"
+ norse_pagan_adherent_plural:0 "az"
+
+ norse_pagan_old:0 "Ősásatrú"
+ norse_pagan_old_adj:0 "Ősásatrú"
+ norse_pagan_old_adherent:0 "ősásatrú"
+ norse_pagan_old_adherent_plural:0 "az"
+
+ #Baltic
+ baltic_religion:1 "Balti"
+ baltic_religion_adj:1 "Balti"
+ baltic_religion_adherent:1 "balti"
+ baltic_religion_adherent_plural:1 "baltik"
+ baltic_religion_desc:1 "A "belső béke otthonának" követői, a balti pogányok vallásának középpontjában a természettel való harmónikus élet, valamint a hagyományok és ősöket dicsőítő történetek megőrzése áll."
+
+ baltic_high_god_name:0 "Dievas"
+ baltic_high_god_name_2:0 "$baltic_high_god_name$" # Optional translation alt
+ baltic_high_god_name_possessive:0 "Dievas"
+ baltic_high_god_she_he:0 "He"
+ baltic_high_god_name_alternate:0 "Dievas Senelis"
+ baltic_high_god_name_alternate_possessive:0 "Dievas Senelis"
+ baltic_good_god_perkunas:0 "$baltic_war_god_name$"
+ baltic_good_god_laima:0 "$baltic_fate_god_name$"
+ baltic_good_god_gabija:0 "Gabija"
+ baltic_good_god_patrimpas:0 "Patrimpas"
+ baltic_devil_name:0 "Peckols"
+ baltic_devil_name_possessive:0 "Peckols"
+ baltic_evil_god_ragana:0 "Ragana"
+ baltic_evil_god_slogutis:0 "Slogutis"
+ baltic_evil_god_ziburinis:0 "Ziburinis"
+ baltic_death_deity_name:0 "Giltinė"
+ baltic_death_deity_name_possessive:0 "Giltinė"
+ baltic_religious_symbol:0 "austras koks"
+ baltic_religious_symbol_2:0 "$baltic_religious_symbol$" # Optional translation alt
+ baltic_religious_symbol_3:0 "$baltic_religious_symbol$" # Optional translation alt
+ baltic_religious_text:0 "a szent himnuszok"
+ baltic_religious_text_2:0 "$baltic_religious_text$" # Optional translation alt
+ baltic_religious_text_3:0 "$baltic_religious_text$" # Optional translation alt
+ baltic_religious_head_title:0 "kriwe"
+ baltic_religious_head_title_name:0 "romowe"
+ baltic_priest_male:0 "vaidilė"
+ baltic_priest_male_plural:0 "vaidilėk"
+ baltic_priest_female:0 "vaidilutė"
+ baltic_priest_female_plural:0 "vaidilutėk"
+ witchgodname_baltic_dievas_senelis:0 "Dievas Senelis"
+ witchgodname_baltic_dievas_senelis_possessive:0 "Dievas Senelis"
+
+ baltic_creator_god_name:0 "$baltic_high_god_name$"
+ baltic_creator_god_name_possessive:0 "$baltic_high_god_name_possessive$"
+ baltic_health_god_name:0 "Saulė"
+ baltic_health_god_name_possessive:0 "Saulė"
+ baltic_fertility_god_name:0 "$baltic_health_god_name$"
+ baltic_fertility_god_name_possessive:0 "$baltic_health_god_name_possessive$"
+ baltic_wealth_god_name:0 "Dalia"
+ baltic_wealth_god_name_possessive:0 "Dalia"
+ baltic_household_god_name:0 "Matka Gabia"
+ baltic_household_god_name_possessive:0 "Matka Gabia"
+ baltic_fate_god_name:0 "Laima"
+ baltic_fate_god_name_possessive:0 "Laima"
+ baltic_knowledge_god_name:0 "Dievas Senelis"
+ baltic_knowledge_god_name_possessive:0 "Dievas Seneli"
+ baltic_war_god_name:0 "Perkunas"
+ baltic_war_god_name_possessive:0 "Perkunas"
+ baltic_trickster_god_name:0 "Kaukas"
+ baltic_trickster_god_name_possessive:0 "Kaukas"
+ baltic_night_god_name:0 "Meness"
+ baltic_night_god_name_possessive:0 "Meness"
+ baltic_water_god_name:0 "Bangputys"
+ baltic_water_god_name_possessive:0 "Bangputys"
+
+ baltic_pagan:0 "Vidilizmus"
+ baltic_pagan_adj:0 "Vidili"
+ baltic_pagan_adherent:0 "vidili"
+ baltic_pagan_adherent_plural:0 "a"
+
+ baltic_pagan_old:0 "Ősvidilizmus"
+ baltic_pagan_old_adj:0 "Ősvidili"
+ baltic_pagan_old_adherent:0 "ősvidili"
+ baltic_pagan_old_adherent_plural:0 "az"
+
+ #Slavic
+ slavic_religion:1 "Szláv"
+ slavic_religion_adj:1 "Szláv"
+ slavic_religion_adherent:1 "szláv"
+ slavic_religion_adherent_plural:1 "szlávok"
+ slavic_religion_desc:1 "A szláv pogányság egy átfogó fogalom, mely a Közép- és Kelet-Európa nagy részét eredetileg uraló, ősi hitrendszerek közös neve. Mindegyikre jellemző a személyes kötelesség teljesítésének, az erkölcsösségnek, és az alkalmazkodásnak a hangsúlyozása, valamint a közösség kiemelt szerepe - a legtöbb vallási ceremónia egyben lehetőség a tágabb értelembe vett család vagy nemzettség számára, hogy színes, boldog ünnepségeken összegyűljön."
+ slavic_high_god_name:0 "Rod"
+ slavic_high_god_name_2:0 "$slavic_high_god_name$" # Optional translation alt
+ slavic_high_god_name_possessive:0 "Rod"
+ slavic_high_god_name_alternate:0 "Belobog"
+ slavic_high_god_name_alternate_possessive:0 "Belobog"
+ slavic_good_god_perun:0 "Perun"
+ slavic_good_god_dazhbog:0 "Dazhbog"
+ slavic_good_god_veles:0 "Veles"
+ slavic_good_god_veles_possessive:0 "Veles"
+ slavic_devil_name:0 "Chernobog"
+ slavic_devil_name_possessive:0 "Chernobog"
+ slavic_evil_god_koschei:0 "Koschei"
+ slavic_religious_symbol:0 "kolovrat"
+ slavic_religious_symbol_2:0 "$slavic_religious_symbol$" # Optional translation alt
+ slavic_religious_symbol_3:0 "$slavic_religious_symbol$" # Optional translation alt
+ slavic_religious_text:0 "a nagy krónikák"
+ slavic_religious_text_2:0 "$slavic_religious_text$" # Optional translation alt
+ slavic_religious_text_3:0 "$slavic_religious_text$" # Optional translation alt
+ slavic_religious_head_title:0 "fővolkhv"
+ slavic_priest_male:0 "zhrets"
+ slavic_priest_male_plural:0 "zhretsek"
+ slavic_priest_female:0 "zhritsa "
+ slavic_priest_female_plural:0 "zhritsák"
+ slavic_bishop_male:0 "volkhv"
+ slavic_bishop_male_plural:0 "volkhvok"
+ slavic_bishop_female:0 "vedunya"
+ slavic_bishop_female_plural:0 "vedunyák"
+ slavic_priest_alternate_plural:0 "a veche"
+ slavic_positive_afterlife:0 "vyraj"
+ slavic_positive_afterlife_2:0 "$slavic_positive_afterlife$" # Optional translation alt
+ slavic_positive_afterlife_3:0 "$slavic_positive_afterlife$" # Optional translation alt
+ slavic_negative_afterlive:0 "nawia"
+ slavic_negative_afterlife_2:0 "$slavic_negative_afterlife$" # Optional translation alt
+ slavic_negative_afterlife_3:0 "$slavic_negative_afterlife$" # Optional translation alt
+
+ slavic_creator_god_name:1 "Deivos"
+ slavic_creator_god_name_possessive:1 "Devois"
+ slavic_health_god_name:0 "Zhibog"
+ slavic_health_god_name_possessive:0 "Zhibog"
+ slavic_fertility_god_name:0 "Devana"
+ slavic_fertility_god_name_possessive:0 "Devana"
+ slavic_wealth_god_name:0 "Dazhbog"
+ slavic_wealth_god_name_possessive:0 "Dazhbog"
+ slavic_household_god_name:0 "Rozanica"
+ slavic_household_god_name_possessive:0 "Rozanica"
+ slavic_fate_god_name:0 "Sud"
+ slavic_fate_god_name_possessive:0 "Sud"
+ slavic_knowledge_god_name:0 "Woda"
+ slavic_knowledge_god_name_possessive:0 "Woda"
+ slavic_war_god_name:0 "Perun"
+ slavic_war_god_name_possessive:0 "Perun"
+ slavic_trickster_god_name:0 "$slavic_devil_name$"
+ slavic_trickster_god_name_possessive:0 "$slavic_devil_name_possessive$"
+ slavic_night_god_name:0 "Xors Jutrobog"
+ slavic_night_god_name_possessive:0 "Xors Jutrobog"
+ slavic_water_god_name:0 "Kupala"
+ slavic_water_god_name_possessive:0 "Kupala"
+
+ slavic_pagan:1 "Slovianska Pravda"
+ slavic_pagan_adj:2 "Slovianska"
+ slavic_pagan_adherent:2 "slovianska"
+ slavic_pagan_adherent_plural:2 "a"
+
+ slavic_pagan_old:1 "Ősslovianska Pravda"
+ slavic_pagan_old_adj:2 "Ősslovianska"
+ slavic_pagan_old_adherent:2 "ősslovianska"
+ slavic_pagan_old_adherent_plural:2 "az"
+
+ #Finno-Ugric
+ finno_ugric_religion:1 "Finnugor"
+ finno_ugric_religion_adj:1 "Finnugor"
+ finno_ugric_religion_adherent:1 "finnugor"
+ finno_ugric_religion_adherent_plural:1 "finnugrok"
+ finno_ugric_religion_desc:1 "A természet és az ősök mélységes tisztelete mellett a hagyományok fenntartása a finnugor pogány vallás legfontosabb sajátosságai. A követők között nagy tisztelet övezi a "sisut" mint tulajdonságot, ami egy finn fogalom a sztoikus elszántságra, kitartásra és bátorságra."
+
+ finno_ugric_high_god_name:0 "Ukko"
+ finno_ugric_high_god_name_2:0 "$finno_ugric_high_god_name$" # Optional translation alt
+ finno_ugric_high_god_name_possessive:0 "Ukko"
+ finno_ugric_high_god_name_alternate:0 "az Öreg ember"
+ finno_ugric_high_god_name_alternate_possessive:0 "az Öreg ember"
+ finno_ugric_good_god_akras:0 "Akras"
+ finno_ugric_good_god_ilmarinen:0 "Ilmarinen"
+ finno_ugric_good_god_lempo:0 "Lempo"
+ finno_ugric_good_god_paivatar:0 "Paivatar"
+ finno_ugric_devil_name:0 "Paholainen"
+ finno_ugric_devil_name_possessive:0 "Paholainen"
+ finno_ugric_evil_god_nuolennoutaja:0 "Nuolennoutaja"
+ finno_ugric_evil_god_painaja:0 "Painaja"
+ finno_ugric_evil_god_kielen_kantaja:0 "Kielen Kantaja"
+ finno_ugric_evil_god_ohimoiden_ottaja:0 "Ohimoiden Ottaja"
+ finno_ugric_evil_god_sydamen_syoja:0 "Sydamen Syoja"
+ finno_ugric_death_deity_name:0 "Tuoni"
+ finno_ugric_death_deity_name_possessive:0 "Tuoni"
+ finno_ugric_religious_symbol:0 "jávorszarvas"
+ finno_ugric_religious_symbol_2:0 "$finno_ugric_religious_symbol$" # Optional translation alt
+ finno_ugric_religious_symbol_3:0 "$finno_ugric_religious_symbol$" # Optional translation alt
+ finno_ugric_religious_text:0 "a nagyszerű történet"
+ finno_ugric_religious_text_2:0 "$finno_ugric_religious_text$" # Optional translation alt
+ finno_ugric_religious_text_3:0 "$finno_ugric_religious_text$" # Optional translation alt
+ finno_ugric_afterlife:0 "tuonela"
+ finno_ugric_afterlife_2:0 "$finno_ugric_afterlife$" # Optional translation alt
+ finno_ugric_afterlife_3:0 "$finno_ugric_afterlife$" # Optional translation alt
+ finno_ugric_witgodname_vainamoinen:0 "Vainamoinen"
+ finno_ugric_witgodname_vainamoinen_possessive:0 "Väinämöinen"
+
+ finno_ugric_creator_god_name:0 "$finno_ugric_high_god_name$"
+ finno_ugric_creator_god_name_possessive:0 "$finno_ugric_high_god_name_possessive$"
+ finno_ugric_health_god_name:0 "Akka"
+ finno_ugric_health_god_name_possessive:0 "Akka"
+ finno_ugric_fertility_god_name:0 "Lempo"
+ finno_ugric_fertility_god_name_possessive:0 "Lempo"
+ finno_ugric_wealth_god_name:0 "Akras"
+ finno_ugric_wealth_god_name_possessive:0 "Akras'"
+ finno_ugric_household_god_name:0 "$finno_ugric_health_god_name$"
+ finno_ugric_household_god_name_possessive:0 "$finno_ugric_health_god_name_possessive$"
+ finno_ugric_fate_god_name:0 "Raako"
+ finno_ugric_fate_god_name_possessive:0 "Raako"
+ finno_ugric_knowledge_god_name:0 "Vainamöinen"
+ finno_ugric_knowledge_god_name_possessive:0 "Vainamöinen"
+ finno_ugric_war_god_name:0 "Perkele"
+ finno_ugric_war_god_name_possessive:0 "Perkele"
+ finno_ugric_trickster_god_name:0 "a Menninkäinen"
+ finno_ugric_trickster_god_name_possessive:0 "a Menninkäinen"
+ finno_ugric_night_god_name:0 "Kuu"
+ finno_ugric_night_god_name_possessive:0 "Kuu"
+ finno_ugric_water_god_name:0 "Ahto"
+ finno_ugric_water_god_name_possessive:0 "Ahto"
+
+ finnish_pagan:1 "Ukonusko"
+ finnish_pagan_adj:1 "Ukonusko"
+ finnish_pagan_adherent:1 "ukonusko"
+ finnish_pagan_adherent_plural:1 "az"
+
+ finnish_pagan_old:1 "Ősukonusko"
+ finnish_pagan_old_adj:1 "Ősukonusko"
+ finnish_pagan_old_adherent:1 "ősukonusko"
+ finnish_pagan_old_adherent_plural:1 "az"
+
+
+ #Mande/Siguic
+ west_african_religion:2 "Mandé"
+ west_african_religion_adj:2 "Mandé"
+ west_african_religion_adherent:2 "mandé"
+ west_african_religion_adherent_plural:2 "mandék"
+ west_african_religion_desc:2 "A mandé nép vallásának központjában a föld nagy szellemeinek és a halottak emlékének a tisztelete áll."
+
+ west_african_high_god_name:0 "Amma"
+ west_african_high_god_name_2:0 "$west_african_high_god_name$" # Optional translation alt
+ west_african_high_god_name_possessive:0 "Amma"
+ west_african_high_god_name_alternate:0 "Legfőbb lény"
+ west_african_high_god_name_alternate_possessive:0 "Legfőbb lény"
+ west_african_good_god_nummo:0 "$dogon_water_god_name$"
+ west_african_good_god_yurugu:0 "Yurugu"
+ west_african_good_god_lebe:0 "Lébé"
+ west_african_devil_name:0 "Jackal"
+ west_african_devil_name_possessive:0 "Jackal"
+ west_african_death_deity_name:0 "a dama"
+ west_african_death_deity_name_possessive:0 "a dama"
+ west_african_religious_symbol:0 "totem"
+ west_african_religious_symbol_2:0 "$west_african_religious_symbol$" # Optional translation alt
+ west_african_religious_symbol_3:0 "$west_african_religious_symbol$" # Optional translation alt
+ west_african_religious_text:0 "az ősi történetek"
+ west_african_religious_text_2:0 "$west_african_religious_text$" # Optional translation alt
+ west_african_religious_text_3:0 "$west_african_religious_text$" # Optional translation alt
+ west_african_religious_head_title:0 "főhogon"
+ west_african_priest:0 "hogon"
+ west_african_priest_plural:0 "hogonok"
+ west_african_divine_realm:0 "ardyenne"
+ west_african_divine_realm_2:0 "$west_african_divine_realm$" # Optional translation alt
+ west_african_divine_realm_3:0 "$west_african_divine_realm$" # Optional translation alt
+
+ dogon_creator_god_name:0 "$west_african_high_god_name$"
+ dogon_creator_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_health_god_name:0 "$west_african_high_god_name$"
+ dogon_health_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_fertility_god_name:0 "$west_african_high_god_name$"
+ dogon_fertility_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_wealth_god_name:0 "$west_african_high_god_name$"
+ dogon_wealth_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_household_god_name:0 "$west_african_high_god_name$"
+ dogon_household_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_fate_god_name:0 "$paganism_fate_god_name$"
+ dogon_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ dogon_knowledge_god_name:0 "$west_african_high_god_name$"
+ dogon_knowledge_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_war_god_name:0 "$west_african_high_god_name$"
+ dogon_war_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_trickster_god_name:0 "$west_african_devil_name$"
+ dogon_trickster_god_name_possessive:0 "$west_african_devil_name_possessive$"
+ dogon_night_god_name:0 "$west_african_high_god_name$"
+ dogon_night_god_name_possessive:0 "$west_african_high_god_name_possessive$"
+ dogon_water_god_name:0 "a Nummo"
+ dogon_water_god_name_possessive:0 "a Nummo"
+
+ west_african_pagan:0 "Siguizmus"
+ west_african_pagan_adj:0 "Sigu"
+ west_african_pagan_adherent:0 "sigu"
+ west_african_pagan_adherent_plural:0 "a"
+ west_african_pagan_desc:0 "A mandé nép egyik ősi vallásának, a siguizmusnak a követői a harmóniára és az egyensúlyra törekednek mindenben, hitük központjában Amma ikrei állnak, akiket közösen a Nummo névvel illetnek. A két isteni lény közösen alkot egy egész, tökéletes lényt szerintük."
+
+ west_african_pagan_old:0 "Őssiguism"
+ west_african_pagan_old_adj:0 "Őssigu"
+ west_african_pagan_old_adherent:0 "őssigu"
+ west_african_pagan_old_adherent_plural:0 "az"
+
+ # Bidu (Part of Mande)
+ bidu_high_god_name:0 "Bida"
+ bidu_high_god_name_2:0 "$bidu_high_god_name$" # Optional translation alt
+ bidu_high_god_name_possessive:1 "Bida"
+ bidu_high_god_name_alternate:0 "a Nagy Kígyó"
+ bidu_high_god_name_alternate_possessive:0 "a Nagy Kígyó"
+ bidu_creator_god_name:0 "$bidu_high_god_name$"
+ bidu_creator_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_health_god_name:0 "$bidu_high_god_name$"
+ bidu_health_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_fertility_god_name:0 "$bidu_high_god_name$"
+ bidu_fertility_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_wealth_god_name:0 "$bidu_high_god_name$"
+ bidu_wealth_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_household_god_name:0 "$bidu_high_god_name$"
+ bidu_household_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_fate_god_name:0 "$paganism_fate_god_name$"
+ bidu_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ bidu_knowledge_god_name:0 "$bidu_high_god_name$"
+ bidu_knowledge_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_war_god_name:0 "$bidu_high_god_name$"
+ bidu_war_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_trickster_god_name:0 "$west_african_devil_name$"
+ bidu_trickster_god_name_possessive:0 "$west_african_devil_name_possessive$"
+ bidu_night_god_name:0 "$bidu_high_god_name$"
+ bidu_night_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+ bidu_water_god_name:0 "$bidu_high_god_name$"
+ bidu_water_god_name_possessive:0 "$bidu_high_god_name_possessive$"
+
+ west_african_bidu_pagan:0 "Bidaizmus"
+ west_african_bidu_pagan_adj:0 "Bidaikus"
+ west_african_bidu_pagan_adherent:0 "bida"
+ west_african_bidu_pagan_adherent_plural:0 "a"
+ west_african_bidu_pagan_desc:1 "Ennek az ősi soninke vallásnak a követői Bidát, a kigyóistenséget tisztelik, aki szeszélyes lényként rendszeres áldozatokat követel, ám a hűséges követőket égi áldásokkal és bőséges aratással jutalmazza."
+
+ west_african_bidu_pagan_old:0 "Ősbidaizmus"
+ west_african_bidu_pagan_old_adj:0 "Ősbidaikus"
+ west_african_bidu_pagan_old_adherent:0 "ősbida"
+ west_african_bidu_pagan_old_adherent_plural:0 "az"
+
+ #Hausa/Bori
+ west_african_bori_religion:1 "Hausza"
+ west_african_bori_religion_adj:1 "Hausza"
+ west_african_bori_religion_adherent:1 "hausza"
+ west_african_bori_religion_adherent_plural:1 "hauszák"
+ west_african_bori_religion_desc:0 "A hausza vallás a minden dologban ott lakozó szellemeket tiszteli, papnőik közvetítő szerepet töltenek be köztük és az emberiség között."
+
+ west_african_bori_high_god_name:0 "Boorii"
+ west_african_bori_high_god_name_2:0 "$west_african_bori_high_god_name$" # Optional translation alt
+ west_african_bori_high_god_name_possessive:0 "Boorii"
+ west_african_bori_high_god_name_alternate:0 "a szellemek"
+ west_african_bori_high_god_name_alternate_possessive:0 "a szellemek"
+ west_african_bori_good_god_water_spirits:0 "$bori_water_god_name$"
+ west_african_bori_good_god_tree_spirits:0 "$bori_health_god_name$"
+ west_african_bori_good_god_wind_spirits:0 "$bori_night_god_name$"
+ west_african_bori_good_god_rock_spirits:0 "$bori_wealth_god_name$"
+ west_african_bori_devil_name:0 "a bozót szellemei"
+ west_african_bori_devil_name_possessive:0 "a bozót szellemei"
+ west_african_bori_devil_shehe:0 "they"
+ west_african_bori_devil_herhis:0 "their"
+ west_african_bori_devil_herselfhimself:0 "themselves"
+ west_african_bori_evil_god_black_spirits:0 "a fekete szellemek"
+ west_african_bori_religious_symbol:0 "pálca"
+ west_african_bori_religious_symbol_2:0 "$west_african_bori_religious_symbol$" # Optional translation alt
+ west_african_bori_religious_symbol_3:0 "$west_african_bori_religious_symbol$" # Optional translation alt
+ west_african_bori_religious_head_title:0 "inna"
+ west_african_bori_priest_male:0 "adjingi"
+ west_african_bori_priest_male_plural:0 "adjingik"
+ west_african_bori_priest_female:0 "magadja"
+ west_african_bori_priest_female_plural:0 "magadják"
+ west_african_bori_divine_realm:0 "jangare"
+ west_african_bori_divine_realm_2:0 "$west_african_bori_divine_realm$" # Optional translation alt
+ west_african_bori_divine_realm_3:0 "$west_african_bori_divine_realm$" # Optional translation alt
+ witchgodname_west_african_bori_the_shadow:0 "az Árnyék"
+ witchgodname_west_african_bori_the_shadow_possessive:0 "az Árnyék"
+
+ bori_creator_god_name:0 "$west_african_bori_high_god_name$"
+ bori_creator_god_name_possessive:0 "$west_african_bori_high_god_name_possessive$"
+ bori_health_god_name:0 "a fák szellemei"
+ bori_health_god_name_possessive:0 "a fák szellemei'"
+ bori_fertility_god_name:0 "$bori_health_god_name$"
+ bori_fertility_god_name_possessive:0 "$bori_health_god_name_possessive$"
+ bori_wealth_god_name:0 "a sziklák szellemei"
+ bori_wealth_god_name_possessive:0 "a sziklák szellemei"
+ bori_household_god_name:0 "a Alledjenu"
+ bori_household_god_name_possessive:0 "a Alledjenu"
+ bori_fate_god_name:0 "$bori_household_god_name$"
+ bori_fate_god_name_possessive:0 "$bori_household_god_name_possessive$"
+ bori_knowledge_god_name:0 "$bori_household_god_name$"
+ bori_knowledge_god_name_possessive:0 "$bori_household_god_name_possessive$"
+ bori_war_god_name:0 "$west_african_bori_devil_name$"
+ bori_war_god_name_possessive:0 "$west_african_bori_devil_name_possessive$"
+ bori_trickster_god_name:0 "$west_african_bori_devil_name$"
+ bori_trickster_god_name_possessive:0 "$west_african_bori_devil_name_possessive$"
+ bori_night_god_name:0 "a szél szellemei"
+ bori_night_god_name_possessive:0 "a szél szellemei'"
+ bori_water_god_name:0 "a víz szellemei"
+ bori_water_god_name_possessive:0 "a víz szellemei'"
+
+ west_african_bori_pagan:0 "Bori"
+ west_african_bori_pagan_adj:0 "Bori"
+ west_african_bori_pagan_adherent:0 "bori"
+ west_african_bori_pagan_adherent_plural:0 "a"
+
+ west_african_bori_pagan_old:0 "Ősbori"
+ west_african_bori_pagan_old_adj:0 "Ősbori"
+ west_african_bori_pagan_old_adherent:0 "ősbori"
+ west_african_bori_pagan_old_adherent_plural:0 "az"
+
+ #Senegal/Roog Sene
+ west_african_roog_religion:1 "Szenegambia"
+ west_african_roog_religion_adj:1 "Szenegambiai"
+ west_african_roog_religion_adherent:1 "szenegambiai"
+ west_african_roog_religion_adherent_plural:1 "szenegambiaik"
+ west_african_roog_religion_desc:0 "A serer nép ősi vallásának hagyományai világosan kijelölik az istenség által elfogadott, spirituálisan kielégítő élet szabályait, melynek központjában az egyén őseinek és az univerzum megteremtőjének, Roognak a tisztelete áll."
+
+ west_african_roog_high_god_name:0 "Roog"
+ west_african_roog_high_god_name_2:0 "$west_african_roog_high_god_name$" # Optional translation alt
+ west_african_roog_high_god_name_possessive:0 "Roog"
+ west_african_roog_high_god_name_shehe:0 "they"
+ west_african_roog_high_god_name_alternate:0 "a Kegyelmes Isten"
+ west_african_roog_high_god_name_alternate_possessive:0 "a Kegyelmes Isten"
+ west_african_roog_good_god_mendiss:0 "$roog_sene_water_god_name$"
+ west_african_roog_good_god_tiurakh:0 "$roog_sene_wealth_god_name$"
+ west_african_roog_good_god_takhar:0 "$roog_sene_war_god_name$"
+ west_african_roog_good_god_pangool:0 "$roog_sene_health_god_name$"
+ west_african_roog_devil_name:0 "Ɓoxo-koƥ"
+ west_african_roog_devil_name_possessive:0 "Ɓoxo-koƥ"
+ west_african_roog_house_of_worship:0 "oltár"
+ west_african_roog_house_of_worship_2:0 "$west_african_roog_house_of_worship$" # Optional translation alt
+ west_african_roog_house_of_worship_3:0 "$west_african_roog_house_of_worship$" # Optional translation alt
+ west_african_roog_house_of_worship_plural:0 "oltárok"
+ west_african_roog_religious_symbol:0 "taana"
+ west_african_roog_religious_symbol_2:0 "$west_african_roog_religious_symbol$" # Optional translation alt
+ west_african_roog_religious_symbol_3:0 "$west_african_roog_religious_symbol$" # Optional translation alt
+ west_african_roog_religious_head_title:0 "fősaltigue"
+ west_african_roog_priest:0 "saltigue"
+ west_african_roog_priest_plural:0 "saltiguék"
+ west_african_roog_afterlife:0 "jaaniiw"
+ west_african_roog_afterlife_2:0 "$west_african_roog_afterlife$" # Optional translation alt
+ west_african_roog_afterlife_3:0 "$west_african_roog_afterlife$" # Optional translation alt
+
+ roog_sene_creator_god_name:0 "$west_african_roog_high_god_name$"
+ roog_sene_creator_god_name_possessive:0 "$west_african_roog_high_god_name_possessive$"
+ roog_sene_health_god_name:0 "a pangool"
+ roog_sene_health_god_name_possessive:0 "a pangool"
+ roog_sene_fertility_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_fertility_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_wealth_god_name:0 "Tiurakh"
+ roog_sene_wealth_god_name_possessive:0 "Tiurakh"
+ roog_sene_household_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_household_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_fate_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_fate_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_knowledge_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_knowledge_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_war_god_name:0 "Takhar"
+ roog_sene_war_god_name_possessive:0 "Takhar"
+ roog_sene_trickster_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_trickster_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_night_god_name:0 "$roog_sene_health_god_name$"
+ roog_sene_night_god_name_possessive:0 "$roog_sene_health_god_name_possessive$"
+ roog_sene_water_god_name:0 "Mendiss"
+ roog_sene_water_god_name_possessive:0 "Mendiss"
+
+ west_african_roog_pagan:0 "Roog sene"
+ west_african_roog_pagan_adj:0 "Roogán"
+ west_african_roog_pagan_adherent:0 "roogán"
+ west_african_roog_pagan_adherent_plural:0 "a"
+
+ west_african_roog_pagan_old:0 "Ősroog sene"
+ west_african_roog_pagan_old_adj:0 "Ősroogán"
+ west_african_roog_pagan_old_adherent:0 "ősroogán"
+ west_african_roog_pagan_old_adherent_plural:0 "az"
+
+ # Waaqism
+ waaqism_religion:1 "Oromó-szomáliai"
+ waaqism_religion_adj:1 "Oromó-szomáliai"
+ waaqism_religion_adherent:1 "oromó-szomáliai"
+ waaqism_religion_adherent_plural:1 "oromó-szomáliaik"
+ waaqism_religion_desc:0 "A világot számot istenség uralja, de mind fejet hajtanak a legfőbb isten, Waag, az egek ura előtt. Az eső és az élet egyaránt fentről száll ránk."
+
+ waaqism_high_god_name:0 "Waaq"
+ waaqism_high_god_name_2:0 "$waaqism_high_god_name$" # Optional translation alt
+ waaqism_high_god_name_possessive:0 "Waaq"
+ waaqism_high_god_name_alternate:0 "Eebo"
+ waaqism_high_god_name_alternate_possessive:0 "Eebo"
+ waaqism_health_god_name:0 "Bucur Bacayr"
+ waaqism_health_god_name_possessive:0 "Bucur Bacayr"
+ waaqism_fertility_god_name:0 "a Ayanlee"
+ waaqism_fertility_god_name_possessive:0 "a Ayanlee"
+ waaqism_household_god_name:0 "Huur"
+ waaqism_household_god_name_possessive:0 "Huur"
+ waaqism_fate_god_name:0 "Nidar"
+ waaqism_fate_god_name_possessive:0 "Nidar"
+ waaqism_knowledge_god_name:0 "Biriir ina Barqo"
+ waaqism_knowledge_god_name_possessive:0 "Biriir ina Barqo"
+ waaqism_war_god_name:0 "Wiilwaal"
+ waaqism_war_god_name_possessive:0 "Wiilwaal"
+ waaqism_trickster_god_name:0 "Qori Ismaris"
+ waaqism_trickster_god_name_possessive:0 "Qori Ismaris"
+ waaqism_night_god_name:0 "Dhegdheer"
+ waaqism_night_god_name_possessive:0 "Dhegdheer"
+ waaqism_devil_name:0 "Habbad ina Kamas"
+ waaqism_devil_name_possessive:0 "Habbad ina Kamas"
+
+ waaqism_house_of_worship:0 "taalo"
+ waaqism_house_of_worship_2:0 "$waaqism_house_of_worship$" # Optional translation alt
+ waaqism_house_of_worship_3:0 "$waaqism_house_of_worship$" # Optional translation alt
+ waaqism_house_of_worship_plural:0 "taalok"
+ waaqism_religious_symbol_2:0 "$waaqism_religious_symbol$" # Optional translation alt
+ waaqism_religious_symbol_3:0 "$waaqism_religious_symbol$" # Optional translation alt
+ waaqism_religious_symbol:0 "odaa fa"
+ waaqism_religious_head_title:0 "yaayyaa"
+ waaqism_religious_head_title_name:0 "handuuraa"
+ waaqism_priest:0 "wadaad"
+ waaqism_priest_plural:0 "wadaadák"
+ waaqism_high_priest:0 "főwaddad"
+ waaqism_high_priest_plural:0 "főwaddadák"
+ waaqism_divine_realm:0 "az ég"
+ waaqism_divine_realm_2:0 "$waaqism_divine_realm$" # Optional translation alt
+ waaqism_divine_realm_3:0 "$waaqism_divine_realm$" # Optional translation alt
+ waaqism_afterlife:0 "a szikomorfa árnyéka"
+ waaqism_afterlife_2:0 "$waaqism_afterlife$" # Optional translation alt
+ waaqism_afterlife_3:0 "$waaqism_afterlife$" # Optional translation alt
+
+ waaqism_pagan:0 "Waaqizmus"
+ waaqism_pagan_adj:0 "Waaqi"
+ waaqism_pagan_adherent:0 "waaqista"
+ waaqism_pagan_adherent_plural:0 "a"
+
+ waaqism_pagan_old:0 "Őswaaqizmus"
+ waaqism_pagan_old_adj:0 "Őswaaqi"
+ waaqism_pagan_old_adherent:0 "őswaaqista"
+ waaqism_pagan_old_adherent_plural:0 "az"
+
+ # Akom
+ akom_religion:1 "Akan"
+ akom_religion_adj:1 "Akan"
+ akom_religion_adherent:1 "akan"
+ akom_religion_adherent_plural:1 "akanok"
+ akom_religion_desc:0 "Az akan nép különböző hitrendszerei mind a Földanya nyermekeit tisztelik."
+
+ akom_high_god_name:0 "Nyame"
+ akom_high_god_name_2:0 "$akom_high_god_name$" # Optional translation alt
+ akom_high_god_name_possessive:0 "Nyame"
+ akom_high_god_name_alternate:0 "a Teremtő"
+ akom_high_god_name_alternate_possessive:0 "a Teremtő"
+ akom_health_god_name:0 "Asase Yaa"
+ akom_health_god_name_possessive:0 "Asase Yaa"
+ akom_fertility_god_name:0 "Esi Ketewaa"
+ akom_fertility_god_name_possessive:0 "Esi Ketewaa"
+ akom_wealth_god_name:0 "Akonedi"
+ akom_wealth_god_name_possessive:0 "Akonedi"
+ akom_knowledge_god_name:0 "Anansi"
+ akom_knowledge_god_name_possessive:0 "Anansi"
+ akom_war_god_name:0 "Adade Kofi"
+ akom_war_god_name_possessive:0 "Adade Kofi"
+ akom_night_god_name:0 "Bia"
+ akom_night_god_name_possessive:0 "Bia"
+ akom_water_god_name:0 "Tano"
+ akom_water_god_name_possessive:0 "Tano"
+
+ akom_the_abosom:0 "az Abosom"
+ akom_the_abosom_2:0 "$akom_the_abosom$" # Optional translation alt
+ akom_the_abosom_3:0 "$akom_the_abosom$" # Optional translation alt
+ akom_the_nsamanfo:0 "a Nsamanfo"
+ akom_gye_nyame:0 "Gye Nyame"
+ akom_gye_nyame_2:0 "$akom_gye_nyame$" # Optional translation alt
+ akom_gye_nyame_3:0 "$akom_gye_nyame$" # Optional translation alt
+ akom_religious_head_nsoroma:0 "nsoroma"
+ akom_high_priest:0 "fősámán"
+ akom_high_priest_plural:0 "fősámánok"
+ akom_divine_realm:0 "az ég"
+ akom_divine_realm_2:0 "$akom_divine_realm$" # Optional translation alt
+ akom_divine_realm_3:0 "$akom_divine_realm$" # Optional translation alt
+ akom_afterlife:0 "a nsamanfók között"
+ akom_afterlife_2:0 "$akom_afterlife$" # Optional translation alt
+ akom_afterlife_3:0 "$akom_afterlife$" # Optional translation alt
+
+ akom_pagan:0 "Akom"
+ akom_pagan_adj:0 "Akom"
+ akom_pagan_adherent:0 "akomista"
+ akom_pagan_adherent_plural:0 "az"
+
+ akom_pagan_old:0 "Ősakom"
+ akom_pagan_old_adj:0 "Ősakom"
+ akom_pagan_old_adherent:0 "ősakomista"
+ akom_pagan_old_adherent_plural:0 "az"
+
+ # Yoruba
+ west_african_orisha_religion:1 "Joruba"
+ west_african_orisha_religion_adj:1 "Joruba"
+ west_african_orisha_religion_adherent:2 "joruba"
+ west_african_orisha_religion_adherent_plural:2 "jorubák"
+ west_african_orisha_religion_desc:1 "Bár az univerzumot megteremtették, a Joruba vallás istenei mégis távol tartják magukat a halandóktól. A vallás követői helyettük ahhoz a rengeteg szellemhez, az orisához imádkoznak, akiket az istenek azért küldtek, hogy az emberiséget a helyes úton vezessék."
+
+ yoruba_high_god_name:0 "Olorun"
+ yoruba_high_god_name_2:0 "$yoruba_high_god_name$" # Optional translation alt
+ yoruba_high_god_name_possessive:0 "Olorun"
+ yoruba_high_god_name_alternate:0 "a Leghatalmasabb Uralkodó"
+ yoruba_high_god_name_alternate_possessive:0 "a Leghatalmasabb Uralkodó"
+ yoruba_death_deity_name:0 "Egungun"
+ yoruba_death_deity_name_possessive:0 "Egungun"
+ yoruba_religious_symbol:0 "ori"
+ yoruba_religious_symbol_2:0 "$yoruba_religious_symbol$" # Optional translation alt
+ yoruba_religious_symbol_3:0 "$yoruba_religious_symbol$" # Optional translation alt
+ yoruba_religious_text:0 "a szent szövegek"
+ yoruba_religious_text_2:0 "$yoruba_religious_text$" # Optional translation alt
+ yoruba_religious_text_3:0 "$yoruba_religious_text$" # Optional translation alt
+ yoruba_devil_name:0 "Ajogun"
+ yoruba_devil_name_possessive:0 "Ajogun"
+ yoruba_the_orisa:0 "az orisá"
+ yoruba_the_orisa_2:0 "$yoruba_the_orisa$" # Optional translation alt
+ yoruba_the_orisa_3:0 "$yoruba_the_orisa$" # Optional translation alt
+ yoruba_divine_realm:0 "a mennyország"
+ yoruba_divine_realm_2:0 "$yoruba_divine_realm$" # Optional translation alt
+ yoruba_divine_realm_3:0 "$yoruba_divine_realm$" # Optional translation alt
+ yoruba_afterlife:0 "$yoruba_divine_realm$"
+ yoruba_afterlife_2:0 "$yoruba_divine_realm_2$" # Optional translation alt
+ yoruba_afterlife_3:0 "$yoruba_divine_realm_3$" # Optional translation alt
+ witchgodname_yoruba_heka:0 "$yoruba_night_god_name$"
+ witchgodname_yoruba_heka_possessive:0 "$yoruba_night_god_name_possessive$"
+
+ yoruba_creator_god_name:0 "Olodumare"
+ yoruba_creator_god_name_possessive:0 "Olodumare"
+ yoruba_health_god_name:0 "Obaluaye"
+ yoruba_health_god_name_possessive:0 "Obaluaye"
+ yoruba_fertility_god_name:0 "Oronsen"
+ yoruba_fertility_god_name_possessive:0 "Oronsen"
+ yoruba_wealth_god_name:0 "Oshosi"
+ yoruba_wealth_god_name_possessive:0 "Oshosi"
+ yoruba_household_god_name:0 "Oba"
+ yoruba_household_god_name_possessive:0 "Oba"
+ yoruba_knowledge_god_name:0 "Orunmila"
+ yoruba_knowledge_god_name_possessive:0 "Orunmila"
+ yoruba_fate_god_name:0 "$paganism_fate_god_name$"
+ yoruba_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ yoruba_war_god_name:0 "Ogun"
+ yoruba_war_god_name_possessive:0 "Ogun"
+ yoruba_trickster_god_name:0 "$yoruba_devil_name$"
+ yoruba_trickster_god_name_possessive:0 "$yoruba_devil_name_possessive$"
+ yoruba_night_god_name:0 "Oya"
+ yoruba_night_god_name_possessive:0 "Oya"
+ yoruba_water_god_name:0 "Olokun"
+ yoruba_water_god_name_possessive:0 "Olokun"
+
+ west_african_orisha_pagan:0 "Orisa"
+ west_african_orisha_pagan_adj:0 "Orisa"
+ west_african_orisha_pagan_adherent:0 "orisa"
+ west_african_orisha_pagan_adherent_plural:0 "az"
+ west_african_orisha_pagan_old:0 "Ősorisa"
+ west_african_orisha_pagan_old_adj:0 "Ősorisa"
+ west_african_orisha_pagan_old_adherent:0 "ősorisa"
+ west_african_orisha_pagan_old_adherent_plural:0 "az"
+
+ # Kushitism
+ kushitism_religion:1 "Kordofan"
+ kushitism_religion_adj:1 "Kordofánus"
+ kushitism_religion_adherent:1 "kordofánus"
+ kushitism_religion_adherent_plural:1 "kordofánusok"
+ kushitism_religion_desc:0 "Az ősi istenek vallása még mindig erős a kordofánusuk között, ahogy az élet és a halál közötti határvonal tisztelete is."
+
+
+ kushitism_high_god_name:0 "Wepwawet"
+ kushitism_high_god_name_2:0 "$kushitism_high_god_name$" # Optional translation alt
+ kushitism_high_god_name_possessive:0 "Wepwawet"
+ kushitism_high_god_name_alternate:0 "az Útmutató"
+ kushitism_high_god_name_alternate_possessive:0 "az Útmutató"
+ paganism_evil_god_chaos:0 "Káosz"
+ kushitism_death_deity_name:0 "$kushitism_high_god_name$"
+ kushitism_death_deity_name_possessive:0 "$kushitism_high_god_name_possessive$"
+ kushitism_religious_symbol:0 "djed"
+ kushitism_religious_symbol_2:0 "$kushitism_religious_symbol$" # Optional translation alt
+ kushitism_religious_symbol_3:0 "$kushitism_religious_symbol$" # Optional translation alt
+ kushitism_religious_text:0 "a szent kövek"
+ kushitism_divine_realm:0 "duat"
+ kushitism_divine_realm_2:0 "$kushitism_divine_realm$" # Optional translation alt
+ kushitism_divine_realm_3:0 "$kushitism_divine_realm$" # Optional translation alt
+ kushitism_devil_name:0 "Apep"
+ kushitism_devil_name_possessive:0 "Apep"
+ witchgodname_kushitism_heka:0 "$kushitism_health_god_name$"
+ witchgodname_kushitism_heka_possessive:0 "$kushitism_health_god_name_possessive$"
+
+ kushitism_creator_god_name:0 "a Hmnyw"
+ kushitism_creator_god_name_possessive:0 "a Hmnyw"
+ kushitism_health_god_name:0 "Heka"
+ kushitism_health_god_name_possessive:0 "Heka"
+ kushitism_fertility_god_name:0 "Min"
+ kushitism_fertility_god_name_possessive:0 "Min"
+ kushitism_wealth_god_name:0 "Nepri"
+ kushitism_wealth_god_name_possessive:0 "Nepri"
+ kushitism_household_god_name:0 "Nekhbet"
+ kushitism_household_god_name_possessive:0 "Nekhbet"
+ kushitism_fate_god_name:0 "Shai"
+ kushitism_fate_god_name_possessive:0 "Shai"
+ kushitism_knowledge_god_name:0 "Arensnuphis"
+ kushitism_knowledge_god_name_possessive:0 "Arensnuphis"
+ kushitism_war_god_name:0 "$kushitism_high_god_name$"
+ kushitism_war_god_name_possessive:0 "$kushitism_high_god_name_possessive$"
+ kushitism_trickster_god_name:0 "$kushitism_devil_name$"
+ kushitism_trickster_god_name_possessive:0 "$kushitism_devil_name_possessive$"
+ kushitism_night_god_name:0 "Iah"
+ kushitism_night_god_name_possessive:0 "Iah"
+ kushitism_water_god_name:0 "Tefnut"
+ kushitism_water_god_name_possessive:0 "Tefnut"
+
+
+ kushitism_pagan:0 "Kushitizmus"
+ kushitism_pagan_adj:0 "Kushita"
+ kushitism_pagan_adherent:0 "kushita"
+ kushitism_pagan_adherent_plural:1 "a"
+
+ kushitism_pagan_old:0 "Őskushitizmus"
+ kushitism_pagan_old_adj:0 "Őskushita"
+ kushitism_pagan_old_adherent:0 "őskushita"
+ kushitism_pagan_old_adherent_plural:0 "az"
+
+ #Tengrism
+ tengrism_religion:2 "Sztyepp"
+ tengrism_religion_adj:2 "Sztyepp"
+ tengrism_religion_adherent:2 "sztyepp hívő"
+ tengrism_religion_adherent_plural:2 "sztyepp hívők"
+ tengrism_religion_desc:0 "A tengerizmus követői úgy vélik, létezésük alapja maga Tengeri, a végtelen kék ég, és Eje, a termékeny földanya. A hívőkkel szemben elvárás, hogy a világ egyensúlyának megőrzése érdekében büszke és tiszteletteljes életet éljenek, az álnokságot és a szolgalelkűséget mélyen megvetik."
+
+ tengrism_high_god_name:0 "Tengri"
+ tengrism_high_god_name_2:0 "$tengrism_high_god_name$" # Optional translation alt
+ tengrism_high_god_name_3:0 "$tengrism_high_god_name$" # Optional translation alt
+ tengrism_high_god_name_possessive:0 "Tengri"
+ tengrism_high_god_name_alternate:0 "Égi Atya"
+ tengrism_high_god_name_alternate_possessive:0 "Égi Atya"
+ tengrism_good_god_eje:0 "Eje"
+ tengrism_good_god_ulgen:0 "Ülgen"
+ tengrism_devil_name:0 "Erlik"
+ tengrism_devil_name_possessive:0 "Erlik"
+ tengrism_evil_god_karash:0 "Karash Han"
+ tengrism_evil_god_shyngay:0 "Shyngay Han"
+ tengrism_evil_god_komur:0 "Komur Han"
+ tengrism_evil_god_badysh:0 "Badysh Han"
+ tengrism_evil_god_yabash:0 "Yabash Han"
+ tengrism_evil_god_kerey:0 "Kerey Han"
+ tengrism_death_deity_name:1 "$tengrism_devil_name$"
+ tengrism_death_deity_name_possessive:0 "$tengrism_devil_name_possessive$"
+ tengrism_religious_symbol:0 "tengri sarló"
+ tengrism_religious_symbol_2:0 "$tengrism_religious_symbol$" # Optional translation alt
+ tengrism_religious_symbol_3:0 "$tengrism_religious_symbol$" # Optional translation alt
+ tengrism_religious_text:0 "a nagyszerű legendák"
+ tengrism_religious_text_2:0 "$tengrism_religious_text$" # Optional translation alt
+ tengrism_religious_text_3:0 "$tengrism_religious_text$" # Optional translation alt
+ tengrism_divine_realm:0 "végtelen kék ég"
+ tengrism_divine_realm_2:0 "$tengrism_divine_realm$" # Optional translation alt
+ tengrism_divine_realm_3:0 "$tengrism_divine_realm$" # Optional translation alt
+ tengrism_afterlife_negative:0 "tamag"
+ tengrism_afterlife_negative_2:0 "$tengrism_afterlife_negative$" # Optional translation alt
+ tengrism_afterlife_negative_3:0 "$tengrism_afterlife_negative$" # Optional translation alt
+ witchgodname_tengrism_the_irshi:0 "az Irshi"
+ witchgodname_tengrism_the_irshi_possessive:0 "az Irshi"
+
+ tengrism_creator_god_name:0 "Ülgen"
+ tengrism_creator_god_name_possessive:0 "Ülgen"
+ tengrism_health_god_name:0 "Karshyt Han"
+ tengrism_health_god_name_possessive:0 "Karshyt Han"
+ tengrism_fertility_god_name:0 "Yashyl Han"
+ tengrism_fertility_god_name_possessive:0 "Yashyl Han"
+ tengrism_wealth_god_name:0 "Burcha Han"
+ tengrism_wealth_god_name_possessive:0 "Burcha Han"
+ tengrism_household_god_name:0 "$tengrism_high_god_name$"
+ tengrism_household_god_name_possessive:0 "$tengrism_high_god_name_possessive$"
+ tengrism_fate_god_name:0 "$paganism_fate_god_name$"
+ tengrism_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ tengrism_knowledge_god_name:0 "$tengrism_creator_god_name$"
+ tengrism_knowledge_god_name_possessive:0 "$tengrism_creator_god_name_possessive$"
+ tengrism_war_god_name:0 "$tengrism_high_god_name$"
+ tengrism_war_god_name_possessive:0 "$tengrism_high_god_name_possessive$"
+ tengrism_trickster_god_name:0 "$christianity_trickster_god_name$"
+ tengrism_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ tengrism_night_god_name:0 "$tengrism_high_god_name$"
+ tengrism_night_god_name_possessive:0 "$tengrism_high_god_name_possessive$"
+ tengrism_water_god_name:0 "$tengrism_high_god_name$"
+ tengrism_water_god_name_possessive:0 "$tengrism_high_god_name_possessive$"
+
+ tengri_pagan:1 "Tengrizmus"
+ tengri_pagan_adj:0 "Tengri"
+ tengri_pagan_adherent:1 "tengeri"
+ tengri_pagan_adherent_plural:1 "a"
+
+ tengri_pagan_old:1 "Őstengerizmus"
+ tengri_pagan_old_adj:1 "Őstengeri"
+ tengri_pagan_old_adherent:1 "őstengeri"
+ tengri_pagan_old_adherent_plural:1 "az"
+
+ #Magyarism
+ magyar_religion:2 "Uráli"
+ magyar_religion_adj:2 "Uráli"
+ magyar_religion_adherent:2 "uráli"
+ magyar_religion_adherent_plural:2 "uráliak"
+ magyar_religion_desc:1 "Az eredeti $mogyer$ vallásban minden táltost az istenek választottak ki már a születésük előtt. Az $mogyer_collective_noun$ ezekre az emberfeletti erőval, bölcsességgel és hatalommal felruházott táltosokra bízták közösségeik védelmét és vezetését."
+
+ magyar_high_god_name:0 "Isten"
+ magyar_high_god_name_2:0 "$magyar_high_god_name$" # Optional translation alt
+ magyar_high_god_name_possessive:0 "Isten"
+ magyar_good_god_arany:0 "Arany Atyácska"
+ magyar_good_god_hajnal:0 "Hajnal Anyácska"
+ magyar_good_god_napkiraly:0 "Napkirály"
+ magyar_good_god_boldogasszony:0 "Boldogasszony"
+ magyar_good_god_hadur:0 "Hadúr"
+ magyar_devil_name:0 "Ördög"
+ magyar_devil_name_possessive:0 "Ördög"
+ magyar_evil_god_baba_yaga:0 "Bába Yaga"
+ magyar_evil_god_boszorkany:0 "Boszorkány"
+ magyar_evil_god_fene:0 "Fene"
+ magyar_death_deity_name:1 "$magyar_devil_name$"
+ magyar_death_deity_name_possessive:0 "$magyar_devil_name_possessive$"
+ magyar_house_of_worship:0 "templom"
+ magyar_house_of_worship_2:0 "$magyar_house_of_worship$" # Optional translation alt
+ magyar_house_of_worship_3:0 "$magyar_house_of_worship$" # Optional translation alt
+ magyar_house_of_worship_plural:0 "templomok"
+ magyar_religious_symbol:0 "az élet fája"
+ magyar_religious_symbol_2:0 "$magyar_religious_symbol$" # Optional translation alt
+ magyar_religious_symbol_3:0 "$magyar_religious_symbol$" # Optional translation alt
+ magyar_religious_text:0 "az ősi mítoszok"
+ magyar_religious_head_title:0 "főtáltos"
+ magyar_priest:0 "táltos"
+ magyar_priest_plural:0 "táltosok"
+ magyar_divine_realm:0 "a mennyország"
+ magyar_divine_realm_2:0 "$magyar_divine_realm$" # Optional translation alt
+ magyar_divine_realm_3:0 "$magyar_divine_realm$" # Optional translation alt
+ magyar_afterlife:0 "a pokol"
+ magyar_afterlife_2:0 "$magyar_afterlife$" # Optional translation alt
+ magyar_afterlife_3:0 "$magyar_afterlife$" # Optional translation alt
+ witchgod_magyar_szelanya:0 "Szélanya"
+ witchgod_magyar_szelanya_possessive:0 "Szélanya"
+
+ magyar_creator_god_name:0 "$magyar_high_god_name$"
+ magyar_creator_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_health_god_name:0 "$magyar_high_god_name$"
+ magyar_health_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_fertility_god_name:0 "Boldogasszony"
+ magyar_fertility_god_name_possessive:0 "Boldogasszony"
+ magyar_wealth_god_name:0 "$magyar_high_god_name$"
+ magyar_wealth_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_household_god_name:0 "$magyar_high_god_name$"
+ magyar_household_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_fate_god_name:0 "$magyar_high_god_name$"
+ magyar_fate_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_knowledge_god_name:0 "$magyar_high_god_name$"
+ magyar_knowledge_god_name_possessive:0 "$magyar_high_god_name_possessive$"
+ magyar_war_god_name:0 "Hadúr"
+ magyar_war_god_name_possessive:0 "Hadúr"
+ magyar_trickster_god_name:0 "$christianity_trickster_god_name$"
+ magyar_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ magyar_night_god_name:0 "Hold Atya"
+ magyar_night_god_name_possessive:0 "Hold Atya"
+ magyar_water_god_name:0 "Su Ata"
+ magyar_water_god_name_possessive:0 "Su Ata"
+
+ magyar_pagan:1 "Táltosizmus"
+ magyar_pagan_adj:1 "Táltos"
+ magyar_pagan_adherent:1 "táltoshívő"
+ magyar_pagan_adherent_plural:1 "a"
+
+ magyar_pagan_old:1 "Őstáltosizmus"
+ magyar_pagan_old_adj:1 "Őstáltos"
+ magyar_pagan_old_adherent:1 "ős-táltoshívő"
+ magyar_pagan_old_adherent_plural:1 "az"
+
+ #Bon
+ bon_religion:1 "Tibeti"
+ bon_religion_adj:1 "Tibeti"
+ bon_religion_adherent:1 "tibeti"
+ bon_religion_adherent_plural:1 "tibetiek"
+ bon_religion_desc:1 "A bön egy ősi sámánisztikus vallás, mely a tibeti régióból származik. A hit legfontosabb jellemzői a meditáció fontossága, a misztikus rituálék és a nagyon erős animisztikus spiritualizmus."
+
+ bon_high_god_name:0 "Sangpo Bumtri"
+ bon_high_god_name_2:0 "$bon_high_god_name$" # Optional translation alt
+ bon_high_god_name_possessive:0 "Sangpo Bumtri"
+ bon_high_god_name_alternate:0 "a Legfőbb ok"
+ bon_high_god_name_alternate_possessive:0 "a Legfőbb ok"
+ bon_good_god_gyalpo_pehar:0 "Gyalpo Pehar"
+ bon_devil_name:0 "Shinje"
+ bon_devil_name_possessive:0 "Shinje"
+ bon_evil_god_shinje:0 "Shinje"
+ bon_evil_god_shinje_possessive:0 "Shinje"
+ bon_evil_god_yami:0 "Yami"
+ bon_religious_symbol:0 "yungdrung"
+ bon_religious_symbol_2:0 "$bon_religious_symbol$" # Optional translation alt
+ bon_religious_symbol_3:0 "$bon_religious_symbol$" # Optional translation alt
+ bon_religious_head_title:0 "menri trizin"
+ bon_religious_head_title_name:0 "$bon_religious_head_title$"
+ bon_divine_realm:0 "sumeru"
+ bon_divine_realm_2:0 "$bon_divine_realm$" # Optional translation alt
+ bon_divine_realm_3:0 "$bon_divine_realm$" # Optional translation alt
+ bon_afterlife_positive:0 "tagzig olmo lung ring"
+ bon_afterlife_positive_2:0 "$bon_afterlife_positive$" # Optional translation alt
+ bon_afterlife_positive_3:0 "$bon_afterlife_positive$" # Optional translation alt
+ bon_afterlife_negative:0 "myalba"
+ bon_afterlife_negative_2:0 "$bon_afterlife_negative$" # Optional translation alt
+ bon_afterlife_negative_3:0 "$bon_afterlife_negative$" # Optional translation alt
+ bon_death_deity_name:0 "$bon_devil_name$"
+ bon_death_deity_possessive_name:0 "$bon_devil_name_possessive$"
+ witchgodname_bon_sidpa_gyalmo:0 "Sidpa Gyalmo"
+ witchgodname_bon_sidpa_gyalmo_possessive:0 "Sidpa Gyalmo"
+
+ bon_devotee_male:1 "gelongma"
+ bon_devotee_male_plural:1 "gelongmák"
+ bon_devotee_female:0 "$bon_devotee_male$"
+ bon_devotee_female_plural:0 "$bon_devotee_male_plural$"
+ bon_devotee_neuter:0 "$bon_devotee_male$"
+ bon_devotee_neuter_plural:0 "$bon_devotee_male_plural$"
+ bon_priest_male:0 "pawo"
+ bon_priest_male_plural:0 "pawók"
+ bon_priest_female:0 "$bon_priest_male$"
+ bon_priest_female_plural:0 "$bon_priest_male_plural$"
+ bon_priest_neuter:0 "$bon_priest_male$"
+ bon_priest_neuter_plural:0 "$bon_priest_male_plural$"
+
+ bon_creator_god_name:0 "$bon_high_god_name$"
+ bon_creator_god_name_possessive:0 "$bon_high_god_name_possessive$"
+ bon_health_god_name:0 "Tsewang Rigzin"
+ bon_health_god_name_possessive:0 "Tsewang Rigzin"
+ bon_fertility_god_name:0 "Satrig Ersang"
+ bon_fertility_god_name_possessive:0 "Satrig Ersang"
+ bon_wealth_god_name:0 "Zamba Lha"
+ bon_wealth_god_name_possessive:0 "Zamba Lha"
+ bon_household_god_name:0 "Tonpa Shenrab Miwoche"
+ bon_household_god_name_possessive:0 "Tonpa Shenrab Miwoche"
+ bon_fate_god_name:0 "le"
+ bon_fate_god_name_possessive:0 "le"
+ bon_knowledge_god_name:0 "Shenlha Odkar"
+ bon_knowledge_god_name_possessive:0 "Shenlha Odkar"
+ bon_war_god_name:0 "Yeshe Walmo"
+ bon_war_god_name_possessive:0 "Yeshe Walmo"
+ bon_trickster_god_name:0 "Gyalpo Pehar"
+ bon_trickster_god_name_possessive:0 "Gyalpo Pehar"
+ bon_night_god_name:0 "Düza Minkar"
+ bon_night_god_name_possessive:0 "Düza Minkar"
+ bon_water_god_name:0 "Kunzang Akor"
+ bon_water_god_name_possessive:0 "Kunzang Akor"
+
+ bon:0 "Gyur Bön"
+ #^lit. "transformed Bon" (bsgyur bon)
+ bon_adj:0 "Gyur bönpo"
+ bon_adherent:0 "gyur bönpo"
+ bon_adherent_plural:0 "a"
+ bon_desc:0 "A gyur bön vagy másnéven 'átalakult bön' egy az ősi mester, Shenchen Luga által kialakított spirituális hagyomány, mely a tibeti buddhizmussal párhozamosan fejlődött ki a különböző ezoterikus irányzatokból, amik a Töredezettség korszakát jellemezték Tibetben."
+
+ old_bon:0 "Khyarwé bön"
+ #^lit. "erring Bon" ('khyar ba'i bon)
+ old_bon_adj:0 "Khyarwé bönpo"
+ old_bon_adherent:0 "khyarwé bönpo"
+ old_bon_adherent_plural:0 "a"
+ old_bon_desc:0 "A khyarwé bön vagy más néven 'hibás bön' a tibeti régió ősi vallása. A hit rendszerének részletei nem voltak egységesek az egész régióban, ám mindenütt jelen volt az erős rituális jelleg, az áldozatok bemutatásának fontossága és az animisztikus meggyőződés a követők között."
+
+ old_bon_old:0 "Ős-khyarwé bön"
+ old_bon_old_adj:0 "Ős-khyarwé bönpo"
+ old_bon_old_adherent:0 "ős-khyarwé bönpo"
+ old_bon_old_adherent_plural:0 "az"
+ old_bon_old_desc:0 "A khyarwé bön vagy más néven 'hibás bön' a tibeti régió ősi vallása. A hit rendszerének részletei nem voltak egységesek az egész régióban, ám mindenütt jelen volt az erős rituális jelleg, az áldozatok bemutatásának fontossága és az animisztikus meggyőződés a követők között."
+
+ #Zunism
+ zunism_religion:1 "Zunbil"
+ zunism_religion_adj:1 "Zunbil"
+ zunism_religion_adherent:1 "zunbil"
+ zunism_religion_adherent_plural:1 "zunbilek"
+ zunism_religion_desc:0 "A Zunbil dinasztia által alapított zunbil vallás követői, a zunbilok a napot tisztelik és hozzá imádkoznak, hogy föld felszínére szórja áldását."
+
+ zunism_high_god_name:0 "Zun"
+ zunism_high_god_name_2:0 "$zunism_high_god_name$" # Optional translation alt
+ zunism_high_god_name_3:0 "$zunism_high_god_name$" # Optional translation alt
+ zunism_high_god_name_possessive:0 "Zun"
+ zunism_high_god_name_alternate:0 "a Nap"
+ zunism_high_god_name_alternate_possessive:0 "a Nap"
+ zunism_devil_name:0 "Sötétség"
+ zunism_devil_name_possessive:0 "Sötétség"
+ zunism_religious_symbol:0 "nap"
+ zunism_religious_head_title:0 "főpap"
+ zunism_religious_symbol_2:0 "$zunism_religious_symbol$" # Optional translation alt
+ zunism_religious_symbol_3:0 "$zunism_religious_symbol$" # Optional translation alt
+ zunism_religious_head_title_name:0 "főpapság"
+ zunism_divine_realm:1 "a mennyek"
+ zunism_divine_realm_2:0 "$zunism_divine_realm$" # Optional translation alt
+ zunism_divine_realm_3:0 "$zunism_divine_realm$" # Optional translation alt
+ zunism_afterlife_negative:0 "az Üresség"
+ zunism_afterlife_negative_2:0 "$zunism_afterlife_negative$" # Optional translation alt
+ zunism_afterlife_negative_3:0 "$zunism_afterlife_negative$" # Optional translation alt
+ witchgodname_zunism_twilight:0 "a Homály"
+ witchgodname_zunism_twilight_possessive:0 "a Homály"
+ witchgodherhis_its:0 "its"
+ witchgodshehe_it:0 "it"
+ witchgodherhim_it:0 "it"
+ witch_mistress:0 "$mistress$"
+ witch_master:0 "$master$"
+ witch_mother:0 "$mother$"
+ witch_father:0 "$father$"
+
+ zunism_creator_god_name:0 "$zunism_high_god_name$"
+ zunism_creator_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_health_god_name:0 "$zunism_high_god_name$"
+ zunism_health_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_fertility_god_name:0 "$zunism_high_god_name$"
+ zunism_fertility_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_wealth_god_name:0 "$zunism_high_god_name$"
+ zunism_wealth_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_household_god_name:0 "$zunism_high_god_name$"
+ zunism_household_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_fate_god_name:0 "$paganism_fate_god_name$"
+ zunism_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ zunism_knowledge_god_name:0 "$zunism_high_god_name$"
+ zunism_knowledge_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_war_god_name:0 "$zunism_high_god_name$"
+ zunism_war_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_trickster_god_name:0 "$christianity_trickster_god_name$"
+ zunism_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ zunism_night_god_name:0 "$zunism_high_god_name$"
+ zunism_night_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+ zunism_water_god_name:0 "$zunism_high_god_name$"
+ zunism_water_god_name_possessive:0 "$zunism_high_god_name_possessive$"
+
+ zun_pagan:0 "Zunizmus"
+ zun_pagan_adj:0 "Zuni"
+ zun_pagan_adherent:0 "zuni"
+ zun_pagan_adherent_plural:0 "a"
+
+ zun_pagan_old:0 "Őszunizmus"
+ zun_pagan_old_adj:0 "Őszuni"
+ zun_pagan_old_adherent:0 "őszuni"
+ zun_pagan_old_adherent_plural:0 "az"
+
+ #Hellenism
+ hellenism_religion:2 "Görög-római"
+ hellenism_religion_adj:2 "Görög-római"
+ hellenism_religion_adherent:2 "görög-római"
+ hellenism_religion_adherent_plural:2 "görög-rómaiak"
+ hellenism_religion_desc:0 "A hellenisztikus vallás követői az ősi görög és római isteneket tisztelik, akikről úgy tartják, hogy az Olümposz hegység csúcsain laknak. Minden istenségnek több változata és formája létezik és a hívők többféleképpen szolgálják őket."
+
+ hellenism_high_god_name:0 "Zeusz"
+ hellenism_high_god_name_2:0 "$hellenism_high_god_name$" # Optional translation alt
+ hellenism_high_god_name_possessive:0 "Zeusz"
+ hellenism_high_god_name_alternate:0 "a Mennydörgető"
+ hellenism_high_god_name_alternate_possessive:0 "a Mennydörgető"
+ hellenism_good_god_poseidon:0 "Poszeidón"
+ hellenism_good_god_athena:0 "Athéné"
+ hellenism_good_god_ares:0 "Arész"
+ hellenism_good_god_hera:0 "Héra"
+ hellenism_good_god_apollo:0 "Apollo"
+ hellenism_good_god_artemis:0 "Artemisz"
+ hellenism_good_god_hermes:0 "Hermész"
+ hellenism_good_god_aphrodite:0 "Aphrodité"
+ hellenism_devil_name:0 "Bacchus"
+ hellenism_devil_name_possessive:0 "Bacchus"
+ hellenism_evil_god_menoetius:0 "Menoetius"
+ hellenism_evil_god_erinyes:0 "az Erinnüszök"
+ hellenism_priest_male:0 "flamen"
+ hellenism_priest_male_plural:0 "flamenek"
+ hellenism_priest_female:0 "vesta-szűz"
+ hellenism_priest_female_plural:0 "vesta-szűzek"
+ hellenism_priest_neuter:0 "jós"
+ hellenism_priest_neuter_plural:0 "jósok"
+ hellenism_bishop_male:0 "fetial"
+ hellenism_bishop_male_plural:0 "fetialok"
+ hellenism_death_deity_name:0 "Hádész"
+ hellenism_death_deity_name_2:0 "$hellenism_death_deity_name$" # Optional translation alt
+ hellenism_death_deity_name_3:0 "$hellenism_death_deity_name$" # Optional translation alt
+ hellenism_death_deity_name_possessive:0 "Hádész"
+ hellenism_religious_symbol:0 "laurel"
+ hellenism_religious_symbol_2:0 "$hellenism_religious_symbol$" # Optional translation alt
+ hellenism_religious_symbol_3:0 "$hellenism_religious_symbol$" # Optional translation alt
+ hellenism_religious_text:0 "a szent krónikák"
+ hellenism_religious_text_2:0 "$hellenism_religious_text$" # Optional translation alt
+ hellenism_religious_text_3:0 "$hellenism_religious_text$" # Optional translation alt
+ hellenism_religious_head_title:0 "főpap"
+ hellenism_divine_realm:0 "Olümposz"
+ hellenism_divine_realm_2:0 "$hellenism_divine_realm$" # Optional translation alt
+ hellenism_divine_realm_3:0 "$hellenism_divine_realm$" # Optional translation alt
+ hellenism_witchgodname_hekate:0 "Hekaté"
+ hellenism_witchgodname_hekate_possessive:0 "Hekaté"
+
+ hellenism_creator_god_name:0 "Gaia"
+ hellenism_creator_god_name_possessive:0 "Gaia"
+ hellenism_health_god_name:0 "Aszklépiosz"
+ hellenism_health_god_name_possessive:0 "Aszklépiosz"
+ hellenism_fertility_god_name:0 "Démétér"
+ hellenism_fertility_god_name_possessive:0 "Démétér"
+ hellenism_wealth_god_name:0 "Hádész"
+ hellenism_wealth_god_name_possessive:0 "Hádész"
+ hellenism_household_god_name:0 "Vesta"
+ hellenism_household_god_name_possessive:0 "Vesta"
+ hellenism_fate_god_name:0 "a Moirák"
+ hellenism_fate_god_name_possessive:0 "a Moirák"
+ hellenism_knowledge_god_name:0 "Athéné"
+ hellenism_knowledge_god_name_possessive:0 "Athéné"
+ hellenism_war_god_name:0 "Arész"
+ hellenism_war_god_name_possessive:0 "Arész"
+ hellenism_trickster_god_name:0 "Hermész"
+ hellenism_trickster_god_name_possessive:0 "Hermész"
+ hellenism_night_god_name:0 "Nyx"
+ hellenism_night_god_name_possessive:0 "Nyx"
+ hellenism_water_god_name:0 "Poszeidón"
+ hellenism_water_god_name_possessive:0 "Poszeidón"
+
+ hellenic_pagan:0 "Hellenizmus"
+ hellenic_pagan_adj:0 "Hellenikus"
+ hellenic_pagan_adherent:0 "hellenista"
+ hellenic_pagan_adherent_plural:0 "a"
+
+ hellenic_pagan_old:0 "Őshellenizmus"
+ hellenic_pagan_old_adj:0 "Őshellenikus"
+ hellenic_pagan_old_adherent:0 "őshellenista"
+ hellenic_pagan_old_adherent_plural:0 "az"
+
+ #Siberian shamanism — Ob-Ugric-ish
+ siberian_religion:0 "Szibériai"
+ siberian_religion_adj:0 "Szibériai"
+ siberian_religion_adherent:0 "szibériai"
+ siberian_religion_adherent_plural:0 "szibériaiak"
+ siberian_religion_desc:0 "A szibériaiak egy vízszintes világban hisznek, ahol az emberek és az állatok is különböző szövetséges és ellenséges klánokba tömörülve élnek. Vallásuk szerint a vadászat aktusa teremti meg az egyensúlyt élet s halál között, és ideje lejártával minden lélek újjászületik abba a klánba, ahol korábban élt."
+
+ siberian_high_god_name:1 "Numi-Turum"
+ siberian_high_god_name_2:0 "$siberian_high_god_name$" # Optional translation alt
+ siberian_high_god_name_possessive:1 "Numi-Turum"
+ siberian_high_god_name_alternate:1 "Kors-Turum"
+ siberian_high_god_name_alternate_possessive:1 "Kors-Turum"
+ siberian_good_god_forest_father:0 "erdő-atya" # partly fictional
+ siberian_good_god_river_mother:0 "folyó-anya" # partly fictional
+ siberian_good_god_mountain_master:0 "hegyi-mester" # partly fictional
+ siberian_good_god_earth_mother:0 "föld-anya" # partly fictional
+ siberian_good_god_house_master:0 "otthon-mester" # partly fictional
+ siberian_devil_name:1 "Kul-Atur"
+ siberian_devil_name_possessive:1 "Kul-Atur"
+ siberian_evil_god_lost_shades:0 "az elveszett árnyak"
+ siberian_death_deity_name:1 "Kin-Ort" # prince of sickness
+ siberian_death_deity_name_possessive:1 "Kin-Ort"
+ siberian_religious_symbol:0 "medve"
+ siberian_religious_symbol_2:0 "$siberian_religious_symbol$" # Optional translation alt
+ siberian_religious_symbol_3:0 "$siberian_religious_symbol$" # Optional translation alt
+ siberian_religious_text:0 "az erdők énekei" # fictional
+ siberian_religious_text_2:0 "$siberian_religious_text$" # Optional translation alt
+ siberian_religious_text_3:0 "$siberian_religious_text$" # Optional translation alt
+ siberian_divine_realm:1 "a legfelső mennyek"
+ siberian_divine_realm_2:0 "$siberian_divine_realm$" # Optional translation alt
+ siberian_divine_realm_3:0 "$siberian_divine_realm$" # Optional translation alt
+ siberian_afterlife_negative:1 "kul"
+ siberian_afterlife_negative_2:0 "$siberian_afterlife_negative$" # Optional translation alt
+ siberian_afterlife_negative_3:0 "$siberian_afterlife_negative$" # Optional translation alt
+ siberian_witchgodname:1 "Kaltesh-Eekva"
+ siberian_witchgodname_possessive:0 "Kaltesh-Eekva"
+ siberian_creator_god_name:0 "$siberian_high_god_name$"
+ siberian_creator_god_name_possessive:0 "$siberian_high_god_name_possessive$"
+ siberian_health_god_name:1 "As-Iki"
+ siberian_health_god_name_possessive:1 "As-Iki"
+ siberian_fertility_god_name:1 "Kaltesh"
+ siberian_fertility_god_name_possessive:1 "Kaltesh"
+ siberian_wealth_god_name:0 "a jószerencse szellemei"
+ siberian_wealth_god_name_possessive:1 "a jószerencse szellemei"
+ siberian_household_god_name:1 "Mir-Susne-Hum"
+ siberian_household_god_name_possessive:1 "Mir-Susne-Hum"
+ siberian_fate_god_name:0 "$siberian_fertility_god_name$"
+ siberian_fate_god_name_possessive:1 "$siberian_fertility_god_name_possessive$"
+ siberian_knowledge_god_name:1 "Sorni-Iki"
+ siberian_knowledge_god_name_possessive:1 "Sorni-Iki"
+ siberian_war_god_name:1 "a Vadász" # fictional
+ siberian_war_god_name_possessive:1 "a Vadász"
+ siberian_trickster_god_name:1 "Heini-Iki"
+ siberian_trickster_god_name_possessive:1 "Heini-Iki"
+ siberian_night_god_name:1 "$siberian_fertility_god_name$"
+ siberian_night_god_name_possessive:1 "$siberian_fertility_god_name_possessive$"
+ siberian_water_god_name:1 "Kassum-Im"
+ siberian_water_god_name_possessive:1 "Kassum-Im"
+
+ siberian_priest_male:0 "sámán"
+ siberian_priest_male_plural:0 "sámánok"
+ siberian_priest_female:0 "sámánasszony"
+ siberian_priest_female_plural:0 "sámánasszonyok"
+
+ siberian_pagan:1 "Turumizmus"
+ siberian_pagan_adj:1 "Turumi"
+ siberian_pagan_adherent:1 "turumi"
+ siberian_pagan_adherent_plural:1 "a"
+
+ siberian_pagan_old:1 "Ősturumizmus"
+ siberian_pagan_old_adj:1 "Ősturumi"
+ siberian_pagan_old_adherent:1 "ősturumi"
+ siberian_pagan_old_adherent_plural:2 "az"
+
+
+ # Basque Paganism - Era Zaharrak
+ ## "Basque Religion"
+ basque_religion:0 "Euskal Erlijioa"
+ basque_religion_adj:0 "Euskal"
+ basque_religion_adherent:0 "euskal"
+ basque_religion_adherent_plural:0 "az"
+ basque_religion_desc:0 "Az ősi baszk hitrendszer már hosszú ideje olvasztja magába más, a környezetében átmenetileg megjelenő vallások elemeit. A kelta és a hellén pogányság, valamint a kereszténység egyes részei a saját helyi mitoszaik és hiedelmeik gazdag alapjaival keveredve alkotnak egy szinkretikus egységet."
+ ## "Old Ways"
+ basque_pagan:0 "Era Zaharrak"
+ ## "Old Way"
+ basque_pagan_adj:0 "Era Zaharra"
+ ## "Believer"
+ basque_pagan_adherent:0 "fededuna"
+ ## "Believers"
+ basque_pagan_adherent_plural:0 "az"
+
+ basque_pagan_old:0 "Ősi $basque_pagan$"
+ basque_pagan_old_adj:0 "Ősi $basque_pagan_adj$"
+ basque_pagan_old_adherent:0 "ősi $basque_pagan_adherent$"
+ basque_pagan_old_adherent_plural:0 "az"
+
+ basque_high_god_name:0 "Mari"
+ ## The euphemistic nickname "Red Skirt", with red being a colour frequently ascribed to magical creatures and items in certain versions of Basque mythology.
+ basque_high_god_name_2:0 "Ionagorri"
+ basque_high_god_name_possessive:0 "Mari"
+ basque_high_god_name_alternate:0 "$basque_high_god_name$"
+ basque_high_god_name_alternate_possessive:0 "$basque_high_god_name_possessive$"
+ ## We don't have a good line on a more pagan creator deity, so we use Aymeric Picaud's term for God filtered through a more likely Basque spelling.
+ basque_creator_god_name:0 "Ortzia"
+ basque_creator_god_name_possessive:0 "Ortzia"
+ ## *Definitely* more of a focus later on, with the founding of a hospital in his name, but our best fit.
+ basque_health_god_name:0 "St. Blaise"
+ basque_health_god_name_possessive:0 "St. Blaise"
+ ## We don't have a solid fertility god, but the Basajaunes wild men had aspects of the harvest, so we slot them in as our best-fit.
+ basque_fertility_god_name:0 "Basajaun"
+ basque_fertility_god_name_possessive:0 "Basajaun"
+ ## No solid wealth god, and Mari isn't a great fit, so we pull back in God.
+ basque_wealth_god_name:0 "$basque_creator_god_name$"
+ basque_wealth_god_name_possessive:0 "$basque_creator_god_name_possessive$"
+ ## We don't have a good household god candidate, so we use St. Fermin, patron saint of Navarre, as someone who might be a common candidate to swear by or to.
+ basque_household_god_name:0 "St. Ferminus"
+ basque_household_god_name_possessive:0 "St. Ferminus"
+ ## Sugaar (Mari's most-ascribed consort) doesn't have a great fit anywhere else, mostly due to a paucity of information, so we give him Fate for his role as the father of Jaun Zuria, mythical first Lord of Bizkaia.
+ ### You could pretty easily sub him in instead of Michael if you want to decrease the amount of Christian saints mixed into the list, but it seems likely Michael was a bigger figure overall.
+ basque_fate_god_name:0 "Sugaar"
+ basque_fate_god_name_possessive:0 "Sugaar"
+ ## Little St. Martin gets to pull double-duty here, though arguably he's just doing what trickster gods do.
+ basque_knowledge_god_name:0 "$basque_trickster_god_name$"
+ basque_knowledge_god_name_possessive:0 "$basque_trickster_god_name_possessive$"
+ basque_war_god_name:0 "St. Mikael"
+ basque_war_god_name_possessive:0 "St. Mikael"
+ ## For stealing knowledge of farming from the Basajaunes.
+ basque_trickster_god_name:0 "Little St. Martin"
+ basque_trickster_god_name_possessive:0 "Little St. Martin"
+ ## Gaueko, the embodiment of the night itself. Occasionally appears as a cow or a bull.
+ basque_night_god_name:0 "Gaueko"
+ basque_night_god_name_possessive:0 "Gaueko"
+ ## No suitable water god of note, unless you want to  but the Lamia were a popular water monster in Basque mythology.
+ basque_water_god_name:0 "Lamia"
+ basque_water_god_name_possessive:0 "Lamia"
+ ## Mari's daughter, Illargia, who led the dead to the underworld. Probably.
+ basque_death_god_name:0 "Ilargui"
+ basque_death_god_name_possessive:0 "Ilargui"
+ ## This is a tough one, but we give it to Mari again due to her association with sorceresses (though this is potentially more of an Early Modern thing) and to show the default increased acceptance of non-clerical magic.
+ basque_witch_god_name:0 "$basque_high_god_name$"
+ basque_witch_god_name_possessive:0 "$basque_high_god_name_possessive$"
+ ## Some assorted minor gods/positive divine creatures:
+ ### Tubal, son of Japheth, son of Noah, who due to a clerical error has gotten mixed up in the origin story for the wrong Iberia.
+ basque_good_god_japheth:0 "Japheth"
+ ### Aatxe, a shapeshifting bull/human who fights crime in the name of Mari.
+ basque_good_god_aatxe:0 "Aatxe"
+ ### And some popular saints who didn't get their own spheres; respectively St. Nicholas, St. John, & St. Agatha.
+ basque_good_god_st_nicholas:0 "St. Nikolas"
+ basque_good_god_st_john:0 "St. Ganix"
+ basque_good_god_st_agatha:0 "St. Agatha"
+ ## The old Basque word for the Devil himself, as his syncretised incarnation seems to be the best wide-spread evil spirit. The modern equivalent would be Deabrua.
+ basque_devil_name:0 "Tusuri"
+ basque_devil_name_possessive:0 "Tusuri"
+ ## Some assorted nicknames/negative divine creatures:
+ ### These are all various regional euphemisms for the Devil.
+ basque_evil_god_mamu:0 "Mamu"
+ basque_evil_god_mekolats:0 "Mekolats"
+ basque_evil_god_beste_mutilla:0 "Beste Mutilla"
+ basque_evil_god_galtxagorri:0 "Galtxagorri"
+ basque_evil_god_prakagorri:0 "Prakagorri"
+ basque_evil_god_adar:0 "Adar"
+ ### Tartalo, a colossal & poisonous cyclops.
+ basque_evil_god_tartalo:0 "Tartalo"
+ ### Herensugue, an infamous dragon.
+ basque_evil_god_herensugue:0 "Herensugue"
+ basque_evil_god_lehen:0 "Lehen"
+ ## The Black Hunter is a myth or monster rather than a god, but *might* be a remnant of something older. Makes a decent entity to swear by, at least.
+ basque_evil_god_black_hunter:0 "Eiztari Beltza"
+ ## Our cast of divinities is pretty varied, including gods, saints, God, and assorted monsters of varying ethical alignments. Accordingly, we use one set referencing the gods, one for the saints, and one that's neutral on the lot.
+ religion_the_powers:0 "a hatalmak"
+ religion_the_saints:0 "a szentek"
+ ## For houses of worship, we re-use churches due to long association, but not exclusively.
+ basque_house_of_worship:0 "templom"
+ basque_house_of_worship_2:0 "templom"
+ ## Shrine isn't an attested term, but it's suitable for both Christianity & most pagans, so it works here.
+ basque_house_of_worship_3:0 "szentély"
+ # Honourable mention goes to the Gernikako Arbola, which is more representative but also more of a cultural icon rather than a religious one.
+ basque_religious_symbol:0 "eguzkilore"
+ basque_religious_symbol_2:0 "$basque_religious_symbol$"
+ basque_religious_symbol_3:0 "$basque_religious_symbol$"
+ basque_religious_text:0 "szent történetek"
+ basque_religious_text_2:0 "ősi legendák"
+ basque_religious_text_3:0 "régi mitoszok"
+ # No basis for this; it was never even a remote possibility, so we go with something fun & cool.
+ basque_religious_head_title:0 "Fősorgina"
+ basque_religious_head_title_name:0 "egyház"
+ # We don't have good sources on monastic names, so we default to syncretic Christian terms.
+ ## Honourable mention to serorak who are super interesting but neither cloistered nor (verifiably) in our period.
+ basque_devotee_male:0 "szerzetes"
+ basque_devotee_male_plural:0 "szerzetesek"
+ basque_devotee_female:0 "apáca"
+ basque_devotee_female_plural:0 "apácák"
+ basque_devotee_neuter:0 "szerzetes"
+ basque_devotee_neuter_plural:0 "szerzetesek"
+ # Most commonly, sorginak are gendered female, but there are limited variations where they include male numbers, so we just go with it.
+ basque_priest:0 "sorgina"
+ council_basque_priest:0 "Sorgina"
+ basque_priest_plural:0 "sorginák"
+ # The places the stars go in the day; we use both the Basque loc and the English loc for a bit of variety.
+ basque_divine_realm:0 "az Itsasgorrieta"
+ basque_divine_realm_2:0 "a Vöröses tenger"
+ # Mari hangs out in quite a broad variety of caves, changing the weather depending on where she moves to.
+ basque_divine_realm_3:0 "$basque_high_god_name$ barlangjai"
+ # There aren't any solid positive afterlife names, and the Christian heaven stuff isn't on-brand for a cthonic religion, so we use neutral/cthonian-sounding names.
+ basque_positive_afterlife:0 "a Túlvilág"
+ basque_positive_afterlife_2:0 "a Másvilág"
+ basque_positive_afterlife_3:0 "a Másvilág"
+ # We don't have good afterlife source names, so we run with the Christian versions.
+ basque_negative_afterlife:0 "a pokol"
+ basque_negative_afterlife_2:0 "az Inferno"
+ basque_negative_afterlife_3:0 "a pokol"
+
+ #Guanche faith — Indigenous inhabitants of the Canary Islands
+ north_african_religion:0 "Észak-afrikai"
+ north_african_religion_adj:0 "Észak-afrikai"
+ north_african_religion_adherent:0 "amazigh"
+ north_african_religion_plural:0 "az"
+ north_african_religion_desc:0 "A hagyományos berber hiedelmek a holtak kultuszát követik, és úgy vélik, hogy mikor valaki maga mögött hagyja ezt a világot, egyfajta istenséggé válik a családja számára. A kövek imádásával és megalitok építésével a hívek közelebb kerülnek az istenekhez, akik közül a legfontosabbak a Nap és a Hold, akiket csak a Teremtő előz meg a rangsorban. Még más hitek követői között is gyakori a szinkretizmus az észak-afrikai népi szokásokkal."
+
+ acham_high_god_name:0 "Achamán"
+ acham_high_god_name2:0 "$acham_high_god_name$"
+ acham_high_god_name_possessive:0 "Achamán"
+ acham_high_god_name_alternate:0 "Achoron"
+ acham_high_god_name_alternate_possessive:0 "Achoron"
+
+ acham_creator_god_name:0 "$acham_high_god_name$"
+ acham_creator_god_name_possessive:0 "$acham_high_god_name_possessive$"
+
+ acham_health_god_name:0 "Chaxiraxi"
+ acham_health_god_name_possessive:0 "Chaxiraxi"
+ acham_fertility_god_name:0 "Moneiba and Eranoranhan"
+ acham_fertility_god_name_possessive:0 "Moneiba and Eranoranhan"
+ acham_wealth_god_name:0 "Magec"
+ acham_wealth_god_name_possessive:0 "Magec"
+ acham_household_god_name:0 "Maxios"
+ acham_household_god_name_possessive:0 "Maxios"
+ acham_fate_god_name:0 "Achuguayo"
+ acham_fate_god_name_possessive:0 "Achuguayo"
+ acham_knowledge_god_name:0 "$acham_fate_god_name$"
+ acham_knowledge_god_name_possessive:0 "$acham_fate_god_name_possessive$"
+ acham_war_god_name:0 "$acham_high_god_name$"
+ acham_war_god_name_possessive:0 "$acham_high_god_name_possessive$"
+ acham_trickster_god_name:0 "$acham_household_god_name$"
+ acham_trickster_god_name_possessive:0 "$acham_household_god_name_possessive$"
+ acham_night_god_name:0 "$acham_fate_god_name$"
+ acham_night_god_name_possessive:0 "$acham_fate_god_name_possessive$"
+ acham_water_god_name:0 "Achuhucanac"
+ acham_water_god_name_possessive:0 "Achuhucanac"
+ acham_evil_god_name:0 "Guayota"
+ acham_evil_god_name_possessive:0 "Guayota"
+ acham_witch_god_name:0 "$acham_evil_god_name$"
+ acham_witch_god_name_possessive:0 "$acham_evil_god_name_possessive$"
+ acham_death_god_name:0 "$acham_evil_god_name$"
+ acham_death_god_name_possessive:0 "$acham_evil_god_name_possessive$"
+
+ acham_priest_male:0 "guañameñe"
+ acham_priest_male_plural:0 "guañameñék"
+ acham_priest_female:0 "maguadas"
+ acham_priest_female_plural:0 "maguadasok"
+ acham_priest_neuter:0 "kankus"
+ acham_priest_neuter_plural:0 "kankusok"
+ acham_religious_head_title:0 "Faykan"
+ acham_religious_head_title_name:0 "Faykanátus"
+ acham_religious_text:0 "$paganism_religious_text$"
+ acham_religious_text2:0 "$acham_religious_text$"
+ acham_religious_text3:0 "$acham_religious_text$"
+ acham_pantheon_term:0 "$religion_the_gods$"
+ acham_pantheon_term2:0 "$acham_pantheon_term$"
+ acham_pantheon_term3:0 "$acham_pantheon_term$"
+ acham_house_of_worship:0 "$paganism_house_of_worship$"
+ acham_house_of_worship2:0 "$paganism_house_of_worship$"
+ acham_house_of_worship3:0 "$paganism_house_of_worship$"
+
+ acham_positive_afterlife:0 "Aguere"
+ acham_positive_afterlife2:0 "$acham_positive_afterlife$"
+ acham_positive_afterlife3:0 "$acham_positive_afterlife$"
+ acham_negative_afterlife:0 "Echeyde"
+ acham_negative_afterlife2:0 "$acham_negative_afterlife$"
+ acham_negative_afterlife3:0 "$acham_negative_afterlife$"
+ acham_divine_realm:0 "$acham_positive_afterlife$"
+ acham_divine_realm2:0 "$acham_positive_afterlife$"
+ acham_divine_realm3:0 "$acham_positive_afterlife$"
+
+ acham_religious_symbol:0 "guatimac"
+ acham_religious_symbol2:0 "$acham_religious_symbol$"
+ acham_religious_symbol3: "$acham_religious_symbol$"
+
+ north_african_acham_pagan:0 "Achamánizmus"
+ north_african_acham_pagan_adj:0 "Achamánista"
+ north_african_acham_pagan_adherent:0 "achamánista"
+ north_african_acham_pagan_adherent_plural:0 "az"
+
+ north_african_acham_pagan_old:0 "Ősi Achamánizmus"
+ north_african_acham_pagan_old_adj:0 "Ősi Achamánista"
+ north_african_acham_pagan_old_adherent:0 "ősi achamánista"
+ north_african_acham_pagan_old_adherent_plural:0 "az"
+
+  #Druzsba fordítása 2020-2022

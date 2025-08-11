@@ -1,0 +1,390 @@
+﻿l_english:
+ activity_pilgrimage:0 "Zarándoklat"
+ activity_pilgrimage_owner:0 "Zarándok"
+ activity_pilgrimage_name:0 "A zarándoklat"
+ pilgrimage_header:0 "[ROOT.Char.Custom('PilgrimageHeader')]"
+ very_long_pilgrimage_tt:0 "Ez egy #V kivételesen hosszú#! zarándoklat"
+ long_pilgrimage_tt:0 "Ez egy #V nagyon hosszú#! zarándoklat"
+ medium_pilgrimage_tt:0 "Ez egy #V hosszú#! zarándoklat"
+ short_pilgrimage_tt:0 "Egy egy #V rövid#! zarándoklat"
+ pilgrimage_other_selections_available_tt:0 "El kell gondolkoznom más szent helyeken"
+ pilgrimage_because_i_have_armed_pilgrimages:0 "Mivel a [Concept('faith','felekezeted')|E] a [GetFaithDoctrine('tenet_armed_pilgrimages').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_because_i_have_tenet_mendicant_preachers:0 "Mivel a [Concept('faith','felekezeted')|E] a [GetFaithDoctrine('tenet_mendicant_preachers').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_because_i_have_tenet_pentarchy:0 "Mivel a [Concept('faith','felekezeted')|E] a [GetFaithDoctrine('tenet_pentarchy').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_because_i_have_tenet_esotericism:0 "Mivel a [Concept('faith','felekezeted')|E] az [GetFaithDoctrine('tenet_esotericism').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_because_i_have_tenet_struggle_submission:0 "Mivel a [Concept('faith','felekezeted')|E] a [GetFaithDoctrine('tenet_struggle_submission').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_because_i_have_tenet_ancestor_worship:0 "Mivel a [Concept('faith','felekezeted')|E] az [GetFaithDoctrine('tenet_ancestor_worship').GetBaseName|l] [Concept('core_tenet','tant')|E] követi:"
+ pilgrimage_learn_from_the_bishops:0 "Megpróbálod megérteni a szent tanítókat"
+ pilgrimage_learn_from_the_bishops_success:0 "Felfogod a tanításokat"
+ pilgrimage_learn_from_the_bishops_failure:0 "Nem értesz meg semmit"
+
+ pilgrimage_return_home:0 "Visszatérek otthonomba [start_location.GetNameNoTier] közelében"
+
+ # Generic Pilgrimage Start Events
+
+ pilgrimage.0001.t:0 "[ROOT.Char.GetFaith.GetAdjectiveNoTooltip] zarándoklat"
+ pilgrimage.0001.desc:0 "Itt az ideje, hogy meglátogassam hitem egyik szent helyét. De melyiket?"
+ pilgrimage.0001.a:0 "A szent helyet [holy_site_1.GetNameNoTierNoTooltip] közelében."
+ pilgrimage.0001.b:0 "A [ROOT.Char.GetFaith.HouseOfWorshipPlural] [holy_site_2.GetNameNoTierNoTooltip] közelében érdekelnek."
+ pilgrimage.0001.c:0 "Irány [holy_site_3.GetNameNoTierNoTooltip]!"
+ pilgrimage.0001.d:0 "Talán inkább valahova máshová..."
+ pilgrimage.0001.e:0 "Meggondoltam magam. Nem most kell mennem."
+ pilgrimage.0002.a:0 "A szent helyet [holy_site_4.GetNameNoTierNoTooltip] közelében."
+ pilgrimage.0002.b:0 "A [ROOT.Char.GetFaith.HouseOfWorshipPlural] [holy_site_5.GetNameNoTierNoTooltip] közelében érdekelnek."
+ pilgrimage.0002.c:0 "Irány [holy_site_6.GetNameNoTierNoTooltip]!"
+ pilgrimage.0003.a:0 "A szent helyet [holy_site_7.GetNameNoTierNoTooltip] közelében."
+ pilgrimage.0003.b:0 "A [ROOT.Char.GetFaith.HouseOfWorshipPlural] [holy_site_8.GetNameNoTierNoTooltip] közelében érdekelnek."
+ pilgrimage.0003.c:0 "Irány [holy_site_9.GetNameNoTierNoTooltip]!"
+
+ pilgrimage.1001.t:0 "$pilgrimage_header$ Az indulás"
+ pilgrimage.1001.desc.opening:0 "Miközben készülők, hogy elinduljak a hosszú útra, végig nyugodt vagyok. Tudom, hogy [ROOT.Char.GetFaith.PantheonTerm] óvó tekintete elkísér majd és minden bajtól meg fog védeni."
+ pilgrimage.1001.desc.short:0 "\n\nBár nem leszek távol sokáig, mégis imádkozom, hogy az államot ne érje baj, amíg úton leszek."
+ pilgrimage.1001.desc.medium:0 "\n\nAmíg [ROOT.Char.GetFaith.HighGodNameAlternate] útját járom — legyen bármilyen hosszú idő is az — az állam ügyeinek várniuk kell."
+ pilgrimage.1001.desc.long:0 "\n\nBár a cél messze fekszik az otthonomtól, de amíg [ROOT.Char.GetFaith.DivineRealm] szolgálatában állok, addig még az állam ügyeinek is várniuk kell."
+ pilgrimage.1001.desc.very_long:0 "\n\nNagyon sokáig leszek úton, csak imádkozhatok, hogy [ROOT.Char.GetFaith.HighGodNameAlternate] az államra is vigyázni fog, nem csak rám."
+ pilgrimage.1001.a:0 "Itt az idő!"
+
+ # Generic Pilgrimage Journey Events
+
+ pilgrimage.2001.t:0 "$pilgrimage_header$ Haramiák!"
+ pilgrimage.2001.desc:0 "Arra ébredek, hogy a tábor valamilyen felfordulástól hangos, de csak néhány pillanatra van szükségem, hogy megértsem, mi történik.\n\nMegtámadtak minket!\n\nMindenhonnan banditák támadnak ránk, megrohamozzák a sátrainkat és a szekereinket, míg az őrök igyekeznek szembeszegülni velük."
+ pilgrimage.2001.a:0 "Hol a kardom! Majd én elzavarom ezeket a veszett kutyákat!"
+ pilgrimage.2001.a.success:0 "A banditák visszavonulnak"
+ pilgrimage.2001.a.success_title:0 "A banditák visszavonultak"
+ pilgrimage.2001.a.failure:0 "Megsebesülök a harcok közben"
+ pilgrimage.2001.a.failure_title:0 "Megsebesültem a harcok közben!"
+ pilgrimage.2001.b:0 "Biztos el tudok bújni valahol a közelben!"
+ pilgrimage.2001.b.success:0 "Meghúzódok az egyik vagon alatt"
+ pilgrimage.2001.b.success_tt:0 "Sértetlenül megmenekülök"
+ pilgrimage.2001.b.success_title:0 "Épségben megmenekültem"
+ pilgrimage.2001.b.failure:0 "A haramiák felgyútják a szerekeret"
+ pilgrimage.2001.b.failure_title:0 "Ég a szekér!"
+ pilgrimage.2001.c:0 " — Elég ebből az őrületből! Annyit fizetek, amennyit csak akartok!"
+
+ pilgrimage.2002.t:0 "$pilgrimage_header$ Szeresd felebarátodat"
+ pilgrimage.2002.desc:0 "A velem együtt utazó többi zarándok között van egy [dummy_gender.GetWomanMan], aki rendszeresen a bajtársiasságról és testvériességről prédikál — egészen addig, míg szóba nem kerülnek a hitetlenek.\n\nAz egyik este a tábortűznél hangosan kijelenti, hogy [ROOT.Char.GetFaith.PantheonTerm] szerint utálatos szörnyetegek mind! Deviánsok és gyerekgyilkosok! A legtöbben általában elfordítják a tekintetüket, amikor rájuk néz, azonban ma este nem voltam elég gyors. — Nem értesz tán egyet velem, [ROOT.Char.GetFirstNameNoTooltip]?"
+ pilgrimage.2002.a:0 "Nem #EMP mindegyikük#! annyira rossz."
+ pilgrimage.2002.b:0 "Egyetértek, és nem bíznék senkiben, aki a védelmébe venné őket!"
+ pilgrimage.2002.c:0 "Valóban! [ROOT.Char.GetFaith.HighGodName] nevét gyalázzák minden nap!"
+
+ pilgrimage.2003.t:0 "$pilgrimage_header$ A fogyatkozó kíséret"
+ pilgrimage.2003.desc:0 "A csoport, akikkel együtt utazom hétről hétre egyre kisebb. Néhányukat a hazatérés vágya fordította vissza, másoknak azonban kevésbé szerencsés körülmények miatt szakadt félbe a zarándoklata.\n\nAmi a legjobban aggaszt azonban, hogy a személyes testőrségem létszáma is rohamos tempóval csökken. Ez a tény önmagában jelzi, hogy mennyire veszélyes tud lenni ez az út."
+ pilgrimage.2003.a:0 "Ránézésre néhány helyiből is kiváló testőr lenne."
+ pilgrimage.2003.b:0 "Csak [ROOT.Char.GetFaith.PantheonTerm] vigyázó tekintetére van szükségem."
+
+ pilgrimage.2004.t:0 "$pilgrimage_header$ Egy váratlan találkozás"
+ pilgrimage.2004.desc:0 "[destination_title.GetNameNoTierNoTooltip] már csak néhány napnyira lehet a mostani szállásomtól, így egyre több hozzám hasonló zarándokkal találkozom, akik a világ különböző sarkaiból érkeztek.\n\nAz egyikük már távolról megismer és rám kiált: — [ROOT.Char.GetTitledFirstNameNoTooltip]?! Te vagy az?\n\nAz illető nem más, mint [potential_friend.Custom2('MyCharacterIntroduction', ROOT.Char)]!"
+ pilgrimage.2004.a:0 "[ROOT.Char.GetFaith.PantheonTerm|U] akarta így, hogy találkozzunk!"
+ pilgrimage.2004.b:0 "Örömteli találkozás, nekem mégis egyedül kell imádkoznom."
+
+ pilgrimage.2005.t:0 "$pilgrimage_header$ Egy durva történet"
+ pilgrimage.2005.desc:1 "Ahogy elsétálok a tábortűz mellett, megüti a fülemet, ahogy az egyik társam egy [ROOT.Char.GetTitleAsNameNoTooltip][ROOT.Char.Custom('HU_SHORT_TIER_ENDING')] történetét meséli a többieknek, amit valahol hallott korábban. A tűz körül ülők hangosan, durván nevetnek rajta. Mikor észrevesznek, elcsendesednek, kivéve a mesélőt.\n\n — Áh, ne is figyeljen ide, [ROOT.Char.Custom('RandomMyLadyLord')], maga nem olyan, mint az az átkozott [ROOT.Char.Custom('InsultNoun')]!"
+ pilgrimage.2005.desc_close:0 "Valójában ennek a vidéknek az ura, akiről beszéltem."
+ pilgrimage.2005.desc_far:0 "Akiről beszéltem, az [title.GetNameNoTierNoTooltip], egy távoli vidék [Select_CString(ROOT.Char.IsFemale, 'úrnője','ura')]."
+ pilgrimage.2005.a:0 " — Valóban? Mesélj még, milyen ember ez a nyomorult [ROOT.Char.GetTitleAsNameNoTooltip][ROOT.Char.Custom('HU_SHORT_TIER_ENDING')]?"
+ pilgrimage.2005.a.flavor:0 "Helyet foglalok a tűz mellett én is."
+ pilgrimage.2005.b:0 " — Őrök! Ide az korbácsommal!"
+ pilgrimage.2005.c:0 "Talán ideje, hogy más utazótársakat keressek."
+
+ pilgrimage.2006.t:0 "$pilgrimage_header$ Elveszve!"
+ pilgrimage.2006.desc:0 "Egészen biztos voltam benne, hogy erre felé vezet az út tovább!\n\nA társaim közül senki — ahogy én sem — volt képes visszavezetni minket a zarándokok útjára. Vajon jó csillagokat követünk éjszakánként? Úgy érzem, mintha heteket vesztegettünk volna már el."
+ pilgrimage.2006.a:0 "Keresnünk kell valakit, aki ismeri a vidéket, nem számít mibe kerül."
+ pilgrimage.2006.b:0 "Biztos vagyok benne, hogy már csak egy keveset kell menni abba az irányba..."
+
+ pilgrimage.2007.t:0 "$pilgrimage_header$ Önvizsgálat"
+ pilgrimage.2007.desc:0 "Késő este a szabad ég alatt gyakran nézek fel elgondolkodva a csillagokra. Vajon [ROOT.Char.GetFaith.PantheonTerm] tekintete elér idáig, ilyen messzire az otthonomtól?\n\nMiért csinálom ezt az egészet valójában?"
+ pilgrimage.2007.a:0 "[ROOT.Char.GetFaith.PantheonTerm|U] alázatos tisztelete vezet, természetesen!"
+ pilgrimage.2007.b:0 "Amit igazán akartam, az az volt, hogy távoli vidékeket lássak."
+ pilgrimage.2007.c:0 "Csak a látszat kedvéért teszem, amit teszek."
+
+ pilgrimage.2008.t:0 "$pilgrimage_header$ Betegség"
+ pilgrimage.2008.desc:0 "Úgy tűnik, a szervezetem nem viselte jól ezt a sok utazást. Talán az idegen vidékek szokatlan levegője az oka, talán a ruháim nem tartanak eléggé melegen.\n\nAkárhogy is, már hetek óta köhögök és ma reggel már ahhoz is alig volt erőm, hogy az ágyból felkeljek. Képes vagyok egyáltalán folytatni az utat?"
+ pilgrimage.2008.a:0 "Most nem adhatom fel!"
+ pilgrimage.2008.a.tt:0 "Komoly egészségügyi kockázatai vannak annak, ha [GetTrait('ill').GetName( GetPlayer )|l]#L en#! utazol!"
+ pilgrimage.2008.b:0 "Nem folytathatom így."
+ pilgrimage.2008.whole_of_body:0 "Oh, ez a kis köhögés hamar el fog múlni."
+
+ pilgrimage.2009.t:0 "$pilgrimage_header$ A kaparó köhögés"
+ pilgrimage.2009.desc:0 "Az út egyre nehezebb. Míg a küldetésemet teljesítettem, hogy elnyerjem [ROOT.Char.GetFaith.PantheonTerm] kegyelmét, az egészségem nem javult. Sőt, sokkal rosszabb lett! Már nem is emlékszem, milyen érzés küzdelem nélkül lélegezni."
+ pilgrimage.2009.a:0 "Végig fogom csinálni. [ROOT.Char.GetFaith.HighGodNameAlternate|U] kegyelme vezessen!"
+ pilgrimage.2009.b:0 "Egyértelmű, hogy [ROOT.Char.GetFaith.HighGodNamePossessive] azt kívánja, forduljak vissza."
+
+ # Meet a mystic
+ pilgrimage.2010.t:0 "$pilgrimage_header$ A kuruzsló"
+ pilgrimage.2010.desc:0 "[mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')] az egyik legkülönösebb ember, akivel az út folyamán találkoztam. Vallásos elhivatottsága megkérdőjelezhetetlen, de emellett [ROOT.Char.GetFaith.HighGodName] szavait egészen szokatlan módon értelmezi. Sátrát esténként gyertyafény világítja meg belülről, és időnként különös kántálás s szokatlan füstölők illata szűrődik ki belőle.\n\nTeljesen felkészületlenül ér, amikor [mystic.GetFirstNameNoTooltip] int, hogy lépjek be hozzá."
+ pilgrimage.2010.a:0 "Nagyon kíváncsi vagyok..."
+ pilgrimage.2010.a.tt:0 "Belépsz a sátorba"
+ pilgrimage.2010.b:0 "Nem köszönöm, az egészből eretnekség bűze árad!"
+
+ pilgrimage.2011.desc:0 "[mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')] sátrában erős illatok és kibírhatatlanul forró, nehéz levegő fogad. — Fontos, hogy a tekintetünket befelé irányítsuk — magyarázza [mystic.GetFirstNameNoTooltip] és helyet foglal.\n\n — Szeretném, ha lehúnynád a szemed és koncentrálnál, pont mint én. Hagyd, hogy [ROOT.Char.GetFaith.PantheonTerm] jelenléte átjárjon! Hagyd, hogy másvilági önkívület magával ragadjon!"
+ pilgrimage.2011.a:0 "Igen! Érzem, hogy [ROOT.Char.GetFaith.HighGodNameAlternate] lényéhez kapcsolódtam!"
+ pilgrimage.2011.a.tt:0 "Megtapasztalod a másvilági önkívületet"
+ pilgrimage.2011.b:0 "Annyira kényelmes itt, mindjárt elalszom..."
+ pilgrimage.2011.b.tt:0 "Kellemesen pihensz egy kicsit"
+ pilgrimage.2011.c:0 "Kérlek áruld el, hogy [ROOT.Char.GetFaith.HighGodName] lényének mi köze van ehhez?"
+ pilgrimage.2011.c.tt:0 "Vitába bocsátkozol a kuruzslóval"
+
+ pilgrimage.2012.desc:0 "Nem igazán emlékszem, mi történt azután, hogy beléptem a kuruzsló sátrába, csak elmosódott képek vannak meg a fejemben és az, hogy szédültem.\n\nMost már abban sem vagyok bizzos, hogy egyáltalán találkoztunk..."
+ pilgrimage.2012.a:0 "Sok különös gondolata volt neki."
+
+ pilgrimage.2013.desc:0 "[mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')] utasításait követve, most már sokkal tisztábban látom az egészet. Most már #EMP érzem#!. [ROOT.Char.GetFaith.PantheonTerm|U], a világ... egyszerre minden átjárta a testemet. Átjárta a lelkemet.\n\nMikor órákkal később elhagyom a sátrat, új emberként tekintek magamra, új emberként tekintek az életemre."
+ pilgrimage.2013.a:0 "Eddig vak voltam, de most már látok."
+
+ pilgrimage.2014.desc:0 "Elaludtam [mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')] sátrában. Mikor felébredek magát a sátrat sem találom sehol. A szolgálóim a kis szőnyegen keltegetnek, amin álomba merültem, de a kuruzslónak semmi nyomát nem látom.\n\nLegalább az alvás pihentető volt!"
+ pilgrimage.2014.a:0 "Miért érzem úgy, hogy az erszényem sokkal könnyebb?"
+
+ pilgrimage.2015.desc:0 "Őszinte leszek, soha nem gondoltam volna, hogy [mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')] képes olyan érthető, rendes magyarázatot adni a különös viselkedésére, mint amit hallottam tőle.\n\nMég mindig gyanakszom rá... bármit is gondol, de az biztos, hogy üdítő, új gondolatokat és perpektívát osztott meg velem!"
+ pilgrimage.2015.a:0 "Hogy #EMP tudod#! elnyerni [ROOT.Char.GetFaith.PantheonTerm] jóindulatát?"
+
+ pilgrimage.2101.t:0 "$pilgrimage_header$ Vágy az intimitásra"
+ pilgrimage.2101.desc:0 "Mikor is éreztem utószor egy másik ember testének melegét a bőrömön? Ez a zarándoklat eltávolított az otthonomtól és az élet örömeitől.\n\nOh, hogy mennyire kínoznak a test vágyai! Hogy mennyire vágyom egy szerető ölelésére és gyönyörtől fűtött sóhajaira miközben az eksztatikus beteljesedés felé vezetjük egymást. Megállás nélkül ilyen ábrándok árasztják el az elmémet és gyakran úgy érzem, hogy jobb volna engednem a késztetésnek, hogy újra tudjak koncentrálni."
+ pilgrimage.2101.desc.lust_vice:0 "\n\nFenséges [ROOT.Char.GetFaith.HighGodName], tudom, hogy ezek a gondolatok bűnösek! Miért állítasz ilyen kemény próba elég? Maga a zarándoklat nem bizonyítja eléggé az odaadásom?"
+ pilgrimage.2101.desc.lust_virtue:0 "\n\nBiztos vagyok benne, hogy ez is csak része [ROOT.Char.GetFaith.HighGodName] próbatételeinek! Képes leszek erényes maradni anélkül, hogy a hit ellenségeinek áldozatául essek a zarándoklat alatt?"
+ pilgrimage.2101.desc.lust_neutral:0 "Muszáj megszabadulnom ettől az izgatottságtól! De persze az ilyesmi sok kockázattal jár. Ez a vidék nem az otthonom és könnyen visszaélhetnek a gyengeségemmel errefelé."
+ pilgrimage.2101.a:0 "Csak egy szabad éjszaka..."
+ pilgrimage.2101.b:0 "Miért érném be egy bordéllyal? Annyit fogok meglátogatni, amennyit csak bírok!"
+ pilgrimage.2101.c:0 "Erősnek kell maradnom és a zarándoklatra kell koncentrálnom!"
+
+ # 'Temptation/Virtue' Journey Events
+ pilgrimage.2501.t:0 "$pilgrimage_header$ Egy nyomorult koldus"
+ pilgrimage.2501.desc.opening:0 "Ahogy a kíséretemmel együtt egy kis város utcáin haladunk át, váratlanul úgy érzem, hogy valaki megrántja a ruhám szélét. Ahogy odafordulok, hogy megnézzem ki az, egy rongyos [beggar.GetWomanMan]t látok, ahogy reménykedve tekint rám.\n\n — Oh, méltóságod, könyörgöm, szánja meg ezt a szegény koldust pár garassal. Éhezem, és a helyiek közül senki nem segít rajtam."
+ pilgrimage.2501.desc.virtue.generous:0 "\n\nBár természetemnél fogva nem vagyok nagyvonalú, de most hogy zarándoklaton vagyok, eszembe jut, hogy minden hithű [ROOT.Char.GetFaith.GetAdherentNameNoTooltip] számára fontos, hogy időnként adakozzon..."
+ pilgrimage.2501.desc.virtue.compassionate:0 "\n\nBár általában nem mozgat meg egy koldus szenvedése, de most hogy zarándoklaton vagyok, eszembe jut, hogy minden hithű [ROOT.Char.GetFaith.GetAdherentNameNoTooltip] számára fontos, hogy könyörületes és együttérző legyen azokkal, akiknek kevesebb jutott ..."
+ pilgrimage.2501.desc.sin.generous:0 "\n\nBármilyen szánalmasan is néz ki ez a nyomorult, tudom hogy [ROOT.Char.GetFaith.PantheonTerm] szerint az adakozás komoly bűnnek számít..."
+ pilgrimage.2501.a.virtue:0 "[ROOT.Char.GetFaith.HighGodName|U] nevére mondom, tedd el ezeket az érméket..."
+ pilgrimage.2501.a.sin:0 "Nem vagyok képes nemet mondani."
+ pilgrimage.2501.b:0 "Ah! Kezdj el dolgozni és tartsd el magad!"
+ pilgrimage.2501.c.arrogant:0 "Hogy mersz a ruhámhoz érni, te koszos paraszt?!"
+
+ pilgrimage.2502.t:0 "$pilgrimage.2501.t$"
+ pilgrimage.2502.desc.gave:0 " — Igen, igenm köszönöm [ROOT.Char.Custom('RandomMyLadyLord')], köszönöm... [ROOT.Char.GetFaith.HighGodName] nagylelkűségét is. Ő volt igaz? Köszönöm neki! De nagylelkű [ROOT.Char.Custom('RandomMyLadyLord')], kérhetnék még egy kis könyörületességet?"
+ pilgrimage.2502.desc.refused:0 " — Ne, ne, kérem [ROOT.Char.Custom('RandomMyLadyLord')], legyen könyörületes velem!"
+ pilgrimage.2502.desc.end:0 "A húgom beteg és orvosságra van szüksége! Méltóságod pénze meg tudná menteni az életét! Rendkívül hálásak lennénk mindketten!"
+ pilgrimage.2502.a:0 "Eh... rendben. Értem. Orvosságra."
+ pilgrimage.2502.b:0 "Nem, nem lehet. Egyszerűen nem #EMP helyénvaló#!!"
+ pilgrimage.2502.c.gave:0 "Nem, már eleget adtam!"
+ pilgrimage.2502.c.refused:0 "Azt mondtam, hogy #EMP nem#!! Takarodj!"
+
+ pilgrimage.2503.t:0 "$pilgrimage.2501.t$"
+ pilgrimage.2503.desc:0 " — Csodálatos! Remélem, hamar meggyógyul. De esetleg kérhetek még egy kis könyörületességet? A húgum... gyermekei is vanna... és hát, tudja méltóságod, hogy milyenek a kölykök. Rengeteget esznek! Kérhetek egy kis élelmet a számukra...?"
+ pilgrimage.2503.a:0 "Jól van. Persze. Egy gyereknek sem szabad éheznie."
+ pilgrimage.2503.b:0 "Azt hiszem, hogy már eleget adtam."
+
+ pilgrimage.2504.t:0 "$pilgrimage.2501.t$"
+ pilgrimage.2504.desc:0 "Nagyon-nagyon köszönöm [ROOT.Char.Custom('RandomMyLadyLord')]! Örökre hálás leszek méltóságodnak, az adósa lettem és soha nem leszek képes visszafizetni!\n\n[ROOT.Char.GetFaith.HighGodName] nagylelkűsége valóban határtalan, életem végéig fogom a nevét dicsérni!"
+ pilgrimage.2504.a:0 "Elfelejtetted, ezt is neked adtam."
+ pilgrimage.2504.a.flavor:0 "A legjobbat hagynád ki?"
+ pilgrimage.2504.b:0 "Azt mondod, hogy az adósom lettél? Hmm..."
+ pilgrimage.2504.c.virtue:0 "Szívesen. Most pedig eredje [ROOT.Char.GetFaith.HighGodName] áldomásával."
+ pilgrimage.2504.c.sin:0 "Igen, igen, csak kérlek... menj már."
+
+ pilgrimage.2511.t:0 "$pilgrimage_header$ Egy pökhendi kis méltóság"
+ pilgrimage.2511.desc.start:0 "[destination_title.GetNameNoTierNoTooltip|U] az egész [ROOT.Char.GetFaith.GetAdjectiveNoTooltip] világ számos pontjáról vonz zarándokokat, így nem meglepő, hogy [lordling.Custom2('MyCharacterIntroduction', ROOT.Char)] útja pont itt keresztezi az enyémet.\n\nAmi azonban meglepő és #EMP felháborító#! az az, amilyen dölyfös módon viselkedett velem, amikor lovával megzavarta a kíséretemet és azt mondta rám, hogy egy [ROOT.Char.Custom('InsultNoun')] vagyok... nem is akárhogy, de egyenesen az #EMP arcomba#!!"
+ pilgrimage.2511.desc.wrathful:0 "\n\nA dühtől forr a vérem. Csak az a tudat csillapít, hogy a szelíd [ROOT.Char.GetFaith.PriestNeuterPlural] mindig arról prédikálnak, hogy gyakoroljunk önmegtartóztatást és ne hagyjuk, hogy az érzelmeink vezessenek minket."
+ pilgrimage.2511.desc.vengeful:0 "\n\nIlyenkor kell igazán emlékeztetnem magam arra, hogy [ROOT.Char.GetFaith.PantheonTerm] utasítása szerint bocsátsunk meg azoknak, akik ártanak nekünk."
+ pilgrimage.2511.desc.vengeful.christian:0 "\n\nIlyenkor kell igazán emlékeztetnem maga Jézus tanítására, hogy "...aki megüti a jobb arcodat, annak tartsd oda a másikat is!""
+ pilgrimage.2511.a:0 "Legyen átkozott az egész! Most móresre tanítom ezt a kis kretént!"
+ pilgrimage.2511.b:0 "Mély levegő... belégzés... kilégzés..."
+ pilgrimage.2511.c:0 "#EMP Kell#! hogy legyen egy jobb megoldás erre az indulatra."
+
+ # Christian Pilgrimage Journey Events
+
+ pilgrimage.3001.t:0 "$pilgrimage_header$ [ROOT.Char.GetFaith.WaterGodName|U] könnyei"
+ pilgrimage.3001.desc:0 "A papok még a zarándoklat alatt is minden vasárnap miséznek. Amikor nincs templom a közelben, akkor a szabad ég alatt teszik ezt. Ma reggel vihar kerekedett az ájtatosság alatt és nem is akart véget érni.\n\nAz elszántan miséző [ROOT.Char.Custom('DefaultPriestTitle')] rendíthetetlenül áll a zuhogó esőben és a szerencsétlen körülmények közötti kitartásról prédikál. A nagyszerű előadás ellenére a hallgatóság létszáma gyorsan csökken, ahogy a hívők egyre próbálnak menedéket keresni szakadó eső elől."
+ pilgrimage.3001.a:0 "Mit számít egy kis eső egy hithű [ROOT.Char.GetFaith.GetAdherentNameNoTooltip] számára?"
+ pilgrimage.3001.a.tt:0 "$pilgrimage.2008.a.tt$"
+ pilgrimage.3001.b:0 "Elég ebből az őrületből! A sátramban leszek."
+
+ pilgrimage.3002.t:0 "$pilgrimage_header$ Ádám ártatlansága"
+ pilgrimage.3002.desc:0 "Ahogy a csoport készül tábort bontani, egy nagyobb csoportosulást veszek észre a közelben — egy meztelen [naked_preacher.GetWomanMan] felmászott egy nagy kőre és onna szónokol az összegyűlt tömegnek.\n\n — Az eredendő bűn mocska még mindig beszennyezi a lelkünket, barátaim! De ennek nem kell így lennie tovább! Ha megszabadulunk a ruháinktól, visszaszerezhetjük Ádámnak és Évának az ártatlanságát... és akkor, de #EMP csak#! akkor, fog minket a Szentlélek méltónak találni arra, hogy megérintsen és megmutassa nekünk Isten igazi szeretetét!"
+ pilgrimage.3002.a:0 " — Igaza van! Soha korábban nem éreztem, hogy [ROOT.Char.GetFaith.HighGodName] ennyire közel lenne hozzám!"
+ pilgrimage.3002.b:0 " — Eretnekség! Szedjétek le onnan!"
+ pilgrimage.3002.c:0 "Teológiai vitába bocsátkozol a meztelen prédikátorral."
+ pilgrimage.3002.c.success:0 "Meggyőződ a szónokot az ostobaságáról"
+ pilgrimage.3002.c.failure:0 "Képtelen vagy mit kezdeni a szónok érveivel"
+ pilgrimage.3002.d:0 "Figyelmen kívül hagyod és folytatod az utad."
+
+ pilgrimage.3003.t:0 "$pilgrimage_header$ Közel a vég!"
+ pilgrimage.3003.desc:0 "Ahogy a kíséretemmel együtt egy kisvároson haladunk keresztül, egy nagy csoport emberen akad meg a tekintetem, akik mind a piactéren gyülekeznek. A tér közepén egy [doomsayer.GetWomanMan] áll egy feje tetejére állított szekéren és vadul kiabál mindenki felé, aki hajlandó meghallgatni.\n\n — Közeleg a Végítélet napja! Vezekeljetek a bűneitekért! Én mondom néktek, vezekeljetek, különben elkárhozik az örökkévaló lelketek!\n\nA felzaklatott lakosok idegesen súgdolóznak egymásnak, félve a vészmadár szavait."
+ pilgrimage.3003.a:0 " — De die autem illa et hora nemo scit!"
+ pilgrimage.3003.a.flavor:0 "De die autem illa et hora nemo scit (Azt a napot és órát azonban nem tudja senki — Mt 24,36-44). A Biblia egyértelműen kimondja, hogy senki sem tudhatja, mikor jön el az utolsó nap!"
+ pilgrimage.3003.b:0 "Nagyon hálás vagyok, hogy a zarándoklatot feloldozás követi!"
+ pilgrimage.3003.c:0 "Az a [doomsayer.GetWomanMan] #EMP nem#! egy pap! Szedjétek le onnan!"
+
+ # Muslim Pilgrimage Journey Events
+ pilgrimage.3101.t:0 "$pilgrimage_header$ Az ihrám"
+ pilgrimage.3101.desc:1 "Ahogy utam egyre közelebb vissza Mekkához, egyszeriben a Miqát, a szent területet a külvilágtól elválasztó határ előtt találom magam.\n\nInnentől kezdve az ihrám állapotában kell folytatnom a zarándoklatot, vagyis egy rituális tisztálkodás után előre meghatározott öltözékben. Emellett fontos, hogy tartózkodjak a szexuális élettől, az istenkáromlástól valamint az öntelt és gonosz gondolatoktól is."
+ pilgrimage.3101.a:0 "Teljese elszántsággal átadom magam az ihrám állapotának."
+ pilgrimage.3101.b:0 "Hmm... Senki sem fogja tudni, ha valamit mégsem tartok be."
+
+ pilgrimage.3102.t:0 "$pilgrimage_header$ A zijarát"
+ pilgrimage.3102.desc:0 "Bár a háddzs teljesítése minden muzulmán kötelssége, a zarándoklatok más helyszínekre sokkal ritkábbak. Mivel ezeket a zijarátokat a iszlám tanok nem írják elő, így azokat a hívőket, akik mégis megjárják őket, mindig valamilyen más motiváció hajtja.\n\nAhogy lassan haladunk [destination_title.GetNameNoTierNoTooltip] felé, gyakran elgondolkozom, hogy miért is válalkoztam erre az útra..."
+ pilgrimage.3102.a:0 "Szeretném Allah dicső világának egészét látni."
+ pilgrimage.3102.b:0 "A bennem égő elhivatottság annyira erős, hogy többet akartam tenni, mint a háddzs."
+ pilgrimage.3102.c:0 "A kétségeimre távoli vidékeken keresem a válaszokat."
+
+ # Hindu Pilgrimage Journey Events
+ pilgrimage.3201.t:0 "$pilgrimage_header$ A rituális tisztálkodás"
+ pilgrimage.3201.desc:0 "A rituális megtisztulás minden hindu zarándoklat fontos eleme. Leggyakrabban ezt akkor teszik meg a hívők, amikor útjuk a szent folyót keresztezi, amiben ilyenkor megmerítkeznek.\n\nNem messze előttünk van egy erre alkalmas szakasz, de nem tudom nem észrevenni, hogy #EMP tele van#! közemberekkel, akik ugyancsak zarándoklaton vannak..."
+ pilgrimage.3201.a:0 "Csatlakozom a többi igazhitűhöz a szent folyóban."
+ pilgrimage.3201.b:0 "Nem fogok együtt fürdeni #EMP parasztokkal#!!"
+
+ pilgrimage.3202.t:0 "$pilgrimage_header$ Az erdő szentsége"
+ pilgrimage.3202.desc.hinduism:0 "Bár a hét szent város a hinduizmus legnagyobb tiszteletben álló helyszínei, magának a természetnek is van spirituális jelentősége. "
+ pilgrimage.3202.desc.buddhism:0 "Gautama Buddha azt tanította nekünk, hogy az élet minden formája szent. Bár az értelmes lények a létezésnek egy magasabb formáját képviselik, még a legkisebb fűszál is tiszteletet érdemel."
+ pilgrimage.3202.desc.jainism:0 "Ahimsza, vagy együttérzés, a Jainizmus egyik legfontosabb eleme. Még a növényekkel szembeni erőszak is tilos, kivéve azt a legkevesebbet, ami az élet fenntartásához elengedhetetlen."
+ pilgrimage.3202.desc.nature:0 "Az emberiség önteltsége oda vezetett, hogy azt hisszük, hogy a természet felett állunk. De ez hatalmas tévedés. A természet a létezés valódi, legtisztább formája."
+ pilgrimage.3202.desc.end:0 "\n\nAhogy keresztülvágunk egy tisztáson, hírtelen észreveszem, hogy mennyire nyugodt és zavartalan az egész vidék. Nincs harc, nincs küzdelem... csak a fák és a bokrok egyszerű békessége."
+ pilgrimage.3202.a:0 "Maradjunk itt egy ideig, és elmélkedjünk az univerzum mibenlétén."
+ pilgrimage.3202.a.tt:0 "A zarándoklatod #N több hónappal elhúzódik#!"
+ pilgrimage.3202.b:0 "Siessünk, nem érünk rá!"
+ pilgrimage.3202.b.tt:0 "A célodat #P néhány héttel korábban#! éred el"
+
+ # Buddhist Pilgrimage Journey Events
+ pilgrimage.3301.t:0 "$pilgrimage_header$ Egy bíráló bhikkhu"
+ pilgrimage.3301.desc:0 "A zarándokok útján számos olyan vándorral találkozom, akik hátat fordítottak ennek a világnak és megszabadították magukat a földi kötődéseiktől.\n\nMa egy idős zarándok hosszasan megnézett magának engem és a kíséretemet, amíg mellettünk ment. — Túl sok mindent viszel magaddal! A megvilágosodás csak úgy érheted el, ha megszabadulsz minden földi javadtól, ahogy én is tettem, és csak egy egyszerű köpenyben folytatod az utad."
+ pilgrimage.3301.a:0 "Nem lehetetlen feladat, legalábbis ennek egy útnak az idejére."
+ pilgrimage.3301.b:0 "De a sátram... a takaróim... Nem, ez túl nagy áldozat. Nem állok még készen rá!"
+ pilgrimage.3301.c:0 "Ah, de Rta akarata ellen lenne, hogy egy [ROOT.Char.GetTitleAsNameNoTooltip] szegénységben utazzon."
+
+ # Generic Pilgrimage Destination Events
+ # Standard arrival
+ pilgrimage.4001.t:0 "$pilgrimage_header$ A megérkezés"
+ pilgrimage.4001.desc:0 "Végre megérkeztem! Testben és lélekben egyaránt. [destination_title.GetNameNoTierNoTooltip|U] híres szakrális épülete, a Nagy [ROOT.Char.GetFaith.HouseOfWorship|U] itt áll előttem.\n\nMiközben a szelíd [ROOT.Char.GetFaith.BishopNeuter] megáld, elgondolkozom mindazon, ami [ROOT.Char.GetFaith.PantheonTerm] kívánsága szerint az elmúlt időben történt és ami ahhoz vezetett, hogy most itt legyek."
+ pilgrimage.4001.cynical_end:0 "\n\nPéldául rengeteget kellett gyalogolnom."
+ pilgrimage.4001.a:0 "A szent utat jártam."
+ pilgrimage.4001.b:0 "Az a fontos, hogy mindenki látta és hallotta, hogy itt vagyok."
+
+ # The Mystic is there!
+ pilgrimage.4002.desc:0 "Végre megérkeztem — testben és lélekben egyaránt — a nagy zarándokút végére! És ki más jönne velem szembe itt, mint [mystic.GetTitledFirstName][mystic.Custom('﻿HU_SHORT_TIER_ENDING')], az isteni tudás legvalódibb keresője?\n\n — Nézz körül, [ROOT.Char.GetFirstNameNoTooltip]! — mondja nekem, mikor észrevesz. — Pont annyira fennséges, ahogyan megmondtam, nemde?"
+ pilgrimage.4002.a:0 "Való igaz, barátom."
+ pilgrimage.4002.b:0 "Igen... nem rossz."
+ pilgrimage.4002.c:0 "Oh igen, valóban nagyszerű látvány."
+
+ # Specific Pilgrimage Destination Events
+
+   # Christian
+ pilgrimage.5001.t:0 "$pilgrimage_header$ Minden út Rómába vezet"
+ pilgrimage.5001.desc:0 "A keresztény világ minden szegletéből rengeteg zarándok érkezik Rómába. Néhányan a Via Francigenát követik, míg mások kevésbé ismert útvonalakat választanak. Ám végül mind itt találkozunk, a Szent Péter-bazilikánál, ahol magát a nagyszerű szent embert helyezték végső nyugalomra.\n\nMíg a több zarándok között állok, elfog egy komoly ünnepélyes érzés, a testvéries közösség mámora, hiszen mindnyájan rengeteg nehézséggel néztünk szembe sikeresen utunk során, hogy végül eljussunk ide."
+ pilgrimage.5001.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5001.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5011.t:0 "$pilgrimage_header$ Ó Jeruzsálem, Jeruzsálem!"
+ pilgrimage.5011.desc.beginning:0 "Nincs a világon még egy város, melynek története Jeruzsálemhez lenne fogható. A számos más kegyhely mellett itt található "
+ pilgrimage.5011.desc.christian:0 "a Szent Sír-templom is, mely Jézus kereszrefeszítésének, temetésének és mennybemenetelének helyszínén épült."
+ pilgrimage.5011.desc.muslim:0 "a Haram esh-Sharif (vagy Templom-hegy), mely a Próféta mennybementelének helyszíne volt földi életének végén."
+ pilgrimage.5011.desc.jewish:0 "a Templom-hegy, mely a Legbelső szentély és a jövendölt Harmadik templom helyszíne."
+ pilgrimage.5011.desc.end:0 "\n\nA Templom-hegytől nem messze állva, kezemet a Siratófalon tartva végiggondolom, mi minden történt velem az úton, amíg eljutottam a szent városba."
+ pilgrimage.5011.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5011.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5021.t:0 "$pilgrimage_header$ A világ vágyainak városa!"
+ pilgrimage.5021.desc:0 "Végre megérkeztem! A Konstantinápoly melletti dombok tetejéről tekintek le a városra, az emberi civilizáció fényesen ragyogó ékszerére, melyben még a Római Birodalom egykori dicsősége visszhangzik. A látvány egészen lenyűgöző!\n\nA város központjától nem messze látom a Hagia Szophiát, a nagy szakrális központot, melyet gyakran tekintenek a bizánci építészet legnagyszerűbb teljesítményének.\n\nPersze nem ez az egyetlen csoda a falakon belül, így ahogy újra és újra végigjáratom a tekintetem a hatalmas városon, képtelen vagyok másra gondolni, mint [ROOT.Char.GetFaith.CreatorNamePossessive] teremtésének dicsőségére."
+ pilgrimage.5021.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5021.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5031.t:0 "$pilgrimage_header$ Alexandria!"
+ pilgrimage.5031.desc:0 "Végre megérkeztem Alexandriába, a keresztény szerzetesi élet születésének helyszínére. A legelső szerzetesek és remeték az útjukat a közeli sivatagi barlangokból kezdték, melyeket mind a mai napig laknak hasonló elhivatott lelkek.\n\nBár nem annyira híres, mint Jeruzsálem vagy Róma, Alexandria hosszú történetének során mindvégig a teológia és a műveltség központja volt. Még évszázadokkal a muzulmán hódítás után is több kisebb keresztény közösség él a város falain belül, hűségesen fenntartva vallásunk törvényeit."
+ pilgrimage.5031.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5031.b:0 "$pilgrimage.4001.b$"
+
+   # Jewish
+ pilgrimage.5101.t:0 "$pilgrimage_header$ A Sínai-hegy"
+ pilgrimage.5101.desc:1 "[ROOT.Char.GetFaith.HighGodName] először a Sínai-hegy tetjén szólt Mózeshez egy égő csipkeborok alakjában. A próféta itt kapta meg a Tízparancsolatot is, mely később az összes Ábrahámi vallás tanainak alapja lett.\n\nNem is lehet kérdés senki számára, hogy [ROOT.Char.GetFaith.HighGodName] kedveli ezt a helyet, így elgondolkozom, hogy vajon letekint-e rám, ahogy itt állok ezeken a szent lejőtkön..."
+ pilgrimage.5101.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5101.b:0 "$pilgrimage.4001.b$"
+
+   # Muslim
+ pilgrimage.5201.t:0 "$pilgrimage_header$ A hidzsra"
+ pilgrimage.5201.desc:0 "Mohamedet nem mindenki fogadta el azonnal, sőt a muzulmán vallás első éveiben sokan elutasították a Prófétát és a tanításait.\n\nMikor figyelmeztették, hogy néhányan a meggyilkolását tervezik, elhagyta Mekkát és Yathrib városába menekült, ahol az ottani egyre növekvő muzulmán közösség tárt karokkal fogadta. Ezt az utat nevezi az utókor hidzsrának (vagy kivonulásnak) és itt, új otthonában Mohammed végre képes volt az egymással háborúskodó törzseket a maga oldalára, Allah szolgálatába állítani.\n\nYathrib városát később átnevezték Medinának és a megtisztelő "Próféta városa" címet is megkapta. És most itt állok magam is, készen, hogy megcsodáljam a Próféta útjának állomását."
+ pilgrimage.5201.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5201.b:0 "$pilgrimage.4001.b$"
+
+   # Hindu
+ pilgrimage.5301.t:0 "$pilgrimage_header$ Váránaszi"
+ pilgrimage.5301.desc:0 "Végre megérkeztem Váránasziba! A Siva isten által még az antikvitás korai szakaszában alapított városba a világ minden tájáról érkeznek zarándokok.\n\nRáadásul nem csak hinduk érkeznek ide rendszeresen, hiszen a településtől nem messze található az a hely, ahol Gautama Buddha először osztotta meg bölcsességét a tanítványaival.\n\nElső kézből megtapasztalva a különböző vallások követőinek keveredését és látva, hogy milyen párbeszédnek és bölcsességnek a forrása ez, újra rádöbbenek arra, hogy külöbségeink ellenére mindnyájan együtt, egymáss mellett élünk ebben a világban."
+ pilgrimage.5301.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5301.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5311.t:0 "$pilgrimage_header$ Ajodhja"
+ pilgrimage.5311.desc:1 "Végre valahára megérkeztem Ajodhjába, Ráma isten születésének és az ősi epikus ciklus, a Rámájana helyszínére. Visnu isten egyik reinkarnációjaként Ráma születése és élete ragyogó példája a dharmának.\n\nMost hogy a hinduk generációjára nagy hatást gyakorolt Rámájana helyszínén lehetek, elgondolkozom, hogy vajon az én döntéseim és eredményeim milyen nyomot fognak hagyni a történelem szövetében..."
+ pilgrimage.5311.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5311.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5321.t:0 "$pilgrimage_header$ Mathura"
+ pilgrimage.5321.desc:0 "Végre elértem uticélomat, Mathura városát; Krisna, a könyörület, a szeretet és a gondoskodás istenének születési helyét.\n\nAhogy magam köré tekintek pontosan ezeket a jellemzőket látom tükröződni az ide érkező zarándokokban, akik mind azért vannak itt, hogy a Krishna Janmasthan templomban, a valaha volt egyik legnagyszerűbb szakrális épületegyüttesbe imádkozhassanak."
+ pilgrimage.5321.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5321.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5331.t:0 "$pilgrimage_header$ Haridvár"
+ pilgrimage.5331.desc:0 "Végre valahára megérkeztem a szent folyó, a Gangesz forrásához, Haridvár városába.\n\nA várost arra helyre építették, ahol Ganga isten földre szállt, miután Siva egy hajtincséből megteremtette a nagy folyót.\n\nKözismert tény, hogy a folyó ezen gyors szakasza képes lemosni az emberről annak bűneit, így zarándokok a világ minden tájáról érkeznek ide, hogy a szent víz alá merüljneke. Hamarosan én is köztük leszek."
+ pilgrimage.5331.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5331.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5341.t:0 "$pilgrimage_header$ Káncsipuram"
+ pilgrimage.5341.desc:1 "Végre elértem uticélomat, Káncsipuram városát mely a Kamakshi Amman templom otthona.\n\nAz anyaistennek szentelt templomról közismert, hogy a béke és gyarapodás otthona, valamint a hét legszentebb Hindu helyszín egyike."
+ pilgrimage.5341.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5341.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5351.t:0 "$pilgrimage_header$ Ujjadzsini"
+ pilgrimage.5351.desc:0 "Ahogy megérkezem Ujjadzsini ősi városába, rögtön elindulok a Mahakaleshwar Jyotirlinga templom felé.\n\nA Siva és Mahakaleshwar reinkarnációjának tiszteletére alapított település már hosszú ideje zarándokhely és közigazgatási központ, mely a rengeteg hithű lakos miatt egyben nyüzsgő nagyváros is.\n\nA templomhoz érkezve a helyi [ROOT.Char.GetFaith.BishopNeuter] áldását kérem, hogy megtisztítsa a lelkemet a bűnöktől."
+ pilgrimage.5351.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5351.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5361.t:0 "$pilgrimage_header$ Dvárka"
+ pilgrimage.5361.desc:0 "Végre elértem uticélomat, Dvárkát, a Határvárost, mely a hindu vallás egyik legfontosabb központja.\n\nA legenda szerint Visnu isten Krisna reinkarnációja maga hatalmas területeket hódított el a tengertől, hogy a város a helyén felépülhessen. Azóta a település jelentősen megnőtt, a régió gazdasági és szakrális központja lett, mely rengeteg zarándokot vonz a világ minden szeglegéből... köztük engem is."
+ pilgrimage.5361.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5361.b:0 "$pilgrimage.4001.b$"
+
+   # Buddhism
+ pilgrimage.5401.t:0 "$pilgrimage_header$ Bodh-Gaja"
+ pilgrimage.5401.desc:0 "Megérkeztem a buddhizmus legszentebb városába, Bodh-Gajába! Ez az a hely, ahol [ROOT.Char.GetFaith.HighGodName] maga elérte a megvilágosultság állapotát a Bodhi fa alatt.\n\nAz azóta eltelt időben a fantasztikus Mahábódhi templom épült a szent fügefa köré és zarándokok érkeznek a világ minden szegletéből ide, hogy [ROOT.Char.GetFaith.HighGodNameAlternate] történetéből maguk is tanuljanak és ünnepeljék életét."
+ pilgrimage.5401.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5401.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5411.t:0 "$pilgrimage_header$ Kushinagar"
+ pilgrimage.5411.desc:0 "Megérkeztem Kushinagarba, ahol a legenda szerint [ROOT.Char.GetFaith.HighGodName] maga mögött hagyta a halandó világot.\n\nMivel még élet során eljutott a nirvána állapotába, így halála is ünneplésre méltó, hiszen a parinirvana után kiszabadult az újjászületések végtelen körforgásából. Ez a moksha (vagy felszabadulás) minden hithű buddhista életének legfőbb célja."
+ pilgrimage.5411.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5411.b:0 "$pilgrimage.4001.b$"
+
+ pilgrimage.5421.t:0 "$pilgrimage_header$ Szárnáth"
+ pilgrimage.5421.desc:0 "Megérkeztem uticélomhoz, a Szárnáthhoz, a helyhez ahol [ROOT.Char.GetFaith.HighGodName] először tanította a négy nemes igazságot és a kapcsolódó tanokat a követői között.\n\nItt jött létre az első buddhista iskola, ami mind a mai napih rengeteg zarándokot vonz a világ minden szegletéből."
+ pilgrimage.5421.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5421.b:0 "$pilgrimage.4001.b$"
+
+   # Jainism
+ pilgrimage.5501.t:0 "$pilgrimage_header$ Shikharji"
+ pilgrimage.5501.desc:1 "A Nirvana Kanda szerint a huszonnégy tírthankara közül húsz érte el móksát itt, a Shikharji-csúcsokon. A közismert történet miatt ez a hely a dzsaina hívek legfontosabb zarándokhelye, és ahogy tekintetem a legmagasabb csúcsról a hegység alja felé vándorol, magam is elgondolkoztam az egész zarándoklatomon és hogy mit jelent ez az életemben."
+ pilgrimage.5501.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5501.b:0 "$pilgrimage.4001.b$"
+
+ # Zoroastrian
+ pilgrimage.5601.t:0 "$pilgrimage_header$ Az isteni öntudat"
+ pilgrimage.5601.desc:0 "Ahogy az Ushi-darena-hegy lejtőin állok, tekintetemet az alsó régiókon járatom végig. A látvány lenyűgöző és arra késztet, hogy elgondolkozzam azon, hogy Zarathustra hogyan érte el a felvilágosultság állapotát és hogyan nyerte el az isteni tudást Ahura Mazdától, hogy a lenti világgal megossza azt. Akár a legtöbb zarándok, aki ide vándorol, én sem érzem a jövendölés égi szikráját, de ettől függetlenül képtelen vagyok nem elcsodálkozni az elém elterülő vidék csodálatás látványán."
+ pilgrimage.5601.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5601.b:0 "$pilgrimage.4001.b$"
+
+   # Norse Germanic
+ pilgrimage.5901.t:0 "$pilgrimage_header$ Páderborn!"
+ pilgrimage.5901.desc:0 "Páderborn erdeiben állott egykoron az Irminsul, a Nagy Oszlop. Az Odin tiszteletére emelet oszlopot Nagy Károly követői elpusztították a szász háborúk idején, de népünk tagjai azóta is nagy számban keresik fel a helyet, hogy leróják kegyeletüket. Most már én is elmondhatom magamról, hogy megtettem a zarándoklatot a szent helyhez."
+ pilgrimage.5901.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5901.b:0 "$pilgrimage.4001.b$"
+
+   # Tengri
+ pilgrimage.5911.t:0 "$pilgrimage_header$ A nyílt kék egek"
+ pilgrimage.5911.desc:0 "A világ [ROOT.Char.GetFaith.HighGodNamePossessive] temploma, a nagy kék ég hatalmasabb, mint bármelyik mecset vagy templom mennyezete. Itt [destination_title.GetNameNoTierNoTooltip] nagy nyílt sztyeppein különösen közel érzem magam [ROOT.Char.GetFaith.PantheonTerm] lényéhez és elgondolkozom a megtett úton, mely ehhez a szent helyhez elvezetett."
+ pilgrimage.5911.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5911.b:0 "$pilgrimage.4001.b$"
+
+   # Sanctity of Nature
+ pilgrimage.5921.t:0 "$pilgrimage_header$ A szent ligetek"
+ pilgrimage.5921.desc:0 "Végre megérkeztem [destination_title.GetNameNoTierNoTooltip] határához. Bár néhányan templomokban és mecsetekben imádkoznak, én tudom hogy a legszentebb helyek az erdőkben vannak, ahol az ember meztelen talpát az éltető föld simogatja.\n\nAz itteni ligetek rendkívül öregek már és miközben az ősi fák között sétálok arra késztetnek, hogy elgondolkozzam helyemen a természet világában."
+ pilgrimage.5921.a:0 "$pilgrimage.4001.a$"
+ pilgrimage.5921.b:0 "$pilgrimage.4001.b$"
+
+ # Generic Pilgrimage Return Events
+ pilgrimage.9001.t:0 "$pilgrimage_header$ A hazatérés"
+ pilgrimage.9001.desc:0 "Az út hosszú volt, de végre hazatértem. Bár szinte minden ugyanolyan, mint mikor elmentem, valami mégis megváltozott! A jámbor [ROOT.Char.GetFaith.PriestNeuterPlural] és [ROOT.Char.GetFaith.BishopNeuterPlural] érezhetően másképpen bánnak velem.\n\nVégigjártam az utat, mely minden szent [ROOT.Char.GetWomanMan] sajátja, így meg vannak győződve róla, hogy valami megváltozott bennem még akkor is, ha én azt egyelőre nem értem."
+ pilgrimage.9001.a:0 "Örülök, hogy újra itthon vagyok!"
+
+   #Druzsba fordítása 2020-2022

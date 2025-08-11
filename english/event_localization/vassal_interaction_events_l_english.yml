@@ -1,0 +1,77 @@
+﻿l_english:
+ vassal_interaction.0001.opening:0 "[actor.Custom2('GreetingToVassal', ROOT.Char)]"
+ vassal_interaction.0001.desc:0 "Megparancsolom, hogy [defender.GetTitledFirstName][defender.Custom('HU_SHORT_TIER_ENDING')|L] ellen indított háborúdat [defender.GetPrimaryTitle.GetName][defender.Custom('HU_TITLE_ENDING_AERT')|L] haladéktalanul befejezd!\n\nAz állam csak akkor lehet erős, ha összetartunk, a széthúzás a vesztünket okozza."
+ vassal_interaction.0001.a:0 "Méltóságod kívánsága parancs."
+ vassal_interaction.0001.b:0 "Az ember nem szívesen visszakozik, ha a becsületéről van szó."
+ vassal_interaction.0001.request_favor_tt:0 "Egy [Concept('favor','szívességet')|E] kérek cserébe"
+ vassal_interaction.0001.request_gold_tt:0 "Aranyat kérek cserébe"
+ vassal_interaction.0001.accept:0 "[actor.GetFirstNameNoTooltip] engedelmeskedik"
+ vassal_interaction.0001.decline:0 "[actor.GetFirstNameNoTooltip] elutasítja a parancsom"
+ vassal_interaction.0001.c:0 "Túl sokat áldoztam már fel ezért a háborúért..."
+ vassal_interaction.0001.d:0 "Nem, be fogom fejezni, amit elkezdtem!"
+ vassal_interaction.0001.e:0 "A válaszom nem, és ez ellen méltóságod sem tehet semmit!"
+
+ vassal_interaction.0002.opening:0 "[recipient.Custom2('GreetingToLiege', ROOT.Char)]"
+ vassal_interaction.0002.desc:0 "Természetesen alávetem magam méltóságod bölcsességének és parancsának. Bár a háborút igaz ügyért indítottam, mégis visszalépek, mert ezt diktálja az állam érdeke."
+ vassal_interaction.0002.a:0 "A szófogadó alattvaló a jó alattvaló."
+
+ vassal_interaction.0003.desc:0 "Túl közel vagyok már ahhoz, hogy elérjem a céljaimat minden ok nélkül. Visszalépek, ha méltóságod megfelelő kárpótlást biztosít."
+ vassal_interaction.0003.a:0 "Szavamat adom, hogy így lesz."
+ vassal_interaction.0003.b:0 "Kötelességel tartozol, függetlenül a körülményektől!"
+ vassal_interaction.0003.b.tt:0 "A háború folytatódik"
+
+ vassal_interaction.0004.desc:0 "Túl sok áldozatot hoztam már ezért a háborúért, hogy minden ok nélkül véget vessek neki. Azonban, ha méltóságod hajlandó hozzájárulni a kincstáram megerősítéséhez, akkor meggondolom, hogy visszalépek."
+ vassal_interaction.0004.a:0 "Jogosan a kárpótlás."
+ vassal_interaction.0004.b:0 "Ez egy elfogadhatatlan összeg!"
+
+ vassal_interaction.0005.opening:0 "[recipient.Custom2('GreetingToLiege', ROOT.Char)]"
+ vassal_interaction.0005.desc:0 "Méltóságod iránti tiszteletem megkérdőjelezhetetlen, azonban a kocka már el van vetve. Be fogom fejezni azt, amibe belekezdtem."
+ vassal_interaction.0005.a:0 "Hogy merészelsz ellent mondani nekem?!"
+ vassal_interaction.0005.b:0 "El kell hogy fogadjam a visszautasítást. Most az egyszer."
+
+ vassal_interaction.0006.desc:0 "A harcod jogos, így igazságtalan lenne bármit követelni anélkül, hogy megfelelő kárpótlást ne ígérjek."
+ vassal_interaction.0006.favor:0 "Az adósod leszek ezért."
+ vassal_interaction.0006.gold:0 "Kárpótollak a kiadásaidért, feltéve, hogy a harc véget ér."
+ vassal_interaction.0006.a:0 "Hálás köszönetem nagyságodnak."
+ vassal_interaction.0006.b:0 "Köszönöm a nagylelkűségedet."
+
+ vassal_interaction.0007.desc:0 "Felháborítónak tartom, hogy van merszed kártérítést kérni csak azért, hogy engedelmeskedj az uradnak! Ez nem mást mint becstelen visszautasítása a követelésemnek!"
+ vassal_interaction.0007.a:0 "Ám legyen. A háborúmat folytatnom kell."
+
+
+ vassal_interaction.0011.desc:0 "[attacker.GetTitledFirstName][attacker.Custom('HU_SHORT_TIER_ENDING')|L] követelése jogos. Megparancsolom, hogy azonnal add meg magad neki, hogy ezzel helyreálljon a béke az állam területén."
+ vassal_interaction.0011.a:0 "Ha ez méltóságod parancsa, akkor legyen így."
+ vassal_interaction.0011.b:0 "Könyörgöm, méltóságod ne várja el tőlem, hogy a semmiért adjam fel a becsületem."
+ vassal_interaction.0011.c:0 "Méltóságod nagy, költséges áldozatot kér tőlem...."
+ vassal_interaction.0011.d:0 "Nem, meg fogom magam védeni!"
+
+ vassal_interaction.0012.desc:0 "Könyörgöm méltóságod gondolja meg, mekkora áldozatot kér tőlem. Ám, ha mégis ez a kívánsága, akkor meg fogom adni magam [attacker.GetTitledFirstName][attacker.Custom('HU_SHORT_TIER_ENDING_NAK')], mert ezt kívánja az állam érdeke."
+ vassal_interaction.0012.a:0 "A hűséget mindig érdemes megjutalmazni."
+
+ vassal_interaction.0013.desc:0 "Nagyon sok mindent fogok elveszíteni, ha megadom magam [attacker.GetTitledFirstName][attacker.Custom('HU_SHORT_TIER_ENDING_NAK')]. Csa akkor hozhatok ilyen áldozatot, ha méltóságod igéretet tesz a későbbi kárpótlásomra."
+
+ vassal_interaction.0014.desc:0 "A háború elvesztése rendkívül költséges lenne számomra. Azonban, ha méltóságod megfelelően kárpótolna érte, akkor elfogadnám a kérését."
+
+ vassal_interaction.0015.desc:0 "Túl sokat veszítenék, ha megadnám magam. Nem óhajtok ellent mondani méltóságodnak, de [attacker.GetTitledFirstName][attacker.Custom('HU_SHORT_TIER_ENDING')] miatt nincs más választásom."
+
+ vassal_interaction.0016.gold:0 "Kárpótollak a kiadásaidért, feltéve, hogy a harc véget ér."
+ vassal_interaction.0016.a:0 "Legalább nem vesztettem el mindent még."
+ vassal_interaction.0016.b:0 "Ezzel újra meg tudok erősödni."
+
+ vassal_interaction.you_owe_me:0 "Azt fogod tenni, amit parancsolok!"
+
+ vassal_interaction.war_ender_gives_up:1 "[actor.GetShortUIName]#high [actor.Custom('HU_SHORT_TIER_ENDING')|L]#! parancsára [recipient.GetShortUIName|U]#high [recipient.Custom('HU_SHORT_TIER_ENDING')|L]#! befejezte a háborúját"
+
+ vassal_interaction.0022.desc:0 "Azért írok neked, hogy tájékoztassalak, egyik hűbéresem, [recipient.GetName][recipient.Custom('HU_TIER_ENDING')|L], többé nem tartozik nekem szolgálattal, döntésem miatt elnyerte függetlenségét."
+ vassal_interaction.0022.a:0 "Ám legyen."
+
+ vassal_interaction.0023.desc:0 "Azért írok neked, hogy tájékoztassalak, egyik hűbéresem, [recipient.GetName][recipient.Custom('HU_TIER_ENDING')|L], többé nem tartozik nekem szolgálattal, döntésem miatt elnyerte függetlenségét."
+ vassal_interaction.0023.a:0 "Ám legyen."
+
+ vassal_interaction.0030.desc:0 "Kérésed jogos, érvelésed meggyőzött.\n\nEzennel visszamenőlegesen és végérvényesen megbocsátok minden korábbi vétkedért [recipient.GetPrimaryTitle.GetNameNoTooltip][recipient.GetPrimaryTitle.Custom('HU_TITLE_ENDING_ANAK')|L] területén. Szabad [actor.GetWomanMan] lehetsz!"
+ vassal_interaction.0030.a:0 "Végre, nem kell rettegnem!"
+
+ vassal_interaction.0040.desc:0 "Bár méltóságod viseli [target.GetBaseNameNoTier] címét, mégis mindenki számára egyértelmű, hogy a földjeit #EMP én#! irányítom. A legtöbb [county_in_title.Custom('TerrainTypeProvince')] és falu az #EMP én#! helytartóim és az #EMP én#! bíróim vezetése alatt áll.\n\nÍgy ezennel magamnak követelem az egészet. Méltóságod bármikor átadhatja nekem a címet, bár anélkül is idővel hozzám kerülni.\n\nVagy így, vagy úgy, de ez lesz."
+ vassal_interaction.0040.a:0 "Hagytam, hogy [actor.GetFirstNameNoTooltip] túlságosan megerősödjön..."
+
+#Druzsba fordítása 2020-2022

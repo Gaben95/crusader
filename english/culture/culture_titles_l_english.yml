@@ -1,0 +1,1129 @@
+﻿l_english:
+
+ #############################################
+#General names:
+ baron:0 "báró"
+ baron_female:0 "báró"
+ barony:0 "báróság"
+ count:0 "grófja"
+ count_female:0 "grófnője"
+ county:0 "grófság"
+ duke:0 "hercege"
+ duke_female:0 "hercegnője"
+ duchy:0 "hercegség"
+ king:0 "királya"
+ king_female:0 "királynője"
+ kingdom:0 "királyság"
+ emperor:0 "császár"
+ emperor_female:0 "császár"
+ empire:0 "birodalom"
+
+ baron_plural:0 "bárók"
+ count_plural:0 "grófok"
+ duke_plural:0 "hercegek"
+ king_plural:0 "királyok"
+ emperor_plural:0 "császárok"
+ unlanded_plural:0 "földnélküliek"
+
+ #Default Feudal tiers
+ #Default Republic tiers
+ #Default Theocracy tiers
+ #Default Clan tiers
+ #Default Tribal tiers
+ #Default Imperial tiers
+ #Default Nomadic Clan tiers
+ #Default Mercenary tiers
+ #Default Holy Order tiers
+ #Default Viceroyalty tiers
+
+
+ #Default Feudal tiers
+ baron_feudal_male:0 "báró"
+ baron_feudal_female:0 "bárónő"
+ baron_feudal_female_spouse:0 "báróné" #Druzsba
+ baron_feudal_female_fallback:0 "bárónő" #Druzsba
+ barony_feudal:0 "báróság"
+ count_feudal_male:0 "gróf"
+ count_feudal_female:0 "grófnő"
+ count_feudal_female_spouse:0 "grófné" #Druzsba
+ count_feudal_female_fallback:0 "grófnő" #Druzsba
+ county_feudal:0 "grófság"
+ duke_feudal_male:0 "herceg"
+ duke_feudal_female:0 "hercegnő"
+ duke_feudal_female_spouse:0 "hercegné" #Druzsba
+ duke_feudal_female_fallback:0 "hercegnő" #Druzsba
+ duchy_feudal:0 "hercegség"
+ duke_feudal_independent:0 "kiskirály"
+ duke_feudal_independent_female:0 "kiskirálynő"
+ duke_feudal_independent_female_spouse:0 "kiskirályné" #Druzsba
+ duchy_feudal_independent:0 "kiskirályság"
+ king_feudal_male:0 "király"
+ king_feudal_female:0 "királynő"
+ king_feudal_female_spouse:0 "királyné" #Druzsba
+ king_feudal_female_fallback:0 "királynő" #Druzsba
+ kingdom_feudal:0 "királyság"
+ emperor_feudal_male:0 "császár"
+ emperor_feudal_female:0 "császárnő"
+ emperor_feudal_female_spouse:0 "császárné" #Druzsba
+ emperor_feudal_female_fallback:0 "császárnő" #Druzsba
+ empire_feudal:0 "birodalom"
+
+ #Default Republic tiers
+ baron_republic_male:0 "polgármester"
+ baron_republic_female:0 "polgármester"
+ barony_republic:0 "város"
+ count_republic_male:0 "főpolgármester"
+ count_republic_female:0 "főpolgármester"
+ county_republic:0 "főváros"
+ duke_republic_male:0 "patricius"
+ duke_republic_female:0 "patricius"
+ duchy_republic:0 "köztársaság"
+ king_republic_male:0 "nagyherceg"
+ king_republic_female:0 "nagyhercegnő"
+ kingdom_republic:0 "nagyköztársaság"
+ emperor_republic_male:0 "főherceg"
+ emperor_republic_female:0 "főhercegnő"
+ empire_republic:0 "főhercegség"
+
+ #Default Theocracy tiers
+ baron_theocracy_male:0 "pap"
+ baron_theocracy_female:0 "papnő"
+ barony_theocracy:0 "templom"
+ count_theocracy_male:0 "püspök"
+ count_theocracy_female:0 "püspöknő"
+ county_theocracy:0 "egyházmegye"
+ duke_theocracy_male:0 "bíboros"
+ duke_theocracy_female:0 "bíborosnő"
+ duchy_theocracy:0 "teokrácia"
+ king_theocracy_male:0 "főbíboros"
+ king_theocracy_female:0 "főbíborosnő"
+ kingdom_theocracy:0 "nagyteokárica"
+ emperor_theocracy_male:0 "isten-császár"
+ emperor_theocracy_female:0 "isten-császárnő"
+ empire_theocracy:0 "szent birodalom"
+
+ #Default Clan tiers
+ baron_clan_male:0 "elöljáró"
+ baron_clan_female:0 "elöljáró asszonya"
+ barony_clan:0 "törzs"
+ count_clan_male:0 "törzsfönök"
+ count_clan_female:0 "törzsfönök asszony"
+ county_clan:0 "nagytörzs"
+ duke_clan_male:0 "vezér"
+ duke_clan_female:0 "vezér asszony"
+ duchy_clan:0 "törzsszövetség"
+ king_clan_male:0 "nemzetségfő"
+ king_clan_female:0 "nemzetségfő"
+ kingdom_clan:0 "nemzetség"
+ emperor_clan_male:0 "pátriárka"
+ emperor_clan_female:0 "matriarka"
+ empire_clan:0 "nagynemzetség"
+
+ #Default Tribal tiers
+ baron_tribal_male:0 "elöljáró"
+ baron_tribal_female:0 "elöljáró"
+ barony_tribal:0 "törzs"
+ count_tribal_male:0 "elöljáró"
+ count_tribal_female:0 "elöljáró asszony"
+ county_tribal:0 "törzs"
+ duke_tribal_male:0 "törzsfőnök"
+ duke_tribal_female:0 "törzsfőnök asszony"
+ duchy_tribal:0 "törzsszövetség"
+ king_tribal_male:0 "király"
+ king_tribal_female:0 "királynő"
+ kingdom_tribal:0 "királyság"
+ emperor_tribal_male:0 "főkirály"
+ emperor_tribal_female:0 "főkirálynő"
+ empire_tribal:0 "főkirályság"
+
+ #Default Mercenary tiers
+ baron_mercenary_male:0 "őrvezető"
+ baron_mercenary_female:0 "őrvezető"
+ barony_mercenary:0 "raj"
+ count_mercenary_male:0 "zászlós"
+ count_mercenary_female:0 "zászlós"
+ county_mercenary:0 "szakasz"
+ duke_mercenary_male:0 "vezér"
+ duke_mercenary_female:0 "vezér"
+ duchy_mercenary:0 "század"
+ king_mercenary_male:0 "ezredes"
+ king_mercenary_female:0 "ezredes"
+ kingdom_mercenary:0 "ezred"
+ emperor_mercenary_male:0 "vezérezredes"
+ emperor_mercenary_female:0 "vezérezredes"
+ empire_mercenary:0 "hadsereg"
+
+ #Default Holy Order tiers
+ baron_holy_order_male:0 "mester"
+ baron_holy_order_female:0 "mester"
+ barony_holy_order:0 "csapat"
+ count_holy_order_male:0 "szakaszvezető"
+ count_holy_order_female:0 "szakaszvezető"
+ county_holy_order:0 "szakasz"
+ duke_holy_order_male:0 "nagymester"
+ duke_holy_order_female:0 "nagymester"
+ duchy_holy_order:0 "rend"
+ king_holy_order_male:0 "nagymester"
+ king_holy_order_female:0 "nagymester"
+ kingdom_holy_order:0 "főrend"
+ emperor_holy_order_male:0 "nagymester"
+ emperor_holy_order_female:0 "nagymester"
+ empire_holy_order:0 "szent rend"
+
+# Default Faction Leader
+ faction_leader_male:0 "vezér"
+ faction_leader_female:0 "vezér"
+
+##############################################
+#Theocracy titles, religious (group) localization.
+
+# Bon
+# Buddhism
+# Christianity
+# Dualism
+# Germanic
+# Hellenism
+# Hinduism
+# Islam
+# Jainism
+# Judaism
+# Magyarism
+# Paganism
+# Baltic
+# Slavic
+# Finno-Ugric
+# Taoism
+# Tengrism
+# West African
+# West African Bori
+# West African Roog
+# Zoroastrianism
+# Zunism
+
+# Bon
+ baron_theocracy_male_bon_religion:0 "pap"
+ baron_theocracy_female_bon_religion:0 "papnő"
+ barony_theocracy_bon_religion:0 "vihára"
+ count_theocracy_male_bon_religion:0 "főpap"
+ count_theocracy_female_bon_religion:0 "főpapnő"
+ county_theocracy_bon_religion:0 "nagyvihára"
+ duchy_theocracy_bon_religion:0 "teokrácia"
+ king_theocracy_male_bon_religion:0 "főpap"
+ king_theocracy_female_bon_religion:0 "főpapnő"
+ kingdom_theocracy_bon_religion:0 "nagyteokárica"
+ emperor_theocracy_male_bon_religion:0 "szamrat"
+ emperor_theocracy_female_bon_religion:0 "szamradzsni"
+ empire_theocracy_bon_religion:0 "szent konkordátum"
+
+# Buddhism
+ baron_theocracy_male_buddhism_religion:0 "bhikkhu"
+ baron_theocracy_female_buddhism_religion:0 "bhikkhu"
+ count_theocracy_male_buddhism_religion:0 "bhikkhu"
+ count_theocracy_female_buddhism_religion:0 "bhikkhu"
+ duke_theocracy_male_buddhism_religion:0 "bhikkhu"
+ duke_theocracy_female_buddhism_religion:0 "bhikkhu"
+ king_theocracy_male_buddhism_religion:0 "bhikkhu"
+ king_theocracy_female_buddhism_religion:0 "bhikkhu"
+
+# Christianity
+ baron_theocracy_male_christianity_religion:0 "püspök"
+ baron_theocracy_female_christianity_religion:0 "püspöknő"
+ barony_theocracy_christianity_religion:0 "püspökség"
+ count_theocracy_male_christianity_religion:0 "érsek"
+ count_theocracy_female_christianity_religion:0 "érseknő"
+ county_theocracy_christianity_religion:0 "egyházmegye"
+ duke_theocracy_male_christianity_religion:0 "főérsek"
+ duke_theocracy_female_christianity_religion:0 "főérseknő"
+ duchy_theocracy_christianity_religion:0 "főegyházmegye"
+ king_theocracy_male_christianity_religion:0 "bíboros"
+ king_theocracy_female_christianity_religion:0 "bíborosnő"
+ kingdom_theocracy_christianity_religion:0 "fölkent királyság"
+ emperor_theocracy_male_christianity_religion:0 "főbíboros"
+ emperor_theocracy_female_christianity_religion:0 "főbíborosnő"
+ empire_theocracy_christianity_religion:0 "birodalmi egyház"
+
+# Dualism
+#Same as Christianity
+
+# Germanic
+ baron_theocracy_male_germanic_religion:0 "godi"
+ baron_theocracy_female_germanic_religion:0 "gydja"
+ barony_theocracy_germanic_religion:0 "templom"
+ count_theocracy_male_germanic_religion:0 "hofgoði"
+ count_theocracy_female_germanic_religion:0 "hofgoði"
+ county_theocracy_germanic_religion:0 "nagytemplom"
+ king_theocracy_male_germanic_religion:0 "riksgoði"
+ king_theocracy_female_germanic_religion:0 "riksgoði"
+ emperor_theocracy_male_germanic_religion:0 "kjárrgoði"
+ emperor_theocracy_female_germanic_religion:0 "kjárrgoði"
+
+# Hellenism
+ baron_theocracy_male_hellenism_religion:0 "flamen"
+ baron_theocracy_female_hellenism_religion:0 "veszta-szűz"
+ count_theocracy_male_hellenism_religion:0 "flamen"
+ count_theocracy_female_hellenism_religion:0 "veszta-szűz"
+ duke_theocracy_male_hellenism_religion:0 "pontifex"
+ duke_theocracy_female_hellenism_religion:0 "pontifex"
+ duchy_theocracy_hellenism_religion:0 "pontificium"
+ king_theocracy_male_hellenism_religion:0 "orákulum"
+ king_theocracy_female_hellenism_religion:0 "szibulla"
+ emperor_theocracy_male_hellenism_religion:0 "orákulum"
+ emperor_theocracy_female_hellenism_religion:0 "szibillia"
+
+# Hinduism
+ baron_theocracy_male_hinduism_religion:0 "pujari"
+ baron_theocracy_female_hinduism_religion:0 "pujari"
+ barony_theocracy_hinduism_religion:0 "mandir"
+ count_theocracy_male_hinduism_religion:0 "pujari"
+ count_theocracy_female_hinduism_religion:0 "pujari"
+ county_theocracy_hinduism_religion:0 "nagymandir"
+ duke_theocracy_male_hinduism_religion:0 "pujari"
+ duke_theocracy_female_hinduism_religion:0 "pujari"
+ king_theocracy_male_hinduism_religion:0 "pujari"
+ king_theocracy_female_hinduism_religion:0 "ujari"
+
+# Islam
+ baron_theocracy_male_islam_religion:0 "mufti"
+ baron_theocracy_female_islam_religion:0 "mufti"
+ barony_theocracy_islam_religion:0 "mecset"
+ count_theocracy_male_islam_religion:0 "sejk"
+ count_theocracy_female_islam_religion:0 "sejkhat"
+ county_theocracy_islam_religion:0 "sejkség"
+ duke_theocracy_male_islam_religion:0 "főmufti"
+ duke_theocracy_female_islam_religion:0 "főmufti"
+ duchy_theocracy_islam_religion:0 "nagymecset"
+ king_theocracy_male_islam_religion:0 "kalifa"
+ king_theocracy_female_islam_religion:0 "kalifa"
+ kingdom_theocracy_islam_religion:0 "kalifátus"
+ emperor_theocracy_male_islam_religion:0 "kalifa"
+ emperor_theocracy_female_islam_religion:0 "kalifa"
+ empire_theocracy_islam_religion:0 "kalifátus"
+
+# Yazidi
+ baron_theocracy_male_yazidi_religion:0 "kochek"
+ baron_theocracy_female_yazidi_religion:0 "$baron_theocracy_male_yazidi_religion$"
+ barony_theocracy_yazidi_religion:0 "oltár"
+ count_theocracy_male_yazidi_religion:0 "peshimam"
+ count_theocracy_female_yazidi_religion:0 "$count_theocracy_male_yazidi_religion$"
+ county_theocracy_yazidi_religion:0 "templom"
+ duke_theocracy_male_yazidi_religion:0 "pir"
+ duke_theocracy_female_yazidi_religion:0 "$duke_theocracy_male_yazidi_religion$"
+ duchy_theocracy_yazidi_religion:0 "főtemplom"
+ king_theocracy_male_yazidi_religion:0 "sejk"
+ king_theocracy_female_yazidi_religion:0 "$king_theocracy_male_yazidi_religion$"
+ kingdom_theocracy_yazidi_religion:0 "sejkség"
+ emperor_theocracy_male_yazidi_religion:0 "baba sejk"
+ emperor_theocracy_female_yazidi_religion:0 "$emperor_theocracy_male_yazidi_religion$"
+ empire_theocracy_yazidi_religion:0 "baba sejkség"
+
+# Jainism
+ baron_theocracy_male_jainism_religion:0 "nirgranta"
+ baron_theocracy_female_jainism_religion:0 "nirgranta"
+ barony_theocracy_jainism_religion:0 "derasar"
+ count_theocracy_male_jainism_religion:0 "nirgranta"
+ count_theocracy_female_jainism_religion:0 "nirgranta"
+ county_theocracy_jainism_religion:0 "nagyderasar"
+ duke_theocracy_male_jainism_religion:0 "nirgranta"
+ duke_theocracy_female_jainism_religion:0 "nirgranta"
+ king_theocracy_male_jainism_religion:0 "nirgranta"
+ king_theocracy_female_jainism_religion:0 "nirgranta"
+
+# Judaism
+ baron_theocracy_male_judaism_religion:0 "rabbi"
+ baron_theocracy_female_judaism_religion:0 "rabbi"
+ barony_theocracy_judaism_religion:0 "templom"
+ count_theocracy_male_judaism_religion:0 "kohen"
+ count_theocracy_female_judaism_religion:0 "kohen"
+ county_theocracy_judaism_religion:0 "nagytemplom"
+ duke_theocracy_male_judaism_religion:0 "rabban"
+ duke_theocracy_female_judaism_religion:0 "rabban"
+ duchy_theocracy_judaism_religion:0 "teokrácia"
+ king_theocracy_male_judaism_religion:0 "nasi"
+ king_theocracy_female_judaism_religion:0 "nasi"
+ kingdom_theocracy_judaism_religion:0 "nagyteokrácia"
+ emperor_theocracy_male_judaism_religion:0 "főbíra"
+ emperor_theocracy_female_judaism_religion:0 "főbíra"
+ empire_theocracy_judaism_religion:0 "szent birodalom"
+
+# Magyarism
+ count_theocracy_male_magyarism_religion:0 "táltos"
+ count_theocracy_female_magyarism_religion:0 "táltos"
+ duke_theocracy_male_magyarism_religion:0 "táltos"
+ duke_theocracy_female_magyarism_religion:0 "táltos"
+ king_theocracy_male_magyarism_religion:0 "táltos"
+ king_theocracy_female_magyarism_religion:0 "táltos"
+ emperor_theocracy_male_magyarism_religion:0 "isten-császár"
+ emperor_theocracy_female_magyarism_religion:0 "isten-császár"
+
+# Paganism
+ baron_theocracy_male_paganism_religion:0 "sámán"
+ baron_theocracy_female_paganism_religion:0 "sámán"
+ barony_theocracy_paganism_religion:0 "oltár"
+ count_theocracy_male_paganism_religion:0 "fősámán"
+ count_theocracy_female_paganism_religion:0 "fősámán"
+ county_theocracy_paganism_religion:0 "oltár"
+ duke_theocracy_male_paganism_religion:0 "főpap"
+ duke_theocracy_female_paganism_religion:0 "főpap"
+ duchy_theocracy_paganism_religion:0 "teokrácia"
+ king_theocracy_male_paganism_religion:0 "főpap"
+ king_theocracy_female_paganism_religion:0 "főpap"
+ kingdom_theocracy_paganism_religion:0 "nagyteokrácia"
+ emperor_theocracy_male_paganism_religion:0 "isten-császár"
+ emperor_theocracy_female_paganism_religion:0 "isten-császár"
+ empire_theocracy_paganism_religion:0 "szent birodalom"
+
+# Baltic
+ count_theocracy_male_baltic_religion:0 "vaidilė"
+ count_theocracy_female_baltic_religion:0 "vaidilutė"
+ duke_theocracy_male_baltic_religion:0 "vaidilė"
+ duke_theocracy_female_baltic_religion:0 "vaidilutė"
+ king_theocracy_male_baltic_religion:0 "boszorkánykirály"
+ king_theocracy_female_baltic_religion:0 "boszorkány-királynő"
+
+# Slavic
+ count_theocracy_male_slavic_religion:0 "zhrets"
+ count_theocracy_female_slavic_religion:0 "zhritsa"
+ duke_theocracy_male_slavic_religion:0 "volkhv"
+ duke_theocracy_female_slavic_religion:0 "vedunya"
+
+# Finno-Ugric
+ count_theocracy_male_finno_ugric_religion:0 "noaidi"
+ count_theocracy_female_finno_ugric_religion:0 "noaidi"
+ duke_theocracy_male_finno_ugric_religion:0 "noaidi"
+ duke_theocracy_female_finno_ugric_religion:0 "noaidi"
+
+# Taoism (same as Pagan/Bon)
+
+# Tengrism (same as Pagan)
+
+# West African
+ baron_theocracy_male_west_african_religion:0 "hogon"
+ baron_theocracy_female_west_african_religion:0 "hogon"
+ count_theocracy_male_west_african_religion:0 "hogon"
+ count_theocracy_female_west_african_religion:0 "hogon"
+ king_theocracy_male_west_african_religion:0 "hogon"
+ king_theocracy_female_west_african_religion:0 "hogon"
+
+# West African Bori
+ baron_theocracy_male_west_african_bori_religion:0 "adjingi"
+ baron_theocracy_female_west_african_bori_religion:0 "magadja"
+ count_theocracy_male_west_african_bori_religion:0 "adjingi"
+ count_theocracy_female_west_african_bori_religion:0 "magadja"
+ king_theocracy_male_west_african_bori_religion:0 "adjingi"
+ king_theocracy_female_west_african_bori_religion:0 "adjingi"
+
+# West African Roog
+ baron_theocracy_male_west_african_roog_religion:0 "saltigue"
+ baron_theocracy_female_west_african_roog_religion:0 "saltigue"
+ count_theocracy_male_west_african_roog_religion:0 "saltigue"
+ count_theocracy_female_west_african_roog_religion:0 "saltigue"
+ king_theocracy_male_west_african_roog_religion:0 "saltigue"
+ king_theocracy_female_west_african_roog_religion:0 "saltigue"
+
+# Zoroastrianism
+ baron_theocracy_male_zoroastrianism_religion:0 "herbad"
+ baron_theocracy_female_zoroastrianism_religion:0 "herbad"
+ barony_theocracy_zoroastrianism_religion:0 "vahram"
+ count_theocracy_male_zoroastrianism_religion:0 "mobed"
+ count_theocracy_female_zoroastrianism_religion:0 "mobedyar"
+ duke_theocracy_male_zoroastrianism_religion:0 "dastur"
+ duke_theocracy_female_zoroastrianism_religion:0 "dastuyar"
+
+# Zunism
+ baron_theocracy_male_zunism_religion:0 "napőrző"
+ baron_theocracy_female_zunism_religion:0 "napőrző"
+ emperor_theocracy_male_zunism_religion:0 "napcsászár"
+ emperor_theocracy_female_zunism_religion:0 "napcsászár"
+
+
+##############################################
+# Theocracy titles, faith localization (for special cases).
+
+# Shia
+ baron_theocracy_male_ismaili:0 "molla"
+ baron_theocracy_female_ismaili:0 "molla"
+ count_theocracy_male_ismaili:0 "ajatollah"
+ count_theocracy_female_ismaili:0 "ajatollah"
+ duke_theocracy_male_ismaili:0 "ajatollah"
+ duke_theocracy_female_ismaili:0 "ajatollah"
+
+# Orthodox
+ count_theocracy_male_orthodox:0 "metropolita"
+ count_theocracy_female_orthodox:0 "metropolita"
+
+##############################################
+# Special cultural titles (sorted by culture, then government type).
+
+### Latin ###
+# Republic
+ duke_republic_male_latin_group:0 "dózse"
+ duke_republic_female_latin_group:0 "dózsenő"
+ king_republic_male_latin_group:0 "dózse"
+ king_republic_female_latin_group:0 "dózsenő"
+
+### Roman ###
+# Feudal
+ baron_feudal_male_roman:1 "baro"
+ baron_feudal_female_roman:1 "baronissa"
+ barony_feudal_roman:1 "castrum"
+ count_feudal_male_roman:0 "comes"
+ count_feudal_female_roman:1 "comitissa"
+ county_feudal_roman:0 "megye"
+ duke_feudal_male_roman:1 "dux"
+ duke_feudal_female_roman:1 "ducissa"
+ duchy_feudal_roman:0 "hercegség"
+ king_feudal_male_roman:0 "rex"
+ king_feudal_female_roman:0 "regina"
+ kingdom_feudal_roman:0 "regnum"
+ emperor_feudal_male_roman:1 "imperátor"
+ emperor_feudal_female_roman:1 "imperatrix"
+ empire_feudal_roman:1 "imperium"
+
+# Republic
+ baron_republic_male_roman:0 "magiszter"
+ baron_republic_female_roman:0 "magisztra"
+ count_republic_male_roman:0 "prefektus"
+ count_republic_female_roman:0 "prefektus"
+ duke_republic_male_roman:0 "tribunus"
+ duke_republic_female_roman:0 "tribunus"
+ duchy_republic_roman:0 "tribun"
+ king_republic_male_roman:0 "konzul"
+ king_republic_female_roman:0 "konzul"
+ kingdom_republic_roman:0 "liga"
+ emperor_republic_male_roman:0 "princeps"
+ emperor_republic_female_roman:0 "princess"
+ empire_republic_roman:0 "nagyköztársaság"
+
+# Viceroyalty
+ baron_viceroyalty_male_roman:0 "kormányzó"
+ baron_viceroyalty_female_roman:0 "kormányzónő"
+ barony_viceroyalty_roman:0 "provincia"
+ count_viceroyalty_male_roman:0 "kormányzó"
+ count_viceroyalty_female_roman:0 "kormányzónő"
+ county_viceroyalty_roman:0 "provincia"
+ duke_viceroyalty_male_roman:0 "kormányzó"
+ duke_viceroyalty_female_roman:0 "kormányzónő"
+ duchy_viceroyalty_roman:0 "provincia"
+ king_viceroyalty_male_roman:1 "vikár"
+ king_viceroyalty_female_roman:1 "vikarissza"
+ kingdom_viceroyalty_roman:1 "diocese"
+ emperor_viceroyalty_male_roman:0 "princeps"
+ emperor_viceroyalty_female_roman:1 "principissa"
+ empire_viceroyalty_roman:0 "principate"
+
+### Greek ###
+# Feudal / Imperial
+ count_feudal_male_greek:0 "komesz"
+ count_feudal_female_greek:0 "komitissza"
+ duke_feudal_male_greek:0 "doux"
+ duke_feudal_female_greek:0 "doukissza"
+ king_feudal_male_greek:0 "despota"
+ king_feudal_female_greek:0 "despotissza"
+ kingdom_feudal_greek:0 "despotate"
+ emperor_feudal_male_greek:0 "bazileusz"
+ emperor_feudal_female_greek:0 "bazilissza"
+
+### Byzantine ###
+# Republic
+ duke_republic_male_byzantine_group:1 "eparch"
+ duke_republic_female_byzantine_group:1 "eparchessza"
+ king_republic_male_byzantine_group:0 "dózse"
+ king_republic_female_byzantine_group:0 "dózsenő"
+
+# Viceroyalty
+ duke_viceroyalty_male_byzantine_group:0 "sztratégosz"
+ duke_viceroyalty_female_byzantine_group:0 "sztratégitissza"
+ duchy_viceroyalty_byzantine_group:0 "thema"
+ king_viceroyalty_male_byzantine_group:0 "exarcha"
+ king_viceroyalty_female_byzantine_group:0 "exarchessza"
+ king_viceroyalty_byzantine_group:0 "exarchate"
+ emperor_viceroyalty_male_byzantine_group:0 "exarcha"
+ emperor_viceroyalty_female_byzantine_group:0 "exarcha"
+ empire_viceroyalty_byzantine_group:0 "exarchate"
+
+### German ###
+# Feudal / Tribal
+ emperor_feudal_male_german:0 "kaiser"
+ emperor_feudal_female_german:0 "kaiserin"
+
+### Norse ###
+# Feudal / Tribal
+ baron_feudal_male_norse:0 "Þegn"
+ baron_feudal_female_norse:0 "Þegn"
+ count_feudal_male_norse:0 "jarl"
+ count_feudal_female_norse:0 "jarl"
+ county_feudal_norse:0 "jarlság"
+
+### English ###
+# Feudal / Tribal
+ count_feudal_male_english:0 "earl"
+ count_feudal_female_english:0 "grófnő"
+ count_feudal_female_english_spouse:0 "grófné" #Druzsba
+ county_feudal_english:0 "earlség"
+
+### Anglo-Saxon ###
+# Feudal / Tribal
+ baron_feudal_male_anglo_saxon:0 "thán"
+ baron_feudal_female_anglo_saxon:0 "thán"
+
+ baron_republic_male_anglo_saxon:0 "reeve"
+ baron_republic_female_anglo_saxon:0 "reeve"
+ barony_republic_anglo_saxon:0 "város"
+
+ count_republic_male_anglo_saxon:0 "sheriff"
+ count_republic_female_anglo_saxon:0 "sheriff"
+ county_republic_anglo_saxon:0 "megye"
+
+### Irish ###
+
+### Pictish ###
+ count_feudal_male_pictish:0 "mormaer"
+ count_feudal_female_pictish:1 "banmormaer"
+ county_feudal_pictish:0 "mormaerdom"
+
+### Scottish ###
+ baron_republic_male_scottish:0 "provost"
+ baron_republic_female_scottish:0 "provost"
+ barony_republic_scottish:0 "burgh"
+
+ count_republic_male_scottish:0 "lord provost"
+ count_republic_female_scottish:0 "lady provost"
+
+### Hausa ###
+ count_feudal_female_hausan_independent:0 "magajiya"
+ duke_feudal_female_hausan_independent:0 "magajiya"
+ king_feudal_female_hausan_independent:0 "magajiya"
+
+### Principalities ###
+# Feudal/Tribal
+ duke_feudal_male_prince_independent:0 "herceg"
+ duke_feudal_female_prince_independent:0 "hercegnő"
+ duke_feudal_female_prince_independent_spouse:0 "hercegné" #Druzsba
+ duchy_feudal_prince_independent:0 "hercegség"
+ duke_feudal_male_prince_always:0 "$duke_feudal_male_prince_independent$"
+ duke_feudal_female_prince_always:0 "$duke_feudal_female_prince_independent$"
+ duke_feudal_female_prince_always_spouse:0 "$duke_feudal_female_prince_independent_spouse$"
+ duchy_feudal_prince_always:0 "$duchy_feudal_prince_independent$"
+
+### Grand Principalities ###
+# Feudal
+ king_feudal_male_grand_prince_independent:0 "vezér"
+ king_feudal_female_grand_prince_independent:0 "vezér asszony"
+ kingdom_feudal_grand_prince_independent:0 "törzsszövetség"
+
+### Grand Duchies ###
+# Feudal
+ king_feudal_male_grand_duke_independent:0 "főherceg"
+ king_feudal_female_grand_duke_independent:0 "főhercegnő"
+ king_feudal_female_grand_duke_independent_spouse:0 "főhercegné" #Druzsba
+ kingdom_feudal_grand_duke_independent:0 "főhercegség"
+
+### Taifas ###
+# Feudal / Clan
+ duke_feudal_male_andalusian_independent:0 "emír"
+ duke_feudal_female_andalusian_independent:0 "emíra"
+ duchy_feudal_andalusian_independent:0 "taifa"
+
+### Lombard ###
+# Feudal
+ duke_feudal_male_lombard_independent:0 "herceg"
+ duke_feudal_female_lombard_independent:0 "hercegnő"
+ duke_feudal_female_lombard_independent_spouse:0 "hercegné" #Druzsba
+ duchy_feudal_lombard_independent:0 "hercegség"
+
+### Banates ###
+# Feudal
+ duke_feudal_male_ban:0 "bán"
+ duke_feudal_female_ban:0 "bánnő"
+ duchy_feudal_ban:0 "bánság"
+
+### Sardinian ###
+# Feudal
+ barony_feudal_sardinian:0 "curadoria"
+ baron_feudal_male_sardinian:0 "curadore"
+ baron_feudal_female_sardinian:0 "curadora"
+ county_feudal_sardinian:0 "judicadu"
+ count_feudal_male_sardinian:0 "judike"
+ count_feudal_female_sardinian:0 "judesa"
+ duchy_feudal_sardinian:0 "arkhónság"
+ duke_feudal_male_sardinian:0 "arkhón"
+ duke_feudal_female_sardinian:0 "arkhónessza"
+
+### Russian ###
+# Feudal
+ duke_feudal_male_russian:0 "herceg"
+ duke_feudal_female_russian:0 "hercegnő"
+ duke_feudal_female_russian_spouse:0 "hercegné" #Druzsba
+ duchy_feudal_russian:0 "hercegség"
+ emperor_feudal_male_russian:0 "cár"
+ emperor_feudal_female_russian:0 "cárnő"
+ emperor_feudal_female_russian_spouse:0 "cárné" #Druzsba
+ empire_feudal_russian:0 "cárság"
+
+### Arabic ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_arabic_group:1 "wáli"
+ baron_feudal_female_arabic_group:1 "wália"
+ barony_feudal_arabic_group:1 "wilayah"
+ count_feudal_male_arabic_group:0 "sejk"
+ count_feudal_female_arabic_group:0 "sejkhat"
+ county_feudal_arabic_group:0 "sejkség"
+ duke_feudal_male_arabic_group:0 "emír"
+ duke_feudal_female_arabic_group:0 "emíra"
+ duchy_feudal_arabic_group:0 "emírség"
+ king_feudal_male_arabic_group:1 "malik"
+ king_feudal_female_arabic_group:1 "malika"
+ kingdom_feudal_arabic_group:1 "malikátus"
+ king_feudal_muslim_male_arabic_group:0 "szultán"
+ king_feudal_muslim_female_arabic_group:0 "szultána"
+ kingdom_feudal_muslim_arabic_group:0 "szultanátus"
+ emperor_feudal_male_arabic_group:1 "al-muazzam malik"
+ emperor_feudal_female_arabic_group:1 "al-muazzama malika"
+ empire_feudal_arabic_group:0 "birodalom"
+
+# Republic
+ count_republic_male_arabic_group:0 "wáli"
+ count_republic_female_arabic_group:0 "wália"
+ duke_republic_male_arabic_group:0 "wáli-emír"
+ duke_republic_female_arabic_group:0 "wália-emír"
+ king_republic_male_arabic_group:0 "wáli-malik"
+ king_republic_female_arabic_group:0 "wália-malik"
+
+### Turkish ###
+# Feudal / Clan
+ baron_feudal_male_turkish:1 "aga"
+ baron_feudal_female_turkish:1 "hanim"
+ barony_feudal_turkish:1 "timariot"
+ count_feudal_male_turkish:1 "bég"
+ count_feudal_female_turkish:1 "bégum"
+ county_feudal_turkish:0 "beylik"
+ duke_feudal_male_turkish:1 "atabég"
+ duke_feudal_female_turkish:1 "atabégum"
+ duchy_feudal_turkish:1 "atabégség"
+ king_feudal_male_turkish:0 "szultán"
+ king_feudal_female_turkish:0 "szultána"
+ kingdom_feudal_turkish:0 "szultanátus"
+ emperor_feudal_male_turkish:1 "al-muazzam szultán"
+ emperor_feudal_female_turkish:1 "al-muazzam szultána"
+ empire_feudal_turkish:0 "birodalom"
+
+### Iranian ###
+# Feudal / Clan
+ baron_feudal_male_iranian_group:0 "argbadh"
+ baron_feudal_female_iranian_group:1 "$baron_feudal_male_iranian_group$"
+ barony_feudal_iranian_group:0 "arg"
+ count_feudal_male_iranian_group:0 "marzoban"
+ count_feudal_female_iranian_group:1 "$count_feudal_male_iranian_group$"
+ county_feudal_iranian_group:0 "marzpanate"
+ duke_feudal_male_iranian_group:0 "satrapa"
+ duke_feudal_female_iranian_group:1 "$duke_feudal_male_iranian_group$"
+ duchy_feudal_iranian_group:0 "satrápia"
+ duke_feudal_independent_male_iranian_group:0 "[CHARACTER.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]shah"
+ duke_feudal_independent_female_iranian_group:0 "[CHARACTER.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]banebshen"
+ duchy_feudal_independent_iranian_group:0 "[CHARACTER.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]shahdom"
+ king_feudal_male_iranian_group:0 "sah"
+ king_feudal_female_iranian_group:0 "banebsen"
+ kingdom_feudal_iranian_group:1 "sahság"
+ emperor_feudal_male_iranian_group:0 "sahansah"
+ emperor_feudal_female_iranian_group:0 "banebsenan banebsen"
+ empire_feudal_iranian_group:0 "birodalom"
+
+ # Muslim Feudal/Clan
+ baron_feudal_muslim_male_iranian_group:0 "naváb"
+ baron_feudal_muslim_female_iranian_group:0 "navába"
+ barony_feudal_muslim_iranian_group:0 "$barony_feudal_iranian_group$"
+ count_feudal_muslim_male_iranian_group:0 "váli"
+ count_feudal_muslim_female_iranian_group:0 "vália"
+ county_feudal_muslim_iranian_group:0 "viláyah"
+ duke_feudal_muslim_male_iranian_group:0 "amír"
+ duke_feudal_muslim_female_iranian_group:0 "amíra"
+ duchy_feudal_muslim_iranian_group:0 "amírság"
+ king_feudal_muslim_male_iranian_group:0 "amiran amír"
+ king_feudal_muslim_female_iranian_group:0 "amiran amíran"
+ kingdom_feudal_muslim_iranian_group:0 "amírság"
+ # Muslim Iranian Empire titles are the same as non-Muslim Iranian Imperial titles
+
+ ### Islamic Clan Generic ###
+ #Default Clan tiers
+ baron_islamic_clan_male:0 "$baron_feudal_male_arabic_group$"
+ baron_islamic_clan_female:0 "$baron_feudal_female_arabic_group$"
+ barony_islamic_clan:0 "$barony_feudal_arabic_group$"
+ count_islamic_clan_male:0 "$count_feudal_male_arabic_group$"
+ count_islamic_clan_female:0 "$count_feudal_female_arabic_group$"
+ county_islamic_clan:0 "$county_feudal_arabic_group$"
+ duke_islamic_clan_male:0 "$duke_feudal_male_arabic_group$"
+ duke_islamic_clan_female:0 "$duke_feudal_female_arabic_group$"
+ duchy_islamic_clan:0 "$duchy_feudal_arabic_group$"
+ king_islamic_clan_male:0 "$king_feudal_muslim_male_arabic_group$"
+ king_islamic_clan_female:0 "$king_feudal_muslim_female_arabic_group$"
+ kingdom_islamic_clan:0 "$kingdom_feudal_muslim_arabic_group$"
+ emperor_islamic_clan_male:0 "$emperor_feudal_male_arabic_group$"
+ emperor_islamic_clan_female:0 "$emperor_feudal_female_arabic_group$"
+ empire_islamic_clan:0 "$empire_feudal_arabic_group$"
+
+### Sogdian ###
+# Feudal / Clan
+ duke_feudal_male_sogdian:0 "ikhshid"
+
+### Mongol ###
+# Feudal / Clan / Tribal / Nomadic
+ baron_feudal_male_mongol:0 "taishi"
+
+### Uyghur ###
+# Feudal / Clan / Tribal / Nomadic
+ king_feudal_male_uyghur:0 "idiqut"
+ king_feudal_female_uyghur:0 "idiqut"
+
+### Altaic ###
+# Feudal / Tribal / Clan / Nomadic
+ king_feudal_male_altaic_group:0 "kán"
+ king_feudal_female_altaic_group:0 "kánum"
+ kingdom_feudal_altaic_group:0 "kánság"
+ emperor_feudal_male_altaic_group:0 "kagán"
+ emperor_feudal_female_altaic_group:0 "kagánum"
+ empire_feudal_altaic_group:0 "kagánság"
+
+### Dravidian / Indo-Aryan ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_dravidian_group:0 "damapati"
+ baron_feudal_female_dravidian_group:0 "damapatni"
+ barony_feudal_dravidian_group:0 "dama"
+ count_feudal_male_dravidian_group:0 "takur"
+ count_feudal_female_dravidian_group:0 "takurani"
+ county_feudal_dravidian_group:0 "tikana"
+ duke_feudal_male_dravidian_group:0 "rádzsa"
+ duke_feudal_female_dravidian_group:0 "rádzsi"
+ duchy_feudal_dravidian_group:0 "rádzs"
+ king_feudal_male_dravidian_group:0 "maharadzsa"
+ king_feudal_female_dravidian_group:0 "maharadzsi"
+ emperor_feudal_male_dravidian_group:0 "szamrat"
+ emperor_feudal_female_dravidian_group:0 "szamradzsni"
+ samanta:0 "Samanta"
+ samanta_female:0 "Samanta"
+ mahasamanta:0 "Mahasamanta"
+ mahasamanta_female:0 "Mahasamanta"
+ mahasamantadhipati:0 "Mahasamantadhipati"
+ mahasamantadhipati_female:0 "Mahasamantadhipati"
+
+ ###Muslim Dravidian / Indo-Aryan ###
+ # Feudal / Clan / Tribal
+ count_feudal_male_muslim_dravidian_group:0 "$count_feudal_male_dravidian_group$"
+ count_feudal_female_muslim_dravidian_group:0 "$count_feudal_female_dravidian_group$"
+ duke_feudal_muslim_male_dravidian_group:0 "$duke_feudal_muslim_male_iranian_group$"
+ duke_feudal_muslim_female_dravidian_group:0 "$duke_feudal_muslim_female_iranian_group$"
+ duchy_feudal_muslim_dravidian_group:0 "$duchy_feudal_muslim_iranian_group$"
+ kingdom_feudal_muslim_dravidian_group:0 "$kingdom_feudal_muslim_arabic_group$"
+ king_feudal_muslim_male_dravidian_group:0 "$king_feudal_muslim_male_arabic_group$"
+ king_feudal_muslim_female_dravidian_group:0 "$king_feudal_muslim_female_arabic_group$"
+ emperor_feudal_muslim_male_dravidian_group:0 "Padishah"
+ emperor_feudal_muslim_female_dravidian_group:1 "Shahbanu"
+ empire_feudal_muslim_dravidian_group:0 "$empire_feudal_arabic_group$"
+
+### GUANCHE (Canary Islands) ###
+ duchy_guanche:0 "menceyo"
+ kingdom_guanche:0 "főmenceyo"
+ count_male_guanche:0 "coran"
+ duke_male_guanche:0 "menceyato"
+ king_male_guanche:0 "főmenceyato"
+ emperor_male_guanche:0 "petut menceyato"
+ count_female_guanche:0 "chamato"
+ duke_female_guanche:0 "menceyata"
+ king_female_guanche:0 "főmenceyata"
+ emperor_female_guanche:0 "mayec menceyata"
+
+### OBSOLETE with new division ### West-African ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_west_african_group:0 "tigui"
+ baron_feudal_female_west_african_group:0 "tigua"
+ count_feudal_male_west_african_group_independent:0 "jamanatigi"
+ count_feudal_female_west_african_group_independent:0 "jamanatiga"
+ county_feudal_west_african_group:1 "jamana"
+ count_feudal_male_west_african_group:0 "farin"
+ count_feudal_female_west_african_group:0 "farina"
+ duke_feudal_male_west_african_group:0 "farbas"
+ duke_feudal_female_west_african_group:0 "farba"
+ duchy_feudal_west_african_group:1 "hercegség"
+ king_feudal_male_west_african_group:1 "faama"
+ king_feudal_female_west_african_group:1 "malika"
+ kingdom_feudal_west_african_group:1 "királyság"
+ emperor_feudal_male_west_african_group:0 "mansa"
+ emperor_feudal_female_west_african_group:0 "szultána"
+ empire_feudal_west_african_group:0 "kurufaba"
+
+
+### Tibetan Group ###
+# Feudal / Clan
+ count_feudal_male_tibetan_group:0 "ngapo"
+ count_feudal_female_tibetan_group:0 "ngamo"
+ county_feudal_tibetan_group:0 "megye"
+ duke_feudal_male_tibetan_group:0 "prabhu"
+ duke_feudal_female_tibetan_group:0 "mahila"
+ duchy_feudal_tibetan_group:0 "hercegség"
+ king_feudal_male_tibetan_group:0 "gyalpo"
+ king_feudal_female_tibetan_group:0 "gyelmo"
+ kingdom_feudal_tibetan_group:0 "gyalpo"
+ emperor_feudal_male_tibetan_group:0 "tsenpo"
+ emperor_feudal_female_tibetan_group:0 "maharani"
+ empire_feudal_tibetan_group:0 "birodalom"
+
+ ### Iberian ###
+ # Clan
+ baron_clan_male_iberian_group:0 "$baron_feudal_male_arabic_group$"
+ baron_clan_female_iberian_group:0 "$baron_feudal_female_arabic_group$"
+ barony_clan_iberian_group:0 "$barony_feudal_arabic_group$"
+ count_clan_male_iberian_group:0 "$count_feudal_male_arabic_group$"
+ count_clan_female_iberian_group:0 "$count_feudal_female_arabic_group$"
+ county_clan_iberian_group:0 "$county_feudal_arabic_group$"
+ duke_clan_male_iberian_group:0 "$duke_feudal_male_arabic_group$"
+ duke_clan_female_iberian_group:0 "$duke_feudal_female_arabic_group$"
+ duchy_clan_iberian_group:0 "$duchy_feudal_arabic_group$"
+ king_clan_male_iberian_group:0 "$king_feudal_male_arabic_group$"
+ king_clan_female_iberian_group:0 "$king_feudal_female_arabic_group$"
+ kingdom_clan_iberian_group:0 "$kingdom_feudal_arabic_group$"
+ emperor_clan_male_iberian_group:0 "$emperor_feudal_male_arabic_group$"
+ emperor_clan_female_iberian_group:0 "$emperor_feudal_female_arabic_group$"
+ empire_clan_iberian_group:0 "$empire_feudal_arabic_group$"
+
+####################################################
+
+#Princes (children of Kings/Emperors, sorted by culture)
+
+### Roman ###
+ prince_male_roman:1 "princepsz"
+ prince_female_roman:1 "principissza"
+ prince_male_roman_empire:0 "cézár"
+ prince_female_roman_empire:1 "cézárissza"
+
+### Iberian ###
+ prince_male_iberian_group:0 "infáns"
+ prince_female_iberian_group:0 "infánsnő"
+ prince_male_iberian_group_empire:0 "infáns"
+ prince_female_iberian_group_empire:0 "infánsnő"
+
+### Iranian ###
+ prince_male_iranian_group:0 "sáhzada"
+ prince_female_iranian_group:0 "sáhdokht"
+ prince_male_iranian_group_empire:0 "sáhzada"
+ prince_female_iranian_group_empire:0 "sáhdokht"
+
+### Dravidian / Indo-Aryan ###
+ prince_male_dravidian_group:0 "rádzskumár"
+ prince_female_dravidian_group:0 "rádzskumári"
+ prince_male_dravidian_group_empire:0 "rádzskumár"
+ prince_female_dravidian_group_empire:0 "rádzskumári"
+
+ ### Muslim Dravidian / Muslim Indo-Aryan ###
+ ### Uses Iranian Titles
+ prince_muslim_male_dravidian_group:0 "$prince_male_iranian_group$"
+ prince_muslim_female_dravidian_group:0 "$prince_female_iranian_group$"
+ prince_muslim_male_dravidian_group_empire:0 "$prince_male_iranian_group_empire$"
+ prince_muslim_female_dravidian_group_empire:0 "$prince_female_iranian_group_empire$"
+
+## Imperial Prince ##
+ prince_empire:0 "koronaherceg"
+ princess_empire:0 "koronahercegnő"
+
+####################################################
+#Special titles
+ ecumenical_patriarch:0 "ökumenikus patriarcha"
+ ecumenical_matriarch:0 "ökumenikus matriarcha"
+ caliph:0 "kalifa"
+ archduke:0 "főherceg"
+ archduchess:0 "főhercegnő"
+ archduchess_spouse:0 "főhercegné" #Druzsba
+ archduchy:0 "főhercegség"
+ title_prince:0 "koronaherceg"
+ title_princess:0 "koronahercegnő"
+ title_princess_spouse:0 "hercegné" #Druzsba
+ title_principality:0 "hercegség"
+ swiss_confederation:0 "konföderáció"
+ title_high_king:0 "főkirály"
+ title_high_queen:0 "főkirálynő"
+ title_high_queen_spouse:0 "főkirályné" #Druzsba
+ title_high_kingdom:0 "főkirályság"
+ count_feudal_male_e_britannia:0 "earl"
+ count_feudal_female_e_britannia:0 "grófnő"
+ count_feudal_female_e_britannia_spouse:0 "grófné" #Druzsba
+ county_feudal_e_britannia:0 "earlség"
+ count_feudal_male_k_wales:0 "lord"
+ count_feudal_female_k_wales:0 "lady"
+ county_feudal_k_wales:0 "uradalom"
+ county_isle:0 "Isle"
+ duke_feudal_brittany:0 "$duke_feudal_male$" #Druzsba
+ duke_feudal_brittany_female:0 "$duke_feudal_female$" #Druzsba
+ duke_feudal_brittany_female_spouse:0 "$duke_feudal_female_spouse$" #Druzsba
+ duchy_feudal_brittany:0 "$duchy$"
+
+ dauphin_male_french:0 "dauphin"
+ dauphin_female_french:0 "dauphin"
+ dauphinate_french:0 "dauphinság"
+
+ king_feudal_male_k_ireland_irish:0 "főkirály"
+ king_feudal_female_k_ireland_irish:0 "főkirálynő"
+ king_feudal_female_k_ireland_irish_spouse:0 "főkirályné" #Druzsba
+ kingdom_feudal_k_ireland_irish:0 "főkirályság"
+ realm_priest_male:0 "[CHARACTER.GetCouncilTitle]"
+ realm_priest_female:0 "[CHARACTER.GetCouncilTitle]"
+ head_of_faith_male:0 "[CHARACTER.GetFaith.ReligiousHeadName|U]"
+ head_of_faith_female:0 "[CHARACTER.GetFaith.ReligiousHeadName|U]"
+
+### Berber ###
+# Feudal / Clan
+ baron_feudal_male_berber_group:0 "naváb"
+ baron_feudal_female_berber_group:0 "navába"
+ barony_feudal_berber_group:0 "bou"
+ count_feudal_male_berber_group:0 "wáli"
+ count_feudal_female_berber_group:0 "wália"
+ county_feudal_berber_group:0 "wilayah"
+ count_feudal_male_berber_group_independent:0 "sejk"
+ count_feudal_female_berber_group_independent:0 "sejkhat"
+ county_feudal_berber_group_independent:0 "sejkség"
+ duke_feudal_male_berber_group:0 "emír"
+ duke_feudal_female_berber_group:0 "emíra"
+ duchy_feudal_berber_group:0 "emírség"
+ king_feudal_male_berber_group:0 "al-Umara amir"
+ king_feudal_female_berber_group:0 "al-umara amira"
+ kingdom_feudal_berber_group:0 "nagyemírség"
+ emperor_feudal_male_berber_group:0 "al-muluk malik"
+ emperor_feudal_female_berber_group:0 "al-muluk malika"
+ empire_feudal_berber_group:0 "birodalom"
+# Tribal
+ baron_tribal_male_berber_group:0 "ravás"
+ baron_tribal_female_berber_group:0 "ravás"
+ count_tribal_male_berber_group:0 "sejk"
+ count_tribal_female_berber_group:0 "sejkhat"
+ county_tribal_berber_group:0 "sejkség"
+
+
+### Sahelian ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_sahelian_group:0 "horo"
+ baron_feudal_female_sahelian_group:0 "hora"
+ count_feudal_male_sahelian_group:0 "debegume"
+ count_feudal_female_sahelian_group:0 "debeguma"
+ duke_feudal_male_sahelian_group:0 "nyanyagume"
+ duke_feudal_female_sahelian_group:0 "nyanyaguma"
+ king_feudal_male_sahelian_group:0 "maghan"
+ king_feudal_female_sahelian_group:0 "magha"
+ emperor_feudal_male_sahelian_group:0 "kaya magha"
+ emperor_feudal_female_sahelian_group:0 "kaya magha"
+
+### Senegambian group ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_senegambian_group:0 "tigui"
+ baron_feudal_female_senegambian_group:0 "tigua"
+ count_feudal_male_senegambian_group:0 "geer"
+ count_feudal_female_senegambian_group:0 "geera"
+ duke_feudal_male_senegambian_group:0 "damel"
+ duke_feudal_female_senegambian_group:0 "damela"
+ king_feudal_male_senegambian_group:0 "simbago"
+ king_feudal_female_senegambian_group:0 "simbaga"
+ emperor_feudal_male_senegambian_group:0 "soma"
+ emperor_feudal_female_senegambian_group:0 "soma"
+
+### Yoruba group ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_yoruba_group:0 "uzama"
+ baron_feudal_female_yoruba_group:0 "uzama"
+ count_feudal_male_yoruba_group:0 "nana"
+ count_feudal_female_yoruba_group:0 "nana"
+ duke_feudal_male_yoruba_group:0 "ajapada"
+ duke_feudal_female_yoruba_group:0 "ajapada"
+ king_feudal_male_yoruba_group:0 "oba"
+ king_feudal_female_yoruba_group:0 "oba"
+ emperor_feudal_male_yoruba_group:0 "alafin"
+ emperor_feudal_female_yoruba_group:0 "alafin"
+
+### Somalian group ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_somalian_group:0 "akil"
+ baron_feudal_female_somalian_group:0 "akilad"
+ count_feudal_male_somalian_group:0 "islan"
+ count_feudal_female_somalian_group:0 "islanad"
+ duke_feudal_male_somalian_group:0 "gerad"
+ duke_feudal_female_somalian_group:0 "geradad"
+ king_tribal_male_somalian_group:0 "ughaz"
+ king_tribal_female_somalian_group:0 "ughazad"
+ king_feudal_male_somalian_group:0 "suldaan"
+ king_feudal_female_somalian_group:0 "suldaanad"
+ emperor_feudal_male_somalian_group:0 "boqor"
+ emperor_feudal_female_somalian_group:0 "boqorad"
+
+### Central African group ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_central_african_group:0 "chima chidibe"
+ baron_feudal_female_central_african_group:0 "chima chidibe"
+ count_feudal_male_central_african_group:0 "chima"
+ count_feudal_female_central_african_group:0 "chima"
+ duke_feudal_male_central_african_group:0 "galadima"
+ duke_feudal_female_central_african_group:0 "galadima"
+ king_feudal_male_central_african_group:0 "mai"
+ king_feudal_female_central_african_group:0 "gumsu"
+ emperor_feudal_male_central_african_group:0 "sultan"
+ emperor_feudal_female_central_african_group:0 "sultana"
+
+### Akan group ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_akan_group:0 "obaatan"
+ baron_feudal_female_akan_group:0 "obaatana"
+ count_feudal_male_akan_group:0 "nana"
+ count_feudal_female_akan_group:0 "nana"
+ duke_feudal_male_akan_group:0 "krontihene"
+ duke_feudal_female_akan_group:0 "krontihena"
+ king_feudal_male_akan_group:0 "omanhene"
+ king_feudal_female_akan_group:0 "omanhena"
+ emperor_feudal_male_akan_group:0 "akanhene"
+ emperor_feudal_female_akan_group:0 "akanhena"
+
+### Beja ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_beja:0 "omda"
+ baron_feudal_female_beja:0 "omda"
+ count_feudal_male_beja:0 "nazir"
+ count_feudal_female_beja:0 "nazira"
+ duke_feudal_male_beja:0 "emír"
+ duke_feudal_female_beja:0 "emíra"
+ king_feudal_male_beja:0 "malik"
+ king_feudal_female_beja:0 "malika"
+ emperor_feudal_male_beja:0 "szultán"
+ emperor_feudal_female_beja:0 "szultána"
+
+### Ethiopian ###
+# Feudal / Clan / Tribal
+ count_feudal_male_ethiopian:0 "rasa"
+ count_feudal_female_ethiopian:0 "woyzerit"
+ duke_feudal_male_ethiopian:0 "mesfin"
+ duke_feudal_female_ethiopian:0 "woyzero"
+ king_feudal_male_ethiopian:0 "negus"
+ king_feudal_female_ethiopian:0 "nigist"
+ emperor_feudal_male_ethiopian:0 "negusa negast"
+ emperor_feudal_female_ethiopian:0 "itege"
+
+### Hausa ###
+# Feudal / Clan / Tribal
+ baron_feudal_male_hausan:0 "gida"
+ baron_feudal_female_hausan:0 "gida"
+ count_feudal_male_hausan:0 "sarkin gadi"
+ count_feudal_female_hausan:0 "sarkina gadi"
+ duke_feudal_male_hausan:0 "galadima"
+ duke_feudal_female_hausan:0 "magajiya"
+ king_feudal_male_hausan:1 "sarkin"
+ king_feudal_female_hausan:1 "sarauniya"
+ emperor_feudal_male_hausan:1 "sarkin sarakuna"
+ emperor_feudal_female_hausan:1 "sarauniyar sarauniya"
+
+ ### Hungarian ###
+ # Feudal
+  baron_feudal_male_hungarian:0 "várispán"
+  baron_feudal_female_hungarian:0 "várispán-asszony"
+  barony_feudal_hungarian:0 "járás"
+  count_feudal_male_hungarian:0 "ispán"
+  count_feudal_female_hungarian:0 "ispánasszony"
+  county_feudal_hungarian:0 "vármegye"
+
+### Italic
+# Feudal
+ count_republic_latin_male:0 "Podesta"
+ count_republic_latin_female:0 "Podestaressa"
+
+ #Druzsba fordítása 2020-2022 - frissítve 2021.03.16

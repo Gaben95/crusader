@@ -1,0 +1,10 @@
+﻿l_english:
+ LV_HEADER:0 "Besorozott katonák"
+ LV_COUNTS:0 "[LevyView.GetLivingCount|0]/[LevyView.GetMaxCount|0]"
+ LV_FLAVOR:1 "A besorozott katonák jobbára szegényesen és esetlegesen felszerelt jobbágy milíciákból, haramiákból, helyi zsoldosokból és elszegényedett kisnemesekből állnak. Nagy létszámuk miatt minden hadsereg gerincét alkotják."
+ LV_RAISED:0 "[LevyView.GetRaisedCount|0] fő hadra fogva"
+ LV_UNRAISED:0 "Hadra fogható"
+ LV_MAINTENANCE:0 "Fenntartási költség: [gold_i][LevyView.GetMaintenanceCost|2] havonta"
+ LV_NO_COUNTERS:0 "A besorozott katonák semmilyen más egység\nellen nem tudnak [Concept('counter','ellentaktikák')|E] alkalmazni"
+
+ #Druzsba fordítása 2020-2022

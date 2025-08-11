@@ -1,0 +1,77 @@
+﻿l_english:
+
+ IS_AT_WAR_WITH_TRIGGER:0 "[Concept('war','Hadat')|E] visel [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ NOT_IS_AT_WAR_WITH_TRIGGER:0 "#bold Nem#! visel [Concept('war','hadat')|E] [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ I_AM_AT_WAR_WITH_TRIGGER:1 "[Concept('war','Hadat')|E] viselsz [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ NOT_I_AM_AT_WAR_TRIGGER:1 "#bold Nem#! viselsz [Concept('war','hadat')|E]"
+ NOT_I_AM_AT_WAR_WITH_TRIGGER:1 "#bold Nem#! viselsz [Concept('war','hadat')|E] [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ THEY_ARE_AT_WAR_WITH_TRIGGER:0 "[CHARACTER.GetShortUIName|V] [Concept('war','hadat')|E] visel [TARGET_CHARACTER.GetShortUIName|V] ellen"
+ NOT_THEY_ARE_AT_WAR_WITH_TRIGGER:0 "[CHARACTER.GetShortUIName|V] #bold nem#! visel [Concept('war','hadat')|E] [TARGET_CHARACTER.GetShortUIName|V] ellen"
+
+ IS_ALLIED_TO_TRIGGER:0 "[TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E]"
+ NOT_IS_ALLIED_TO_TRIGGER:0 "#bold Nem#! [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E]"
+ I_AM_ALLIED_TO_TRIGGER:1 "[TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] vagy"
+ NOT_I_AM_ALLIED_TO_TRIGGER:1 "#bold Nem#! vagy [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E]"
+ THEY_ARE_ALLIED_TO_TRIGGER:0 "[CHARACTER.GetShortUIName|V] [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E]"
+ NOT_THEY_ARE_ALLIED_TO_TRIGGER:0 "[CHARACTER.GetShortUIName|V] #bold nem#! [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E]"
+
+ IS_ALLIED_IN_WAR_GLOBAL:0 "[TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] egy [Concept('war','háborúban')|E]"
+ NOT_IS_ALLIED_IN_WAR_GLOBAL:0 "#bold Nem#! [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] egy [Concept('war','háborúban')|E]"
+ IS_ALLIED_IN_WAR_FIRST:1 "[TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] vagy egy [Concept('war','háborúban')|E]"
+ NOT_IS_ALLIED_IN_WAR_FIRST:1 "#bold Nem#! vagy [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] egy [Concept('war','háborúban')|E]"
+ IS_ALLIED_IN_WAR_THIRD:0 "[CHARACTER.GetShortUIName|V] [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] egy [Concept('war','háborúban')|E]"
+ NOT_IS_ALLIED_IN_WAR_THIRD:0 "[CHARACTER.GetShortUIName|V] #bold nem#! [TARGET_CHARACTER.GetShortUIName|V] [Concept('allied','szövetségese')|E] egy [Concept('war','háborúban')|E]"
+
+ THEY_ARE_LIEGE_OR_ABOVE:0 "[TARGET_CHARACTER.GetShortUIName|V] a hűbérura vagy a hűbérurának a hűbérura"
+ NOT_THEY_ARE_LIEGE_OR_ABOVE:0 "[TARGET_CHARACTER.GetShortUIName|V] #bold nem#! a hűbérura vagy a hűbérurának a hűbérura"
+ THEY_ARE_MY_LIEGE_OR_ABOVE:1 "[TARGET_CHARACTER.GetShortUIName|V] a [Concept('liege','hűbérurad')|E] vagy a hűbérurad hűbérura"
+ NOT_THEY_ARE_MY_LIEGE_OR_ABOVE:0 "[TARGET_CHARACTER.GetShortUIName|V] #bold nem#! a [Concept('liege','hűbérurad')|E] vagy a hűbérurad hűbérura"
+ THEY_ARE_THEIR_LIEGE_OR_ABOVE:0 "[TARGET_CHARACTER.GetShortUIName|V] [CHARACTER.GetShortUIName] [Concept('liege','hűbérura')|E] vagy a hűbérurának a hűbérura"
+ NOT_THEY_ARE_THEIR_LIEGE_OR_ABOVE:0 "[TARGET_CHARACTER.GetShortUIName|V] #bold nem#! [CHARACTER.GetShortUIName] [Concept('liege','hűbérura')|E] vagy a hűbérurának a hűbérura"
+
+ THEY_ARE_VASSAL_OR_BELOW:0 "[TARGET_CHARACTER.GetShortUIName|V] egy hűbéres"
+ NOT_THEY_ARE_VASSAL_OR_BELOW:0 "[TARGET_CHARACTER.GetShortUIName|V] #bold nem#! egy hűbéres"
+
+ IS_ATTRACTED_TO_WOMEN_TRIGGER:0 "A nőkhöz vonzódik"
+ NOT_IS_ATTRACTED_TO_WOMEN_TRIGGER:0 "#bold Nem#! vonzódik a nőkhöz"
+
+ IS_ATTRACTED_TO_MEN_TRIGGER:0 "A férfiakhoz vonzódik"
+ NOT_IS_ATTRACTED_TO_MEN_TRIGGER:0 "#bold Nem#! a férfiakhoz vonzódik"
+
+ HAS_SEXUALITY_TRIGGER:0 "$SEXUALITY|V$"
+
+ IS_ATTRACTED_TO:0 "[TARGET_CHARACTER.GetShortUIName] vonzó számára"
+ HAS_RELATION_CRUSH_ON_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a szerelme"
+ HAS_RELATION_BULLY_BY_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] gyötri"
+ num_of_relation_bully_trigger:1 "$COMPARATOR$ gyötrő, mint $NUM|V0$"
+ NUM_OF_RELATION_VICTIM_TRIGGER:1 "$COMPARATOR$ áldozat, mint $NUM|V0$"
+ HAS_RELATION_VICTIM_BY_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] gyötri"
+ NUM_OF_RELATION_LOVER_TRIGGER:1 "$COMPARATOR$ szerető, mint $NUM|V0$"
+ HAS_RELATION_RIVAL_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a riválisa"
+ NUM_OF_RELATION_RIVAL_TRIGGER:1 "$COMPARATOR$ rivális, mint $NUM|V0$"
+ NOT_NUM_OF_RELATION_RIVAL_TRIGGER:0 "Több [Concept('rivals','riválisra')|E] van szükséged"
+ NUM_OF_RELATION_NEMESIS_TRIGGER:1 "$COMPARATOR$ nemezis, mint $NUM|V0$"
+ HAS_RELATION_FRIEND_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a barátja"
+ NUM_OF_RELATION_FRIEND_TRIGGER:1 "$COMPARATOR$ barát, mint $NUM|V0$"
+ HAS_RELATION_LOVER_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a szeretője"
+ HAS_RELATION_BEST_FRIEND_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a legjobb barátja"
+ NUM_OF_RELATION_GUARDIAN_TRIGGER:1 "$COMPARATOR$ gyám, mint $NUM|V0$"
+ NUM_OF_RELATION_WARD_TRIGGER:1 "$COMPARATOR$ növendék, mint $NUM|V0$"
+ NUM_OF_RELATION_BEST_FRIEND_TRIGGER:1 "$COMPARATOR$ legjobb barát, mint $NUM|V0$"
+ NUM_OF_RELATION_CRUSH_TRIGGER:1 "$COMPARATOR$ szerelem, mint $NUM|V0$"
+ NUM_OF_RELATION_SOULMATE_TRIGGER:1 "$COMPARATOR$ lelkitárs, mint $NUM|V0$"
+ HAS_RELATION_POSSIBLE_PARENT_OF_TARGET:0 "Lehetséges, hogy [TARGET_CHARACTER.GetShortUIName] egyik szülője"
+
+ HAS_RELATION_NEMESIS_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a nemezise"
+ HAS_RELATION_SOULMATE_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] a lelkitársa"
+ HAS_RELATION_MENTOR_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] [CHARACTER.GetShortUIName] tanítója"
+ HAS_RELATION_GUARDIAN_OF_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] [CHARACTER.GetShortUIName] gyámja"
+
+ HAS_ANY_RELATION_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName] valamilyen módon kapcsolatban áll vele"
+ HAS_MOTHER_TRIGGER:0 "Van anyja"
+ HAS_FATHER_TRIGGER:0 "Van apja"
+
+ HAS_ARTIFACT_TRIGGER:0 "Egy kegytárgy van a birtokában"
+ NOT_HAS_ARTIFACT_TRIGGER:0 "Nincs kegytárgy a birtokában"
+
+ #Druzsba fordítása 2020-2022

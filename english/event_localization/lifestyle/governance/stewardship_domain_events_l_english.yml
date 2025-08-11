@@ -1,0 +1,585 @@
+﻿l_english:
+ #################
+ # Normal Events #
+ #################
+
+ # Guild Dispute, by Sean Hughes
+ stewardship_domain.1041.t:0 "Céhvita"
+ stewardship_domain.1041.desc:0 "[guild_county.GetName] fegyverkovácsainak és kereskedőinek küldöttei a színem elé kívántak járulni. A két céh hosszú ideje képtelen megállapodni a vasérc áráról, így most a grófság lakossága a segítségemet kérte, hogy tegyek igazságot a vitában.\n\nTitokban persze mindkét küldöttség megkeresett egy-egy számomra rendkívül kedvező ajánlattal, hogy így nyerjék el a támogatásomat."
+ stewardship_domain.1041.a:0 "Ha összedolgoznának, mindenki jól járna."
+ stewardship_domain.1041.a.success:0 "Sikerül rávennem a két céhet az együttműködésre"
+ stewardship_domain.1041.a.success.tt:0 "[guild_county.GetNameNoTier] céhei egymás támogatva működnek"
+ stewardship_domain.1041.a.failure:0 "Nem sikerül rávennem a céheket az egyességre"
+ stewardship_domain.1041.a.failure.tt:0 "[guild_county.GetNameNoTier] céhei képtelenek voltak megállapodni arról, hogy hogyan kezeljék a vas előállítását"
+ stewardship_domain.1041.b:0 "Csak a kovácsok tudják, megállapítani az érc valódi értékét..."
+ stewardship_domain.1041.b.flavor:0 "...ráadásul a fegyverkovácsok céhe ingyen fegyverekkel fogja ellátni a katonáimat!"
+ stewardship_domain.1041.c:0 "A kereskedelem a kalmárok tudománya..."
+ stewardship_domain.1041.c.flavor:0 "...ráadásul a kereskedők céhe meg fogja osztani velem a nyereség egy részét!"
+ stewardship_domain.1041.d:0 "[guild_county.GetNameNoTierNoTooltip] az #EMP enyém#!! Csak én dönthetek egy ilyen kérdésben!"
+
+ # Domineering Guild, by Sean Hughes
+ stewardship_domain.1042.t:0 "Egy uralkodó céh"
+ stewardship_domain.1042.desc:0 "[guild_county.GetNameNoTier] környékén egy ideje a [guild_county.Custom('Governance_1041_GuildType')] irányítja a vasérc árát.\n\nHatalmukat most arra használják, hogy egészen felháborító összegeket kérjenek el a termékeikért, mely egyedül a céhmesterek erszényét hízlalja, de minden más iparost és kalmárt elüldöz a vidékről."
+ stewardship_domain.1042.a:0 "Tárgyalásokba kezdesz velük, hogy engedjék lejjebb az áraikat."
+ stewardship_domain.1042.a.success:0 "A [guild_county.Custom('Governance_1041_GuildType')] lejjebb viszi az áraikat"
+ stewardship_domain.1042.a.failure:0 "A [guild_county.Custom('Governance_1041_GuildType')] nem hajlandó csökkenteni az áraikat"
+ stewardship_domain.1042.b:0 "Nem érdekel feltéve, hogy rendesen befizetik az adóikat..."
+ stewardship_domain.1042.c:0 "Ha nem tudnak tisztességesen kereskedni, akkor egyáltalán nem is fognak!"
+
+ # Granary Infestation, by Sean Hughes
+ stewardship_domain.1052.t:0 "Megdézsmált éléstárak"
+ stewardship_domain.1052.desc:0 "[target_county.GetNameNoTier] környékén több éléstárat is súlyosan megdézsmáltak különböző kártékony rágcsálók és ezzel gyakorlatilag az egész ott tárolt gabonát megsemmisítették. A közelben élő szabad földbirtokosok hozzám fordultak segítségért, mivel nem maradt semmijük, hogy elvessék jövőre.\n\nEbben a szörnyű helyzetben ezek a szerencsétlen földművelők gyakorlatilag bármilyen ajánlatot kénytelenek lesznek elfogadni tőlem."
+ stewardship_domain.1052.a:0 "Rengeteg gabonát tudok adni, ha a jobbágyaimmá lesznek..."
+ stewardship_domain.1052.b:0 "Megszánod őket és megnyitod előttük a magtárakat."
+ stewardship_domain.1052.c:0 "A szelíd [ROOT.Char.Custom('DefaultPriestTitlePlural')] támogassák őket."
+ stewardship_domain.1052.d:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('almoner'))] fog búzát osztani neki."
+
+ # Corrupt Tax Collector, by Sean Hughes
+ stewardship_domain.1053.t:0 "Egy erkölcstelen adószedő"
+ stewardship_domain.1053.desc:0 "Bizonyos következetlenségekre és ellentmondásosságokra lettem figyelmes miközben a jelentéseket olvasgattam [target_county.GetNameNoTier] adóztatásáról. Egészen biztos, hogy ezek a hibák nem származhatnak egyszerű emberi mulasztásból — valaki elsikkasztotta a vagyon egy részét!\n\nSajnos nagyon nehéz a rejtelmes elkövető nyomaiból megállapítani, hogy pontosan melyik adószedő a felelős."
+ stewardship_domain.1053.a:0 "Körültekintően kivizsgálód az esetet..."
+ stewardship_domain.1053.a.success:0 "Felfedezem a bűnöst és törvény elé állíttatom"
+ stewardship_domain.1053.a.failure:0 "A bűnös továbbra is elérhetetlen számomra"
+ stewardship_domain.1053.c:0 "A magad kezébe veszed [target_county.GetNameNoTierNoTooltip] adóztatásának ügyét."
+ stewardship_domain.1053.d:0 "Mindegyiküket kivégezteted és behívod az új adószedőket!"
+
+ # Culture Clash, by Sean Hughes
+ stewardship_domain.1073.t:0 "Népek találkozása"
+ stewardship_domain.1073.desc:0 "[target_county.GetName] lakosságának legnagyobb része [target_ruler.GetCulture.GetName|l] felmenőkkel rendelkezik. Mivel büszkék a hagyományaikra, így meglehetősen rosszul viselik, hogy egy hozzám hasonló idegent kell szolgálniuk, mikor szomszédom, [target_ruler.GetTitledFirstName][target_ruler.Custom('﻿HU_SHORT_TIER_ENDING')|L] ugyanazokkal szokásokkal és anyanyelvvel rendelkezik, mint ők maguk."
+ stewardship_domain.1073.a:0 "Tanulják meg [me.GetCulture.GetCultureHead.Custom('HU_Culture_Character_A_AZ')|l] [me.GetCulture.GetNameNoTooltip|l] kultúra felsőbbrendűségét!"
+ stewardship_domain.1073.a.success:0 "A közemberek átveszik [me.GetCulture.GetCultureHead.Custom('HU_Culture_Character_A_AZ')|l] [me.GetCulture.GetNameNoTooltip|l] szokásokat"
+ stewardship_domain.1073.a.failure:0 "A közemberek nem hajlandók civilizált módon viselkedni"
+ stewardship_domain.1073.c:0 "Nem érdekel, akár meg is tarthatják ostoba szokásaikat."
+ stewardship_domain.1073.c.warning:0 "Helyi kultúra megváltoztatásának sebessége: #N -75%#!"
+ stewardship_domain.1073.d:0 "Kit érdekelnek a parasztok?"
+
+ # Reduce revolt risk by being diligent, by Linnéa Thimrén
+ stewardship_domain.5031.t:0 "Egy grófság a bajban"
+ stewardship_domain.5031.desc:0 "Nehéz idők járnak [county.GetNameNoTier] grófságára. Egyik jelentés követi a másikat, melyek mind azt részletezik, hogy mennyire nehéz a helyzet azon a környéken és egyre többet hallani, hogy a parasztok arról súgdolóznak, hogy #EMP alternatív#! megoldást kell találniuk a problémákra..."
+ stewardship_domain.5031.a:0 "Személyesen kezeled a helyzetet."
+ stewardship_domain.5031.b:0 "Növeled az adók mértékét, hogy megbűntesd őket."
+
+ # Marshland Clearing, by Petter Vilberg
+ stewardship_domain.6001.t:0 "Lecsapolás"
+ stewardship_domain.6001.desc:0 "Néhány hónappal ezelőtt [baron.GetTitledFirstName][baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy bonyolult terv megvalósításába kezdett, mely során [barony.GetNameNoTier] közelében kívánta a mocsaras vidéket lecsapolni, hogy ott később egy település jöhessen létre. A nehéz szántás és a frissen ásott árkok idővel megszilárdítják a földet, de ez egy lassú folyamat.\n\n[baron.GetFirstName] nemrég a szolgálatomban álló [steward.GetCouncilTitle|l] részére küldött egy levelet, melyben azt kéri, hogy csökkentsük a katonai kötelezettségeit. Mivel nagyon igyekszik a munkát a következő aratás előtt befejezni, így jobb szeretne munkásokat toborozni katonák helyett."
+ stewardship_domain.6001.a:0 "Toborozz annyi parasztot, amennyire csak szükséged van, [baron.GetFirstNameNoTooltip]!"
+ stewardship_domain.6001.b:0 "Ez [county.GetNameNoTier] előnyére fog válni."
+ stewardship_domain.6001.c:0 "Nem lehet, a csatamezőkre rengeteg test kell idén!"
+
+ # Forest Clearing, by Petter Vilberg
+ stewardship_domain.6002.t:0 "Erdőírtás"
+ stewardship_domain.6002.desc:0 "Néhány hónappal ezelőtt [baron.GetTitledFirstName][baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] jelentős erdőírtásba kezdett [barony.GetNameNoTier] közelében, hogy helyet teremtsen egy új településnek. A fákat gyökerestül döntik ki, a megmaradt erdőkben utakat vágnak és a földet átalakítják.\n\n[baron.GetFirstName] nemrég a szolgálatomban álló [steward.GetCouncilTitle|l] részére küldött levelet, melyben azt kéri, hogy csökkentsük a katonai kötelezettségeit. Mivel nagyon szeretné a munkát befejezni a következő aratás előtt, így jobb szeretne munkásokat toborozni katonák helyett."
+
+ # Haggle with Masons, by Petter Vilberg
+ stewardship_domain.6011.t:0 "A kőmívesek ajánlata"
+ stewardship_domain.6011.desc:0 "Egy kőmíves céh telepedett le [county.GetNameNoTier] határain belül. Sokat fog segíteni a régió fejlődésében, ha ilyen tanult iparosok állnának a személyes szolgálatomba."
+ stewardship_domain.6011.a:0 "Megállapodok a kőmívesek vezetőjével."
+ stewardship_domain_6011_great_deal:0 "Egy nagyszerű megállapodás"
+ stewardship_domain.6011.offer_tt:0 "A javaslat számomra:"
+ stewardship_domain_6011_fair_deal:0 "Egy igazságos megállapodás"
+ stewardship_domain_6011_bad_deal:0 "Egy szerencsétlen megállapodás"
+ stewardship_domain.6011.b:1 "[steward.GetTitledFirstNameNoTooltip][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L], intézd el, hogy a szolgálatomba álljanak!"
+ stewardship_domain.6011.c:0 "Minek kellenének ők nekem, ha vannak parasztjaim?"
+
+ stewardship_domain.6012.desc:0 "A kőmívesek vezetője eleinte semmilyen megállapodást nem kívánt elfogadni a céh nevében, mígnem elmagyaráztam neki, hogy mennyire jól járnánk ezzel mindketten."
+ stewardship_domain.6012.a:0 "Még csak meg sem kellett fenyegetnem!"
+
+ stewardship_domain.6013.desc:0 "Egy hosszú meghallgatás után a kőmívesek vezetője nem hajladó többet engedni.\n\n — Ennél kevesebbért már meg sem lehet csinálni."
+ stewardship_domain.6013.a:0 " — Akkor ha jól értem, megállapodtunk."
+ stewardship_domain.6013.b:0 "Biztos vagyok benne, hogy találok olcsóbb kőmíveseket."
+
+ stewardship_domain.6014.desc:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], ezzel a kijelentéssel vérig sért engem és az egész szakmát! A kőmívesek vezetője egyáltalán nem elégedett az ajánlatta.  — Sőt, az árak egyre feljebb mennek. Ez egyszerűen a munka bére, természetesen. Biztos vagyok benne, méltóságod megérti ezt."
+ stewardship_domain.6014.a:0 " — Tökéletesen értem."
+ stewardship_domain.6014.b:1 "[county.GetTitleTierName] népe nekem szolgál, így a céhek is!"
+
+ stewardship_domain.6015.desc:1 "A kőmívesek vezetője bizonyára jól érezte magát [steward.GetFirstName] [steward.GetCouncilTitle|l] társaságában, mivel olyan ajánlatot hozott a kőmívesektől, amire nem is számítottam."
+ stewardship_domain.6015.a:0 "Ennél sokkal jobban én sem tudtam volna intézni!"
+
+ stewardship_domain.6016.desc:0 "[steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L] visszatért a kőmíves céh ajánlatával.\n\n — Átolvastam a feljegyzéseiket, [ROOT.Char.Custom('RandomMyLadyLord')|U] és úgy vélem, hogy ennél kedvezőbb feltételeket már nem lehet elérni."
+ stewardship_domain.6016.a:0 "Ez így jól hangzik."
+ stewardship_domain.6016.b:0 "Ostobaság volt téged küldeni, [steward.GetFirstNameNoTooltip]!"
+
+ stewardship_domain.6017.desc:0 " — A tárgyalások nem teljesen a... tervnek megfelelően haladtak, [ROOT.Char.Custom('RandomMyLadyLord')|U] — mondja [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('steward'))|U] mentegetőzve. — Azonban lenne egy ajánlatom méltóságod számára, ha már a kőmívesek céhe nem hajlandó szóba állni velem többet."
+ stewardship_domain.6017.a:0 "El kell fogadnom, amit a szolgálóim elértek."
+ stewardship_domain.6017.b:0 "Majd én beszélek velük! Utasítani fogom őket!"
+
+
+ ##################
+ # Special Events #
+ ##################
+
+ # Bad harvest, by Linnéa Thimrén and Sean Hughes
+ stewardship_domain_special.1001.t:0 "Aratás [development_county.GetNameNoTier|U] grófságában"
+ stewardship_domain_special.1001.desc:0 "Nehéz időket élünk és [county_holder.Custom2('MyCharacterIntroduction', ROOT.Char)] földjei [development_county.GetNameNoTier] közelében különösen sokat szenvedtek mostanában.\n\nMiközben egyik jelentés követi a másikat, mely arról számol be, hogy mennyire rossz eredményeket hozott az idei aratás, komolyan elgondolkoztam azon, hogy mikor és hogyan fogom megkapni az engem illető adókat idén..."
+ stewardship_domain_special.1001.a:0 "Kivizsgálod a grófság problémáit."
+ stewardship_domain_special.1001.a.tt:0 "[development_county.GetNameNoTier|U] sorsa a kezedbe kerül..."
+ stewardship_domain_special.1001.b:0 "Erővel veszel el, ami jár neked!"
+ stewardship_domain_special.1001.c:0 "Ez [county_holder.GetFirstNameNoTooltip] felelőssége, nem az enyém."
+
+ stewardship_domain_special.1002.desc:0 "Úgy tűnik, hogy [development_county.GetName] balsorsát részben rossz döntéseknek köszönheti. A földeket nem szántották fel rendesen, rossz időben vetettek és a legelők egy részét teljesen kimerítették."
+ stewardship_domain_special.1002.desc.repentant:1 "\n\n[county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] bűnbánóan áll előttem és a kezét tördeli. — [ROOT.Char.Custom2('RelationToMeAddress', county_holder)|U] kérem, adjon nekem még egy esélyt! Még rendbe tudom hozni, esküszöm!"
+ stewardship_domain_special.1002.desc.uncaring:0 "\n\n[county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] unott arccal áll előttem, látszólag egyáltalán nem mozgatja meg a helyzet. — Majd a parasztok megoldják. Idővel biztosan. Mindig ez van. Ez a dolguk, tán igaz?"
+ stewardship_domain_special.1002.desc.blaming:0 "\n\n[county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] idegesen áll előttem, a helyzet egyértelműen felzaklatta. — Hogy voltak képesek az a parasztok ennyire elrontani mindent? Földtúrók! Csak ehhez értenek!"
+
+ stewardship_domain_special.1002.a:0 "Téged hibáztatlek ezért, [county_holder.GetFirstNameNoTooltip]."
+ stewardship_domain_special.1002.a.success:0 "[county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] és én mindketten tanulunk a hibáiból"
+ stewardship_domain_special.1002.a.failure:0 "[county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem képes megoldani a problémákat [development_county.GetNameNoTier] területén"
+ stewardship_domain_special.1002.b:0 "Én személyesen fogom megoldani ezt, kerül, amibe kerül!"
+ stewardship_domain_special.1002.b.success:0 "Sikerül megoldanom a problémákat [development_county.GetNameNoTier] területén"
+ stewardship_domain_special.1002.b.failure:0 "Nem sikerül megoldanom a problémákat [development_county.GetNameNoTier] területén"
+ stewardship_domain_special.1002.c:0 "Elvesztetted a követelésedet [development_county.GetNameNoTierNoTooltip] címéért!"
+ stewardship_domain_special.1002.c.tt:0 "Elveszed [development_county.GetNameNoTier] grófságát [county_holder.GetFirstName] karakterétől"
+
+ stewardship_domain_special.1003.desc:1 " — Hálásan köszönöm, hogy hitt bennem, [ROOT.Char.Custom2('RelationToMeAddress', county_holder)]!\n\n[county_holder.Custom2('MyCharacterIntroduction', ROOT.Char)|U] végül sikeresen megoldotta a helyzetet, amibe belekeveredett. Időnkét az a legjobb döntés, ha az ember megbízik mások rátermettségében és megpróbál tanulni tőlük!"
+ stewardship_domain_special.1003.a:0 "Meséld el részletesen, hogy hogyan csináltad!"
+
+ stewardship_domain_special.1004.desc:0 "A jelentések [development_county.GetNameNoTier] helyzetéről egyre csak rosszabbak lettek és hamar egyértelművé vált, hogy [county_holder.GetTitledFirstName][county_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] csak tovább rontott az amúgy is katasztrofális állapotokon."
+ stewardship_domain_special.1004.a:0 "Miféle [county_holder.GetTitleTierName] ez a [county_holder.GetWomanMan|l]?!"
+
+ stewardship_domain_special.1005.desc:0 "Miközben szememet az irányításom alatt a virágzó és megújuló [development_county.GetNameNoTier] földjein járatom, képtelen vagyok nem büszkeséget érezni azért, ami elértem. Kiváló módja a tanulásnak, ha az ember időnként átveszi az irányítást kisebb problémák felett!"
+ stewardship_domain_special.1005.a:0 "Ez a tudás még nagy hasznomra fog válni!"
+
+ stewardship_domain_special.1006.desc:0 "Nem számít, mivel próbálkozom, a helyzet [development_county.GetNameNoTier] közelében nem változik. Talán nem annyira rossz, mint korábban, ám egyelőre fogalmam sincs, hogy hogyan bírkozzak meg a többi előttem álló feladattal."
+ stewardship_domain_special.1006.a:0 "Nos, nem lehet mindig sikeres az ember..."
+
+ # Charter fair, by Linnéa Thimrén
+ stewardship_domain_special.1101.t:0 "Vásár [county.GetNameNoTierNoTooltip|U] grófságában"
+ stewardship_domain_special.1101.desc:0 "[county.GetNameNoTier] közelében van egy nagy mező, mely tökéletes helyszín lenne egy nagy, éves vásár számára.\n\nKét helyi nemes, [local_baron.GetTitledFirstName][local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [second_local_baron.GetTitledFirstName][second_local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] is hozzám fordult, hogy megkapja a kizárólagos jogot a várás megtartására a nevemben."
+ stewardship_domain_special.1101.a:0 "A jogokat [second_barony.GetNameNoTierNoTooltip] [second_barony.Custom('BaronyTownType')]a fogja megkapni."
+ stewardship_domain_special.1101.all_goes_well:0 "Ha minden jól megy, akkor:"
+ stewardship_domain_special.1101.b:0 "A jogokat [barony.GetNameNoTierNoTooltip] [local_baron.GetFaith.HouseOfWorship]a fogja megkapni."
+ stewardship_domain_special.1101.c:0 "A mező legyen inkább legelő."
+
+ stewardship_domain_special.1102.desc:0 "[second_local_baron.GetTitledFirstName][second_local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] a világ minden tájáról hozatott termékekkel járul elém; a selyemút letávolabbi államásairól származó szövetekkel, helyben termeszthető gabonafélékkel és a kelet varázslatos találmányaival...\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U], mely termékeket óhajtja méltóságod, hogy előnyben részesítsünk a vásáron?"
+ stewardship_domain_special.1102.a:0 "Annyi selymet hozatunk be, amennyit csak tudunk!"
+ stewardship_domain_special.1102.a.tt:0 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha a vidék békés és gazdag"
+ stewardship_domain_special.1102.b:0 "A helyi gabonafélékre fogunk koncentrálni!"
+ stewardship_domain_special.1102.b.tt:0 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha a vidék sok viszontagságon ment keresztül az utóbbi időben"
+ stewardship_domain_special.1102.c:0 "A varázslatos találmányok legyenek a középpontban!"
+ stewardship_domain_special.1102.c.tt:0 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha a vidéken alacsony a fejlettség"
+
+ stewardship_domain_special.1103.desc_silk:0 "A finom selymek felkeltették [county.GetNameNoTier] gazdag népének az érdeklődését és a vásárra csalogatták őket, nyomukban természetesen a parasztokkal együtt — ez a hét az ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1103.desc_crops:0 "A rengeteg élelem a vásárra csalogatta a parasztokat és azok kiváló minősége miatt később is visszatértek a az árusokhoz — ez a hét az ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1103.desc_technology:0 "A varázslatos találmányok mindenkit a vásárra csalogattak és a termékek kiváló minősége miatt később is visszatértek az árusokhoz — ez a hét az ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1103.a:0 "Megadom az engedélyt, hogy évente megismételd ezt mostantól."
+
+ stewardship_domain_special.1104.desc_silk:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mihez kezdjünk ezzel a rengeteg selyemmel?\n\nÚgy tűnik, nem volt elég nagy a kereslet a vidéken a selyemre, így a rengeteg drága szövet [second_local_baron.GetTitledFirstName][second_local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] nyakán maradt."
+ stewardship_domain_special.1104.desc_crops:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], a rengeteg gabona kezd megpenészedni. Mégis mihez kezdjünk vele?\n\nÚgy tűnik, nem volt elég nagy a kereslet a vidéken a helyi gabonákra, így annak legnagyobb része [second_local_baron.GetTitledFirstName][second_local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] nyakán maradt."
+ stewardship_domain_special.1104.desc_technology:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mihez kezdjünk ezzel a sok vacakkal?\n\nÚgy tűnik, nem volt elég nagy a kereslet a keleti világ csodái iránt a vidéken, így azok legnagyobb része [second_local_baron.GetTitledFirstName][second_local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] nyakán maradt."
+ stewardship_domain_special.1104.a:0 "A kezdés nem volt tökéletes, de helyiek biztosan megbírkóznak vele mostantól!"
+
+ stewardship_domain_special.1105.desc:0 "[local_baron.GetTitledFirstName][local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] a világ minden tájáról hozatott termékekkel járul elém; kegytárgyakkal a szent városokból, a helyi [local_baron.GetFaith.DevoteeMalePlural|l] és [local_baron.GetFaith.DevoteeFemalePlural|l] által termelt ételekkel és távoli vidékek más csodáival...\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U], mely termékeket óhajtja méltóságod, hogy előnyben részesítsünk a vásáron?"
+ stewardship_domain_special.1105.a:0 "A helyi szentek előtt fogunk tisztelegni a kegytárgyakkal!"
+ stewardship_domain_special.1105.a.tt:1 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha erősen ég bennük a vallási buzgalom"
+ stewardship_domain_special.1105.b:0 "Legyen annyi étel, amennyi csak lehet!"
+ stewardship_domain_special.1105.b.tt:0 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha a vidék komoly támogatásra szorul"
+ stewardship_domain_special.1105.c:0 "Ha bemutatunk más vallásokat, akkor lassan csökkeni fog az érdeklődés irántuk!"
+ stewardship_domain_special.1105.c.tt:1 "Az emberek abban az esetben fognak komoly érdeklődést mutatni, ha csak gyengén ég bennük a vallási buzgalom"
+
+ stewardship_domain_special.1106.desc_religious_objects:0 "A kegytárgyak a szent városokból a vásárra csalogatták az embereket és a termékek kiváló minősége miatt később is visszatértek az árusokhoz — ez a hét a jámbor ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1106.desc_religious_food:0 "A helyi [local_baron.GetFaith.DevoteeMalePlural|l] és [local_baron.GetFaith.DevoteeFemalePlural|l] által termelt élelemből vették a legtöbbet a vásárra érkezők — ez a hét a jámbor ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1106.desc_religious_other:0 "Ahogy [county.GetNameNoTier] népe lassan megismerkedett az idegen vallásokkal, úgy kezdte egyre jobban értékelni a saját közösségét és szokásait — ez a hét a jámbor ünneplésről és a kereskedelemről szólt!"
+ stewardship_domain_special.1106.a:0 "Megadom az engedélyt, hogy évente megismételd ezt mostantól."
+
+ stewardship_domain_special.1107.desc_religious_objects:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mihez kezdjünk ezzel a rengeteg ájtatos kacattal?\n\nÚgy tűnik, nem volt akkora a kereslet a kegytárgyak iránt, mint reméltem, így azok legnagyobb része [local_baron.GetTitledFirstName][local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] nyakán maradt."
+ stewardship_domain_special.1107.desc_religious_food:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mihez kezdjünk ezzel a rengeteg étellel?\n\nÚgy tűnik, hogy a helyi [local_baron.GetFaith.DevoteeMalePlural|l] és [local_baron.GetFaith.DevoteeFemalePlural] által készített ételeken már csak egy csoda segíthet — szinte senki nem vett ezekből."
+ stewardship_domain_special.1107.desc_religious_other:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mihez kezdjünk ezzel a rengeteg istentelen kacattal?\n\nAz idegen tárgyak csak elijesztették a népeket — inkább el sem jöttek a vásárra. [local_baron.GetTitledFirstName][local_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] idővel utasítást kapott, hogy égessen el mindent, de már ez sem segített a problémán."
+ stewardship_domain_special.1107.a:0 "A kezdés nem volt tökéletes, de helyiek biztosan megbírkóznak vele mostantól!"
+
+
+ # Building a Road chain, by Petter Vilberg
+ stewardship_domain_special.1301.increase_road_progress_1:0 "Az #V úthálózat építése#! by #P 1#! egységet halad előre"
+ stewardship_domain_special.1301.increase_road_progress_2:0 "Az #V úthálózat építése#! by #P 2#! egységet halad előre"
+ stewardship_domain_special.1301.increase_road_quality_1:0 "Az #V épülő úthálózat minősége#! #P 1#! egységgel javul"
+ stewardship_domain_special.1301.increase_road_quality_2:0 "Az #V épülő úthálózat minősége#! #P 2#! egységgel javul"
+ stewardship_domain_special.1301.decrease_road_quality_1:0 "Az #V épülő úthálózat minősége#! #P 1#! egységgel romlik"
+
+ stewardship_domain_special.1301.t:0 "Az úthálózat"
+ stewardship_domain_special.1301.steward_opening:0 "A kincstárnokom, [steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L] szerint"
+ stewardship_domain_special.1301.no_steward_opening:0 "Az állam polgármesterei szerint"
+ stewardship_domain_special.1301.desc:0 "[project_county.GetNameNoTier] területén azonnal új utakra van szükség, különben szinte lehetetlenség lesz átutazni a régión. A régi utak egy része teljesen használhatatlan, sőt néhány esetben veszélyes is!\n\nEgy helyi közember, [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] nevét említették többen, mint alkalmas jelölt az építkezések vezetésére."
+ stewardship_domain_special.1301.a:0 "Legyen kész."
+ stewardship_domain_special.1301.a.peasant_leader_tt:0 "A munkálatok elkezdődnek [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] vezetésével"
+ stewardship_domain_special.1301.b:0 "A kincstárnokom majd felügyeli az egészet."
+ stewardship_domain_special.1301.a.steward_tt:0 "A munkálatos elkezdődnek [steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L] vezetésével"
+ stewardship_domain_special.1301.c:0 "Az őseinknek jók voltak azok az utak!"
+ stewardship_domain_special.1301.c.tt:0 "És nekünk is elég jók lesznek!"
+
+
+ stewardship_domain_special.1311.t:0 "Az úthálózat — Egy távoli birtok"
+ stewardship_domain_special.1311.desc:0 "Az út építése [project_county.GetNameNoTier] területén jól halad, ám a következő szakasz egy dombon keresztül vezet és egyenlő távolságra esik két településtől is.\n\nEgyik falu lakossága sem szívesen szolgáltatná a munkásokat, sőt igazán abban sem biztos senki, hogy a dombon túl elterülő földek kinek a birtokában állnak!"
+ stewardship_domain_special.1311.a:0 "Akkor mindkét faluból követeljük a munkásokat."
+ stewardship_domain_special.1311.b:0 "Magam fogok fizetni a munkáért."
+ stewardship_domain_special.1311.c:0 "Ha egy birtok tulajdonjoga bizonytalan, akkor természetesen az enyém!"
+
+ stewardship_domain_special.1312.t:0 "Az úthálózat — Rendszeres használat"
+ stewardship_domain_special.1312.desc:0 "Még be sem fejeződött a munka, de a kereskedők már az új utak menték szelik át [project_county.GetNameNoTier] vidékét.\n\n[project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] azt javasolja, hogy azok, akik használatba veszik az utat, jobban tennék, ha hozzájárulnának az építkezéshez."
+ stewardship_domain_special.1312.a:0 "Vagy hozzájárulhatnának a kincstáramhoz."
+ stewardship_domain_special.1312.b:0 "Milyen eredeti ötlet... nagyon tetszik!"
+
+ stewardship_domain_special.1313.t:0 "Az úthálózat — Haramiák"
+ stewardship_domain_special.1313.desc:0 "Még egy befejezetlen úton is lehetnek útonállok úgy tűnik. [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] az utóbbi időben gyakran szembesül azzal a problémával, hogy az ellátmány és a felszerelés soha nem érkezik meg, valamint hogy  munkások félnek hátra hagyni a falvaikat. Ha így mennek a dolgok, akkor [project_county.GetNameNoTier] területén az útak soha nem fognak elkészülni."
+ stewardship_domain_special.1313.a:0 "Álljanak őrök az útak mentén."
+ stewardship_domain_special.1313.b:0 "Nem érdekel. #EMP Legyen. Kész. Az. Út.#!"
+
+ stewardship_domain_special.1314.t:0 "Az úthálózat — Menetelő bocskorok"
+ stewardship_domain_special.1314.war:0 "A mostani háború miatt a katonák már gyakran használják az úthálózat elkészült szakaszait [project_county.GetNameNoTier] területén, hogy gyorsabban tudjanak haladni."
+ stewardship_domain_special.1314.end:0 "\n\nÍgy az már most több helyen megsérült. [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] állítása szerint a munkásainak még többet kell megfeszítve dolgozniuk, hogy megerősítsék az utat a befejezése előtt."
+ stewardship_domain_special.1314.a:0 "Nem éri meg a vesződséget."
+ stewardship_domain_special.1314.b:0 "Sajnálatos, de szükséges."
+
+ stewardship_domain_special.1315.t:0 "Az úthálózat — Menetelő bocskorok"
+ stewardship_domain_special.1315.end:0 "\n\nSzerencsére pont ez a fajta intenzív igénybevétel az, ami szükséges ahhoz, hogy az új utak alatt a földet összedöngöljék! Ha minden jól megy, a katonák többsége hamarosan ugyanerre fog hazafelé is menetelni."
+ stewardship_domain_special.1315.a:0 "Irány a csatamező!"
+ stewardship_domain_special.1315.b:0 "Úgy fognak menetelni, ahogy [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] parancsolja nekik."
+
+ stewardship_domain_special.1316.t:0 "Az úthálózat — Támogatott fejlesztések"
+ stewardship_domain_special.1316.desc:0 "[project_county.GetNameNoTier] közeléből a helyi kereskedő céh tagjai rendkívül hasznosnak vélik az úthálózat már befejezett szakaszait, így úgy határoztak, hogy adományukkal fogják támogatni az építkezés kibővítését."
+ stewardship_domain_special.1316.a:0 "Ez hasznos lesz az utak számára."
+ stewardship_domain_special.1316.b:0 "Ez hasznos lesz a kincstáram számára."
+
+ stewardship_domain_special.1317.t:0 "Az úthálózat — Egy fogadó"
+ stewardship_domain_special.1317.desc:0 "[project_county.GetNameNoTier] területén az úthálózat építése során nem várt probléma adódott. [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] jelentése szerint a munkások összefogtak egy leendő fogadóssal és hogy átmenetileg megszabaduljnak a mindennapok gondjaitól — a többi utazóval együtt — úgy határoztak, hogy egy útmenti fogadók építenek."
+ stewardship_domain_special.1317.a:0 "Ami természetesen az én tulajdonom."
+ stewardship_domain_special.1317.b:0 "Azonnal térjenek vissza a munkához!"
+
+ stewardship_domain_special.1318.t:0 "Az úthálózat — Eredmények"
+ stewardship_domain_special.1318.desc:0 "[project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] állítása szerint a munka [project_county.GetNameNoTier] területén kifejezetten jól halad.\n\n — A talaj szilárdabb és kevesebb az emelkedő, mint azt korábban gondoltuk, [ROOT.Char.Custom('RandomMyLadyLord')|U]."
+ stewardship_domain_special.1318.a:0 "Legyenek még hosszabbak az útak!"
+ stewardship_domain_special.1318.b:0 "Minden pontosan úgy halad, ahogy reméltem."
+ stewardship_domain_special.1318.c:0 "Kiváló alkalom, hogy csökkentsük a költségeket!"
+
+ stewardship_domain_special.1319.t:0 "Az úthálózat — A munkamódszerek"
+ stewardship_domain_special.1319.desc:0 "A kincstárnok egészen meg van lepődve. — Nemrégiben személyesen látogattam el az utak építésére [project_county.GetNameNoTier] vidékén, és meglepetésemre az otthani parasztok sokkal hatékonyabban dolgoznak, mint azt korábban sejteni véltem... még akár én is tanulhatnék pár dolgot tőlük."
+ stewardship_domain_special.1319.a:0 "Fel tudjuk ezt a tudást máshol is használni?"
+ stewardship_domain_special.1319.b:0 "Parasztoktól tanulni? Még a gondolat is undorító."
+
+ stewardship_domain_special.1320.t:0 "Az úthálózat — [peasant_leader.GetTitledFirstNameNoTooltip][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] szaktudása"
+ stewardship_domain_special.1320.desc:0 "Nem gyakran történik meg, hogy egy közember csak úgy hozzám beszélhet, ám ezúttal [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] ad nekem jelentést az építkezésről [project_county.GetNameNoTier] területén.\n\n — Méltóságos [Select_CString(ROOT.Char.IsFemale, 'úrnőm','uram')], bár az volt az eredeti terv, hogy az út ezen a mezőn keresztül halad tovább, ám mivel én elég jól ismerem a helyi talajt, ha nem haragszik meg hatalmasságod alantos lényem pimasz kérése miatt de— de esetleg tehetnénk-e egy kerülő utat a közeli erdőn keresztül?"
+ stewardship_domain_special.1320.a:0 "Bízom a döntésedben."
+ stewardship_domain_special.1320.b:0 "Túl messze van és túl drága. Mindent a tervek szerint akarok."
+
+ stewardship_domain_special.1321.t:0 "Az úthálózat — A hozzáértés hiánya"
+ stewardship_domain_special.1321.desc:0 " — Hiába mondom nekik, hogy egyenesen haladjunk tovább a mezőn keresztül, [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] csak erősködik, hogy tegyünk egy kitértőt a közeli erdőn át — mondja [steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L], akit láthatóan felzaklatott a munka [project_county.GetNameNoTier] területén.\n\nAzonban, [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] továbbra is kitart az álláspontja mellett — az ottani föld túlságosan egyenletlen és nem elég tömör, méltóságos [Select_CString(ROOT.Char.IsFemale, 'úrnőm','uram')]! Az erdőn át sokkal jobb lenne."
+ stewardship_domain_special.1321.a:0 "Tudd, hogy hol a helyed, paraszt!"
+ stewardship_domain_special.1321.b:0 "Úgy tűnik [peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] tényleg jobban tudja..."
+
+ stewardship_domain_special.1391.t:0 "Az úthálózat — Vezető nélkül"
+ stewardship_domain_special.1391.desc:0 "[project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] hiányában az építkezés [project_county.GetNameNoTier] területén felügyelet nélkül, szervezetlenül halad. Ha azt szeretném, hogy valaha egyszer befejeződjön, akkor találnom kell valakit, aki átveszi az irányítást."
+ stewardship_domain_special.1391.a:0 "[peasant_leader.GetTitledFirstName][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] megfelelő lehet a feladatra."
+ stewardship_domain_special.1391.b:0 "Itt az idő, hogy [steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L] átvegye az irányítást."
+
+ stewardship_domain_special.1392.t:0 "Az úthálózat — Csökkenteni a veszteségeket"
+ stewardship_domain_special.1392.desc:0 "[project_county.GetNameNoTier] elvesztése miatt az ottani utak befejezése nem sok hasznot jelentene nekem. Legalább az építkezésre beszedett adók már a kincstáramban vannak, így nem lesznek elpazarolva az úthálózatra."
+ stewardship_domain_special.1392.a:0 "Legalább ennyi maradt."
+
+ stewardship_domain_special.1396.t:0 "Az út vége"
+ stewardship_domain_special.1396.desc:0 "Az úthálózat [project_county.GetNameNoTier] területén végre elkészült.\n\n — Kifejezetten... hasznos — állapítja meg [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L]."
+ stewardship_domain_special.1396.a:0 "Nem kell, hogy az utak fényűzők legyenek. Ez is elég."
+
+ stewardship_domain_special.1397.desc:0 "Az úthálózat [project_county.GetNameNoTier] területén végre elkészült.\n\n — Mindenki ezeken az utakon keresztül fog eljutni oda, ahová szeretne a következő évtizedekben — mondja [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] nekem."
+ stewardship_domain_special.1397.a:0 "Már várom, hogy lássuk az eredményeit!"
+ stewardship_domain_special.1397.b:0 "[peasant_leader.GetTitledFirstNameNoTooltip][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')]! Lenne még munka számodra!"
+
+ stewardship_domain_special.1398.desc:0 "Az úthálózat [project_county.GetNameNoTier] területén végre elkészült.\n\n — Ezek az utak lesznek a vidék lüktető erei még generációkon keresztül! — közli velem [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] ünnepélyesen, nem kevés büszkeséggel a hangjában."
+ stewardship_domain_special.1398.a:0 "Már várom, hogy lássuk az eredményeit!"
+ stewardship_domain_special.1398.b:0 "[peasant_leader.GetTitledFirstNameNoTooltip][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')]! Lenne még munka számodra!"
+
+ stewardship_domain_special.1399.desc:0 "Az úthálózat [project_county.GetNameNoTier] területén végre elkészült.\n\n — Méltóságod, ha nem bánja, hogy ezt mondom, de úgy vélem, ezek itt az állam legjobb útjai! — mondja [project_leader.GetTitledFirstName][project_leader.Custom('﻿HU_SHORT_TIER_ENDING')] büszkén."
+ stewardship_domain_special.1399.a:0 "Már várom, hogy lássuk az eredményeit!"
+ stewardship_domain_special.1399.b:0 "[peasant_leader.GetTitledFirstNameNoTooltip][peasant_leader.Custom('﻿HU_SHORT_TIER_ENDING')]! Lenne még munka számodra!"
+
+ # A Missing Village, by Petter Vilberg
+ stewardship_domain_special.1401.t:0 "Az elveszett falu"
+ stewardship_domain_special.1401.desc:0 "Egyetlen gyerta pislákoló fényénél olvasom az egyik főkönyvet, amikor az ujjam megakad az egyik tételen. Valami itt nincs rendben... Ahogy előkeresem a korábbi feljegyzéseket [county.GetNameNoTier] kapcsán, meg is találom, hogy mi az.\n\nMár világos, mint a nap! Úgy tűnik egy egész falu kimaradt a legutóbbi adószedés során!"
+ stewardship_domain_special.1401.a:0 "[county.GetNameNoTierNoTooltip] adószedőjének ki kell derítenie, mi történt!"
+ stewardship_domain_special.1401.a.tt:0 "Az adószedő fogja vezetni a kivizsgálást"
+ stewardship_domain_special.1401.b:0 "Személyesen fogom meglátogatni a falvat."
+ stewardship_domain_special.1401.b.tt:0 "Én fogom vezetni a kivizsgálást"
+ stewardship_domain_special.1401.c:0 "Minden nap tűnnek el falvak. Mit számít ez?"
+
+ stewardship_domain_special.1411.desc:0 "[collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L], [county.GetNameNoTier] adószedője sokáig győzködött és próbált rávenni, hogy meglátogassam vele az "elveszett falut" személyesen.\n\nTöbb napnyi utazás után végül belovagolok a településre. Pontosan úgy néz ki, mint bármelyik másik vidéki porfészek. [collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L] ettől függetlenül tovább erősködik. — Hadd vezessem méltóságodat körbe! Alázatosan kérem. Ez a hely az otthonom."
+ stewardship_domain_special.1411.a:0 "Legyen így, mutasd, mit kell látnom."
+ stewardship_domain_special.1411.a.tt:0 "[collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L] körbevezet a faluban"
+ stewardship_domain_special.1411.b:0 "Elég időmet pazaroltad már el!"
+ stewardship_domain_special.1411.b.tt:0 "Egyáltalán minek jöttem ide!?"
+
+ stewardship_domain_special.1412.desc:0 "A testőrségem kíséretében távozom, miközben a hátunk mögött [collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L] teste lassan lengedezik a falu főtere felett. Az utolsó házak mellett haladunk el, amikor egy fiatal nő — szinte még gyerek — rohan a lovam felé.\n\n — Drága méltóságos [ROOT.Char.Custom('RandomMyLadyLord')|U], mi lesz most velünk? Egyikünk sem tudja megfizetni a külön adókat, amiket követel tőlünk."
+ stewardship_domain_special.1412.a:0 "A következő adószedővel majd rendezitek a tartozásotok jövőre."
+ stewardship_domain_special.1412.b:0 "Az egész tartozásotokat követelem. Most."
+ stewardship_domain_special.1412.b.flavor:0 "Elvesztek mindent, aminek van értéke, a maradékot felégetitek!"
+
+ stewardship_domain_special.1413.desc:0 "Ahogy [collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L] körbevezet a faluban, nem látok semmi mást csak sovány teheneket, porban kapirgáló csirkéket és a földekről hazatérő parasztokat, vállukon a szerszámaikkal. Mikor szóvá teszem, [collector.GetFirstNameNoTooltip] végre belefog a mondadójába.\n\n — Ezeknek az embereknek még arra is alig futja, hogy a barmaikat etessék. Ha többet kérnék tőlük, éheznének mind."
+ stewardship_domain_special.1413.a:0 "Azt hiszem, kaphatnak adómentességet egy időre..."
+ stewardship_domain_special.1413.b:0 "Még ilyen helyzetben is fizetniük kell."
+ stewardship_domain_special.1413.c:0 "Ezt akartad megmutatni? Ez felségárulás!"
+ stewardship_domain_special.1413.c.tt:0 "Eldöntöm, mit kezdjek a faluval"
+
+ stewardship_domain_special.1414.desc:0 "A falu leégett épületei még vörösen parázslanak miközben a testőrségem és én távozni készülünk.\n\nIdőnként meg kell szabadulni a régi dolgoktól, hogy helyet adjanak valami újnak."
+ stewardship_domain_special.1414.a:0 "Sokféleképpen lehet uralkodni."
+
+ stewardship_domain_special.1421.collector_opening:0 "Az adószedő, akit azért küldtem, hogy kivizsgálja az elveszett falu ügyét, soha nem tért vissza. Végül úgy határoztam, hogy nagyszámú testőrség mellett magam fogom kideríteni, mi történt. Nem sokkal később rá is találtam, az egész helyzet okára..."
+ stewardship_domain_special.1421.self_opening:0 "Miközben megérkezem a településre a testőreim társaságában, hirtelen megértem, hogy a helyiek miért nem fizettek adót az utóbbi időben."
+ stewardship_domain_special.1421.desc:0 "\n\nAz összes ház elhagyatottan, gondozatlanul áll. Sehol nem látni senkit, még az adószedőt sem.\n\nMiközben az őrök átkutatják a néme házakat, lassan elfog az iszonyat, mely azonnal pánikká változik, amikor az egyik emberek hirtelen felüvölt."
+ stewardship_domain_special.1421.a:0 "Mit találtál!?!"
+ stewardship_domain_special.1421.a.tt:0 "Bármi lehet"
+ stewardship_domain_special.1421.b:0 "Elmegyünk. Most."
+
+ stewardship_domain_special.1422.desc:0 "A testőr, aki az előbb kiáltott kilép az egyik romos házból egy gyermekkel a hóna alatt. A kis[foundling.Custom('GirlBoy')|l] a ház hátsó részébe húzódva próbált meg elbújni.\n\nRáparancsolok, hogy adjon magyarázatot arra, ami a faluval történt, de nem válaszol — az igazság az, hogy egyetlen szót sem képes mondani."
+ stewardship_domain_special.1422.a:0 "Szegény kis[foundling.Custom('GirlBoy')], nincs hová mennie... örökbe fogom fogadni!"
+ stewardship_domain_special.1422.b:0 "A legközelebbi faluban hagyod a gyermeket."
+ stewardship_domain_special.1422.c:0 "Felgyújtod a falut az átkozott gyermekkel együtt."
+
+ stewardship_domain_special.1423.foundling:0 "Kicsi [foundling.GetTitledFirstName][foundling.Custom('﻿HU_SHORT_TIER_ENDING')|L] már az udvar biztonságában játszik — sőt, beszél is néha — a többi gyerekkel.\n\n"
+ stewardship_domain_special.1423.no_foundling:0 "Az udvar lármája alig képes elterelni a figyelmemet az emlékéről annak, amit látnom kellett."
+ stewardship_domain_special.1423.desc:0 "A néma falu látványa még mindig kísért. Végül nem találtuk nyomát senkinek, aki valaha ott élt."
+ stewardship_domain_special.1423.a:0 "Az átkozott vidéken soha nem lehet újra falu."
+ stewardship_domain_special.1423.b:0 "Idővel ott is helyre áll a rend, mint mindenhol."
+
+ stewardship_domain_special.1424.desc:0 "Az elhagyott házban rettenetes bűz fogad. Az egymásra halmozott holttestek már oszlásnak indultak, így lehetetlenség megállapítani, hogy hogyan haltak meg,"
+ stewardship_domain_special.1424.collector_end:0 "de még a falnak támaszkodó legfrissebb hullán — az adószedőmén — sincs észrevehető sérülés."
+ stewardship_domain_special.1424.self_end:0 "de még legkevésbé rothadó hullán sincsenek olyan sérülések, melyekből arra lehetne következtetni, hogy meggyilkolták őket."
+ stewardship_domain_special.1424.a:0 "Porig égeted ezt az istentelen pokoltanyát."
+ stewardship_domain_special.1424.b:0 "Eltemetteted a testeket és elrendeled az újratelepítést."
+
+ stewardship_domain_special.1425.desc:0 "A holttestektől nem volt nehéz megszabadulni. Annál nehezebb azonban olyan családokat találni, akik hajlandók lennének beköltözni egy halott faluba. Azonban egyetlen paraszt sem képes sokáig ellenállni egy szép darab, termékeny birtok csábításának. Vagy ha úgy alakul, akkor egy lándzsa hegyes fejének.\n\nMiközben felügyelem az újjáépítést, rengeteget tanulok!"
+ stewardship_domain_special.1425.a:0 "Már csak ez az átkozott köhögés múlna el!"
+
+ stewardship_domain_special.1426.desc:0 "Bár nem túl ünnepélyes, a tűz mégis teszi a dolgát. Egy ideig figyelem, ahogy a lángok elemésztik az elhagyatott házakat, de nem túl sokáig. Mindent láttam már, amit akartam."
+ stewardship_domain_special.1426.a:0 "Ideje hazatérni."
+
+ stewardship_domain_special.1431.desc:0 "Több napnyi utazás után végül rátalálok az elveszett falura. A település nem elég, hogy virágzik — egyszerűen virágzik! – de a falusiak állítják, hogy ők #EMP tényleg#! befizették az adókat.\n\n[collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L], a vidék adószedője nem teljesen mondott nekem igazat."
+ stewardship_domain_special.1431.a:0 "[collector.GetFirstNameNoTooltip] felé van pár kérdésem..."
+ stewardship_domain_special.1431.a.tt:0 "[collector.GetFirstName] jobb ha felkészül, hogy el kell számolnia pár dologgal"
+ stewardship_domain_special.1431.b:0 "Összegyűjtöd a falusiakat. Újra fizetni fognak."
+
+
+ stewardship_domain_special.1432.desc:0 " — Az a pénz rendkívül fontos volt... ööö... [county.GetNameNoTier] védelme szempontjából! — mondja [collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L], [barony.GetNameNoTier] adószedője rettegve, nem kis mértékben a magammal hozott katonák miatt, akikkel meglátogatjuk a birtokán.\n\n — Oh, könyörgöm, bármit megteszek, hogy elnyerjem méltóságod bocsánatát!"
+ stewardship_domain_special.1432.a:0 "Egy cellában fogsz megrohadni."
+ stewardship_domain_special.1432.b:0 "Akár hasznos is lehet valaki, aki az életével tartozik nekem."
+ stewardship_domain_special.1432.b.collector_loyal:0 "Hála és hűség"
+ stewardship_domain_special.1432.b.collector_bad:0 "Esély a menekülésre"
+ stewardship_domain_special.1432.b.collector_bad.tt:0 "[collector.GetFirstNameNoTooltip] elmenekül!"
+ stewardship_domain_special.1432.c:0 "Bármit? Akkor szaguld alulról az ibolyát!"
+
+ stewardship_domain_special.1433.desc:0 "[collector.GetTitledFirstName][collector.Custom('﻿HU_SHORT_TIER_ENDING')|L], az az álnok féreg! Megbocsátok neki és az első adandó alkalommal ellenem fordul — pengével a kezében és elszánt tekintettel az arcán.\n\nKüzdök, hogy megvédjem magam, de néhány pillanattal később az egyik őr már le is teríti."
+ stewardship_domain_special.1433.a:0 "Ott helyben megfolytod."
+ stewardship_domain_special.1433.b:0 "Egy cellában fogsz megrohadni, [collector.GetFirstNameNoTooltip]!"
+
+ stewardship_domain_special.1441.desc:0 "A parasztok számára időnként kifejezetten nehéz befizetni minden rájuk kivetett adót. Azonban ahogy a közelmúlt eseményeiből megtanultam, maga az élet is #EMP nehéz#!. Nem számít, mennyire vagyok elnéző, ez nem fog változni."
+ stewardship_domain_special.1441.a:0 "Rengeteget tanultam."
+
+ stewardship_domain_special.1442.desc:0 "A parasztok számára időnként kifejezetten nehéz befizetni minden rájuk kivetett adót — akár annyira, hogy azt már túl sem élik. Ebből engedni néha akár még nagyobb gazdagság forrása lehet egy [ROOT.Char.GetTitleTierName] kincstárának."
+
+ stewardship_domain_special.1443.t:1 "$stewardship_domain_special.1401.t$ — Hatékonyabb adóztatás"
+ stewardship_domain_special.1443.opening:0 "Miközben az adószedők jelentéseit olvasom, eszembe jut az elveszett falu esete [barony.GetNameNoTier] közelében."
+ stewardship_domain_special.1443.end:0 "\n\nA dolgok sokat javultak azóta, és a bevételek [barony.GetNameNoTier] térségéből magasabbak mint valaha!"
+ stewardship_domain_special.1443.a:0 "Nagyszerű!"
+
+ stewardship_domain_special.1444.t:1 "$stewardship_domain_special.1401.t$ — Jelentős adókerülés"
+ stewardship_domain_special.1444.end:0 "\n\nA dolgok már sokat változtak azóta, de azt megtanultam, hogy a kegyelem és az elnézés időnként még nagyobb károkat okoz. Annak híre, hogy el lehet kerülni az adók befizetését, úgy terjed mindig a parasztok között, mint a bolhák."
+ stewardship_domain_special.1444.a:0 "Micsoda katasztrófa!"
+
+ stewardship_domain_special.1445.t:1 "$stewardship_domain_special.1401.t$ — További elvándorlás"
+ stewardship_domain_special.1445.end:0 "\n\nMostanra több falu is teljesen elnéptelenedett, de az adószedőim már tudják mindennek a pontos okát. A túlságosan magas adók miatt még az egyébként kiváló földek is műveletlenül maradnak — vagy az éhezés miatt vagy azért, mert a lakosok a szomszédos régiókba menekülnek."
+ stewardship_domain_special.1445.a:0 "Nos, ha nem tudják megfizetni az élhetésüket..."
+
+ stewardship_domain_special.1451.t:1 "$stewardship_domain_special.1401.t$ — Megcsontosodott emlék"
+ stewardship_domain_special.1451.desc:0 "Az éjszaka közepén ébredek és magam előtt látom a gyermek vádló tekintetét miközben a falu [barony.GetNameNoTier] közelében a földig ég."
+ stewardship_domain_special.1451.a:0 "Miért nyomaszt ez engem ennyire?"
+ stewardship_domain_special.1451.b:0 "Ah, már majdnem elfelejtettem!"
+
+ # Domesday Book, by Stephen Arthur and Sean Hughes
+ stewardship_domain_special.1500.t.a:0 "A Nagy felmérés"
+ stewardship_domain_special.1500.t.b:0 "Az Ítéletnapi könyv"
+ stewardship_domain_special.1500.desc:1 "[domesday_steward.GetFirstName] [domesday_steward.GetCouncilTitle|l] azzal a bátor ötlettel állt elő nemrégiben, az állam teljes területén minden birtokot és vagyontárgyat egyetlen, hatalmas kimutatásban felmérjünk, hogy ezzel pontos képet kapjunk minden területről.\n\nAz ismeretek ilyen módon történő összegzésével rengeteget tanulnék az államigazgatás tudományáról és az adóztatásról egyaránt — bár a vállalkozás eleinte egyáltalán nem lesz olcsó."
+ stewardship_domain_special.1500.a:0 "Tudni fogok minden szántóról, jobbágyról és tehéről."
+ stewardship_domain_special.1500.a.tt:0 "#F Egy alapos felmérés drága lesz, de részletes és pontos is egyben.#!"
+ stewardship_domain_special.1500.b:0 "Elég lesz egy összegzés a saját birtokaimról."
+ stewardship_domain_special.1500.b.tt:0 "#F Egy felületes felmérés olcsóbb, de nem lesz annyira részletes és pontos.#!"
+ stewardship_domain_special.1500.c:0 "Kit érdekel? Az alattvalóim tudják mivel tartoznak nekem."
+ stewardship_domain_special.1500.c.tt:0 "Az összes többi hűbéresem"
+ stewardship_domain_special.1500.quality_increase.tt:0 "A felmérés #P pontosabb és részletesebb#! lesz"
+ stewardship_domain_special.1500.quality_decrease.tt:0 "A felmérés kevésbé lesz #N pontos és részletes#!"
+ stewardship_domain_special.1500.quality_based_taxes:0 "A befejezett felmérés pontossága és részletessége alapján"
+ stewardship_domain_special.1500.every_county_control:0 "A [control|El] növekedik a felmérés alaposságával arányosan"
+ stewardship_domain_special.1500.every_county_summary:0 "Arányosan több adó származik a [Concept('holding','településekről')|E] #V 5 évig#!"
+ stewardship_domain_special.1500.survey_not_completed:0 "Ha a felmérés nem készül el"
+
+ stewardship_domain_special.1501.desc:0 "[domesday_marshal.GetFirstName] marsal aggódik, hogy a felmérést készítő írnokok kiváló célpontot fognak jelenteni a rablóknak és a tolvajoknak. Még egy befejezetlen felmérés is értékes információkat tartalmazhat a lehetséges célpontokról!\n\nAnnak érdekében, hogy gondoskodjak alattvalóim biztonságáról, [domesday_marshal.GetTitledFirstName][domesday_marshal.Custom('﻿HU_SHORT_TIER_ENDING')|L] azt javasolja, hogy minden adószedőhöz csatlakozzon egy fegyveres őr is."
+ stewardship_domain_special.1501.a:0 "A törvényeim elég védelmez biztosítanak az alattvalóimnak!"
+ stewardship_domain_special.1501.a.tt:0 "Az adószedőimet megtámadhatják azokban a grófságokban, ahol alacsony a [control|El]."
+ stewardship_domain_special.1501.b:0 "Helyi fegyveresek őrizzék az adószedőimet."
+ stewardship_domain_special.1501.b.success:0 "A fegyvereseknek sikerül megvédeniük az adószedőket"
+ stewardship_domain_special.1501.b.failure:0 "A fegyvereseknek nem sikerül megvédeniük az adószedőket"
+ stewardship_domain_special.1501.c:0 "Menjen egy [ROOT.Char.Custom('MountedWarriorTerm')|l] minden csoport adószedővel."
+ stewardship_domain_special.1501.c.tt:0 "Az adószedők védve lesznek a támadásoktól az utakon."
+
+ stewardship_domain_special.1510.opening:0 "[upset_priest.Custom2('AppropriateGreeting', ROOT.Char)]"
+ stewardship_domain_special.1510.desc_opening:0 "Döbbenten tapasztaltam, hogy ma reggel egyedül méltóságod adószedői jelentek meg a misén! Sajnálatosan a szúrós tekintető tisztviselők jelenléte a szent hely bejáratánál a legtöbb hithű [upset_priest.GetFaith.GetAdherentNameNoTooltip] testvéremet eltántorította."
+ stewardship_domain_special.1510.desc_ending:0 "\n\nBár örömmel fizetem a kötelezettségeimet, mégis muszáj megemlítenem, hogy az egyház ügyei alapvetően spirituálisak, nem világiak, így méltóságod adószedőinek semmi joga nincs arra, hogy megzavarják a lelkigyakorlatokat!"
+ stewardship_domain_special.1510.desc_ending_not_endorsed:0 "\n\nFigyelmeztetem méltóságodat, hogy az egyház ügyei alapvetően spirituálisak, nem világiak, így hitvány szolgáinak semmi joga nincs arra, hogy megzavarják a lelkigyakorlatokat!"
+ stewardship_domain_special.1510.a:0 "Minden [upset_priest.GetFaith.HouseOfWorship] fel lesz mérve, akár örül neki, akár nem!"
+ stewardship_domain_special.1510.b:0 "Igaza van, minden [upset_priest.GetFaith.HouseOfWorship] [upset_priest.GetFaith.HighGodName] birtoka."
+ stewardship_domain_special.1510.b.tt:0 "[upset_priest.GetTitledFirstName|U][upset_priest.Custom('﻿HU_SHORT_TIER_ENDING')|L] birtokai nem lesznek felmérve"
+ stewardship_domain_special.1510.c:0 "A szent [upset_priest.GetFaith.ReligiousText] soraira hivatkozva fogom folytatni a felmérést."
+ stewardship_domain_special.1510.c.success:0 "[upset_priest.GetTitledFirstName][upset_priest.Custom('﻿HU_SHORT_TIER_ENDING')|L] elfogadja az érvelésem"
+ stewardship_domain_special.1510.c.success.tt:0 "[upset_priest.GetTitledFirstName][upset_priest.Custom('﻿HU_SHORT_TIER_ENDING')|L] elfogadja, hogy a felmérés jogos"
+ stewardship_domain_special.1510.c.failure:0 "[upset_priest.GetTitledFirstName][upset_priest.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem fogadja el az érvelésem"
+ stewardship_domain_special.1510.c.failure.tt:0 "[upset_priest.GetTitledFirstName][upset_priest.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem fogadja el, hogy a felmérés jogos"
+
+ stewardship_domain_special.1520.opening:0 "[concerned_noble.Custom2('AppropriateGreeting', ROOT.Char)]"
+ stewardship_domain_special.1520.desc:0 "Hűségesen fizettem a kötelezettségeimet a koronának minden évben, ám ennek ellenére néhány napja méltóságod adószedői jelentek meg nálam és azt követelték, hogy átvizsgálhassák a birtokaimat!\n\nMéltóságod ennyire nem bízik bennem, hogy embereket küldd hozzám, akik megzavarják az otthonom békéjét?"
+ stewardship_domain_special.1520.a:0 "Természetesen bízom benned! Az embereim lóhalálában távozni fognak."
+ stewardship_domain_special.1520.a.tt:0 "[concerned_noble.GetTitledFirstName|U][concerned_noble.Custom('﻿HU_SHORT_TIER_ENDING')|L] birtokai nem lesznek felmérve"
+ stewardship_domain_special.1520.b:0 "Tudni akarom, mi van a földjeimen. Nincs kivétel."
+ stewardship_domain_special.1520.c:0 "Rejteget valamit, nem igaz? Az adószedők helyett kémek menjenek!"
+ stewardship_domain_special.1520.c.tt:0 "Felfedezem [concerned_noble.GetTitledFirstName][concerned_noble.Custom('﻿HU_SHORT_TIER_ENDING')|L] egyik [Concept('secrets','titkát')|E]"
+
+ stewardship_domain_special.1530.desc:0 "[city_mayor.GetTitledFirstName][city_mayor.Custom('﻿HU_SHORT_TIER_ENDING')|L] azzal keresett fel, hogy [guild_town.GetNameNoTierNoTooltip] ács céhének tagjai felháborodtak, mert részt kell venniük a felmérésben.\n\nAzt állítják, hogy az ellenőrzés megsérti azon kiváltságaikat, melyek szerint maguk intézhetik ügyeiket, és azt kérik, hogy az adószedőim azonnal hagyják el a [guild_county.GetNameNoTier] területét, hogy továbbra is szabadon dolgozhassanak."
+ stewardship_domain_special.1530.a:0 "A céhek is fel lesznek mérve, pokolba a kiváltságokkal!"
+ stewardship_domain_special.1530.b:0 "Kivételt tehetek velük, cserébe a szolgálataikért..."
+ stewardship_domain_special.1530.c:0 "Szembefordulnak velem!? Minden jogot megvonok!"
+
+ stewardship_domain_special.1540.desc.a:0 "Miközben [domesday_robbed_county.GetNameNoTier] vidékén utaztak keresztül, az adószedőimet banditák támadták meg. Többet közülük megöltek és a feljegyzések, amik náluk voltak, elvesztek"
+ stewardship_domain_special.1540.desc.b:0 "Miközben [domesday_robbed_county.GetNameNoTier] vidékén utaztak keresztül, az adószedőimet banditák támadták meg. Szerencsére a katonák, akiket azzal bíztam meg, hogy az írnokokat megvédjék, hamar megszabadultak az útonállóktól."
+ stewardship_domain_special.1540.a:0 "[domesday_robbed_county.GetNameNoTierNoTooltip] kimarad. Nem lesz benne a felmérésben."
+ stewardship_domain_special.1540.b:0 "Még több katonát az utakra és induljanak új adószedők!"
+ stewardship_domain_special.1540.c:0 "Legyen ez tanulság mindenkinek [domesday_robbed_county.GetNameNoTierNoTooltip] környékén, aki szembe szállna velem!"
+
+ stewardship_domain_special.1550.desc:1 "Miközben összehasonlítom a tavaly befizetett adókat a mostani felmérés eredményeivel, számos jelentős különbséget veszek észre... két lehetőséget látok; az egyik, hogy az alattvalóim következetesen túlfizetnek, a másik, hogy valami nagyon nincs rendben a felmérés eredményeivel!\n\nAhogy tovább kutakodok, hamar kiderítem, hogy [domesday_steward.GetTitledFirstName] [domesday_steward.GetCouncilTitle|l] több helyen meghamisította a felmérés eredményeit, sőt komoly kenőpénzeket fogadott el különböző földbirtokosoktól, hogy cserébe egyes területek ki legyenek hagyva a vizsgálatból!"
+ stewardship_domain_special.1550.a:0 "Lefújod a felmérést és kényszeríted, hogy fizesse vissza a költségeket."
+ stewardship_domain_special.1550.b:0 "A kenőpénzeket arra használod, hogy újra ellenőrzöd azokat a birtokokat."
+ stewardship_domain_special.1550.c:1 "[domesday_steward.GetTitledFirstNameNoTooltip][domesday_steward.Custom('﻿HU_SHORT_TIER_ENDING')] azonnal kerüljön börtönbe, többé nem [domesday_steward.GetCouncilTitle|l]."
+
+ stewardship_domain_special.1560.desc:0 "[city_mayor.GetTitledFirstName][city_mayor.Custom('﻿HU_SHORT_TIER_ENDING')|L] arról számol be, hogy utazó kereskedők tettek panaszt nála az adószedőimre [trade_county.GetNameNoTier] környékén.\n\nAz árusok szerint igazságtalan, hogy a termékeiket felmérik annak ellenére, hogy ők maguk nem [ROOT.Char.GetPrimaryTitle.GetNameNoTier] állandó lakosai, és sokan azzal fenyegetőznek, hogy elhagyják az állam területét és soha többet nem is térnek vissza."
+ stewardship_domain_special.1560.a:0 "Mindenki fel lesz mérve, akár helyi, akár idegen!"
+ stewardship_domain_special.1560.b:0 "Ha megfizetik, kimaradnak a vizsgálatból."
+ stewardship_domain_special.1560.c:0 "A kereskedőknek igaza van."
+
+ stewardship_domain_special.1590.desc.start:0 "A vidék felmérésével töltött hosszú hónapok után végre befejeződött a munka."
+ stewardship_domain_special.1590.perfect.desc:0 "A vezetésem alatt az adószedőim egy közel hibátlan felmérést készítettek a birtokaimról. Így hogy egészen az utolsó csirkéig mindent figyelembe tudtak venni, biztos lehetek benne, hogy az összes adót beszedem majd minden évben, ami engem illet!"
+ stewardship_domain_special.1590.excellent:0 "Az adószedőim tökéletes feljegyzéseket készítenek az összes birtokomról"
+ stewardship_domain_special.1590.excellent.desc:0 "Az adószedőim egy különösen részletes felmérést tudtak végezni a birtokaimról. Hála ennek, biztos lehetek benne, hogy az összes adót beszedem majd minden évben, ami engem illet!"
+ stewardship_domain_special.1590.good:0 "Az adószedőim egy meglehetősen pontos becslést készítenek a birtokaimról"
+ stewardship_domain_special.1590.good.desc:0 "Az adószedőim egy meglehetősen pontos becslést készítettek a birtokaimról. Hála ennek, biztos lehetek benne, hogy semmi fontosról nem fognak megfeledkezni, amikor azt számolják ki, hogy mennyi adó illet engem pontosan."
+ stewardship_domain_special.1590.mediocre:0 "Az adószedőim egy bizonytalan becslést készítenek a birtokaimról"
+ stewardship_domain_special.1590.mediocre.desc:0 "Az adószedőim csak egy bizonytalan becslést készítettek a birtokaimról. Bár ez is hasznos, ettől még kétségkívül figyelmen kívül fognak hagyni fontos tényezőket, amikor azt számolják ki, ohgy mennyi adó illet engem pontosan."
+ stewardship_domain_special.1590.poor:0 "A felmérés annyira pontatlan, hogy nem lehet használni"
+ stewardship_domain_special.1590.poor.desc:0 "Sajnos az adószedőim annyira pontatlan felmérést készítettek, hogy azt semmire sem lehet használni! Így ebben az évben semmilyen segíségre sem számíthatnak a munkájukban..."
+ stewardship_domain_special.1590.none.desc:0 "\n\nDöbbenetes módon minden egyes régiónak az állam területén valahogy sikerült mentességet szereznie a felmérés alól. Ennek eredményeként a befejezett munka ténylegesen nem tartalmaz semmilyen információt a birtokaimról."
+ stewardship_domain_special.1590.every_county:0 "Minden grófság [THIS.Char.GetPrimaryTitle.GetNameNoTier] területén"
+ stewardship_domain_special.1590.every_nonexcluded_county:0 "Minden grófság [THIS.Char.GetPrimaryTitle.GetNameNoTier] területén, melyek nem kaptak mentességet"
+ stewardship_domain_special.1590.high_quality.desc:1 "\n\nA büszkeségtől majd kicsattanva [domesday_final_steward.GetFirstName] [domesday_final_steward.GetCouncilTitle] azt kérdezi, hogy hol szeretném a feljegyzéseket tárolni most, hogy elkészültek."
+ stewardship_domain_special.1590.low_quality.desc:1 "\n\n[domesday_final_steward.GetFirstName] [domesday_final_steward.GetCouncilTitle] rendkívül csalódott. Azt mondja, hogy nem erre az eredményre számított."
+ stewardship_domain_special.1590.no_steward.desc:1 "\n\nHa lenne még egy [ROOT.GetCouncillorPosition( 'councillor_steward' ).GetPositionName] a szolgálatomban, akkor ez a felmérés is jobban sikerült volna."
+ stewardship_domain_special.1590.high_quality.a:0 "Csak az adószedők férhessenek hozzá."
+ stewardship_domain_special.1590.high_quality.a.tt:0 "#F Ha nem teszed mindenki számára elérhetővé a felmérés eredményeit, akkor olyan előnyre tehetek szert a birtokaimmal kapcsolatban, ami később még kihasználhatok.#!"
+ stewardship_domain_special.1590.high_quality.b:0 "Legyenek az eredmények mindenki számára elérhetők!"
+ stewardship_domain_special.1590.high_quality.b.tt:0 "#F Ha mindenki ismerni fogja a felmérés eredményeit, az jó eséllyel le fogja nyűgözni a lakosságot és elő fogja segíteni a további fejlesztéseket a birtokaidon.#!"
+ stewardship_domain_special.1590.poor_quality.a:0 "Micsoda idő és pénz pazarlás..."
+ stewardship_domain_special.1590.poor_quality.b:0 "[domesday_final_steward.GetFirstNameNoTooltip] a pozíciójával kell, hogy fizessen ezért!"
+ stewardship_domain_special.1590.poor_quality.d.tt:0 "Kirúgod a [Concept('council','tanácsból')|E]"
+ stewardship_domain_special.1590.poor_quality.c:0 "[domesday_final_steward.GetFirstNameNoTooltip|U] az életével fog fizetni ezért a kudarcért!"
+
+ # Visit displeased county, by Stephen Arthur
+ stewardship_domain_special.3010.t:0 "Nyugtalanság [stewardship_domain_special_3010_county.GetNameNoTier] környékén"
+ stewardship_domain_special.3010.desc:0 "[stewardship_domain_special_3010_county.GetNameNoTier] lakossága úgy tűnik elégedetlen az uralkodásommal.\n\nHa személyesen látogatnám meg a grófságot, akkor talán képes lennék éreztetni velük a fennhatóságom... hm, #EMP szükségességét#!."
+ stewardship_domain_special.3010.a:0 "Majd megtanulják, kivel van dolguk!"
+ stewardship_domain_special.3010.b:0 "Nem fogom az időmet a véleményükre pazarolni."
+
+ stewardship_domain_special.3012.t:0 "[stewardship_domain_special_3010_county.GetNameNoTier] meglátogatása"
+ stewardship_domain_special.3012.desc.a:0 "[stewardship_domain_special_3010_baron.GetTitledFirstName][stewardship_domain_special_3010_baron.Custom('﻿HU_SHORT_TIER_ENDING')|L] bocsánatkérően magyarázza, hogy helyiek különösen engedetlen népség, akiket kényszeríteni kell, hogy megértsék, hogy soha senki nem kérdőjelezheti meg az uralkodásomat. Az elnyomott beletörődésük már nem elég, hűségre és engedelmességre lesz szükségem.\n\nHogy tudnám meggyőzni őket, hogy elfogadjanak?"
+ stewardship_domain_special.3012.desc.b:0 "Az itteniek különösen engedetlen népség. Kényszeríteni kell őket, hogy megértsék, hogy soha senki nem kérdőjelezheti meg az uralkodásomat. Az elnyomott beletörődésük már nem elég, hűségre és engedelmességre lesz szükségem.\n\nHogy tudnám meggyőzni őket, hogy elfogadjanak?"
+ stewardship_domain_special.3012.a:0 "Arannyal fogom érzetetni velük a nagylelkűségem."
+ stewardship_domain_special.3012.b:0 "Néhány nagyszerű szónoklat az uralkodásomról meggyőzné őket."
+ stewardship_domain_special.3012.b.success:0 "Sikerül lenyűgöznöm az embereket a beszédemmel"
+ stewardship_domain_special.3012.b.failure:0 "A szavaim csak süket fülekre találnak és nem érek el velük semmit"
+ stewardship_domain_special.3012.c:0 "A parasztok szenvedni fognak az arcátlanságukért!"
+
+ stewardship_domain_special.3014.t.a:0 "Újra rend van [stewardship_domain_special_3010_county.GetNameNoTier] környékén"
+ stewardship_domain_special.3014.t.b:0 "Nyugtalanság [stewardship_domain_special_3010_county.GetNameNoTier] környékén"
+ stewardship_domain_special.3014.spent_gold.desc:0 "Érdemes volt erre költeni. A bőkezűségemmel sikerült elfogadtatnom magamat a helyiekkel,"
+ stewardship_domain_special.3014.popular_appeal_fail_learn_success.desc:0 "[stewardship_domain_special_3010_county.GetNameNoTier] népe ugyanolyan engedetlen, mint korábban. A beszédeim eleinte nem voltak túl jók, de úgy gondolom, hogy a látogatás végére sokat javultk."
+ stewardship_domain_special.3014.popular_appeal_fail_learn_fail.desc:0 "A szónoklataim csak süket fülekre találtak. Fogalmam sincs, mit csináltam rosszul. [stewardship_domain_special_3010_county.GetNameNoTier] népe ugyanolyan engedetlen, mint korábban."
+ stewardship_domain_special.3014.popular_appeal_success.desc:0 "A szónoklataim elérték a kívánt hatást, így [stewardship_domain_special_3010_county.GetNameNoTier] népe végre jobban elfogadja az uralkodásomat."
+ stewardship_domain_special.3014.intimidate_success.desc:0 "A határozott fellépésem úgy tűnik, elérte a várt hatást. [stewardship_domain_special_3010_county.GetNameNoTier] népe rettegve tekintett haragomra és mostantól kezesebb alattvalóim lesznek."
+
+ stewardship_domain_special.3014.a:0 "Aranynak mindig van hely az erszényekben."
+ stewardship_domain_special.3014.b:0 "Legalább tanultam belőle."
+ stewardship_domain_special.3014.c:0 "Az államot a szavaim vezetik."
+ stewardship_domain_special.3014.e:0 "Hadd gyűlölködjenek, nincs vele gond, amíg félnek is."
+ stewardship_domain_special.3014.f:0 "Nagyon bosszantó! Soha nem fog javulni a diplomáciai készségem?"
+ stewardship_domain_special.3014.f.tt:0 "Nem tanultam semmit az államigazgatás tudományából."
+
+ stewardship_domain_special.8031.t:0 "$stewardship_domain_special.8001.t$ — Elhozni az életető vizet"
+ stewardship_domain_special.8031.aqueduct:0 "Személyesen vagyok jelen, hogy lássam, ahogy az utolsó kő is a helyére kerül és befejeződik az akvadukt építése [county.GetNameNoTier] mellett. A kincstárnokom egy kupát tart a magasba, hogy azzal fogja fel az első néhány csöpp vizet, majd felém nyújtja azt."
+ stewardship_domain_special.8031.irrigation:0 "Személyesen vagyok jelen a napon, amikor a helyi katonák elkezdik vízzel feltölteni az árkokat [county.GetNameNoTier] közelében. Órákig tart, míg a rendesen szétfolyik,"
+ stewardship_domain_special.8031.interlude:0 "\n\nA föld továbbra is száraz és terméketlen. Sok munka áll még előttünk,"
+ stewardship_domain_special.8031.full_scope:0 "de maga a víz tiszta és friss,"
+ stewardship_domain_special.8031.scoped_down:0 "főleg azért mert a munka végül nem lett annyira alapos, mint azt korábban reméltem. Ettől függetlenül maga a víz tiszta és friss,"
+ stewardship_domain_special.8031.conclusion:0 "és új életet fog lehelni az itteni földekbe. Miközben a kis patakok csermelyekké dagadnak, elgondolkozom azon, hogy mennyi mindent tanultam abből a vállalkozásból."
+ stewardship_domain_special.8031.a:0 "Még évtizedek múlva is hasznot fogunk ebből húzni."
+
+ # The Irrigation Project, by Petter Vilberg
+ stewardship_domain_special.8001.progress_is_made:0 "Jelentős haladás"
+ stewardship_domain_special.8001.continued_problems:0 "Folyamatos problémák"
+ stewardship_domain_special.8001.troubled_construction:0 "Problémás építkezés"
+ stewardship_domain_special.8001.slow_progress:0 "Lassú haladás"
+ stewardship_domain_special.8001.high_death_count:0 "Rengeteg halott"
+ stewardship_domain_special.8001.project_continues:0 "#V A projekt folytatódik#!"
+ stewardship_domain_special.8001.project_completed:0 "#P A projekt befejeződött#!"
+
+ stewardship_domain_special.8001.t:0 "Öntözés"
+ stewardship_domain_special.8001.desc:2 "[county.GetNameNoTier] környékén számos terület máig lakatlan, amiért legtöbbször a kedvezőtlen körülményeket hibáztatják.\n\n[steward.Custom2('MyCharacterIntroduction', ROOT.Char)|U] szerint, ha sikerülne mesterséges öntözéssel művelhetővé tenni a földeket, azok értéke is jelentősen növekedne."
+ stewardship_domain_special.8001.a:0 "Tervezek egy akvaduktot!"
+ stewardship_domain_special.8001.b:0 "Egy öntözőrendszert kell kiépítenünk."
+ stewardship_domain_special.8001.c:0 "A vidék okkal lakatlan."
+ stewardship_domain_special.8001.if_successful:0 "Ha sikeres:"
+
+ stewardship_domain_special.8011.t:1 "$stewardship_domain_special.8001.t$ — Növekedő költségek"
+ stewardship_domain_special.8011.desc:0 "A kinevezett főépítész helyettes a minap felkeresett és azt kérte, hogy még a jelenleginél is több erőforrást fordítsak akvadukt építésére [county.GetNameNoTier] mellett.\n\n  — [ROOT.Char.Custom('RandomMyLadyLord')|U], bizonyára méltóságod is megérti, hogy bármilyen építkezés komoly költségekkel jár ilyen körülmények között."
+ stewardship_domain_special.8011.a:1 "[steward.GetFirstNameNoTooltip][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L], szerezz helyette valaki mást!"
+ stewardship_domain_special.8011.a.tt:0 "#F Pedig annyira sokat reméltem ettől...#!"
+ stewardship_domain_special.8011.b:0 "Igazad van. Mennyire lenne szükség?"
+
+ stewardship_domain_special.8012.t:1 "$stewardship_domain_special.8001.t$ — Folyamatos problémák"
+ stewardship_domain_special.8012.desc:0 "Hát nincsenek már hozzáértő építészek?! Az új helyettes főépítész, aki az akvadut építését felügyeli [county.GetNameNoTier] mellett, ugyancsak további erőforrásokat kért tőlem!\n\nElgem van már az olyan ostoba kifogásokból, hogy "... így egyszerűen nem lehet megcsinálni, [ROOT.Char.Custom('RandomMyLadyLord')|U]!""
+ stewardship_domain_special.8012.a:0 " — Vidd ezt az aranyat, de ebből már készüljön ám el!"
+ stewardship_domain_special.8012.a.tt:0 "#F Hogy kerülhet ilyen sokba egy egyszerű akvadukt építése?#!"
+ stewardship_domain_special.8012.b:0 "Még több parasztot fogsz rá kényszermunkára."
+
+ stewardship_domain_special.8013.t:1 "$stewardship_domain_special.8001.t$ — Problémás építkezés"
+ stewardship_domain_special.8013.desc:0 "Építőanyagok rossz helyre érkeznek, a már elkészült részek nem egyeznek azzal, amit terveztem... Mit nem lehet azon érteni, hogy "épüljön fel itt egy akvadukt úgy, ahogy én akarom"?"
+ stewardship_domain_special.8013.a:0 "Magam fogom irányítani a munkát."
+ stewardship_domain_special.8013.b:0 "Még több parasztot fogsz rá kényszermunkára, hogy behozd a lemaradást."
+
+ stewardship_domain_special.8021.t:1 "$stewardship_domain_special.8001.t$ — Váratlan akadályok"
+ stewardship_domain_special.8021.desc:2 "[county.GetNameNoTier] közelében az öntőzrendszer kiépítése folyamatosan halad, de több probléma is adódott, amire eleinte nem számított senki.\n\n[steward.Custom2('MyCharacterIntroduction', ROOT.Char)|U] szerint a terep pontosan "kétszer annyira köves és kétszer annyira porózus, mint amire számítottunk.""
+ stewardship_domain_special.8021.a:0 "Akkor a parasztok is dolgozzanak kétszer olyan keményen!"
+ stewardship_domain_special.8021.b:0 "Ne siessünk, építsük meg rendesen."
+ stewardship_domain_special.8021.c:0 "Mindig vannak kiskapus megoldások!"
+
+ stewardship_domain_special.8022.t:1 "$stewardship_domain_special.8001.t$ — Szerencsétlen körülmények"
+ stewardship_domain_special.8022.desc:0 " — Az öntőzrendszer kiépítése [county.GetNameNoTier] környékén megfelelő sebességel halad, [ROOT.Char.Custom('RandomMyLadyLord')|U] — jelenti a kincstárnok. Az önelégült mosoly hamar az arcomra fagy. — Sajnos azonban a halálesetek száma riasztó módon emelkedik a munkások között."
+ stewardship_domain_special.8022.a:0 "Talán jobb lenne kicsit közelebbről követni az eseményeket."
+ stewardship_domain_special.8022.b:0 "Tán nem azért élnek, hogy engem szolgáljanak?"
+ stewardship_domain_special.8022.c:0 "Ah... még több parasztra lesz szükség."
+ stewardship_domain_special.8022.c.tt:0 "#F Ne mondjátok el nekik, hogy miért.#!"
+
+ stewardship_domain_special.8023.t:1 "$stewardship_domain_special.8001.t$ — Fennakadások"
+ stewardship_domain_special.8023.desc:1 " — Méltóságos [ROOT.Char.Custom('RandomMyLadyLord')|l], az öntözőrendszer kiépítése [county.GetNameNoTier] mellett a tervekhez képest lassan halad — jelenti [steward.Custom2('MyCharacterIntroduction', ROOT.Char)|l]. — Nagyon lassan. Miután személyesen vettem szemügyre a munkálatokat, aggódni kezdtem, hogy egyáltalán a hátralévő életem alatt elkészül-e?\n\nNem tudom eldönteni, hogy csak viccel, vagy komolyan gondolja."
+ stewardship_domain_special.8023.a:0 "Legyenek új műszakvezetők. Új ostorokkal."
+ stewardship_domain_special.8023.b:0 "Annyi munkást bérelsz fel, amennyi csak szükséges!"
+ stewardship_domain_special.8023.c:0 "Talán jobb lenne, valaki elérhetőbb célt kitűzni..."
+ stewardship_domain_special.8023.c.tt:0 "Emiatt nem lesz olyan jelentős a munka eredménye"
+
+  #Localisation for completion of the governance lifestyle.
+ stewardship_domain_special.9999.t:0 "Minden a főkönyvben már"
+ stewardship_domain_special.9999.desc_opening:0 "Már hosszú ideje az államigazgatás művészetének szentelem a figyelem, így minden jelentős ügyön rajta tartom a kezem, mindent fontos eseményen a tekintetem és minden döntésről megvan a véleményem."
+ stewardship_domain_special.9999.desc_education_4:0 "\n\nAhogy végigtekintek az eredményeimen, lassan rájövök, hogy már igazán semmi újdonságot nem rejteget számomra ez a tudomány. Nincs már mit tanulnom!"
+ stewardship_domain_special.9999.desc_not_education:0 "\n\nAhogy végigtekintek az eredményeimen, lassan rájövök, hogy olyan szakértője lettem a tudománynak, amit mindenki el kell, hogy ismerjen!"
+ stewardship_domain_special.9999.a:0 "Az államigazgatás tudományának egyetlen szelete sem kerülte el a figyelmem!"
+ stewardship_domain_special.9999.a.tt:1 "Úgy érzem, ennél többet nem fogok tudni elérni az [stewardship_lifestyle|El] tanulmányozása során."
+
+ #Druzsba fordítása 2020-2022

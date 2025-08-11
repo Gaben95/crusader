@@ -1,0 +1,12 @@
+﻿l_english:
+ CHANGE_GHW_TARGET_TIMEOUT:0 "@warning_icon!#X A célpontot már nem lehet megváltoztatni, mert a háború kevesebb, mint $VALUE$ nap múlva elkezdődik#!"
+ CHANGE_GHW_TARGET_WRONG_HOSTILITY:0 "@warning_icon!#X [TARGET_CHARACTER.GetTitledFirstName][TARGET_CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')] vallása nem ellenséges számunkra!#!"
+ CHANGE_GHW_TARGET_SAME_CHARACTER:0 "@warning_icon!#X A kiválasztott karakter már célpontja ennek a vallásháborúnak!#!"
+ CHANGE_GHW_TARGET_HEADER:1 "Vallásháború célpontjának megváltoztatása"
+ CHANGE_GHW_TARGET:0 "@warning_icon!#X Válassz új célpontot!#!"
+ CHANGE_GHW_TARGET_CONFIRM:1 "Célpont megváltoztatása"
+ CHANGE_GHW_TARGET_COST_TOOLTIP:1 "#T Célpont megváltoztatásának költsége\n#!Ez az összeg egyre több lesz, minél gyakrabban változik a célpont.\n[ChangeGHWTargetWindow.GetCostTooltip]"
+ CHANGE_GHW_TARGET_DEFENDERS:0 "Védekezők"
+ CHANGE_GHW_TARGET_COST:0 "Költség:[ChangeGHWTargetWindow.GetCost]"
+
+ #Druzsba fordítása 2020-2022

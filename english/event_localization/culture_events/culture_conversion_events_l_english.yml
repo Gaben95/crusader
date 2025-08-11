@@ -1,0 +1,8 @@
+﻿l_english:
+ culture_conversion.0001.t:1 "[new_culture.GetName] öntudat"
+ culture_conversion.0001.desc:1 "[new_culture.GetName|U] ruhákban, [new_culture.GetName|l] szokásokkal és egy [new_culture.GetName|l] lakosoktól nyüzsgő főszékhellyel, talán nem is meglepő, hogy [converting_character.Custom2('MyCharacterIntroduction', ROOT.Char)] többé nem kötődik [old_culture.GetName|l] gyökereihez, hanem helyette már [new_culture.GetName|l] méltóságnak tartja magát!"
+ culture_conversion.0001.a:0 "Ahogy minden más, úgy az emberek is változnak."
+ culture_conversion.0001.b:0 "Hiba a régi hagyományokat magunk mögött hagyni."
+ culture_conversion.0001.c:0 "Jobban tesszük, ha mind haladunk a korral!"
+
+#Druzsba fordítása 2020-2022

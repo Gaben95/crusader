@@ -1,0 +1,27 @@
+﻿l_english:
+ LifestyleFocus_diplomacy:0 "diplomácia"
+ LifestyleFocus_martial:0 "hadviselés"
+ LifestyleFocus_stewardship:0 "államigazgatás"
+ LifestyleFocus_intrigue:0 "fondorlat"
+ LifestyleFocus_learning:0 "műveltség"
+
+#STATECRAFT
+ statecraft_ongoing.4010.nobility:0 "nemesség"
+ statecraft_ongoing.4010.clan:0 "nemzetségek"
+ statecraft_ongoing.4010.chieftains:0 "törzsfők"
+ statecraft_ongoing.4010.clergy:0 "[ROOT.Char.GetFaith.AltPriestTermPlural|l]"
+ statecraft_ongoing.4010.citizenry:0 "polgárság"
+
+#GOVERNANCE
+ governance_ongoing.1040.blacksmithsguild:0 "Fegyverkovácsok céhe"
+ governance_ongoing.1040.merchantsguild:0 "Kereskedők céhe"
+ governance_ongoing.1055.outofwedlock:0 " házasságon kívül"
+ governance_ongoing.1055.null:0 ""
+ governance_ongoing.1062.gardener:0 "kertész"
+ governance_ongoing.1062.poet:0 "udvari költő"
+ governance_ongoing.1062.philosopher:0 "természettudós"
+ governance_ongoing.1062.gardener_U:0 "Kertész"
+ governance_ongoing.1062.poet_U:0 "Udvari költő"
+ governance_ongoing.1062.philosopher_U:0 "Természettudós"
+
+ #Druzsba fordítása 2020-2022

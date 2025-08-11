@@ -1,0 +1,17 @@
+﻿l_english:
+ EVENT_WINDOW_DAYS_REMAINING:1 "@warning_icon!#X Mivel többszereplős játékban vagy, így [EventWindowData.GetDaysRemaining|V] nap múlva autómatikusan ez a választás lesz!#!"
+ EVENT_WINDOW_OPTION_AVAILABLE_SKILL:1 "[SkillItem.GetName] [Concept('skill','képességed')|E] miatt adott ez a lehetőség."
+ EVENT_WINDOW_OPTION_AVAILABLE_TRAIT:1 "[Trait.GetName(GetPlayer)] [Concept('trait','jellemződ')|E] miatt adott ez a lehetőség."
+ EVENT_OPTION_NO_LONGER_AVAILABLE:0 "@warning_icon!#X Már nem elérhető!#!"
+ tooltip_open_scheme_view:1 "#I Cselszövések megtekintése#!"
+ EVENT_OPTION_WILL_HAPPEN:0 "#S Ez fog történni\n#!"
+ EVENT_OPTION_HAS_HAPPENED:0 "#S Ez már megtörtént\n#!"
+ EVENT_NOTHING_HAPPENS:1 "#F Nincs azonnali hatása...#!"
+ EVENT_OPTION_AI_CHANCE:1 "#Weak MI súlyozása: $VALUE$#!"
+ REGENERATE_EVENT_CONTENTS:0 "#T Újragenerálja az esemény tartalmát#!\nMinden lokalizáció, portrék, stb. újra lesz generálva."
+ TOGGLE_DATA_SYSTEM:0 "#T Toggle data system#!\nWill toggle whether the data system is run, making brackets and such show. Same as Localization.ToggleSkipDataSystemInLocOutput"
+ COPY_EVENT_CONTENTS:0 "#T Copy event contents#!\nWill copy the contents of the event text to your clipboard"
+ COURT_EVENT_DAYS_REMAINING:0 "@warning_icon!#X [CourtEventItem.GetDaysRemaining] days remaining#!"
+ COURT_EVENT_TIME_WARNING:0 "The last option will be chosen for you in #HIGH [EventWindowData.GetDaysRemaining]#! days"
+
+  #Druzsba fordítása 2020-2022

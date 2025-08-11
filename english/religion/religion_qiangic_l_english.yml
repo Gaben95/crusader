@@ -1,0 +1,172 @@
+﻿l_english:
+ #Qiangic
+ qiangic_religion:0 "Hsexje" #lit. Worship of the Gods
+ qiangic_religion_adj:0 "Hsexje"
+ qiangic_religion_adherent:0 "hsexjemi"
+ qiangic_religion_adherent_plural:0 "hsexjemiek"
+ qiangic_religion_desc:0 "A qiangic törzsek vallásának központjában az ősök és a természet isteneinek tisztelete áll, valamint azoknak a fehér kovaköveknek, melyekről úgy vélik, hogy szellemek otthonai."
+
+ qiangic_high_god_name:0 "Mubyasei"
+ qiangic_high_god_name_2:0 "$qiangic_high_god_name$" # Optional translation alt
+ qiangic_high_god_name_possessive:0 "Mubyasei"
+ qiangic_high_god_shehe:0 "He"
+ qiangic_high_god_herselfhimself:0 "Himself"
+ qiangic_high_god_herhis:0 "His"
+ qiangic_high_god_name_alternate:0 "Abba Chi"
+ qiangic_high_god_name_alternate_possessive:0 "Abba Chi"
+ qiangic_good_god_mubyasei:0 "Mubyasei"
+ qiangic_good_god_abba_chi:0 "Abba Chi"
+ qiangic_good_god_abba_sei:0 "Abba Sei"
+ qiangic_good_god_abba_mullah:0 "Abba Mullah"
+ qiangic_good_god_mutsitsu:0 "Mutsitshu"
+ qiangic_good_god_tugantsu:0 "Tugantshu"
+ qiangic_good_god_mupitha:0 "Mupitha"
+ qiangic_devil_name:0 "Dul"
+ qiangic_devil_name_possessive:0 "Dul"
+ qiangic_devil_shehe:0 "he"
+ qiangic_devil_herselfhimself:0 "himself"
+ qiangic_evil_god_dul:0 "Dul"
+ qiangic_evil_god_dul_possessive:0 "Dul"
+ qiangic_house_of_worship:0 "hseji"
+ qiangic_house_of_worship_2:0 "$qiangic_house_of_worship$" # Optional translation alt
+ qiangic_house_of_worship_3:0 "$qiangic_house_of_worship$" # Optional translation alt
+ qiangic_house_of_worship_plural:0 "hsejik"
+ qiangic_religious_symbol:0 "vvluphi" # white flint stone
+ qiangic_religious_symbol_2:0 "$qiangic_religious_symbol$" # Optional translation alt
+ qiangic_religious_symbol_3:0 "$qiangic_religious_symbol$" # Optional translation alt
+ qiangic_religious_text:0 "a Shgubu-mealea" #religious stories orally passed down by priests
+ qiangic_religious_text_2:0 "$qiangic_religious_text$" # Optional translation alt
+ qiangic_religious_text_3:0 "$qiangic_religious_text$" # Optional translation alt
+ qiangic_religious_head_title:0 "bbaxbi"
+ qiangic_religious_head_title_name:0 "bbaxbiátus"
+ qiangic_devotee_male:0 "xjemi"
+ qiangic_devotee_male_plural:0 "xjemik"
+ qiangic_devotee_female:0 "xjemi"
+ qiangic_devotee_female_plural:0 "xjemik"
+ qiangic_devotee_neuter:0 "xjemi"
+ qiangic_devotee_neuter_plural:0 "xjemik"
+ qiangic_priest:0 "xbi"
+ qiangic_priest_plural:0 "xbik"
+ qiangic_priest_term_plural:0 "xbik"
+ qiangic_bishop:0 "voshan"
+ qiangic_bishop_plural:0 "voshanok"
+ qiangic_divine_realm:0 "mudu"
+ qiangic_divine_realm_2:0 "$qiangic_divine_realm$" # Optional translation alt
+ qiangic_divine_realm_3:0 "$qiangic_divine_realm$" # Optional translation alt
+ qiangic_positive_afterlife:0 "mudu"
+ qiangic_positive_afterlife_2:0 "$qiangic_positive_afterlife$" # Optional translation alt
+ qiangic_positive_afterlife_3:0 "$qiangic_positive_afterlife$" # Optional translation alt
+ qiangic_negative_afterlife:0 "sseb-gveal"
+ qiangic_negative_afterlife_2:0 "$qiangic_negative_afterlife$" # Optional translation alt
+ qiangic_negative_afterlife_3:0 "$qiangic_negative_afterlife$" # Optional translation alt
+ qiangic_death_name:0 "Ddeaxi"
+ qiangic_death_name_possessive:0 "Ddeaxi"
+
+ qiangic_creator_god_name:0 "$qiangic_high_god_name$"
+ qiangic_creator_god_name_possessive:0 "$qiangic_high_god_name_possessive$"
+ qiangic_health_god_name:0 "Sibeahse" #medicine god
+ qiangic_health_god_name_possessive:0 "Sibeahse"
+ qiangic_fertility_god_name:0 "Ixihse" #birth god
+ qiangic_fertility_god_name_possessive:0 "Ixihse"
+ qiangic_wealth_god_name:0 "Zziguhse" #money god
+ qiangic_wealth_god_name_possessive:0 "Zziguhse"
+ qiangic_household_god_name:0 "Jishse" #house god
+ qiangic_household_god_name_possessive:0 "Jishse"
+ qiangic_fate_god_name:0 "leass"
+ qiangic_fate_god_name_possessive:0 "leass"
+ qiangic_knowledge_god_name:0 "Abba Sei"
+ qiangic_knowledge_god_name_possessive:0 "Abba Sei"
+ qiangic_war_god_name:0 "Gvugvuahse" #war god
+ qiangic_war_god_name_possessive:0 "Gvugvuahse"
+ qiangic_trickster_god_name:0 "Abba Mullah"
+ qiangic_trickster_god_name_possessive:0 "Abba Mullah"
+ qiangic_night_god_name:0 "Xishueahse" #moon god
+ qiangic_night_god_name_possessive:0 "Xishueahse"
+ qiangic_water_god_name:0 "Dsehse" #water god
+ qiangic_water_god_name_possessive:0 "Dsehse"
+
+ #Rrmeaism
+ rrmeaism:0 "Vvluphixje" # lit. White Stone Worship
+ rrmeaism_adj:0 "Vvluphixje"
+ rrmeaism_adherent:0 "vvluphimi"
+ rrmeaism_adherent_plural:0 "a"
+ rrmeaism_desc:0 "A rrmea (vagy qiang) nép vallása nagy hangsúlyt feketet a fehér kovakövek, a vvluphi tiszteletére. Sámánjaik, a xbik majomszőr kalapot viselnek és báránybőr dobokat használnak a rituáléik alatt."
+
+ rrmeaism_old:0 "Ősvvluphixje"
+ rrmeaism_old_adj:0 "Ősvvluphixje"
+ rrmeaism_old_adherent:0 "ősvvluphimi"
+ rrmeaism_old_adherent_plural:0 "az"
+
+ #Melieism (Tangut Root West)
+ melieism:0 "Melie" # lit. Root West
+ melieism_adj:0 "Melie"
+ melieism_adherent:0 "melie"
+ melieism_adherent_plural:0 "a"
+ melieism_desc:0 "A tangut nép ősi vallása a hódarvakban tisztelte az istenség égi, férfi oldalát, míg a rézuszmajmokban a földi, nőit. Ennek megfelelően a nem buddhista tangut társadalom két részre tagolódott - a 'fekete fejű' papságra és a 'vörös arcú' közemberekre."
+
+
+ melieism_old:0 "Ősmelie"
+ melieism_old_adj:0 "Ősmelie"
+ melieism_old_adherent:0 "ősmelie"
+ melieism_old_adherent_plural:0 "az"
+
+ tangut_high_god_name:0 "Mewn" # lit. Crane
+ tangut_high_god_name_2:0 "$tangut_high_god_name$" # Optional translation alt
+ tangut_high_god_name_possessive:0 "Mewn"
+ tangut_high_god_shehe:0 "He"
+ tangut_high_god_herselfhimself:0 "Himself"
+ tangut_high_god_herhis:0 "His"
+ tangut_high_god_name_alternate:0 "Phon Mbin" # lit. White Loftiness
+ tangut_high_god_name_alternate_possessive:0 "Phon Mbin"
+ tangut_good_god_mewn:0 "Mewn"
+ tangut_good_god_viei:0 "Viei" # lit. Monkey
+ tangut_religious_symbol:0 "mewn" # white crane
+ tangut_religious_symbol_2:0 "$tangut_religious_symbol$" # Optional translation alt
+ tangut_religious_symbol_3:0 "$tangut_religious_symbol$" # Optional translation alt
+ tangut_religious_text:0 "a Phon Mbin Ndzio" #Ceremonial Odes
+ tangut_religious_text_2:0 "$tangut_religious_text$" # Optional translation alt
+ tangut_religious_text_3:0 "$tangut_religious_text$" # Optional translation alt
+ tangut_religious_head_title:0 "lhie ndziu phon"
+ tangut_religious_head_title_name:0 "lhie ndziu phon"
+ tangut_devotee_male:0 "zangie" #red-faced (ritual language)
+ tangut_devotee_male_plural:0 "zangiek" #red-faced (ritual language)
+ tangut_devotee_female:0 "lhiwe siwe" #red-faced (ritual language)
+ tangut_devotee_female_plural:0 "lhiwe siwek" #red-faced (ritual language)
+ tangut_devotee_neuter:0 "ninin" #red-faced (common language)
+ tangut_devotee_neuter_plural:0 "nininek" #red-faced (common language)
+ tangut_priest:0 "unia" #black-headed (common language)
+ tangut_priest_plural:0 "uniak" #black-headed (common language)
+ tangut_priest_term_plural:0 "unia" #black-headed (common language)
+ tangut_bishop:0 "ndziu phon" #black-headed (ritual language)
+ tangut_bishop_plural:0 "ndziu phonok" #black-headed (ritual language)
+ tangut_divine_realm:0 "phon mbin"
+ tangut_divine_realm_2:0 "$tangut_divine_realm$" # Optional translation alt
+ tangut_divine_realm_3:0 "$tangut_divine_realm$" # Optional translation alt
+ tangut_positive_afterlife:0 "phon mbin"
+ tangut_positive_afterlife_2:0 "$tangut_positive_afterlife$" # Optional translation alt
+ tangut_positive_afterlife_3:0 "$tangut_positive_afterlife$" # Optional translation alt
+
+ tangut_creator_god_name:0 "$tangut_high_god_name$"
+ tangut_creator_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_health_god_name:0 "$tangut_high_god_name$"
+ tangut_health_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_fertility_god_name:0 "Viei"
+ tangut_fertility_god_name_possessive:0 "Viei"
+ tangut_wealth_god_name:0 "$tangut_high_god_name$"
+ tangut_wealth_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_household_god_name:0 "$tangut_high_god_name$"
+ tangut_household_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_fate_god_name:0 "$tangut_high_god_name$"
+ tangut_fate_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_knowledge_god_name:0 "$tangut_high_god_name$"
+ tangut_knowledge_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_war_god_name:0 "$tangut_high_god_name$"
+ tangut_war_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_trickster_god_name:0 "$tangut_fertility_god_name$"
+ tangut_trickster_god_name_possessive:0 "$tangut_fertility_god_name_possessive$"
+ tangut_night_god_name:0 "$tangut_high_god_name$"
+ tangut_night_god_name_possessive:0 "$tangut_high_god_name_possessive$"
+ tangut_water_god_name:0 "$tangut_fertility_god_name$"
+ tangut_water_god_name_possessive:0 "$tangut_fertility_god_name_possessive$"
+
+ #Druzsba fordítása 2020-2022

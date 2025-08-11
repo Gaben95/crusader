@@ -1,0 +1,27 @@
+﻿l_english:
+
+ DEVELOPMENT_LEVEL_TRIGGER:0 "A [development|El] szintje [TITLE.GetNameNoTier] vidékén $COMPARATOR$, mint $NUM|V$"
+ NOT_DEVELOPMENT_LEVEL_TRIGGER:0 "A [development|El] szintje [TITLE.GetNameNoTier] vidékén #bold nem#! $COMPARATOR$, mint $NUM|V$"
+ ITS_DEVELOPMENT_LEVEL_TRIGGER:0 "A [development|El] szintje [TITLE.GetNameNoTier] vidékén $COMPARATOR$, mint $NUM|V$"
+ NOT_ITS_DEVELOPMENT_LEVEL_TRIGGER:0 "A [development|El] szintje [TITLE.GetNameNoTier] vidékén #bold nem#! $COMPARATOR$, mint $NUM|V$"
+
+ IS_COUNTY_CAPITAL_TRIGGER:0 "Ez a település [Concept('county_capital','grófság központja')|E]"
+ NOT_IS_COUNTY_CAPITAL_TRIGGER:0 "#bold Nem#! ez a település [Concept('county_capital','grófság központja')|E]"
+
+ NOT_POTENTIAL_COUNTY_CONTROL_TASK_TRIGGER:1 "[TITLE.GetNameNoTier] vidékén a [Concept('control','fennhatóságod')|E] már 100 ponton van és nincsenek a [Concept('county_corruption','züllötségnek')|E] látható jelei"
+
+ DEVELOPMENT_RATE_TRIGGER:0 "Fejlődés sebessége: $NUM|V0$"
+ HAS_COUNTY_MODIFIER_TRIGGER:0 "A következő grófság szintű változóval rendelkezik: $MODIFIER$"
+ IS_COASTAL_TRIGGER:0 "Part menti"
+ IS_COASTAL_COUNTY_TRIGGER:1 "Part menti [county|El]"
+
+ HAS_REALM_LAW_FLAG_TRIGGER:0 "$FLAG|V$ lehetséges az állam jelenlegi törvények mellett"
+ IS_CAPITAL_BARONY_TRIGGER:0 "Ez a grófság egy főszékhely"
+
+ IS_HOLY_SITE_TRIGGER:0 "Egy szent hely"
+ HAS_CONTRUCTION_WITH_FLAG_TRIGGER:0 "A következő építmény megtalálható itt: $FLAG|V$"
+ NUM_LEASED_TITLES_TRIGGER:0 "Hasznobérbe adott címek száma: $NUM|V0$"
+
+ IS_RAIDED_TRIGGER:0 "[Concept('raided','fosztogatják')|E]"
+
+  #Druzsba fordítása 2020-2022

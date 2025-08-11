@@ -1,0 +1,434 @@
+﻿l_english:
+
+ # The Diplomatic craft — Mediating between disagreeing subjects, by Mathilda Bjarnehed
+ stewardship_duty.0001.t:0 "Gyakorolni a békéltetést"
+ stewardship_duty.0001.start.desc:0 "Amikor a hangos szóváltás megüti a fülemet, elnyomom magamban az ösztönös késztetést, hogy egyszerűen hátat fordítsak az egésznek."
+ stewardship_duty.0001.vassals.desc:0 "A hűbéreseim, [arguer_1.GetTitledFirstName][arguer_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [arguer_2.GetTitledFirstName][arguer_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] állandó civódása"
+ stewardship_duty.0001.vassalandcourtier.desc:0 "A hűbéresem, [arguer_1.GetTitledFirstName][arguer_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [arguer_2.Custom2('MyCharacterIntroduction', ROOT.Char)] állandó civódása"
+ stewardship_duty.0001.end.desc:0 "bárkit képes lenne az őrületbe kergetni — valaminek most már történnie kell!\n\nKét lehetőséget látok magam előtt; megpróbálhatom a helyzetet úgy kezelni, mint valami gyakorlatot a békéltetésre, vagy kihallgathatom a vitát és később felkereshetem egyiküket és kifejezhetem felé az együttérzésemet..."
+ stewardship_duty.0001.a:0 "Megpróbálod jobb belátásra bírni őket."
+ stewardship_duty.0001.b:0 " — Eh, [arguer_2.GetFirstNameNoTooltip][arguer_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy igazi [arguer_2.Custom('InsultNoun')]!"
+ stewardship_duty.0001.c:0 " — Mégis mit képzel [arguer_1.GetFirstNameNoTooltip][arguer_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] magáról?!"
+ stewardship_duty.0001.a.success.tt:0 "A békéltetés sikeres"
+ stewardship_duty.0001.a.failure.tt:0 "Azt hiszik rólam, hogy egy tapintatlan minden lében kanál vagyok"
+ stewardship_duty_0001_mediation_success.tt:0 "[arguer_1.GetShortUIName|U]#high [arguer_1.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! és [arguer_2.GetShortUIName]#high [arguer_2.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! [Concept('opinion','véleménye')|E] javul egymásról"
+
+ # Conflict at the Council, by Mathilda Bjarnehed
+ stewardship_duty.0017.t:0 "A józan belátás hangja"
+ stewardship_duty.0017.start.desc:0 "Egy újabb ülés a tanácsban, egy újabb indulatos összecsapás [councillor_1.GetFirstName] [councillor_1.GetCouncilTitle] és [councillor_2.GetFirstName] [councillor_2.GetCouncilTitle] között, melynek tárgy ezúttal"
+ stewardship_duty.0017.war.desc:0 "a jelenlegi háború."
+ stewardship_duty.0017.election.desc:0 "az örökösöm megválasztása."
+ stewardship_duty.0017.building_projects.desc:0 "a következő jelentős építkezések tervei."
+ stewardship_duty.0017.troop_training.desc:0 "a csapatok kiképzésének módszerei."
+ stewardship_duty.0017.charity_projects.desc:0 "a következő jótékonykodásom."
+ stewardship_duty.0017.religious_minorities.desc:0 "a vallási kisebbségek helyzete."
+ stewardship_duty.0017.health_issues.desc:0 "a betegség terjedése."
+ stewardship_duty.0017.end.desc:0 "\n\n[ROOT.GetCharacter.GetTitleAsNameNoTooltip|U]ként egyetlen szóval el tudnám hallgattatni őket, ám ezúttal jobb ötletem támadt. A korábbi tanulmányaim során megtanultam, hogyan kezeljem az ilyen helyzeteket úgy, hogy végül mindenki elégedett legyen az eredménnyel."
+ stewardship_duty.0017.a:0 "[councillor_1.GetFirstNameNoTooltip][councillor_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] pártját fogod anélkül, hogy [councillor_2.GetFirstNameNoTooltip][councillor_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] megharagudna rád."
+ stewardship_duty.0017.b:0 "[councillor_2.GetFirstNameNoTooltip][councillor_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] pártját fogod anélkül, hogy [councillor_1.GetFirstNameNoTooltip][councillor_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] megharagudna rád."
+ stewardship_duty.0017.c:0 "Egy olyan megoldást találsz, ami mindenkit boldoggá tesz."
+ stewardship_duty.0017.c.criticial_success.tt:0 "Nagyszerű köztes megoldást találok"
+ stewardship_duty.0017.c.criticial_success.desc:0 "Egy nagyszerű köztes megoldást találok, mellyel mind [councillor_1.GetFirstName], mind [councillor_2.GetFirstName] elégedett lehet."
+ stewardship_duty.0017.c.success.tt:0 "Jó köztes megoldást találok"
+ stewardship_duty.0017.c.success.desc:0 "Egy jó köztes megoldást találok, mellyel mind [councillor_1.GetFirstName], mind [councillor_2.GetFirstName] elégedett lehet."
+ stewardship_duty.0017.c.failure.tt:0 "Nem sikerül köztes megoldást találni"
+ stewardship_duty.0017.c.failure.desc:0 "Nem sikerül köztes megoldást találnom, mely miatt mind [councillor_1.GetFirstName], mind [councillor_2.GetFirstName] csalódott lesz."
+
+ # Unwanted Pregnancy, by Sean Hughes
+ stewardship_duty.1055.t:0 "Egy nemkívánt terhesség"
+ stewardship_duty.1055.desc:0 "Rendkívüli jelenet bontakozik ki a trónteremben ahogy [new_mothers_parent.Custom2('MyCharacterIntroduction', ROOT.Char)] azt állítja, hogy [new_father.Custom2('MyCharacterIntroduction', ROOT.Char)] [new_mothers_parent.Custom2('RelationToHimHerPossessive', new_mother)][new_mother.Custom('Governance_1055_OutOfWedlock')] fogant gyermekének az apja.\n\n[new_fathers_parent.GetTitledFirstName][new_fathers_parent.Custom('﻿HU_SHORT_TIER_ENDING')|L] felháborodva kijelenti, hogy nincs bizonyíték a fia bűnösségére. — De még ha Ő is lenne az apa, attól ez még [new_mother.GetFirstName] hibája, amiért olyan feslett módon viselkedett!\n\nA vita egyre hevesebb, muszáj csinálnom valamit, mielőtt végképp elszabadulnak az inulatok"
+ stewardship_duty.1055.a:0 "A bűnös meg fog lakolni, ahogy kérted, [new_mothers_parent.GetFirstNameNoTooltip][new_mothers_parent.Custom('﻿HU_SHORT_TIER_ENDING')]."
+ stewardship_duty.1055.b:0 "[new_father.GetFirstNameNoTooltip][new_father.Custom('﻿HU_SHORT_TIER_ENDING')] bűntelen, [new_mothers_parent.GetFirstNameNoTooltip][new_mothers_parent.Custom('﻿HU_SHORT_TIER_ENDING')] semmit nem kérhet számon rajta!"
+ stewardship_duty.1055.e:0 "Miért zaklattok a kicsinyes vitáitokkal!?"
+
+ # Wealth Aplenty, by Sean Hughes
+ stewardship_duty.1062.t:0 "Bőséges vagyon"
+ stewardship_duty.1062.desc:0 "A kincstáramban már szinte nincs hely több arany és ezüst számára és mindeközben az összes költségemet is rendeztem már. Vagyonos [ROOT.Char.GetLadyLord|l]ként velem szemben is elvárás, hogy felajánljam a támogatásomat egy művész vagy egy tudós számára.\n\nSzerencsére három lehetséges jelölt is érkezett nemrégiben [ROOT.Char.GetPrimaryTitle.GetNameNoTierNoTooltip] földjeire... de képes vajon bármelyikük lenyűgözni?"
+ stewardship_duty.1062.a:0 "[client_1.GetTitledFirstNameNoTooltip][client_1.Custom('﻿HU_SHORT_TIER_ENDING')] a növények híres szakértője."
+ stewardship_duty.1062.b:0 "[client_2.GetTitledFirstNameNoTooltip][client_2.Custom('﻿HU_SHORT_TIER_ENDING')] szakrális lírája számos ember lelkét megérintette már."
+ stewardship_duty.1062.c:0 "[client_3.GetTitledFirstNameNoTooltip][client_3.Custom('﻿HU_SHORT_TIER_ENDING')] felfedezései nagyon ígéretesek."
+ stewardship_duty.1062.d:0 "Nem, más terveim vannak azzal pénzzel..."
+ stewardship_duty.1062.e:0 "Elvárás? Kit érdekel? Megyek és sütkérezem inkább a kincstáram dicsőségében!"
+
+ stewardship_duty.1063.t:0 "További pártfogás"
+ stewardship_duty.1063.desc:0 "Öt év elteltével elfogyott a pénz, amit azért tettem félre, hogy a [client.Custom('Governance_1062_Client')], [client.GetTitledFirstName][client_1.Custom('﻿HU_SHORT_TIER_ENDING')] költségeit fedezze. Most eldönthetem, hogy további öt évig támogatom, vagy útjára engedem."
+ stewardship_duty.1063.a:0 "Meghosszabbítom a támogatást."
+ stewardship_duty.1063.b:0 "Olyan remek munkát végzett, kapjon többet!"
+ stewardship_duty.1063.c:0 "A szolgálataira többé nincs szükség."
+
+ stewardship_duty.1064.desc:0 "A [client.Custom('Governance_1062_Client')] elhagyta az udvarom"
+ stewardship_duty.1065.desc:0 "A [client.Custom('Governance_1062_Client_U')|U] meghalt"
+ stewardship_duty.1065.guilty.desc:0 "Megöltem a [client.Custom('Governance_1062_Client')]t"
+ stewardship_duty.1066.desc:0 "Börtönbe vetettem a [client.Custom('Governance_1062_Client')]t"
+
+ stewardship_duty.1068.desc.a:0 "Egy hűbérest lenyűgöz a kertem"
+ stewardship_duty.1068.desc.b:0 "A jámbor [ROOT.Char.GetFaith.AltPriestTermPlural] el vannak ragadtatva a [client.Custom('Governance_1062_Client')] munkáitól"
+ stewardship_duty.1068.desc.c:0 "A [client.Custom('Governance_1062_Client')] jelentős felfedezést tett"
+
+ # Serf Refugees, by Sean Hughes
+ stewardship_duty.1071.t:0 "Menekülő jobbágyok"
+ stewardship_duty.1071.desc:0 "Számos menekülő jobbágy érkezett [target_county.GetNameNoTier] területére az utóbbi időben [origin_county.GetNameNoTier] vidékeiről. Azt állítják, hogy [origin_county_owner.Custom2('MyCharacterIntroduction', ROOT.Char)] zsarnoksága elől menekülnek és az én földjeimen szeretnének élni.\n\nAz állam törvényei még mindig [origin_county_owner.GetFirstName] személyéhez kötik őket, ám ha engedélyt adnék nekik, hogy a földjeimen letelepedjenek, akkor szinte teljesen lehetetlen lenne [origin_county_owner.GetFirstName] számára bizonyítani, hogy valójában az ő parasztjai."
+ stewardship_duty.1071.a:0 "Kegyesen visszajuttatod [origin_county_owner.GetFirstNameNoTooltip] számára a parasztjait."
+ stewardship_duty.1071.b:0 "Visszaküldöd a parasztokat, de [origin_county_owner.GetFirstNameNoTooltip] szigorú megdorgálást kap tőled."
+ stewardship_duty.1071.c:0 "A #EMP parasztjaim#! hadd nézzék meg az új otthonaikat..."
+ stewardship_duty.1071.c.compassionate:0 "Nálam menedékre lelhetnek [origin_county_owner.GetFirstNameNoTooltip] elől..."
+ stewardship_duty.1071.c.flavor:0 "...és remélem [origin_county_owner.GetFirstName] soha nem tudja meg, hogy én is részt vettem ebben!"
+
+ stewardship_duty.1072.opening:0 "[origin_county_owner.Custom2('AppropriateGreeting', ROOT.Char)]"
+ stewardship_duty.1072.desc.rival:0 "Tisztában vagyok vele, hogy méltóságod ellopta a parasztjaimat. Bár nincs lehetőségem arra, hogy visszaszerezzem őket, ne gondolja, hogy egyhamar elfelejtem ezt a sértést. Méltóságod szerzett magának egy új ellenséget ma — remélem, megérte."
+ stewardship_duty.1072.desc.relationship:0 "Miért kellett ellopnod a parasztjaimat!? Meg vagyok döbbenve és nagyon bánt, hogy megpróbáltál így becsapni... Nem tduom, hogy képes leszek-e valaha megbocsátani ezért."
+ stewardship_duty.1072.desc.vassal:0 "Tisztában vagyok vele, hogy méltóságod letelepítette a parasztjaimat a saját földjein. Hogy tehetett ilyet a saját bűbéresével? Tán nem fizettem elég kötelességtudóan az adókat, amivel tartozom?\n\nA jobbányok nélkül nem lesz senki, aki a földeket megművelje, így idén termény sem lesz. Ezzel az erővel méltóságod magát a földet is ellophatta volna! Ez egy olyan sértés, amit nem fogok egyhamar elfelejteni."
+ stewardship_duty.1072.desc.subvassal:0 "Tisztában vagyok vele, hogy méltóságod letelepítette a parasztjaimat a saját földjein. Egy-egy ilyen tett a világunk alapvető értékeivel megy szembe!\n\nBár semmit sem tehetek ez ellen most, arról biztosíthatom méltóságodat, hogy [origin_county_owner_liege.GetTitledFirstName][origin_county_owner_liege.Custom('﻿HU_SHORT_TIER_ENDING')|L] tudni fogja, miért fizetek idén kevesebb adót."
+ stewardship_duty.1072.a:0 "Azok a te parasztjaid voltak. Elnézést kérek, azonnal visszaküldöm őket."
+ stewardship_duty.1072.b:0 "Átkozódj, amennyit jól esik, nem mész vele semmire."
+ stewardship_duty.1072.b.compassionate:0 "Ez a te hibád! Bölcsebben kellett volna bánni velük."
+
+ # Vassal Factionalism — Persuade a vassal to leave a faction for 10 years, by Sean Hughes
+ stewardship_duty.4010.t:0 "Pártoskodó hűbéresek"
+ stewardship_duty.4010.desc.start:0 "Az utóbbi időben [faction_member.GetTitledFirstName][faction_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] arra használta minden befolyását, hogy az"
+ stewardship_duty.4010.desc.independence:1 "átkozott [targeting_faction.GetName|l] ügyét támogassa és népszerüsítse. A tagok célja, hogy megszabaduljanak tőlem, mert azt állítják, hogy nem vagyok jogos uralkodójuk."
+ stewardship_duty.4010.desc.liberty:0 "az átkozott [targeting_faction.GetName|l] ügyét támogassa és népszerüsítse. A tagok célja, hogy számos törvényt eltöröljenek [ROOT.Char.GetPrimaryTitle.GetNameNoTier] területén, mert szerintük azok sértik a [faction_member.Custom('StatecraftGetVassalType')|l] ősi jogait."
+ stewardship_duty.4010.desc.claimant:2 "átkozott [targeting_faction.GetName|l] ügyét támogassa és népszerüsítse. A tagok úgy vélik, hogy a támogatottjuk sokkal jobb uralkodó lenne nálam."
+ stewardship_duty.4010.desc.peasant:0 "átkozott [targeting_faction.GetName|l] ügyét támogassa és népszerüsítse. A tagok vehemensen ellenzik, hogy egy olyan ember alattvalói legyenek, aki szerintük [Root.Char.Custom2('GetUnbelieverAndForeignerTerm', faction_member)] és egy olyan méltóságot szeretnének szolgálni, mint [faction_leader.GetTitledFirstName][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L], aki hozzájuk hasonló szokások szerint él és ugyanazt vallás követi, mint ők."
+
+ stewardship_duty.4010.desc.end:0 "\n\nBár nincs kétségem [faction_member.GetFirstNameNoTooltip] meggyőződése felőle, mégis igaz, hogy ő is csak ember. Ha sikerülne valahogy rávennem, hogy mérsékelje a tevékenységét, akkor könnyebben tudnám megszilárdítani az irányítást a hűbéreseim felett."
+ stewardship_duty.4010.bribe:0 "Egy nagyvonalú ajándék majd elgondolkoztatja."
+ stewardship_duty.4010.bribe.flavor:0 "Minden önző [faction_member.GetWomanMan] hajlamosabb elfogadni egy ilyen ajándékot."
+ stewardship_duty.4010.favor:0 "Ha [faction_member.GetFirstNameNoTooltip] most segít nekem, később számíthat rám."
+ stewardship_duty.4010.favor.flavor:0 "Minden önző vagy könyörületes [faction_member.GetWomanMan] hajlamosabb elfogadni egy ilyen ajánlatot."
+ stewardship_duty.4010.prestige:0 "A régimódi hízelgés is megteszi, ha az ember hűséget akar ébreszteni másokban."
+ stewardship_duty.4010.prestige.flavor:0 "Minden gőgös és becsületes [faction_member.GetWomanMan] hajlamosabb elfogadni a hízelgést."
+ stewardship_duty.4010.piety:0 "Jobb, ha [faction_member.GetFirstNameNoTooltip] rájön, hogy [faction_member.GetFaith.HighGodName] nevében teszem, amit teszek."
+ stewardship_duty.4010.piety.flavor:0 "Minden fanatikus [faction_member.GetWomanMan] hajlamosabb a vallása érdekeit helyezni előtérbe ilyenkor."
+ stewardship_duty.4010.attempt.tt:0 "[faction_member.GetTitledFirstNameNoTooltip] döntése a személyiségén fog múlni"
+ stewardship_duty.4010.success:0 "[faction_member.GetTitledFirstNameNoTooltip] elfogadja a közeledésemet"
+ stewardship_duty.4010.failure:0 "[faction_member.GetTitledFirstNameNoTooltip] elutasítja a közeledésemet"
+ stewardship_duty.4010.decline:0 "[faction_member.GetTitledFirstNameNoTooltip] csak él a jogaival."
+ stewardship_duty.4010.decline.tt:0 "Minden [faction_member.GetWomanMan] méltányolja, hogy azt tehet, amit csak akar."
+
+ stewardship_duty.4011-4.desc.start:0 "[my_liege.GetTitledFirstName][my_liege.Custom('﻿HU_SHORT_TIER_ENDING')|L] felkeresett és azt állította, hogy a tény, hogy a szervezkedő [targeting_faction.GetName|l] érdekeit nyílvánosan is képviselem, rengeteg nehézséget okoz neki és szeretné, ha azonnal véget vetnék ennek."
+
+ stewardship_duty.4011-4.b:0 "Nem hagyom, hogy eltérítsenek a helyes útról!"
+ stewardship_duty.4011-4.b.tt:0 "A szervezkedő [targeting_faction.GetName|l] tagja maradok"
+
+ stewardship_duty.4011.t:0 "A vagyon csábítása"
+ stewardship_duty.4011.desc:0 "\n\nÉppen ezért egy súlyos erszényt nyújtott át nekem és így győzött meg, hogy elhagyjam a pártot és más területek felé fordítsam a figyelmemet."
+ stewardship_duty.4011.a:0 "Előnyös üzlet volt."
+
+ stewardship_duty.4012.t:0 "A lehetőségek csábítása"
+ stewardship_duty.4012.desc:0 "\n\nMegpróbált meggyőzni, hogy nézzem a dolgokat az ő szemszögéből is, majd felajánlotta, hogy az adósom lesz, ha nem támogatom tovább a pártot."
+ stewardship_duty.4012.a:0 "Jó tett helyébe jót várj!"
+
+ stewardship_duty.4013.t:0 "A dicsőség csábítása"
+ stewardship_duty.4013.desc:0 "\n\nÉppen ezért felajánlotta, hogy hajlandó nyilvánosan elismerni az eredményeimet más területeken, hogy ezzel növelje a tekintélyemet [my_liege.GetPrimaryTitle.GetNameNoTier] határain belül."
+ stewardship_duty.4013.a:0 "Ha kiemeli, hogy gyakran [faction_member.Custom('quirk_pos_adverb')|l] viselkedek, akkor elégedett leszek."
+
+ stewardship_duty.4014.t:0 "Az áhitatosság csábítása"
+ stewardship_duty.4014.desc:0 "\n\nMajd emlékeztetett, hogy [faction_member.GetFaith.HighGodName] akarata szerint ül a trónján, és ha szembeszegülök vele, akkor [faction_member.GetFaith.HighGodNameAlternate] akarata ellen teszek."
+ stewardship_duty.4014.a:0 "[my_liege.GetTitledFirstNameNoTooltip][my_liege.Custom('﻿HU_SHORT_TIER_ENDING')] által [faction_member.GetFaith.HighGodName] szolgálatában állok."
+
+ stewardship_duty.4015.t:0 "Hűbéres elhagy egy pártot"
+ stewardship_duty.4015.desc:0 "Azzal, hogy teljesen egyértelművé tettem számára, mennyivel előnyösebb, ha hűséges hozzám, végül [faction_member.GetTitledFirstName][faction_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] elhatározta, hogy nem támogatja tovább a szervezkedő [targeting_faction.GetName|l] érdekeit.\n\nA sérelmei egyszerűen jelentéktelenek voltak ahhoz képest, amilyen lehetőségeket fel tudtam neki ajánlani!"
+ stewardship_duty.4015.a:0 "Tudtam, hogy képes leszek jobb belátásra bírni!"
+
+ stewardship_duty.4019.t:0 "Hűbéres ragaszkodik a párthoz"
+ stewardship_duty.4019.desc:0 "Annak ellenére, hogy mindent megtettem, hogy meggyőzzem, [faction_member.GetTitledFirstName][faction_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] továbbra sem hajlandó elhagyni a szervezkedő [targeting_faction.GetName|l] sorait, és továbbra is annak érdekei szerint cselekszik az enyémekkel szemben."
+ stewardship_duty.4019.a:0 "Miért nem érti, hogy jobban járna, ha velem tartana inkább?"
+
+ stewardship_duty.4020.t:0 "Érvénytelen ajánlat"
+ stewardship_duty.4020.desc:0 "[faction_member.GetTitledFirstName][faction_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem tagja egyetlen pártnak sem már."
+ stewardship_duty.4020.desc.switch:0 "[faction_member.GetTitledFirstName][faction_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy másik párt tagja lett."
+
+ # Altering the Deal —  Persuade a vassal to accept a contract change, by Sean Hughes
+ stewardship_duty.4040.t:0 "Átírni a megállapodást"
+ stewardship_duty.4040.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', my_vassal)|U], [my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] szerződése meglehetősen elnéző, számos olyan szolgálat alól mentesíti, amit általában elvárok a hűbéreseimtől.\n\nHa sikerülne rávennem, hogy beleegyezzen a kötelezettségeinek a kibővítésébe, az hosszú távon nagyon hasznos lenne az állam számára..."
+ stewardship_duty.4040.a:0 "Ha valami igazán értékeset ajánlok érte, az elég lesz, hogy beleegyezzen."
+ stewardship_duty.4040.b:0 "Biztos vagyok benne, hogy szép szóval is meg tudom győzni."
+ stewardship_duty.4040.b.success:0 "[my_vassal.GetFirstNameNoTooltip] rááll a szerződésének a módosítására"
+ stewardship_duty.4040.b.failure:0 "[my_vassal.GetFirstNameNoTooltip] nem hajlandó megváltoztatni a szerződését"
+ stewardship_duty.4040.c:0 "[my_vassal.GetFirstNameNoTooltip|U] nem fog ellenkezni, különben nagyon megbánja!"
+ stewardship_duty.4040.c.success:0 "[my_vassal.GetFirstNameNoTooltip] rááll a szerződésének a módosítására"
+ stewardship_duty.4040.c.failure:0 "[my_vassal.GetFirstNameNoTooltip] nem hajlandó megváltoztatni a szerződését"
+ stewardship_duty.4040.d:0 "A hűség többet ér, mint a beszedett adók."
+ stewardship_duty.4040.d.tt:0 "#F [my_vassal.GetFirstNameNoTooltip] megtartja a jelenlegi szerződését és áldásomat adom rá:#!"
+
+ stewardship_duty.4040.contractchange:0 "Megváltoztatom [my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] szerződését a javamra."
+
+ stewardship_duty.4041.desc:0 "Hogy meggyőzzem egy szigorúbb szerződés elfogadásáról, [my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] és én asztalhoz ültünk és elmagyaráztam neki, hogy miért fontos a megállapodás felülvizsgálása.\n\nEleinte nem mutatott sok hajlandóságot, de a hosszú beszélgetés végére sikerült elérnem, hogy belássa, valóban ésszerű kérés részemről a szerződés megváltoztatása."
+ stewardship_duty.4041.a:0 "Pontosan tudtam, hogy hogyan kell meggyőzni!"
+
+ stewardship_duty.4042.desc:0 "Már a beszélgetés elején tudtam, hogy nem lesz könnyű meggyőznöm, hogy lemondjon a szerződése által biztosított jogok egy részéről.\n\nMinden igyekezetem ellenére [my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem engedett, azt állította, hogy ha a jelenleg szolgáltatott adókkal nem boldogulok, akkor az az én hibám és nem az övé."
+ stewardship_duty.4042.a:0 "Másképpen kell megpróbálnom..."
+
+ stewardship_duty.4043.desc:0 "Nem megbeszélés volt — egyszerűen utasítottam. Egyértelművé tettem [my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] számára, hogy csak azért viselheti a címeit, mert én úgy akarom és ha továbbra is a jó oldalamon kíván maradni, akkor tegyen ezért bizonyos engedményeket.\n\nSietve beleegyezett az új feltételkbe és örült, hogy további problémák nélkül magára hagyom."
+ stewardship_duty.4043.a:0 "$stewardship_duty.4041.a$"
+
+ stewardship_duty.4044.desc:0 "[my_vassal.GetTitledFirstName][my_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] visszautasította a követelésemet, hogy egy szigorúbb szerződést fogadjon el.\n\nAzt mondta, hogy bár én vagyok a vidék [ROOT.Char.GetTitleAsNameNoTooltip][ROOT.Char.Custom('﻿HU_TIER_ENDING')] és egyetlen ura, mégis a jelenlegi szerződése olyan feltételeket biztosít számára, amiket nem vehetek csak úgy el tőle — legalábbis jogosan biztosan nem."
+ stewardship_duty.4044.a:0 "$stewardship_duty.4042.a$"
+
+ # Faction Organizing — Lower a faction's discontent during wartime, by Sean Hughes
+ stewardship_duty.4060.t:0 "Szervezkedő pártok"
+ stewardship_duty.4060.desc.default:0 "[faction_leader.GetTitledFirstName][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] és az átkozott [targeting_faction.GetName] tagjai még egy háború kellős közepén is képesek bármit megtenni, hogy terveiket keresztül vigyék!"
+ stewardship_duty.4060.desc.self_claim:0 "[faction_leader.GetTitledFirstName][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] még egy háború kellős közepén is képes bármit megtenni, hogy követelésének [targeting_faction.GetSpecialTitle.GetNameNoTier] címéért érvényt szerezzen!"
+ stewardship_duty.4060.desc.other_claim:0 "[faction_leader.GetTitledFirstName][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] még egy háború kellős közepén is képes bármit megtenni, hogy [targeting_faction.GetSpecialCharacter.GetTitledFirstName][targeting_faction.GetSpecialCharacter.Custom('﻿HU_SHORT_TIER_ENDING')|L] követelésének [targeting_faction.GetSpecialTitle.GetNameNoTier] címéért érvényt szerezzen!"
+ stewardship_duty.4060.desc.end:0 "\n\nAmikor minden vagyonomra és katonámra a csatamezőkön van szükség, nagyon alaposan át kell gondolnom, hogy milyen lehetőségek állnak rendelkezésre, amikkel szembe tudok szállni ezzel a fenyegetéssel..."
+ stewardship_duty.4060.a:0 "#EMP Muszáj#! meggyőznöm az állam összes alattvalóját, hogy tartsanak össze."
+ stewardship_duty.4060.a.success:0 "Sikerül rávennem a párt tagjait, hogy tegyék félre sérelmeiket"
+ stewardship_duty.4060.a.success.every_faction_member:0 "A forrongó [targeting_faction.GetName|Vl] minden tagja"
+ stewardship_duty.4060.a.failure:0 "A párt tagjait nem hatják meg a szavaim"
+ stewardship_duty.4060.b:0 "Egy kisebb összeg majd elbizonytalanítja egy időre..."
+ stewardship_duty.4060.c:0 "[faction_leader.GetFirstNameNoTooltip|U] nem viheti keresztül a terveit!"
+ stewardship_duty.4060.d:0 "Egyszerűen nem tudok most emiatt aggódni."
+ stewardship_duty.4060.attempt.tt:0 "[faction_leader.GetTitledFirstNameNoTooltip][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')] a személyisége alapján fog dönteni"
+ stewardship_duty.4060.decline.tt:1 "Figyelmen kívül hagyod a pártot egy időre"
+ stewardship_duty.4060.failure.tt:0 "[targeting_faction.GetName] nem veszít az elégedetlenségéből"
+
+ # A Vassal cheats their contract, by Linnéa Thimrén
+ stewardship_duty.5021.t:0 "Egy hűtlen hűbéres"
+ stewardship_duty.5021.desc:0 "A hűbéreseim által beszolgáltatott adókról szóló feljegyzéseket tanulmányozom. Valami nincs rendben itt a számokkal... Az [ROOT.Char.Custom2('DescriptorNegative', SCOPE.sC('cheater_vassal'))], [cheater_vassal.GetTitledFirstName][faction_leader.Custom('﻿HU_SHORT_TIER_ENDING')|L] a bolondomat járatta és nem fizetett eleget az utóbbi időben!"
+ stewardship_duty.5021.a:0 "Az átkozott [cheater_vassal.GetTitleAsNameNoTooltip] be fogja szolgáltatni, amivel tartozik nekem."
+ stewardship_duty.5021.a.message_1:0 "[cheater_vassal.GetFirstNameNoTooltip] megfizeti a tartozásait"
+ stewardship_duty.5021.a.message_2:0 "Azt gyanítom, hogy [cheater_vassal.GetFirstNameNoTooltip] még mindig visszatartja a járandóságok egy részét"
+ stewardship_duty.5021.b:0 "Mostantól nagyon fogok rá figyelni!"
+ stewardship_duty.5021.c:0 "Ki nem próbálta még a saját javára áthágni a szabályokat?"
+
+ # Resolve a war between two ai vassals, by Linnéa Thimrén
+ stewardship_duty.7001.t:0 "Háborúskodó hűbéresek"
+ stewardship_duty.7001.desc:0 "Két hűbéresem, [war_vassal.GetTitledFirstName][war_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [war_vassal_2.GetTitledFirstName][war_vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] hosszú ideje küzd egymással. Ez az átkozott '[war_scope.GetName]' veszélyt jelent az egész állam egységére. Most kell cselekednem, ha közbe kívánok avatkozni."
+ stewardship_duty.7001.a:0 "Meggyőzöd őket, hogy tegyék félre a nézeteltéréseiket."
+ stewardship_duty.7001.a.desc_1:0 "[war_vassal.GetFirstNameNoTooltip] megérti, hogy fontosabb a béke"
+ stewardship_duty.7001.a.desc_2:0 "[war_vassal.GetFirstNameNoTooltip] nem hallgat az érveimre"
+ stewardship_duty.7001.b:0 "Ez a kettejük ügye — nem fogok közbeavatkozni."
+ stewardship_duty.7001.c:0 " — Befejezitek ezt az őrületet! #EMP Most!#!""
+
+ stewardship_duty.7002.toast.peace:0 "[war_vassal.GetFirstName] és [war_vassal_2.GetFirstName] békét kötött"
+ stewardship_duty.7002.toast.invalid:0 "Az átkozott '[war_scope.GetName]' véget ért mielőtt léphettem volna"
+
+ # About that Favor, by Stephen Arthur and Sean Hughes
+ stewardship_duty.7023.t:0 "Ami azt a kis szívességet illeti..."
+ stewardship_duty.7023.desc:0 "Tartozom neki egy nagy szívességgel és [hook_holder.GetTitledFirstName][hook_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] előbb-utóbb ezt számon is fogja kérni rajtam. Ez a gondolat nehéz súlyként nehezedik rám minden nap.\n\nNagy megkönnyebülést jelentene, ha most, a saját feltételeim mellett tudnám rendezni felé a tartozásom. Ha várok, hogy ő kérje számon rajtam, azzal nehéz helyzetbe kerülhetek később."
+ stewardship_duty.7023.success:0 "Sikerül meggyőzni és [hook_holder.GetFirstNameNoTooltip] hajlandó elengedni a szívességet, amivel tartozom neki"
+ stewardship_duty.7023.failure:0 "[hook_holder.GetFirstNameNoTooltip] ragaszkodik hozzá, hogy törlesszem a tartozásom felé"
+ stewardship_duty.7023.a:0 "Nagy vagyont ajánlasz neki, hogy rendezzétek az ügyet."
+ stewardship_duty.7023.a.success:0 "[hook_holder.GetTitledFirstNameNoTooltip][hook_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] elfogadja az aranyat a tartozásom helyett"
+ stewardship_duty.7023.b:0 "Meggyőzöm, hogy felejtsük el a múltat."
+ stewardship_duty.7023.c:0 "Sűrgősen elfelejti, vagy nagyon megbánja!"
+ stewardship_duty.7023.d:0 "Egy [ROOT.Char.GetHouse.GetBaseNameNoTooltip|l] mindig megfizeti az adósságát!"
+ stewardship_duty.7023.d.tt:0 "Továbbra is [hook_holder.GetTitledFirstName][hook_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] adósa maradok."
+ stewardship_duty.7023.player:0 "#weak Egy másik játékosnak mindig lehetősége van elutasítani az ajánlatot, de ezzel növekedhet a rájuk nehezedő [stress|El].#!"
+
+ stewardship_duty.7023.invalidated.hooked_ruler:0 "Mivel már nem tartozom neki semmivel, így kérésem, hogy [hook_holder.GetTitledFirstName][hook_holder.Custom('﻿HU_SHORT_TIER_ENDING')|L] engedje el a szívességet, értelmét vesztette."
+ stewardship_duty.7023.invalidated.hook_holder:0 "Mivel [hooked_ruler.GetTitledFirstName][hooked_ruler.Custom('﻿HU_SHORT_TIER_ENDING')|L] többé nem tartozik nekem egy szívességgel, így a kérése, hogy engedjem el, értelmét vesztette."
+
+ stewardship_duty.7025.opening:0 "[hooked_ruler.Custom2('AppropriateGreeting', ROOT.Char)]"
+ stewardship_duty.7025.desc.gold:0 "Egykoron nagy szolgálatot tettél nekem és én ezért hálás is vagyok. Hogy kiegyenlítsem a tartozásom feléd, szeretném felajánlani neked az éves bevételeim egy részét.\n\nElfogadható számodra ez az ajánlat?"
+ stewardship_duty.7025.desc.diplomacy.success:0 "Azért írok, hogy megvitassuk annak a szívességnek a kérdését, amivel egykoron tartoztam neked. A legtöbb értelmes ember úgy véli, hogy a múltban elkövetett tetteim már kiegyenlítették a számlát feléd.\n\nÍgy tehát, úgy érzem, nem tartozom többé neked semmivel."
+ stewardship_duty.7025.desc.diplomacy.failure:0 "Tartozom neked, de jobb lenne, ha nem így lenne. Úgy értem, ki akarna egy szívességgel tartozni valaki másnak?\n\nMi lenne, ha egyszerűen csak... elfelejtenénk az ügyet? Nagyon jó lenne. Örülnék neki."
+ statectaft_ongoing.7025.desc.intimidation.success:0 "Nagy szolgálatot tettél nekem egykoron, de sose gondold, hogy bármivel tartoznék neked cserébe. Épp elég fizetség, hogy jól bánok veled. Higgy nekem, nem akarod, hogy az ellenséged legyek..."
+ stewardship_duty.7025.desc.intimidation.failure:0 "Azt hiszem, valami olyan ostobaságot gondolsz, hogy tartozom neked egy szívességgel. Egy ilyen [hook_holder.Custom('InsultAdjective')|l] [hook_holder.Custom('InsultNoun')|l], mint te, jobb ha nem számít semmire! Felejtsd el, vagy nagyon megbánod!"
+ stewardship_duty.7025.gold.a:0 "Elfogadom az aranyakat."
+ stewardship_duty.7025.gold.b:0 "A szívességet többet érnek az aranyaknál."
+ stewardship_duty.7025.diplomacy.a:0 "Meggyőző érvelés."
+ stewardship_duty.7025.diplomacy.b:0 "Ezt komolyan gondolja?! Szó sem lehet róla!"
+ stewardship_duty.7025.intimidation.a:0 "Nem akarom felbosszantani..."
+ stewardship_duty.7025.intimidation.b:0 "Az alaptalan fenyegetéseivel semmire sem megy!"
+ stewardship_duty.7025.refuse.tt:0 "[hooked_ruler.GetTitledFirstName][hooked_ruler.Custom('﻿HU_SHORT_TIER_ENDING')|L] továbbra is tartozni fog nekem egy szívességgel"
+ stewardship_duty.7025.stress.tt:0 "Hajlamos lennék elfelejteni a tartozást, így az ajánlat elutasítása növelné a rám nehezedő stressz mértékét"
+
+ stewardship_duty.7027.opening:0 "[hook_holder.Custom2('AppropriateGreeting', ROOT.Char)]"
+ stewardship_duty.7027.desc.accepted.gold:0 "Köszönöm az ajándékot. Méltóságod vegye úgy, hogy már nem tartozik nekem semmivel."
+ stewardship_duty.7027.desc.refused.gold:0 "Méltóságod kötelezettsége többet ér minden aranynál. Továbbra is tartozik nekem."
+ stewardship_duty.7027.desc.accepted.diplomacy:0 "Belátom méltóságod szavainak igazát. Többet ne is beszéljünk a múlt szívességeiről."
+ stewardship_duty.7027.desc.refused.diplomacy:0 "Méltóságod díszes frázia pont olyan üresek, mint látszólag az ígéretei. Továbbra is úgy vélem, hogy tartozik nekem."
+ stewardship_duty.7027.desc.accepted.intimidation:0 "Természetesen elfelejtem a tartozást. Ez soha nem is volt kérdés! Méltóságod kegyelmére bízom magam."
+ stewardship_duty.7027.desc.refused.intimidation:0 "Méltóságod nem ijeszt meg. Eleget fog tenni a tartozásának - így vagy úgy."
+ stewardship_duty.7027.a:0 "Végre, akkor ezt el is intéztük."
+ stewardship_duty.7027.b:0 "Jobban is sikerülhetett volna."
+
+ ##################
+ # Special Events #
+ ##################
+
+ #  Map Painting Journey, by Petter Vilberg
+ stewardship_duty_special.1201.t:0 "Feltérképezni a vidéket"
+ stewardship_duty_special.1201.desc:0 "A derék [steward.GetCouncilTitle], [steward.GetTitledFirstName][steward.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy olyan vállalkozást javasol, mely állítása szerint az egész [ROOT.Char.Custom('RealmType')] hasznára lenne.\n\nSzerinte a kíséretemmel együtt [painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] földjeire kellene utaznom, hogy feltérképezzem azt. Így jobban megismerném az állam egyes területeit és [steward.GetFirstNameNoTooltip] szerint jobban megérteném [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('painting_land_owner'))|l] észjárását is."
+ stewardship_duty_special.1201.a:0 "Egy kiváló vállalkozás."
+ stewardship_duty_special.1201.a.tt:0 "Azonnal belekezdesz a készülődésbe!"
+ stewardship_duty_special.1201.b:0 "Az idő nem alkalmas egy ilyen útra."
+ stewardship_duty_special.1201.b.tt:0 "Nem kelsz útra"
+ stewardship_duty_special.1201.continue_tooltip:0 "A vállalkozás folytatódik."
+
+ stewardship_duty_special.1202.desc:0 "Ahogy elérjük [painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] földjeinek határát, egy [painting_land_owner.Custom('MountedWarriorTerm')|l] és a kísérete jön velük szembe.\n\n — [painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] szívélyes üdvözletét küldi méltóságodnak. Örömmel látjuk ezen a vidéken és addig marad, ameddig az csak szükséges."
+ stewardship_duty_special.1202.a:0 "Sokat szeretnék tanulni itt."
+ stewardship_duty_special.1202.a.tt:0 "Elkezdem feltérképezni a vidéket."
+
+ stewardship_duty_special.1203.desc:0 "Elsőre nem láttunk semmi gyanúsat azon az útszakaszon, de pont ezért volt tökéletes helyszín egy rajtaütésnek, nem igaz?\n\nA haramiák egy domb mögül rontottak ránk, a levegő körülöttünk váratlanul megtelt nyílvesszőkkel és hangos kiáltásokkal."
+ stewardship_duty_special.1203.a:0 "Egy sem maradhat életben közülük!"
+ stewardship_duty_special.1203.b:0 "Elég! Fizetünk a biztonságos továbbhaladásért!"
+
+ stewardship_duty_special.1204.desc:0 "Az egyik nap végén egy [painting_land_owner.Custom('IndefiniteBodyOfWater')|l] közelében verünk tábort. Másnap az alattvalóim felfrissülve ébrednek a madarak énekére és a víz felől érkező párás szellőre."
+ stewardship_duty_special.1204.a:0 "Itt hosszabb ideig is maradhatunk."
+ stewardship_duty_special.1204.a.tt:0 "Az út egy kicsit elhúzódik."
+ stewardship_duty_special.1204.b:0 "Gyorsan tovább állunk."
+
+ stewardship_duty_special.1205.desc:0 "Az út menti földenek dolgozó parasztok valószínűleg még soha nem láttak olyan különleges csoportot, mint amit vezettem.\n\n — Ez meg ki? — hallom, ahogy az egyikük kérdezi a mellette állót."
+ stewardship_duty_special.1205.a:0 " — E földek egyetlen jogos ura vagyok!"
+ stewardship_duty_special.1205.b:0 "Érdemes lenne többet megtanulnom arról, hogyan élnek itt a parasztok."
+
+ stewardship_duty_special.1206.desc:0 "Az út során számos erődítményt láttam a változó terep különböző jól védhető pontjain. Egy reggel, ahogy közelítünk az egyikhez, feltűnik a helyi [local_baron.GetTitleAsNameNoTooltip|l] miközben a lovainak ellátását felügyeli közvetlenül a széles kapu előtt."
+ stewardship_duty_special.1206.a:0 "Megkérem, hogy vezessen körbe [local_baron.Custom('FortifiedBuilding')]ban."
+ stewardship_duty_special.1206.b:0 "Meghívom, hogy étkezzen velem a derék [local_baron.GetTitledFirstName] ma este."
+
+ stewardship_duty_special.1207.desc:0 "Egy több hetes utazás bármelyik [ROOT.Char.GetWomanMan|l] számára kimerítő lehet. Így egy kisebb áldással ér fel, amikor végre egy fogadó jön szembe az úton, ahol talán olyan fényűző dolgokat is találhatunk, mint egy valódi ágy. Még az is lehet, hogy akkora állatok ellátására is alkalmas melléképületei vannak, melyek nagyobbak, mint egy patkány."
+ stewardship_duty_special.1207.a:0 "Ragaszkodok hozzá, hogy fizessek a szállásunkért."
+ stewardship_duty_special.1207.b:0 "A fogadós megtiszteltetésnek veszi, hogy a dicső [ROOT.Char.GetTitleAsNameNoTooltip] a vendége!"
+
+ stewardship_duty_special.1208.desc:0 "[painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] földjeit számtalan kisebb-nagyobb csermely és folyó szeli át, melyeken csak hevenyészett összetákolt hidakon és gázlókon vezet át az út. Biztos vagyok benne, hogy ezek a szelíd vizek hasznosabbak is lehetnének számunkra!"
+ stewardship_duty_special.1208.a:0 "A térképrajzolómnak kis edényekben fogok üzeneteket küldeni!"
+ stewardship_duty_special.1208.b:0 "Ha ezeket az árterületeket gondoznák, remek termőföld válna belőlük..."
+
+ stewardship_duty_special.1281.opening:0 "Hegyek és völgyek, mezők és tavak, utak és erdők - mindent láttam már [painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] országában, miközben térképészeim lelkesen jegyzeteltek és vázlatos szénrajzokat készítettek az összes újdonságról."
+ stewardship_duty_special.1281.end:0 "\n\nEmellett érdekes volt látni a városokat és a falvakat, valamint találkozni azokkal az emberrel, akik a [ROOT.Char.Custom('RealmType')] ezen szegletét járják."
+ stewardship_duty_special.1281.a:0 "Ezt a hasznos tudást megtartom magamnak."
+ stewardship_duty_special.1281.b:0 "[painting_land_owner.GetTitledFirstName][painting_land_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] biztos kiváncsi az eredményekre."
+
+ stewardship_duty_special.1282.end:0 "\n\nArra külön felhívtam a figyelmüket, hogy tegyenek említést minden lepusztult erődítményről és különösen jól védhető természetes formációkról."
+ stewardship_duty_special.1282.a:0 "Soha nem lehet tudni, hogy ez mikor lesz hasznos."
+ stewardship_duty_special.1282.b:0 "[painting_land_owner.GetFirstName] jobban tenné, ha megerősítené a védelmét... ahogy én is!"
+
+ stewardship_duty_special.1283.end:0 "\n\nEgészen döbbenetes, hogy mennyire részletesek lettek a térképeink. Egyetlen csapást sem hagytunk figyelmen kívül és rengeteg megjegyzést írtunk a terep adottságairól is."
+ stewardship_duty_special.1283.a:0 "Senki sem ismeri jobban ezt a vidéket most mint én."
+ stewardship_duty_special.1283.b:0 "A hadvezéreim nagy hasznát fogják venni ennek."
+
+ stewardship_duty_special.1284.end:0 "\n\nKülönösen érdekelt az a rengeteg folyó és csermely, mely a [painting_land_owner.Custom('my_title')] földjein fut keresztül."
+ stewardship_duty_special.1284.a:0 "Talán a futárok hasznára lehet."
+ stewardship_duty_special.1284.b:0 "Elgondolkozom a helyzet katonai következményein."
+
+ stewardship_duty_special.1285.end:0 "\n\nEgyértelművé vált, hogy sok olyan vidék van errefelé, ahol csak nagyon ritkán jár ember, sőt az is lehet, hogy még senki nem volt itt előttünk korábban."
+ stewardship_duty_special.1285.a:0 "Annyi mindent kell még tanulnunk magáról a földről, amin járunk!"
+ stewardship_duty_special.1285.b:0 "Ha arra bátorítanánk embereket, hogy itt telepedjenek le, és lecsapolnánk a földeket..."
+
+ stewardship_duty_special.1286.end:0 "\n\nMegújult érdeklődéssel tekintek az állam minden részletére. Ki gondolta volna, hogy vannak vidékek, melyek ennyire különböznek [capital.GetNameNoTier] földjeitől?"
+ stewardship_duty_special.1286.a:0 "Ez egy olyan tudás, aminek még nagy hasznát fogom venni."
+ stewardship_duty_special.1286.b:0 "Ennek a vidéknek is éppannyira [ROOT.Char.GetLadyLord][ROOT.Char.Custom('HU_GENDER_LORD_ENDING')] vagyok!"
+
+ # Vassal Mediation, by Petter Vilberg
+ statecraft_mediation_unfair:0 "Erre azt fogják mondani, hogy igazságtalan"
+ statecraft_mediation_fair:0 "Erre azt fogják mondani, hogy valamennyire igazságos"
+ statecraft_mediation_very_fair:0 "Erre azt fogják mondani, hogy nagyon igazságos"
+ statecraft_mediation_favor_vassal_1:0 "Erre azt fogják mondani, hogy [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] számára előnyös"
+ statecraft_mediation_favor_vassal_2:0 "Erre azt fogják mondani, hogy [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] számára előnyös"
+
+ stewardship_duty_special.2001.t:0 "A megállapodás"
+ stewardship_duty_special.2001.desc:0 "Az ellenségeskedés [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] mindenki számára jól ismert, és a helyzet már annyira súlyos, hogy a nemesség több tagja is azt kérte tőlem, hogy próbáljak közbelépni.\n\nHatárviták, adóztatási kiváltságok, családok közötti problémák... A két fél sérelmeit órákig lehetne sorolni, így még itt az udvaromban is csak alig képesek kultúráltan elviselni egymás társaságát."
+ stewardship_duty_special.2001.a:0 "A két fél békéltetése rendkívül nehéz feladat lesz!"
+ stewardship_duty_special.2001.b:0 "Ez a kancellár feladata."
+ stewardship_duty_special.2001.c:0 " — Hogy mertek ilyen jelentéktelen ügyekkel zaklatni?!"
+
+ stewardship_duty_special.2011.t:0 "A megállapodás — Határvita"
+ stewardship_duty_special.2011.desc:0 "Azt hittem, hogy a vita már #EMP azelőtt#! heves volt, hogy a szolgák a behozták a térképeket a helységbe.\n\n[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] is elhozta a saját vázlatát a földjeiről és egy bizonyos gázlót mindkettő a sajátjaként mutat. Látszólag egyikük sem hajlandó akár egy métert is engedni abból, amit sajátjának tekint.\n\nSoha nem láttam még korábban, hogy egy darab tergamen ekkor indulatokat váltanak ki, és egyértelművé vált számomra, hogy új határokat kell húznunk."
+ stewardship_duty_special.2011.a:0 "Személyesen fogok részt venni ezeken a megbeszéléseken."
+ stewardship_duty_special.2011.b:0 "[vassal_1.GetFirstNameNoTooltip] kárpótolva lesz minden veszteségért."
+ stewardship_duty_special.2011.c:0 "[vassal_2.GetFirstNameNoTooltip] #EMP nagyon#! szeretné, ha helyesen döntenék..."
+ statecraft_mediation_debug_improve_contract:0 "#D Előnyösen változik [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] feudális szerződése#!"
+
+ stewardship_duty_special.2012.t:0 "A megállapodás — Családi vita"
+ stewardship_duty_special.2012.desc:0 "Az aznapi megbeszélés [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] között nem indult jól.\n\n — Egészen azóta, hogy megkaptátok nagyapa pajzsát—\n — Tényleg már megint a pajzs? Még itt, a [ROOT.Char.GetTitle|l] udvarában is?!"
+ stewardship_duty_special.2012.a:0 "Egy család tagjainak össze kellene tartaniuk, nem széthúzni."
+ stewardship_duty_special.2012.a.success:0 "Bölcs szavak"
+ stewardship_duty_special.2012.a.failure:0 "Üres közhely"
+ stewardship_duty_special.2012.b:0 "Úgy tűnik, nagyszerű dolgokat vittek véghez felmenőitek."
+ stewardship_duty_special.2012.c:0 "Tudom, hogy kell családi vitákat megoldani."
+ statecraft_sc_mediation_debug_add_dynasty_prestige:0 "#D Hírnév szintjének növelése#!"
+ stewardship_duty_special.2012.c.major_progress:0 "Közelebb hozom egymáshoz a vitázó feleket, ezzel jelentősen nő az előnyős végkimenetel esélye"
+
+ stewardship_duty_special.2013.t:0 "A megállapodás — Az adószedés kiváltsága"
+ stewardship_duty_special.2013.desc:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] azt állítja, hogy [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] megtagadja tőle az adószedés jogát.\n\n — Erről szó sincsen! — tiltakozik [vassal_1.GetFirstName]. — A kérdéses család már generációk óta a határnak a felénk eső oldalán él. Csak azért mert egyetlen szántó a ti oldalatokon van, még nem jelenti azt, hogy megadóztathatjátok őket!"
+ stewardship_duty_special.2013.a:0 "Ha nem tudtok dönteni, akkor az adó a [ROOT.Char.GetTitleAsNameNoTooltip] sajátja lesz."
+ stewardship_duty_special.2013.b:0 "A hagyományok alapján kell döntenünk."
+ stewardship_duty_special.2013.c:0 "A föld birtokosát illeti az adó, nem számít, ki él rajta."
+
+ stewardship_duty_special.2014.t:0 "A megállapodás — Eljegyzés"
+ stewardship_duty_special.2014.desc:0 " — [betrothal_candidate_lord.GetTitledFirstName][betrothal_candidate_lord.Custom('﻿HU_SHORT_TIER_ENDING')|L] [betrothal_candidate_lord.Custom2('RelationToHimHer', SCOPE.sC('betrothal_candidate'))] oda lett ígérve a saját [vassal_1.Custom2('RelationToMe', SCOPE.sC('vassal_1_betrothal_candidate'))] számára már... — kezdi [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L], hogy aztán ahogy arra számítani lehetett, [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] félbeszakítsa.\n\n — Mindig is arról volt szó, hogy [betrothal_candidate.GetTitledFirstName][betrothal_candidate.Custom('﻿HU_SHORT_TIER_ENDING')|L] az én [vassal_2.Custom2('RelationToMe', SCOPE.sC('vassal_2_betrothal_candidate'))] házastársa lesz!""
+ stewardship_duty_special.2014.a:0 "A házasság köttessék [betrothal_candidate.GetTitledFirstNameNoTooltip][betrothal_candidate.Custom('﻿HU_SHORT_TIER_ENDING')|L] [vassal_1.GetFirstNameNoTooltip] [vassal_1.Custom2('RelationToHimHer', SCOPE.sC('vassal_1_betrothal_candidate'))] között."
+ stewardship_duty_special.2014.b:0 "A házasság köttessék [betrothal_candidate.GetTitledFirstNameNoTooltip][betrothal_candidate.Custom('﻿HU_SHORT_TIER_ENDING')|L] [vassal_2.GetFirstNameNoTooltip] [vassal_2.Custom2('RelationToHimHer', SCOPE.sC('vassal_2_betrothal_candidate'))] között."
+ stewardship_duty_special.2014.c:0 "Ez a vita mindkettőtöket megfoszt a lehetőségtől!"
+
+ stewardship_duty_special.2015.t:0 "A megállapodás — Az ítélkezés joga"
+ stewardship_duty_special.2015.desc:0 " — Volt az az eset, amikor [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy közismert tolvajt rejtegetett! — vádaskodik [vassal_1.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L].\n\n — [vassal_2.GetFaith.HighGodName] szerelmére! — [vassal_2.GetFirstName] már biztosan többször hallotta ezt. — Nincs jogod ítélkezni az alattvalóim felett az én földjeimen!\n\n — Csak azért nem, mert sikerült neki meglépni mielőtt—\n\nGyorsan elcsendesednek mindketten, ahogy felemelem a kezem, hogy jelezzem, még mindig itt vagyok."
+ stewardship_duty_special.2015.a:0 "A tolvaj ki lesz végezve, így az egész ügy értelmét veszti."
+ stewardship_duty_special.2015.b:0 "Ha [vassal_2.GetFirstNameNoTooltip] birtokolja az ítélkezés jogát, akkor csak ez számít."
+ stewardship_duty_special.2015.c:0 "Az én kancellárom fog ítélkezni a tolvaj felett."
+
+ stewardship_duty_special.2018.t:0 "A megállapodás — Lovak"
+ stewardship_duty_special.2018.desc:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy újabb sérelemmel hozakodott ma elő. — [barony_1.GetNameNoTier] híres az ott tenyésztett lovakról, ám [barony_2.GetNameNoTier] kereskedői ma már úgy árulják őket, mintha maguk nemesítették volna a vérvonalat! [barony_2.GetNameNoTier] földjein!\n\n[vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] tiltakozik. — Hiszen #EMP valóban#! ott tenyésztették őket! Hazudjanak tán a kereskedők a portékáról?"
+ stewardship_duty_special.2018.a:0 "A származást tiszteletben kell tartani, nem igaz?"
+ stewardship_duty_special.2018.b:0 "Azok a lovak nem [barony_1.GetNameNoTier] vagy [barony_2.GetNameNoTier] mellől származnak, hanem [new_name.GetNameNoTier] földjeiről!"
+ stewardship_duty_special.2018.c:0 "Úgy tűnik, hogy királyi lóellenőrzést kell fizetnetek."
+
+ stewardship_duty_special.2019.t:0 "A megállapodás — A kőfejtő"
+ stewardship_duty_special.2019.desc:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] úgy érzem, már órák óta sorolják a sérelmeiket.\n\n — ... és ott van az a kőfejtő a határon, ahol a munkavezető nem hajlandó megfizetni az adókat a mentesség miatt, amit #EMP te#! adtál nekik!\n — Micsoda?! Te vettél már el mindent tőlük, amikor az én adószedőim oda—\n\nHirtelen elhallgatnak, mikor rájönnek, hogy mindkettőjük eszén túljártak."
+ stewardship_duty_special.2019.a:0 "A hiányzó adót be fogjuk szedni és elosztjuk igazságosan."
+ stewardship_duty_special.2019.b:0 "Mindketten megérdemlitek, hogy a bolondotokat járatták veletek!"
+ stewardship_duty_special.2019.c:0 "Kivégezteted a munkavezetőt és felgyújtatod a kőfejtőt."
+ stewardship_duty_special.2019.d:0 "Ez egy bűncselekmény a [ROOT.Char.GetTitleAsNameNoTooltip] ellen és a [ROOT.Char.GetTitleAsNameNoTooltip] meg fogja oldani!"
+
+ stewardship_duty_special.2021.t:0 "A megállapodás — A lakoma"
+ stewardship_duty_special.2021.desc:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] számtalan kisebb-nagyobb sérelmet tart számon egymással kapcsolatban.\n\n — [uninvited.GetFirstName] megtiltotta az alattvalóinak, hogy részt vegyenek az őszi lakomámon! — panaszolja [host.GetFirstName].\n\n — Még szép, nem akarom, hogy a hűbéreseim bolhákat hozzanak haza magukkal."
+ stewardship_duty_special.2021.a:0 "Ők [uninvited.GetFirstNameNoTooltip] hűbéresei. Azt teszik, amit parancsol nekik."
+ stewardship_duty_special.2021.b:0 "Soha senkit nem lenne szabad eltiltani egy lakomáról!"
+ stewardship_duty_special.2021.c:0 "Mostantól mindketten #EMP kötelesek#! vagytok részt venni egymás lakomáin!"
+
+ stewardship_duty_special.2022.t:0 "A megállapodás — A sértés"
+ stewardship_duty_special.2022.desc:0 " — [insulter.GetTitledFirstName][insulter.Custom('﻿HU_SHORT_TIER_ENDING')|L] rettenetesen megsértette [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('spouse'))]! — fortyan fel [insultee.GetTitledFirstName][insultee.Custom('﻿HU_SHORT_TIER_ENDING')|L]. — Arra célzott, hogy disznókkal hál!\n\n[insulter.GetFirstName] nyugodt marad. — Néha az igazság nagyon fájdalmas tud lenni, [insultee.GetFirstName]."
+ stewardship_duty_special.2022.a:0 "Ezért nyilvánosan kell bocsánatot kérni!"
+ stewardship_duty_special.2022.b:0 "Ezek a viták még számotokra is lealacsonyítók."
+ stewardship_duty_special.2022.c:0 "Biztos vagyok benne, hogy ez valójában egy dicséret volt, nem?"
+
+ stewardship_duty_special.2025.t:0 "A megállapodás — Lehetőségek"
+ stewardship_duty_special.2025.desc:0 "Tekintve, hogy [hooked_vassal.GetTitledFirstName][hooked_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] sokkal tartozik nekem, így bármikor rávehetem, hogy függetlenül attól, hogy hogyan rendezzük a vitát közte és [other_vassal.GetTitledFirstName][other_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] között, ő mindenkinek azt fogja mondani, hogy mennyire igazságosan ítélkeztem."
+ stewardship_duty_special.2025.a:0 "[hooked_vassal.GetFirstNameNoTooltip], valójában #EMP lenne#! valami, amit megtehetnél értem..."
+ stewardship_duty_special.2025.b:0 "Nem így kell rendezni az ilyen ügyeket."
+ statecraft_mediation_progress_fairness:0 "[hooked_vassal.GetFirstNameNoTooltip] kihangsúlyozza, hogy mennyire igazságos vagyok, ezzel jelentősen javítva az esélyét annak, hogy az egész ügyet előnyösen zárjuk le"
+
+ stewardship_duty_special.2026.t:0 "A megállapodás — A befejezés"
+ stewardship_duty_special.2026.desc:0 "Hangos üvöltések és kiontott vér látványa fogad. Úgy tűnik, végül betelt a pohár, [killer.GetTitledFirstName][killer.Custom('﻿HU_SHORT_TIER_ENDING')|L] áll előttem, kezében [killer.Custom('signature_weapon')], lábainál [victim.GetTitledFirstName][victim.Custom('﻿HU_SHORT_TIER_ENDING')|L] teste.\n\n — Ez volt az egyetlen igazságos befejezése ennek az ügynek."
+ stewardship_duty_special.2026.a:0 "Mit tettél... Az életeddel kell, hogy fizess most."
+ stewardship_duty_special.2026.b:0 "Egész életedet egy sötét zárkában fogod tölteni emiatt."
+ stewardship_duty_special.2026.c:0 "Úgy látom, ezzel vége a vitának!"
+
+ stewardship_duty_special.2027.t:0 "A megállapodás — A család"
+ stewardship_duty_special.2027.desc:0 "A vita [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] nagyon régóta tart, sokak szerint több generáción is átível az ellenségeskedés.\n\nSzülök, nagyszülők, elfeledett ősök mind-mind egymásnak feszültek ezért vagy azért. Véget lehet ennek az egész ügynek vetni egyáltalán?"
+ stewardship_duty_special.2027.a:0 "A tekintélyesebb család a fontosabb."
+ stewardship_duty_special.2027.b:0 "Pusztán egy jelentős névtől még nem lesz egy [lower_prestige.Custom('WomanMan')|l] is jelentős."
+ stewardship_duty_special.2027.c:0 "Az államot sokféle, nagyszerű család építette."
+ statecraft_mediation_favor_higher_prestige:0 "Ezt a döntést mindenki úgy fogja értelmezni, hogy [higher_prestige.GetTitledFirstName][higher_prestige.Custom('﻿HU_SHORT_TIER_ENDING')|L] számára kedvező"
+ statecraft_mediation_favor_lower_prestige:0 "Ezt a döntést mindenki úgy fogja értelmezni, hogy [lower_prestige.GetTitledFirstName][lower_prestige.Custom('﻿HU_SHORT_TIER_ENDING')|L] számára kedvező"
+
+ stewardship_duty_special.2071.t:0 "A megállapodás — Egy új kezdet"
+ stewardship_duty_special.2071.desc:0 "Kimerítő feladat volt, de végre [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem néz állandó gyűlölettel egymásra.\n\nNem elég, hogy úgy hagyják el az udvaromat, hogy minden sérelmüket sikerült tisztázni, de még a végén barátok is lettek."
+ stewardship_duty_special.2071.a:0 "Ez egy valódi csoda."
+
+ stewardship_duty_special.2072.desc:0 "Amikor [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] — végre valahára — elhagyja az udvarom, már nem azzal a gyűlölettel és indulattal néznek egymásra, mint érkezésük idején. Majd kiderül, hogy ez meddig fog tartani, de egyelőre azt mondhatom, hogy erőfeszítéseimnek hála, képesek tisztelettel fordulni egymás felé."
+ stewardship_duty_special.2072.a:0 "Nem kis teljesítmény, ha szabad ezt mondanom!"
+
+ stewardship_duty_special.2073.t:0 "A megállapodás — A részrehajlás"
+ stewardship_duty_special.2073.desc:0 " — Soha nem is volt cél, hogy igazságosan legyen ez az ügy lezárva, igaz?! — mondja [accuser.GetTitledFirstName][accuser.Custom('﻿HU_SHORT_TIER_ENDING')|L] vádlóan, majd indulatosan kiront a nagyteremből. — Ettől a részrehajlástól egyszerűen felfordul a gyomrom!\n\n[favorite.GetTitledFirstName][favorite.Custom('﻿HU_SHORT_TIER_ENDING')|L] nyugodt marad. — Nem értek vele egyet, [ROOT.Char.Custom('RandomMyLadyLord')]."
+ stewardship_duty_special.2073.a:0 "Hadd menjen a hálátlan!"
+
+ stewardship_duty_special.2074.t:0 "A megállapodás — Még barátságtalanabb"
+ stewardship_duty_special.2074.desc:0 "Amikor [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][accuvassal_2ser.Custom('﻿HU_SHORT_TIER_ENDING')|L] megérkeztek, azt hittem, hogy ennél indulatosabban és több gyűlölettel már nem is tekinthetnének egymásra. A távozásuk bebizonyította, mennyire tévedtem."
+ stewardship_duty_special.2074.a:0 "Jobban is sikerülhetett volna a békéltetés."
+
+ stewardship_duty_special.2081.t:0 "A megállapodás — A befejezés"
+ stewardship_duty_special.2081.both_dead:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] halálával kicsinyes harcuk már csak egy jelentéktelen, távoli emlék."
+ stewardship_duty_special.2081.vassal_1:0 "[vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] halálával kicsinyes harcai és vitái [vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] ellen már csak távoli, jelentéktelen emléknek tűnnek."
+ stewardship_duty_special.2081.vassal_2:0 "[vassal_2.GetTitledFirstName][vassal_2.Custom('﻿HU_SHORT_TIER_ENDING')|L] halálával kicsinyes harcai és vitái [vassal_1.GetTitledFirstName][vassal_1.Custom('﻿HU_SHORT_TIER_ENDING')|L] ellen már csak távoli, jelentéktelen emléknek tűnnek."
+ stewardship_duty_special.2081.a:0 "Ideje, hogy tovább lépjünk."
+ stewardship_duty_special.2081.tt:0 "A békéltetési kísérletem véget ért."
+
+ stewardship_duty_special.2082.t:0 "A megállapodás — A befejezés"
+ stewardship_duty_special.2082.desc:0 "Most, hogy [prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] rács mögött van, a vita közte és [other.GetTitledFirstName][other.Custom('﻿HU_SHORT_TIER_ENDING')|L] között már nem is tűnik annyira fontosnak."
+ stewardship_duty_special.2082.a:0 "Mindenki másképpen oldja meg a problémáit."
+
+ #Druzsba fordítása 2020-2022

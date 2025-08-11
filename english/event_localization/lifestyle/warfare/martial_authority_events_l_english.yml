@@ -1,0 +1,123 @@
+﻿l_english:
+ # Mercenaries are being assholes at an inn, by Linnéa Thimrén
+ martial_authority.1031.t:0 "Bűneid zsoldja"
+ martial_authority.1031.desc:0 "Egy jó ital és a nyüzsgő vendégek vidám zajától hangos kocsma... nincs is ennél jobb módja annak, hogy az egész napos gyakorlatozásban megfáradt ember kicsit kifújja magát egy hosszú nap végén. Ám váratlanul egy ütéstől megtántorodott zsoldos kiveri a kezemből a korsót, így a valódi pihenés lehetősége együtt szívódik fel a földre kifojt itallal.\n\n — Könyörgöm, [ROOT.Char.Custom('RandomMyLadyLord')|U] — fordul hozzám a kocsmáros — [scoped_mercenary.GetFirstName] csürhéje napok óta fizetés nélkül mulat nálam. Kiisznak a vagyonomból! Ráadásul a rendszeres verekedéseikkel megijesztik a személyzetet és a többi vendéget is!"
+ martial_authority.1031.a:0 "Ha most azonnal távoztok, kifizetem az italaitokat."
+ martial_authority.1031.b:0 "Katonák, dobjátok ki őket!"
+ martial_authority.1031.c:0 "Túl részegek ahhoz, hogy valódi veszélyt jelentsenek."
+
+ # Fight between my soldiers (Diplomacy skill challenge), Sean Hughes
+ martial_authority.2040.t:0 "Tábori vita"
+ martial_authority.2040.desc:2 "Nem sokkal azután, hogy a sereg tábort vert, hangos szóváltásra leszek figyelmes a $knight_culture_player_plural_no_tooltip_lowercase$ sátrai felől.\n\nMikor közelebb megyek, hogy kiderítsem a felfordulás okát, azt látom, hogy [first.GetTitledFirstName][first.Custom('HU_SHORT_TIER_ENDING')|L] és [second.GetTitledFirstName][second.Custom('HU_SHORT_TIER_ENDING')|L] ingerült vitában feszül egymásnak, miközben néhány bámészkodó bíztatja őket."
+ martial_authority.2040.a:0 "Lelkesítő beszédet mondasz az egységről és a bajtársiasságról a tömegnek."
+ martial_authority.2040.a.success:0 "A beszédem eltereli mindenki figyelmét a vitáról."
+ martial_authority.2040.a.failure:0 "A szavaimnak nincs hatásuk."
+ martial_authority.2040.a.failure.tt:0 "A vita verekedéssé fajul és a bámészkodók is csatlakoznak!"
+ martial_authority.2040.b:0 "Megostoroztatod őket az ostobaságuk miatt!"
+ martial_authority.2040.c:1 "A francba ezzel az egésszel, a sátramban leszek betömött fülekkel..."
+ martial_authority.2040.c.drunkard:0 "A francba ezzel az egésszel, a sátramban leszek és inni fogok..."
+ martial_authority.2040.c.hashishiyah:0 "A francba ezzel az egésszel, megyek és elszívok egy levél hasist."
+
+ martial_authority.2041.t:0 "A megoldás"
+ martial_authority.2041.desc:0 "Egy ládára állva rögtönzött beszédet mondok arról, hogy mindnyájan azért vagyunk itt, hogy [ROOT.Char.GetPrimaryTitle.GetName][ROOT.Char.GetPrimaryTitle.Custom('﻿HU_TITLE_ENDING_AERT')|L] harcoljunk, így minden körülmények között össze kell tartanunk, különben ellenségeink a belső ellentéteinkből kovácsolhatnak maguknak olyan előnyöket, melyekkel elrabolhatják földjeinket és leigázhatnak minket.\n\n[first.GetTitledFirstName][first.Custom('HU_SHORT_TIER_ENDING')|L] és [second.GetTitledFirstName][second.Custom('HU_SHORT_TIER_ENDING')|L] zavartan néz körbe, majd elnézést kérnek és felkészülnek, hogy lassan nyugovóra térhessenek."
+ martial_authority.2041.a:0 "Erősebbek vagyunk, ha összetartunk."
+
+ martial_authority.2042.t:0 "A verekedés"
+ martial_authority.2042.desc:0 "Hiába kérlelem a tömeget, hogy tegyék félre nézeteltéréseiket, szavaim süket fülekre találnak, miközben a szóváltásból nyílt tömegverekedés kerekedik.\n\nHamarosan ételmaradékok és korsók repülnek mindenfelé, hála a rengeteg összegyűlt bámészkodónak."
+ martial_authority.2042.a:0 "Akkor akár én is beszállhatok!"
+ martial_authority.2042.a.success:0 "Én vagyok a verekedés utolsó győztese."
+ martial_authority.2042.a.failure:0 "Megsebesülök a durva verekedésben."
+ martial_authority.2042.b:0 "Micsoda felfordulás..."
+
+ martial_authority.2050.t:0 "Egy segítő kéz"
+ martial_authority.2050.desc.opening:0 "Hiába minden tekintély, mely [ROOT.Char.GetTitleAsNameNoTooltip]ként megillet, mégsem lehetek egyszerre mindenhol. Mindig lesznek olyanok, akik "el fognak felejteni" engedelmeskedni, amint a figyelmem éppen nem rájuk irányul.\n\nItt jön képbe [right_hand_person.Custom2('MyCharacterIntroduction', ROOT.Char)], aki mindig hűségesen betartatta a törvényeimet"
+ martial_authority.2050.desc.vassal:0 "a saját földjein."
+ martial_authority.2050.desc.knight:0 "miközben bejárta a vidéket."
+ martial_authority.2050.desc.courtier:0 "az udvarban."
+ martial_authority.2050.desc.ending:0 "Talán alkalmas lenne arra is, hogy megtegyem jobbkezemnek és több feladatot adjak neki az állam irányításában?"
+ martial_authority.2050.a:0 "Igen, [right_hand_person.GetFirstNameNoTooltip] jó szolgálatot fog tenni!"
+ martial_authority.2050.a.tt:1 "Több időt fogsz eltölteni [right_hand_person.GetShortUIName]#high [right_hand_person.Custom('HU_SHORT_TIER_ENDING')|L]#! társaságában."
+ martial_authority.2050.b:1 "[marshal.Custom2('MyCharacterIntroductionPossessive', ROOT.Char)|U] majd megoldja a problémákat."
+ martial_authority.2050.c:0 "Meg tudok birkózni minden feladattal, hogy keményebben dolgozom!"
+ martial_authority.2050.toast.title:0 "[right_hand_person.GetShortUIName]#high [right_hand_person.Custom('HU_SHORT_TIER_ENDING')|L]#! mostantól a jobbkezem"
+
+ martial_authority.2051.t:0 "Egy segítő kéz"
+ martial_authority.2051.desc:0 "Mióta [right_hand_person.GetTitledFirstName][right_hand_person.Custom('HU_SHORT_TIER_ENDING')|L] segít nekem az állam irányításában, azóta rájöttünk, hogy rengeteg közös témánk van!\n\nKifejezetten jó viszony alakult ki kettőnk között, míg együtt dolgoztunk és így gyakran gondolkozom, hogy mi lesz ebből később..."
+ martial_authority.2051.a:0 "Nagyszerű barátok leszünk!"
+ martial_authority.2051.b:0 "Talán valami többnek a kezdete ez?"
+ martial_authority.2051.c:0 "Fontos, hogy ez a kapcsolat megmaradjon olyannak, amilyen most."
+
+ martial_authority.2052.message:0 "Börtönbe vetettem a jobbkéz emberemet"
+ martial_authority.2053.toast:0 "A jobbkéz emberemet börtönbe vetette [imprisoner.Custom2('MyCharacterIntroduction'), ROOT.Char], így az addig nem tud engem szolgálni, míg ki nem szabadítom."
+ martial_authority.2054.toast:0 "A jobbkéz emberem kiszabadult a börtönéből és újra a szolgálatomban áll.."
+ martial_authority.2054.toast.no_return:0 "A jobbkéz emberem kiszabadult a börtönéből, de nem tért vissza a szolgálatomba."
+ martial_authority.2055.message:0 "A jobbkéz emberem többé nem dolgozik nekem"
+ martial_authority.2055.message.incapable:0 "A jobbkéz emberem lebénult"
+ martial_authority.2056.message:1 "A jobbkéz emberem meghalt"
+ martial_authority.2056.message.death:0 "Megöltem a jobbkéz emberemet"
+
+ # Soldier and Officer Fighting, by Mathilda Bjarnehed
+ martial_authority_special.1100.t:0 "Álruhában"
+ martial_authority_special.1100.start.desc:0 "Ma este minden a rangomat és származásomat eláruló dísztől megszabadulva, névtelenül, álruhában járok a katonáim között. Csendes a vidék, így mikor valahol a közelben vita kerekedik, mindent tisztán hallok.\n\n"
+ martial_authority_special.1100.heavy_infantry.desc:0 "Egy gyalogos katona"
+ martial_authority_special.1100.cavalry.desc:0 "Egy lovaskatona"
+ martial_authority_special.1100.archer.desc:0 "Egy íjász"
+ martial_authority_special.1100.skirmisher.desc:0 "Egy felderítő"
+ martial_authority_special.1100.pikemen.desc:0 "Egy lándzsás"
+ martial_authority_special.1100.end.desc:0 "próbálja meggyőzni a hadvezért — aki nem más mint [officer.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] — egy alternatív stratégia előnyeiről. [officer.GetFirstNameNoTooltip] hallani sem akar az egészről — ahogy közeledek, a dühös [officer.GetWomanMan] éppen ütésre emeli a kezét..."
+ martial_authority_special.1100.a:0 "Közbelépsz és megvéded a katonát."
+ martial_authority_special.1100.a.success.tt:1 "Legyőzöd a hadvezért pusztakezes harcban"
+ martial_authority_special.1100.a.failure.tt:0 "A hadvezér legyőz pusztakezes harcban"
+ martial_authority_special.1100.b:0 "Megpróbálsz [officer.GetFirstNameNoTooltip] és a katona között békét teremteni."
+ martial_authority_special.1100.b.success.tt:1 "Sikerül [officer.GetShortUINameNoTooltip]#high [officer.Custom('HU_SHORT_TIER_ENDING')|L]# lelkére beszélned!"
+ martial_authority_special.1100.b.failure.tt:1 "[officer.GetShortUINameNoTooltip]#high [officer.Custom('HU_SHORT_TIER_ENDING')|L]# durván kiölti rám a nyelvét"
+ martial_authority_special.1100.c:0 "Alaposan megbünteted őket."
+ martial_authority_special.1100.d:0 "Ellopakodsz és a katona ötletét sajátodként vezeted fel mindenhol."
+
+ martial_authority_special.1101.desc:0 "A kiképzésed jó szolgálatot tesz. Néhány pillanattal később [officer.GetTitledFirstName][officer.Custom('HU_SHORT_TIER_ENDING')|L] mozdulni sem bír a szorításomban. — Legyen hát tanulság mindenkinek — mondom hangosan. — Ez a büszke [ROOT.Char.GetTitleTierName] nem kedveli az újításokat elutasító idiótákat. Legyen akármi is a rangjuk."
+
+ martial_authority_special.1101.end.desc:0 "\n\nA katonáról sugárzik a hála. — Köszönöm [ROOT.Char.Custom('RandomMyLadyLord')|U]. Méltóságodnak soha nem lesz hűségesebb szolgálja, mint [soldier_friend.GetDynastyName] [soldier_friend.GetFirstName]."
+ martial_authority_special.1101.a:0 "Alkalmazod [soldier_friend.GetFirstNameNoTooltip] ötleteit."
+ martial_authority_special.1101.b:0 "Elbeszélgettek az ötleteiről, hogy így bővítsd ismereteidet."
+
+ martial_authority_special.1102.desc:0 "Mivel pontosan tudja, hogy milyen következményekkel jár kezet emelni egy hadvezérre, így a katona kísérletet sem tesz arra, hogy megvédje magát. Az első néhány ütés után közéjük állok.\n\nSejthettem volna, hogy nem jó ötlet birokra kelni egy tapasztalt harcossal. Végül kénytelen vagyok felfedni kilétemet [officer.GetTitledFirstName][officer.Custom('HU_SHORT_TIER_ENDING')|L] előtt, hogy megmeneküljek. Megalázva menekülök vissza a sátramba még azelőtt, hogy mindenki tudomást szerez az eseményekről..."
+ martial_authority_special.1102.a:0 "Legalább tanultam pár új trükköt."
+
+ martial_authority_special.1103.desc:0 "Ahogy felemelem a hangom [officer.GetTitledFirstName][officer.Custom('HU_SHORT_TIER_ENDING')|L] karja szinte megfagy a levegőben ütés közben. A szavaim ereje úgy tűnik, nagy hatással van rá — arcán a harag helyett a zavarodottság és a szégyen jelei tűnnek fel. Dadogva bocsánatot kér, majd gyorsan eltakarodik a helyszínről."
+
+ # Deal with Deserters, by Linnéa Thimrén
+ martial_authority_special.1501.t:0 "A dezertőrök"
+ martial_authority_special.1501.desc:1 "Éppen egy őrjáratot vezetek, amikor váratlanul néhány sötét alakot látunk meg megunk előtt az éjszakában. Bár arcukat a fejükre húzott csuklya elrejti, az egyikük esetlen mozgásából felismerem, hogy ay egyik [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('deserting_soldier') )], [deserting_soldier.GetTitledFirstName][deserting_soldier.Custom('HU_SHORT_TIER_ENDING')|L] az.\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U] — suttogja felém az egyik emberem. — Dezertőrök. Mit tegyünk?"
+ martial_authority_special.1501.a:0 "Fogjátok el őket azonnal!"
+ martial_authority_special.1501.a.success:0 "Elkapjuk a dezertőröket"
+ martial_authority_special.1501.a.failure:0 "A dezertőrök elmenekülnek"
+ martial_authority_special.1501.b:0 "Elengedjük őket."
+
+ martial_authority_special.1502.desc_scuffle_lost:0 "Hamar a földön találom magam, amikor valaki könyökkel eltalálja az arcomat a kialakult dulakodás közben. Ennek ellenére hamarosan az összes dezertőrt sikerül elfogni.\n\n"
+ martial_authority_special.1502.desc_scuffle:0 "A rövid dulakodást követően az összes dezertőrt sikerül elfogni."
+ martial_authority_special.1502.desc:0 "Minden jelen lévő katona — a hűségesek és a gyávák egyaránt — pontosan tudja, hogy egy ilyen ballépésért szigorú büntetés szokott járni. A levegő izzik a feszültségtől körülöttem.\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U] — mondja [deserting_soldier.GetTitledFirstName][deserting_soldier.Custom('HU_SHORT_TIER_ENDING')|L] miközben törődötten a szemembe néz. — Ezek csak gyermekek. Nem akarnak mást, mint hazamenni."
+ martial_authority_special.1502.a:0 "Az árulásért drágán meg kell fizetni. Végezzétek ki őket mind!"
+ martial_authority_special.1502.b:0 "A latrinákat fogjátok takarítni hónapokig."
+ martial_authority_special.1502.b.tt:0 "A latrinák bűze miatt nem lesz jobb a katonák hangulata."
+ martial_authority_special.1502.c:0 "Hadd mondjak pár szót a fegyelemről és a #EMP becsületről#!."
+ martial_authority_special.1502.c.tt:1 "Bármit is mondasz, úgy tűnik, a katonák nem látják be, hogy helytelenül cselekedtek."
+ martial_authority_special.1502.d:0 "Példát kell statuálni. Mindenki engedelmességgel tartozik nekem."
+
+ martial_authority_special.1503.desc_execution:0 "A dezertőröknek csak egy valami adhat feloldozást — a hóhér bárdja.\n\nMost hogy néhány nehéz döntést kellett meghoznom, úgy érzem, hogy kicsit jobban... kicsit bensőségesebben érzem már, milyen terhet jelent másokat vezetni."
+ martial_authority_special.1503.desc_latrine:0 "Miután hónapokat töltenek a legundorítóbb szenny takarításával, a dezertőrök az első lehetőségnél örömmel térnek vissza az eredeti helyükre.\n\nMiután többször alaposan szemügyre vettem az embereim viselkedését és az újbóli büntetéstől való félelmét — a megbüntetett dezertőrökét és a többi katonáét is — úgy érzem, most már jobban értem, hogy hogyan tudom vezetni őket."
+ martial_authority_special.1503.desc_diplomacy:0 "A szonoklatomtól fellelkesülve, ám a hosszú nap miatt fáradtan, de leginkább hálásan, hogy nem kapnak büntetést, a dezertőrök újonnan nyert elszántsággal a lelkükben térnek vissza a barakkjaikba.\n\nAz hogy sikerült a katonáim hűségét íly módon megerősíteni, megtanított arra, hogy hadvezérnek lenni nem csak annyit tesz, hogy vasfegyelemmel felügyelem a csapatokat."
+ martial_authority_special.1503.a.tt_execution:0 "[deserting_soldier.GetTitledFirstNameNoTooltip][deserting_soldier.Custom('HU_SHORT_TIER_ENDING')] a bűne miatt a vérpadra jutott."
+ martial_authority_special.1503.a:0 "Végre lezárhatjuk az egész ügyet."
+
+ martial_authority_special.1504.desc_opening:0 "Az egész ügy jobban is végződhetett volna.\n\n"
+ martial_authority_special.1504.desc_latrine:0 "Bár a dezerőtörök visszatértek az egységeikhez és látszólag ők és társaik is jól megjegyezték maguknak az esetet, úgy érzem a valódi probléma nem oldódott. Eleve miért akartak megszökni?\n\nUgyanannyira értetlenül állok az egész helyzettel szemben, mint mikor még csak elkezdődött."
+ martial_authority_special.1504.desc_diplomacy:1 "Azt hittem, hogy a lelkesítő szónoklat majd megerősíti a dezertáló katonákat, hogy arra fogja őket ösztökélni, hogy még keményebben dolgozzanak és be akarják bizonyítani, hogy érdemesek voltak a kegyelemre. Így bár visszatértek a csapataikhoz, az elszántság lángját már nem látom a szemükbe.\n\nAzonban a katonák, akik velem voltak az őrjáraton, úgy itták szavaimat, mintha egy jó pohár [ROOT.Char.Custom('RegionalDrink')] lett volna."
+ martial_authority_special.1504.a:0 "Legalább végre lezárhatjuk az egész ügyet."
+
+ martial_authority_special.3000.t:0 "Milyen egy jó vezető?"
+ martial_authority_special.3000.desc:0 "[martial_authority_friend.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)|U] az utóbbi időben sokszor jelent meg a tanács üléseinek közelében. Tudom, hogy komoly érdeklődést mutat a mások vezetésének tudománya iránt, így meggyőződésem, hogy azt szeretné, hogy megtanítsam pár dologra.\n\nAzt hiszem, egyszerűen csak elbeszélgethetnék vele. Bár talán azzal is jól járna, ha látná, hogyan lépek kapcsolatba az embereimmel — komoly hatása lehet annak, ha az ember képes #EMP úgy tenni#! mintha mindenkit névről ismerne."
+ martial_authority_special.3000.a:0 "Beszéljünk arról, hogy hogyan is kell beszélni."
+ martial_authority_special.3000.b:0 "Menjünk és üdvözöljük az újoncokat!"
+ respected_figurehead:0 "Elismert vezető"
+
+ #Druzsba fordítása 2020-2022

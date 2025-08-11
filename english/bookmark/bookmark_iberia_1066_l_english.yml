@@ -1,0 +1,35 @@
+﻿l_english:
+ bm_1066_iberia:0 "Ibéria darabokban"
+ bm_1066_iberia_desc:0 "Mikor az öreg király, I. (Nagy) Ferdinánd meghalt, mindhárom fia megörökölte ibériai királyságának egy szeletét. Kapzsiság, becsvágy és a vallási feszültségek hamarosan az egész félszigetet fel fogják forgatni és ebben a helyzetben a családi kötelékek lassan elvesztik erejüket.\n\n#bold Vajon van Ferdinánd gyermekei között olyan, aki elég erős vagy ravasz, hogy a többi fölé küzdje magát? Hogy fogják a háborúk és a békekötések alakítani az Ibériai-félsziget sorsát?#!"
+
+ # Carcía Fernandez, King of Galicia, Iberia
+ bookmark_iberia_king_garcia:0 "García"
+ bookmark_iberia_king_garcia_desc:0 "A három fivér közül García kapta a legnyugtalanabb királyságot és több szélsőséges kísérletet is tett hatalma megszilárdítása érdekében. Azonban gyenge birodalma túlságosan nagy csábítást jelentett bátyja, Alfonz számára, aki i. sz. 1071-ben végül megtámadta. Ez a lépés csak a kezdete volt a testvérek közt vívott számos háborúknak, mely idő nagyrészét Garcia azonban fogságban töltötte.\n\n#bold Küzdj meg a fivéreiddel és vezesd ezt a bizonytalan királyságot dicsőséges sikerekre!#!"
+
+ bookmark_iberia_king_alfonso_alt_sancha:0 "$Sancha$"
+ bookmark_iberia_king_alfonso_alt_nuno:0 "$NuN_o$"
+
+ # Alfonso VI Fernandez, King of León, Iberia
+ bookmark_iberia_king_alfonso:0 "VI. (Bátor) Alfonz"
+ bookmark_iberia_king_alfonso_desc:0 "A középső fiú, és az édesapja kedvence. Alfonz a gazdag középső királyságot, Leónt örökölte. Sikeresen túljárt mindkét fivére eszén, királyságaikat leigázva uralkodott apja hajdani birodalma felett.\n\n#bold Politikai és családi cselszövésekkel, valamint kellő elszántsággal képes vagy egyesíteni a három királyságot?#!"
+
+ # Sancho II Fernandez, King of Castille, Iberia
+ bookmark_iberia_king_sancho:0 "II. (Erős) Sancho"
+ bookmark_iberia_king_sancho_desc:0 "Sanchot megfosztották jogos öröksége javától azáltal, hogy apja felosztotta a birodalmat a három fivér között. Nagyravágyó emberként hamar fegyvert ragadt testvérei ellen, amint a békét már nem lehetett fenntartani, de csak rövid ideig uralkodhatott az egyesített királyságok felett mielőtt meggyilkolták.\n\n#bold Képes vagy jól megtervezett haditettekkel újraegyesíteni a királyságot és meg is tartani azt az egyetlen törvényes uralkodó nevében?#!"
+
+ bookmark_iberia_king_sancho_alt_rodrigo:0 "$Rodrigo$"
+
+ # Urraca Fernandez, Countess of Zamorra, Iberia
+ bookmark_iberia_infanta_urraca:0 "Urraca"
+ bookmark_iberia_infanta_urraca_desc:0 "I. Ferdinánd legidősebb gyermekeként Urracának komoly befolyása volt az egyházra és összes fivérére. Hugával, Elvirával együtt birtokolták a három királyság összes kolostorát, így Urraca nem ült ölbe tett kézzel, amíg fivérei egymás vérét oltották.\n\n#bold Ahhoz, hogy kijátsza mindhárom fivérét és elfoglalja az őt megillető helyet a törénelemkönyvekben, Urracának egyszerre kell türelmesnek és vakmerőnek lennie - képes vagy erre?#!"
+
+ bookmark_iberia_infanta_urraca_alt_elvira:0 "$Elvira$"
+
+ # Antso IV Gartziez, King of Navarra, Iberia
+ bookmark_iberia_king_antso:0 "IV. Sancho"
+ bookmark_iberia_king_antso_desc:1 "Szülei halála utána, amikor Sancho a trónra lépett, több nyugati hűbérese is cserben hagyta. Nem sokkal később háborúba keveredett unokatestvérével, II. Sanchoval, mely konfliktusban vereséget szenvedett. Kudarcokkal és vereségekkel tarkított uralkodásának legvégén tulajdon testvérei gyilkolták meg.\n\n#bold Írd újra a történelmet, járj túl a családod eszén és tedd naggyá birodalmadat és emlékezetedet!#!"
+
+ bookmark_iberia_king_antso_alt_ramiro:0 "$Ramiro$"
+ bookmark_iberia_king_antso_alt_sancho:0 "$Sancho$"
+
+ #Druzsba fordítása 2020-2022

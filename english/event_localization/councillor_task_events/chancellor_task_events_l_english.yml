@@ -1,0 +1,94 @@
+﻿l_english:
+ chancellor_task.0991_end_desc:0 "[target_character.GetTitledFirstNameNoTooltip] rólad kialakított véleménye nem fog tovább javulni."
+ chancellor_task.0991_increase_desc:0 "[target_character.GetTitledFirstNameNoTooltip] le volt nyűgözve és megtisztelve érezte magát az iránta kifejezett uralkodói jóakrat miatt."
+
+ chancellor_task.1001.t:0 "Egy új címkövetelő"
+ chancellor_task.1001.desc:0 "Sok kreténséggel találkoztam már, de ez...\n\nMiközben [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] ostoba módon megpróbálta javítani a kacsolatomat a szomszédos méltóságokkal, az a szerencsétlen [councillor.GetCouncilTitle|l] hivatalosan is elismerte [neighboring_ruler.GetTitledFirstName][neighboring_ruler.Custom('HU_SHORT_TIER_ENDING')|L] követelését [target_county.GetName][target_county.Custom('﻿HU_TITLE_ENDING_ANAK')|L] címére!"
+ chancellor_task.1001.a:0 "Az lenne a dolgod, hogy barátokat szerezz nekem, nem ellenségeket!"
+ chancellor_task.1001.title_message:0 "Egy baklövés új címkövetelésre ad jogot"
+ chancellor_task.1001.message:0 "[councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] hivatalosan is elismerte követelésedet [target_county.GetNameNoTier] címére."
+
+ chancellor_task.1002.t:0 "A béke vége"
+ chancellor_task.1002.desc:0 "Miközben [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] megpróbálta javítani a megítélésemet a környező méltóságok között, az az alkalmatlan [councillor.GetCouncilTitle|l] beleegyezett egy olyan szerződésbe, mely #EMP semmisnek tekinti#! az átkozott [target.GetName] és köztem köttetett korábbi megállapotást!\n\nA nyomorult [target.GetTitleTierName] szerint bármikor szabadon hadat üzenhet nekem, amikor csak erre alkalmasnak érzi az időt."
+ chancellor_task.1002.a:0 "Hogy voltál képes beleegyezni ebbe, [councillor.GetFirstNameNoTooltip]?!"
+
+ chancellor_task.1003.opening:1 "[neighbor.Custom2('AppropriateGreetingNegative', ROOT.Char)]"
+ chancellor_task.1003.desc:0 "Az az ostoba [councillor.GetCouncilTitle|l] méltóságod szolgálatában, [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] és én az utóbbi időben többször kapcsolatba kerültünk egymással, és azt kell mondanom, hogy szégyenteljes diplomáciai tevékenységet folytat. Csalódott vagyok, méltóságod nem az a [ROOT.Char.GetWomanMan], mint akinek gondoltam!"
+ chancellor_task.1003.a:0 "Ez biztos csak valami borzasztó félreértés lehet..."
+
+ chancellor_task.1003.message:0 "[neighbor.GetTitledFirstName][neighbor.Custom('HU_SHORT_TIER_ENDING')|L] felháborodik az ügyetlen [councillor.GetCouncilTitle|l] miatt "
+
+ chancellor_task.1102.t:0 "Ügyes diplomácia"
+ chancellor_task.1102.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L], a rátermett [councillor.GetCouncilTitle|l] a szolgálatomban, az utóbbi időben keményen dolgozott, hogy meggyőzze a környező uralkodókat és hűbéreseiket, hogy a nyomorult [target.GetName][target.Custom('HU_TIER_ENDING')|L] és köztem köttetett korábbi megállapodás, hibás, jogtalan és igazságtalan velem szemben!\n\nEnnek hatására újra bármikor hadat üzenhetek neki, amikor erre alkalmasnak érzem az időt."
+ chancellor_task.1102.a:0 "Nagyszerű munka, [councillor.GetFirstNameNoTooltip]!"
+
+ chancellor_task.1103.opening:0 "[neighbor.Custom2('AppropriateGreetingPositive', ROOT.Char)]"
+ chancellor_task.1103.desc:0 "A derék [councillor.GetCouncilTitle|l] méltóságod szolgálatában, [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] és én az utóbbi időben többször kapcsolatba kerültünk egymással, és azt kell mondanom, hogy kiváló diplomáciai tevékenységet folytat. Hatására egészen más szemmel nézek méltóságodra, sőt azt gondolom, hogy egy olyan ember, akit egy napon még büszkén barátomnak is neveznék."
+ chancellor_task.1103.a:0 "Újabb példa kiváló meggyőző képességedre, [councillor.GetFirstNameNoTooltip]!"
+
+ chancellor_task.1103.message:0 "[neighbor.GetTitledFirstName][neighbor.Custom('HU_SHORT_TIER_ENDING')|L] le van nyűgőzve a rátermett [councillor.GetCouncilTitle|l] munkája miatt"
+
+ chancellor_task.2001.t:0 "Helyi ellenállás"
+ chancellor_task.2001.desc:0 "Nagyrebecsült [councillor.Custom2('RelationToMe', ROOT.Char)],\n Bár munkám [county.GetName][county.Custom('HU_TITLE_ENDING_ANAK')] átszervezésének során kiválóan halad, sajnos még nem sikerült mindenkit meggyőznöm annak előnyeiről.\nSajnos nagyon úgy tűnik, hogy megsértettem néhány helyi településvezetőt és elöljárót. Úgy értem, az összes helyi településvezetőt és elöljárót."
+ chancellor_task.2001.a:0 "Mit tettél, [councillor.GetFirstNameNoTooltip]..."
+ chancellor_task.2001.notification:0 "Ügyetlen [councillor.GetCouncilTitle|l] ostobasága miatt [county.GetName][county.Custom('HU_TITLE_ENDING_ANAK')] lakossága kevésbé tisztel mostantól"
+
+ chancellor_task.2002.desc:0 "Nagyrabecsült [councillor.Custom2('RelationToMe', ROOT.Char)]...\n\nÚgy tűnik, elkövettem néhány komoly hibát és rossz döntéseket hoztam. A változtatások, amiket [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')] terveztem megvalósítani, azt a célt voltak hivatottak szolgálni, hogy megerősítsük a felügyeletedet a régióban, de sajnos az eredmény az lett, hogy az ottani népek már azt sem tudják, hogy melyik [ROOT.Char.GetTitleTierName] uralkodik felettük..."
+ chancellor_task.2002.a:0 "Minden csak #EMP még rosszabb lett?!#!"
+ chancellor_task.2002.notification:0 "Ügyetlen [councillor.GetCouncilTitle|l] miatt csökken a fennhatóság [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')]!"
+
+ chancellor_task.2003.t:0 "Egy felháborodott báró"
+ chancellor_task.2003.desc:0 "Üdvözöllek, nagyrabecsült [baron.Custom2('RelationToMe', ROOT.Char)],\n Kénytelen vagyok panaszt emelni a méltóságod szolgálatában álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] viselkedése miatt!\n\nMikor megjelent [county.GetName][county.Custom('HU_TITLE_ENDING_ABAN')], úgy kezdett el kénye-kedve szerint rendelkezni és megváltoztatni mindent, hogy közben semmiféle tiszteletet nem tanusított ősi hagyományaink és szokásaink iránt!"
+ chancellor_task.2003.a:0 "[councillor.GetFirstNameNoTooltip], nem tudnál kicsit körültekintőbb és tapintatosabb lenni?"
+ chancellor_task.2003.notification:0 "Ügyetlen [councillor.GetCouncilTitle|l] miatt felháborodik az egyik hűbéresem!"
+
+ chancellor_task_2001.message:0 "A helyi $baron_plural_lower_case$ akadályozzák az integrálást"
+
+ chancellor_task_2002.message:1 "A helyi [resisting_culture.GetNameNoTooltip|l] közösség akadályozza az integrálást"
+
+ chancellor_task_2101.message:0 "A helyi $baron_plural_lower_case$ támogatják az integrálást"
+
+ chancellor_task_2102.message:1 "A helyi [supporting_culture.GetNameNoTooltip|l] közösség támogatja az integrálást"
+ chancellor_task_every_county_of_culture_in_title:0 "Minden [supporting_culture.GetAdjective] grófság [title.GetNameNoTier] területén"
+
+ chancellor_task.2103.opening:0 "[councillor.Custom2('AppropriateGreeting', ROOT.Char)]"
+ chancellor_task.2103.desc:0 "[title.GetName][title.Custom('HU_TITLE_ENDING_ANAK')] integrálása nagyon jó ütemben halad. Sőt, annyira jól, hogy akár most kísérletet is tehetünk arra, hogy egy bizonyos szinten életbe létethessük a már bevált, [ROOT.Char.GetPrimaryTitle.GetNameNoTooltip][ROOT.Char.GetPrimaryTitle.Custom('HU_TITLE_ENDING_ABAN')] érvényes adóztatási rendszert."
+ chancellor_task.2103.a:0 "Nagyszerű. Legyen így!"
+ chancellor_task.2103.b:0 "Talán jobban tennénk, ha helyette mi próbálnánk meg átvenni tőlünk gyakorlatokat és módszereket?"
+ chancellor_task.2103.c:0 "Nem. Ezekhez a dolgokhoz idő kell, és jobban tesszük, ha türelmesen biztosítjuk azt."
+
+ chancellor_task.3001.opening:0 "[vassal.Custom2('AppropriateGreeting', ROOT.Char)]"
+ chancellor_task.3001.desc:0 "A méltóságod szolgálatában álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] az utóbbi időben az otthonom vendége volt. Azt gondolom, hogy ahogyan önkényesen rátelepedett a háztartásomra és a méltóságod iránti fenntartások nélküli, talpnyaló megalázkodásra buzdította annak tagjait, egyszerűen gusztustalan!\n\nMiféle [ROOT.Char.GetLadyLord] képviselteti magát egy ilyen alattvalóval?"
+ chancellor_task.3001.a:0 "[councillor.GetFirstNameNoTooltip]! Mégis mit tettél?!"
+
+ chancellor_task.3002.opening:0 "[councillor.Custom2('AppropriateGreeting', ROOT.Char)]"
+ chancellor_task.3002.desc:0 "Úgy tűnik, hogy [vassal.GetTitledFirstName][vassal.Custom('HU_SHORT_TIER_ENDING')|L] félreértette néhány mondatomat a legutóbbi találkozónk alkalmával. Elképzelhető, hogy... véletlenül tettem neki néhány ígéretet a kötelezettségeivel kapcsolatban...\n\nMegpróbáltam tisztázni a félreértést, de attól tartok, hogy most már nincs más megoldás, mint..."
+ chancellor_task.3002.a:0 "Ostoba!"
+ chancellor_task.3002.c:0 "Nem, még meg lehet menteni a helyzetet."
+ chancellor_task.3002.d:0 "Oh, biztos, hogy nem."
+
+ chancellor_task.3101.opening:0 "[active_councillor.Custom2('AppropriateGreeting', ROOT.Char)]"
+ chancellor_task.3101.desc:0 "Amióta [attacker_vassal.GetTitledFirstName][attacker_vassal.Custom('HU_SHORT_TIER_ENDING')|L] és [defender_vassal.GetTitledFirstName][defender_vassal.Custom('HU_SHORT_TIER_ENDING')|L] hadban állnak egymással, fáradhatatlanul azon dolgoztam, hogy kiderítsem a köztük feszülő ellentét valódi okát. Most úgy vélem, hogy a megfelelő bátorítás mellett, talán meg lehetne békéltetni őket."
+ chancellor_task.3101.a:0 "Bármibe is kerüljön, érd el, hogy befejezzék a háborúskodást."
+ chancellor_task.3101.b:0 "Azt fogják tenni, amit mondok nekik! A jogos [ROOT.Char.GetTitleTierName] szava törvény!"
+ chancellor_task.3101.c:0 "Hadd intézzék el egymást közöt."
+ chancellor_task.3101.c.tt:0 "A háború [attacker_vassal.GetFirstNameNoTooltip] és [defender_vassal.GetFirstNameNoTooltip] között folytatódik"
+
+ chancellor_task.3102.desc:0 "Arra felfedezésre jutottam, hogy [vassal.GetTitledFirstName][vassal.Custom('HU_SHORT_TIER_ENDING')|L] szerződése, amit elődjétől örökölt, több hozzájárulást ír elő, mint amit a hűbéres mostanáig biztosított."
+ chancellor_task.3102.a:0 "Itt az ideje, hogy rendbe tegyük ezt!"
+ chancellor_task.3102.c:1 "Ezt most figyelmen kívül hagyom. Egyelőre..."
+
+ chancellor_task.3003.t:0 "A fennhatóság csökkenése"
+ chancellor_task.3003.desc:0 "Úgy tűnik, hogy bármilyen munkát is végez a lusta [councillor.GetCouncilTitle|l] a szolgálatomban, az sajnos nem elég!\n\nMióta [councillor.GetTitledFirstName][vassal.Custom('HU_SHORT_TIER_ENDING')|L] viseli a tisztséget, a hűbéreseim szinte bármit megtehetnek és csak nagyritkán kérik a beleegyezésemet egy-egy döntés előtt."
+ chancellor_task.3003.a:0 "Úgy érzem, a hatalom lassan kicsúszik a kezeim közül."
+ chancellor_task.3003.notification:0 "Lusta [councillor.GetCouncilTitle|l] nem képes felügyelni a hűbéreseket"
+
+ chancellor_task.3103.desc:0 "A méltóságod szolgálatában álló [councillor.GetCouncilTitle|l], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] az utóbbi hetekben az otthonom vendége volt és hála neki, most már látom, milyen nagyszerű fejlődésen ment keresztül az állam méltóságod felügyelete alatt.\n\nRészemről a megtiszteltetés, hogy méltóságod hűbérese lehetek!"
+ chancellor_task.3103.a:0 "Nagyszerű alattvalóim vannak."
+
+ chancellor_task.3104.desc:0 "Felfedeztem néhány régi szerződést, melyek [primary_title.GetName][primary_title.Custom('HU_TITLE_ENDING_ANAK')] címére vonatkoznak. Ha ezekre hivatkoznánk, [vassal.GetTitledFirstName][vassal.Custom('HU_SHORT_TIER_ENDING')|L] kénytelen lenne igazságosabban bánni az örököseivel, mint azt korábban gondoltuk."
+ chancellor_task.3104.a:0 "Meg kell védenünk [vassal.GetFirstNameNoTooltip] örököseinek jogait!"
+ chancellor_task.3104.b:0 "Minden maradhat úgy, ahogy most van... megfelelő kárpótlásért cserébe..."
+ chancellor_task.3104.c:0 "Nincs szükség az állam további feldarabolására."
+
+ #Druzsba fordítása 2020-2022

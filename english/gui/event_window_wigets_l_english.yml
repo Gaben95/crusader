@@ -1,0 +1,17 @@
+﻿l_english:
+ event_window_widget_name_child_after_father:2 "[Select_CString( Character.GetFather.IsLocalPlayer, 'Az én', Character.GetFather.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetFather.IsLocalPlayer, '', Character.GetFather.Custom('HU_SHORT_TIER_ENDING'))]#! [Select_CString( Character.GetFather.IsLocalPlayer, 'nevemet','nevét')]"
+ event_window_widget_name_child_after_mother:1 "[Select_CString( Character.GetMother.IsLocalPlayer, 'Az én', Character.GetMother.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetMother.IsLocalPlayer, '', Character.GetMother.Custom('HU_SHORT_TIER_ENDING'))]#! [Select_CString( Character.GetMother.IsLocalPlayer, 'nevemet','nevét')]"
+ event_window_widget_name_child_after_fathers_father:1 "[Select_CString( Character.GetFather.IsLocalPlayer, 'Az', Character.GetFather.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetFather.IsLocalPlayer, '', Character.GetFather.Custom('HU_SHORT_TIER_ENDING'))]#![Select_CString( Character.GetFather.IsLocalPlayer, ' apám',' apjának a')] nevét"
+ event_window_widget_name_child_after_fathers_mother:1 "[Select_CString( Character.GetFather.IsLocalPlayer, 'Az', Character.GetFather.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetFather.IsLocalPlayer, '', Character.GetFather.Custom('HU_SHORT_TIER_ENDING'))]#![Select_CString( Character.GetFather.IsLocalPlayer, ' anyám',' anyjának a')] nevét"
+ event_window_widget_name_child_after_mothers_father:1 "[Select_CString( Character.GetMother.IsLocalPlayer, 'Az', Character.GetMother.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetMother.IsLocalPlayer, '', Character.GetMother.Custom('HU_SHORT_TIER_ENDING'))]#![Select_CString( Character.GetMother.IsLocalPlayer, ' apám',' apjának a')] nevét"
+ event_window_widget_name_child_after_mothers_mother:1 "[Select_CString( Character.GetMother.IsLocalPlayer, 'Az', Character.GetMother.GetShortUINameNoTooltip )]#high [Select_CString( Character.GetMother.IsLocalPlayer, '', Character.GetMother.Custom('HU_SHORT_TIER_ENDING'))]#![Select_CString( Character.GetMother.IsLocalPlayer, ' anyám',' anyjának a')] nevét"
+ event_window_widget_name_child_after_family_member:1 "Egy rokonom nevét"
+ event_window_widget_name_child_after_random_ancestor:0 "Egy ősöm nevét"
+ event_window_widget_name_child_random_faith_name:0 "Egy jó [Character.GetFaith.GetAdjectiveNoTooltip|l] nevet"
+ event_window_widget_name_child_random_cultural_name:0 "Egy jó [Character.GetCulture.GetNameNoTooltip|l] nevet"
+ event_window_widget_stress_new_level:0 "Stressz elért [Concept('stress_level','szintje')|E]: #V [Character.GetStressLevel]#!"
+ event_window_widget_max_stress:0 "#X Elérted a stressz legmagasabb [Concept('stress_level','szintjét')|E]#!"
+ event_window_widget_scheme_show_in_list:0 "Mutasd a cselszövések listáján"
+ event_window_widget_enter_text_prompt:0 "Szöveg:"
+
+ #Druzsba fordítása 2020-2022

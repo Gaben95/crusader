@@ -1,0 +1,113 @@
+﻿l_english:
+
+ ###################
+ # Standard Events #
+ ###################
+
+ # Bankrupt, by Stephen Arthur and Sean Hughes
+ stewardship_wealth.1001.t:0 "Csőd!"
+ stewardship_wealth.1001.desc:0 "A kincstáram kong az ürességtől, az éléskamrám kifosztva. Még a patkányokat is eladattam, hogy fedezni tudjam a kiadásaimat, de még így sem tudom kifizetni az összes tartozásomat!\n\nHogy tudnék felülkerekedni ezen a szorult helyzeten?"
+ stewardship_wealth.1001.a:0 "Ellenőrzöd a főkönyveket, hátha találsz valamit, ami segíthet!"
+ stewardship_wealth.1001.a.success:0 "Számos figyelmen kívül hagyott tartozást találok, amiket most behajthatok"
+ stewardship_wealth.1001.a.failure:0 "Nem találok semmit, ami segíthet"
+ stewardship_wealth.1001.b.havehook:0 "[wealthy_vassal.GetTitledFirstNameNoTooltip][wealthy_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] segítségét kérem hiszen tartozik nekem."
+ stewardship_wealth.1001.b.givehook:0 "[wealthy_vassal.GetTitledFirstNameNoTooltip][wealthy_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] adósa leszek, ha most kisegít."
+ stewardship_wealth.1001.c:0 "Megsarcolom a hűbéreseimet!"
+ stewardship_wealth.1001.c.tt:0 "Minden hűbéres:"
+ stewardship_wealth.1001.d:0 "Egyházi birtokok elkobzásával és eladásával gyűjtök pénzt."
+ stewardship_wealth.1001.e:0 "Szorosabbra húzom a nadrágszíjat és megpróbálok spórolni."
+
+ # Minting New Coins, bu Stephen Arthur and Sean Hughes
+ stewardship_wealth.1011.t:0 "Új érmék veretése"
+ stewardship_wealth.1011.desc:0 "Egyszerre kizárólagos jogom és felelősségem, hogy meghatározzam, milyen érméket használjanak [ROOT.Char.GetPrimaryTitle.GetNameNoTierNoTooltip] határain belül.\n\nA döntésemen múlik, hogy a világ milyen szemmel fog a pénzünkre — és azon kereszült államunkra is — tekinteni."
+ stewardship_wealth.1011.a:0 "Ezüst érméket veretek, hogy élénkítsem a kereskedelmet."
+ stewardship_wealth.1011.b:0 "Arany érméket veretek, rajtuk az arcképemmel!"
+ stewardship_wealth.1011.c:0 "Olcsó nikkellel dúsítom az érméket."
+ stewardship_wealth.1011.c.success:0 "Hatalmas vagyont szerzek a meghamisított érmékkel"
+ stewardship_wealth.1011.c.failure:0 "Kiderül, hogy mennyire olcsó az összes új érme"
+ stewardship_wealth.1011.custom:0 "[THIS.Char.GetPrimaryTitle.GetNameNoTier] területén az összes grófság"
+
+ # War Taxes, by Sean Hughes
+ stewardship_wealth.1021.t:0 "A háború ára"
+ stewardship_wealth.1021.desc:0 "Minden háború drága mulatság és most, hogy a kincstáram rohamos tempóval ürül, ideje, hogy elgondolkozzam, miből fizessem ki a harcoló katonáimat."
+ stewardship_wealth.1021.a:0 "További adókat vetek ki a parasztokra."
+ stewardship_wealth.1021.a.custom:0 "Minden [county|El] az [Concept('domain','uradalmamban')|E]"
+ stewardship_wealth.1021.b:0 "Megszüntetek minden nem létfontosságú katonai kiadást."
+ stewardship_wealth.1021.b.success:0 "Sikerül hatékonyabban felhasználni a katonai kiadásokat"
+ stewardship_wealth.1021.b.failure:0 "Akaratlanul létfontosságú kiadásokat szüntetek meg"
+ stewardship_wealth.1021.c:1 "Végül minden jóra fog fordulni. Mindig így van ez."
+ stewardship_wealth.1021.c.tt:0 "A háború maga számos lehetőséget rejt..."
+
+ # War Profiteering, by Isabella Welch
+ stewardship_wealth.1022.t:0 "Szent fosztogatás"
+ stewardship_wealth.1022.desc:0 "[church_burner.GetTitledFirstName], a hűséges [GetPlayer.Custom( 'KnightCultureNoTooltipLowercase' )|l] elém járul, hogy vidám beszámolót adjon az általa vezett csapatok tevékenységéről:\n\n — Méltóságos [ROOT.Char.Custom('RandomMyLadyLord')|l], bölcs döntése után, mely szerint ránk hagyja a háború finanszírozását, olyan alaposan kifosztottuk [ROOT.Char.GetLiege.GetPrimaryTitle.GetNameNoTier] földjeit, mint még soha senki más! Több tucat birkát elhajtottunk, több száz értéktárgyat lefoglaltunk és még egy [ROOT.Char.GetFaith.HouseOfWorship|l] is az utunkba akadt, amit felgyújtottunk legalább ezer emberrel a falai között!"
+ stewardship_wealth.1022.a:0 "A kincstárnak szüksége volt erre a váratlan zsákmányra... de többször ne tegyetek ilyet."
+ stewardship_wealth.1022.b:0 "Nem fognak mészárosnak tartani! A vagyont kárpótlásra fogom költeni."
+ stewardship_wealth.1022.c:0 "Szép munka! Továbbra is tesszük, amihez kedvünk támad."
+
+ # Wealthy free farmer wants to buy land, by Sean Hughes
+ stewardship_wealth.1051.t:0 "Egy szabad ember szerencséje"
+ stewardship_wealth.1051.desc:0 "[freeman.GetFirstName], egy szabad bérlőm, aki [target_county.GetNameNoTier] közelében műveli a földjeim egy részét, egészen rendkívüli évet zárt kiváló terméshozamokkal, amit nagyrészt alapos, előrelátó tervezésének köszönhet.\n\nA nyereségének egy részéből szeretne felvásárolni egy darabot a földjeimből, hogy a sikert kihasználva még többet termelhessen jövőre."
+ stewardship_wealth.1051.a:0 "Elég a gazdálkodásból, egy ilyen [freeman.GetWomanMan|l]nek az udvaromban a helye!"
+ stewardship_wealth.1051.a.arrogant:0 "Egy tanult paraszt? Micsoda furcsaság! Azonnal csatlakoznia #EMP kell#! az udvaromhoz!"
+ stewardship_wealth.1051.b:0 "Ha kifizeti a teljes összeget, a föld az övé."
+ stewardship_wealth.1051.d:0 "[target_county.GetNameNoTierNoTooltip] földjei az enyémek és ez így is marad!"
+
+ # Pick a new thing to obtain, by Sean Hughes
+ stewardship_wealth.1061.t:0 "Új lehetőségek"
+ stewardship_wealth.1061.desc:0 "Miközben az állam irányításának napi teendőit végeztem, tudomásomra jutott több új lehetőség is, melyekkel vagyonomat gyarapíthatom.\n\nEzek mindegyike nagyszerű lehetőségekkel kecsegtet, de arra nincs lehetőségem, hogy az összessel foglalkozzak — most kell eldöntenem, melyik lenne a legnyereségesebb számomra."
+ stewardship_wealth.1061.a:0 "A pletykák szerint egy korábbi elveszettnek hitt kötet újra felbukkant."
+ stewardship_wealth.1061.a.success:0 "Az elveszettnek hitt kötet rengeteg érdekes feljegyzést tartalmaz"
+ stewardship_wealth.1061.a.success.good:0 "Egy nagyon jó könyv ([artifact|El]) kerül a birtokodba"
+ stewardship_wealth.1061.a.failure:0 "Az elveszettnek hitt kötet csak egy régi főkönyv"
+ stewardship_wealth.1061.a.success.bad:0 "Egy jelentéktelen, régi könyv ([artifact|El]) kerül a birtokodba"
+ stewardship_wealth.1061.b:0 "[vassal.GetTitledFirstNameNoTooltip][vassal.Custom('﻿HU_SHORT_TIER_ENDING')] biztos örülne, ha valaki segítene a birtokait irányítani."
+ stewardship_wealth.1061.c:0 "Rengeteg hasznot hozna, ha véglegesíteném azokat a kereskedelmi megállapodásokat."
+
+ # Buy some cows, by Linnéa Thimrén
+ stewardship_wealth.5001.t:0 "Egy kiváló csorda"
+ stewardship_wealth.5001.desc:0 "Egy a közelmúltban lezárt megállapodás részeként a birtokomba került egy nagy csordányi szarvasmarha.\n\nBár korábban már biztosítottak róla, hogy az állatok kiváló egészségnek örvendenek, azt még mindig nem döntöttem el, hogy pontosan mihez is kezdjek velük."
+ stewardship_wealth.5001.a:0 "A csorda gazdagságot fog hozni [capital.GetNameNoTooltip] népének."
+ stewardship_wealth.5001.b:0 "Csodálatos csorda, de lehetne nagyobb is..."
+ stewardship_wealth.5001.b.message_1:0 "Az állatok szaporítása sikeres"
+ stewardship_wealth.5001.b.message_2:0 "Az állatok szaporítása kudarcba fullad"
+ stewardship_wealth.5001.c:0 "Az irhák szép nyereséget fognak hozni a konyhára. Elő a bárddal!"
+
+ #Investment advice (wealth friend), by Mathilda Bjarnehed
+ stewardship_wealth.5002.t:0 "Egy jótanács"
+ stewardship_wealth.5002.start.desc:0 "Miközben [capital.GetNameNoTooltip] piacán sétálok céltalanul, egy övemre akasztott nehéz erszény lassítja lépteimet. Hogyan tudnám hasznosan elkölteni ezt a rengeteg pénzt?\n\nAhogy a helyi "
+ stewardship_wealth.5002.safe_smithy.desc:0 "kovácsműhely termékeit — nagyszerű acélszerszámok, okos beruházás lenne! — csodálom,"
+ stewardship_wealth.5002.safe_mason.desc:0 "kőfaragó termékeit — tökéletes formák, okos beruházás lenne! — csodálom,"
+ stewardship_wealth.5002.safe_religious_sculptor.desc:0 "szobrász – [ROOT.Char.GetFaith.GetAdjectiveNoTooltip] szimbólumok, okos beruházás lenne! — csodálom,"
+ stewardship_wealth.5002.safe_jeweler.desc:0 "ékszerészműhely termékeit — kiváló ötvösmunkák, okos beruházás lenne! — csodálom,"
+ stewardship_wealth.5002.middle.desc:1 "váratlanul [investor.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] jelenik meg mellettem.\n\n — Adhatok egy jótanácsot, [ROOT.Char.Custom2('RelationToMeAddress', investor)]? Vessen egy pillantást"
+ stewardship_wealth.5002.risky_smithy.desc:0 "a kovácsműhely"
+ stewardship_wealth.5002.risky_mason.desc:0 "a kőfaragók"
+ stewardship_wealth.5002.risky_religious_sculptor.desc:0 "a szobrászműhely"
+ stewardship_wealth.5002.risky_jeweler.desc:0 "az ékszerészműhely"
+ stewardship_wealth.5002.end.desc:0 "asztalaira arrafelé. Lehet, hogy az áru elsőre nem tűnik különlegesnek, mégis hatalmas lehetőség rejlik bennük."
+
+ stewardship_wealth.5002.b.success:0 "[investor.GetFirstNameNoTooltip] és én összebarátkozunk a jó befektetés miatt"
+ stewardship_wealth.5002.b.failure:0 "A beruházás sikertelen"
+ stewardship_wealth.5002.b.failure.tt:0 "Elveszíted a pénzt, amit befektettél"
+
+ stewardship_wealth.5002.a.smithy:0 "A kovácsműhelybe fektetem a pénzem."
+ stewardship_wealth.5002.a.tavern:0 "A helyi kocsmába fektetem a pénzem."
+ stewardship_wealth.5002.a.mason:0 "A kőfaragók műhelyébe fektetem a pénzem."
+ stewardship_wealth.5002.a.religious_sculptor:0 "A szobrászműhelybe fektetem a pénzem."
+ stewardship_wealth.5002.a.jeweler:0 "Az ékszerészműhelybe fektetem a pénzem."
+ stewardship_wealth.5002.c:0 "Gyors nyereségre teszek szert pár okos üzlettel."
+
+#Roadside Stall selling carvings by Daniel Moore
+ stewardship_wealth.6001.t:0 "Útmenti árus"
+ stewardship_wealth.6001.desc:0 "Miközben a távoli [stall_county.GetNameNoTier] környékén lévő [stall_county.Custom('TerrainTypeCountyScope')|l] határán utazom keresztül, egy ügyetlenül összetákolt bódét veszek észre az út mellett.\n\nAmikor megállok, hogy szemügyre vegyem az építményt, egy [stall_owner.GetFirstName] nevű paraszt jelenik meg sietve és próbál azonnal meggyőzni, hogy egy apró [stall_owner.GetFaith.ReligiousSymbol|l]-faragványt vegyek tőle.\n\n — Magam készítem őket, [ROOT.Char.Custom('RandomMyLadyLord')|U], a két kezemmel. Mindegyik több óra munkát jelent."
+ stewardship_wealth.6001.a:0 "Veszek egyet."
+ stewardship_wealth.6001.a.tt_high:0 "Egy nagyszerű faragvány kerül a birtokodba"
+ stewardship_wealth.6001.a.tt_low:0 "Egy pocsék faragvány kerül a birtokodba"
+ stewardship_wealth.6001.b:0 "Gyanítom, hogy nem fizet adót. Bontsátok le!"
+ stewardship_wealth.6001.c:0 "Beszélek vele, hátha tanulok valamit tőle a kereskedésről."
+
+ small_religious_carving:0 "Kicsi szakrális faragvány"
+ small_religious_carving_desc:0 "Ez egy kicsi, ám rendkívül részletesen megmunkált [stall_owner.GetFaith.GetReligion.GetAdjectiveNoTooltip] stílusban készült [stall_owner.GetFaith.ReligiousSymbol|l]-faragvány."
+
+ #Druzsba fordítása 2020-2022

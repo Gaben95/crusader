@@ -1,0 +1,237 @@
+﻿l_english:
+ seduce_outcome.permanent_block:0 "[owner.GetTitledFirstName] soha többet nem fog megpróbálni elcsábítani engem"
+ seduce_outcome.cooldown:0 "[owner.GetTitledFirstName] most egy jó ideig nem fog megpróbálni elcsábítani engem"
+
+ seduce_outcome.0001.t:0 "Most vagy soha"
+ seduce_outcome.0001.desc:0 "[target.GetTitledFirstName] válaszai a közeledéseimre mindent elárulnak, amit tudni akarok. Itt az ideje, hogy a tervezgetést tettek váltsák fel.\n\n"
+ seduce_outcome.0001.positive.desc:0 "Azt hiszem, jók az esélyeim, de nem szabad elfelejtenem, hogy [discoverer.Custom2('NamePossessiveCharacterIntroduction', target)] folyamatosan figyel..."
+ seduce_outcome.0001.negative.desc:0 "Azonban tartok a következményektől. [discoverer.Custom2('NamePossessiveCharacterIntroduction', target)|U] és az emberei az árnyak leple alatt lapulva figyelhetnek és a falakon keresztül hallgatózhatnak..."
+ seduce_outcome.0001.a:0 "[target.GetFirstNameNoTooltip] az enyém lesz!"
+ seduce_outcome.0001.a.tt:0 "Folytatom, amit elkezdtem. [target.GetTitledFirstName] az enyém lesz!"
+ seduce_outcome.0001.b:0 "Nem kockáztathatom meg a lebukást."
+
+ seduce_outcome.0003.t:0 "Egy érzéki ajánlat"
+ seduce_outcome.0003.success.desc:0 "[owner.Custom2('MyCharacterIntroduction', ROOT.Char)|U] szépen lassan, édes szavakkal és még édesebb érintésekkel a mindennapjaim részévé vált. Késő este, mikor magam vagyok, alig tudok másra gondolni, mint rá...\n\nA köztünk parázsló érzések hamarosan vagy nagy lánggal kitörnek, vagy végleg kialszanak."
+ seduce_outcome.0003.failure.desc:1 "Bárhová megyek, [owner.Custom2('MyCharacterIntroduction', ROOT.Char)] szorosan a nyomomban jár. Ahogy rám néz, ahogy a fülembe suttog... Pontosan tudom, hogy mit akar tőlem."
+ seduce_outcome.0003.a.success:0 "Örökké ebben a tüzes pokolban akarok égni!"
+ seduce_outcome.0003.a.failure:0 "Közel fogom tartani magamhoz. #EMP Nagyon#! közel."
+ seduce_outcome.0003.a.tt:1 "Lehetséges, hogy [owner.GetShortUIName|U] és én szeretők leszünk."
+ seduce_outcome.0003.b.success:0 "Ez a szerelem nagy lánggal fog lobogni, de csak rövid ideig."
+ seduce_outcome.0003.b.failure:0 "Egy kis szórakozás ma estére, de semmi több."
+ seduce_outcome.0003.c:0 "Milyen édes... de sajnos nem."
+ seduce_outcome.0003.d:0 "Soha! A világ hallani fog róla, hogy milyen erkölcstelen!"
+ seduce_outcome.0003.e:0 "Elegem van ezekből az ostoba játékokból! Hagyjatok magamra!"
+ seduce_outcome.0003.e.tt:0 "A következő #V 10#! évben senki sem fog megpróbálni elcsábítni."
+
+ seduce_outcome.0004.t:0 "[target.Custom('LoverPetName_uppercase')]"
+ seduce_outcome.0004.desc:0 "Ahogy [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('target') )|l], [ROOT.Char.Custom2('DescriptorPositive', SCOPE.sC('target'))|l] [target.GetTitledFirstName] alakjára tekintek miközben a karjaim között szendereg, azon kapom magam, hogy akaratlanul is boldog s elégedett mosoly ül ki az arcomra.\n\nA gondolat, hogy Ő is viszonozza az érzéseimet!"
+ seduce_outcome.0004.a:0 "Én vagyok a legszerencsésebb [ROOT.Char.GetWomanMan|l] a világon!"
+
+ seduce_outcome.0005.t:0 "Tragikusan hamar vége lett"
+ seduce_outcome.0005.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('target') )|U], [target.GetTitledFirstName] halálával a terveim a közös jövönkről többé nem számítanak.\n\nAkármi is lehetett volna ebből, de mostanra vele halt."
+ seduce_outcome.0005.a:0 "Bárcsak hamarabb nyertem volna el a szívét!"
+
+ seduce_outcome.2000.t:0 "A titkos áldás"
+ seduce_outcome.2000.desc:0 "Mikor titokban találkozunk, a legfőbb méltóság és én, a lényemet elönti az áhitat és a vágy, mely inkább evilági, mint spirituális. Soha korábban senki nem kapott Őfelségétől még így áldást, mint én.\n\nKezét felém nyújtja én pedig lehunyom a szemem és térdre rogyok előtte..."
+ seduce_outcome.2000.a:0 "A kezében tartja a testem királyságának kulcsát."
+ seduce_outcome.2000.b:0 "Megáldattam."
+
+ seduce_outcome.2010.t:0 "In Vino Voluptas / Bordban az élvezet"
+ seduce_outcome.2010.desc:0 "[target.GetName] hálótermébe két fajta szomjjal érkezem - karjaimban sok üveg borral, hogy az elsőt ezzel csillapítsam. Azonnal egyértelmű, hogy pontsan ez jár az Ő fejében is.\n\nAz első csók megpecsételi a szövetséget, majd az ezt követő napot és éjszakát azzal töltjük, hogy iszunk, szeretkezünk, iszunk és újra szeretkezünk..."
+ seduce_outcome.2010.a:0 "Oh, tartson ez örökké!"
+ seduce_outcome.2010.b:0 "Édes tudatlanság, ölelj kebledre!"
+
+ seduce_outcome.2020.t:0 "Árnyékos ügyek"
+ seduce_outcome.2020.desc:0 "Az árnyékszék mindig kicsi helység és a levegője a nemrégiben kiürített dolgok undorító szagától bűzös. Ugyanakkor titkos, nagyon is titkos...\n\n[target.GetName] kiéhezett tekintettel néz rám, miközben leveti ruháit. Magam is így teszek, s ahogy csókolni kezdjük egymást, elönt minket a vágy, mely miatt még a szűkös helyről és a minket körülvevő rettenetes látványról és szagokról is megfeledkezünk."
+ seduce_outcome.2020.a:0 "Legyen még ilyen alkalom, csak talán valahol máshol..."
+ seduce_outcome.2020.b:0 "Mindig mondom, ide azért jár az ember, hogy könnyítsen magán."
+
+ seduce_outcome.2030.t:0 "Kiéhezett vágyak"
+ seduce_outcome.2030.a.desc:0 "Étel. Tudom, hogy szereti, s így rengeteget hoztam. Mikor intek neki, fürgén leveti magáról a ruháit és lefekszik. Alaposan megterítek, sajtok, gyümölcsök és méz mindenütt. Rajta. Mellette. "
+ seduce_outcome.2030.alcohol.desc:0 "Majd édes bort öntök a mellkasára."
+ seduce_outcome.2030.b.desc:0 "\n\nEgy csók, egy érintés - majd mindkettőnket magukkal ragadják a testi gyönyörök. Miközben a testének íze és illata keveredik az ételével, önkéntelenül is lehúnyom a szememet és nevetek — micsoda édes élet!"
+ seduce_outcome.2030.a:0 "Legyen még sok ilyen alkalom!"
+ seduce_outcome.2030.b:0 "Micsoda közös étkezés!"
+
+ seduce_outcome.2040.t:0 "Rohamra még egyszer"
+ seduce_outcome.2040.desc:0 "Ahogy az árnyékok egyre hosszabbak lesznek, a vár falának tövében [target.GetTitledFirstName] és én egymásra találunk.\n\nFelém lépdel. Előbb óvatosan, majd buzgón. Hallom, ahogy elakad a lélegzete, miközben magamhoz húzon. A fal árnyékában egymáséi leszünk, a felettünk járőröző őrök mit sem gyanítanak a szenvedélyünkről..."
+ seduce_outcome.2040.a:0 "Rohamra még egyszer!"
+ seduce_outcome.2040.b:0 "Miután bevettem a várat, ideje visszavonulni."
+
+ seduce_outcome.2050.t:0 "Titkos fogadalom"
+ seduce_outcome.2050.desc:0 "Este találkozunk, rejtve a világ kíváncsi tekintete elől. Fogadalmat teszek neki: — Esküdjünk meg, úgy igazán, de titokban. Senki sem fogja tudni, csak mi ketten. Legyen ez egy tiszta házasság, magasztosabb annál, amit a hagyományok kényszerítenek ránk!\n\nBeleegyezőleg bólint, a meghatódottság miatt szinte levegőt sem vesz. Majd az éjszaka védelmező leple alatt elháljuk nászunkat..."
+ seduce_outcome.2050.a:0 "Egy örökké tartó kötelék!"
+ seduce_outcome.2050.b:0 "Csodálatos este, de többet így nem találkozhatunk."
+
+ seduce_outcome.2301.t:0 "Az Ő hálótermében"
+ seduce_outcome.2301.desc:0 "Izgatott remegés fut végig a gerincemen miközben [target.GetTitledFirstName] hálóterme felé haladok. Ahogy kinyitja az ajtót, azonnal [target.Custom('quirk_pos_present')], majd [target.Custom('quirk_pos_adverb')] mosolyog és [ROOT.Char.Custom('GetUpperClothingArticle')] megragadva beránt.\n\nAhogy átölel a tűz a mellkasomban hatalmas lángra kap és az éjszaka hátralévő részét forró és égető ködben töltöm."
+ seduce_outcome.2301.a:0 "Oh [target.GetFirstNameNoTooltip], [target.Custom('LoverPetName')], találkozzunk újra!"
+ seduce_outcome.2301.a.tt:0 "#F És újra, és újra, és újra...!#!"
+ seduce_outcome.2301.b:1 "[target.GetFirstNameNoTooltip|U] tudja, mi kell egy [ROOT.Char.GetWomanMan|l]nek."
+
+ seduce_outcome.2302.t:0 "Bármelyik udvarban"
+ seduce_outcome.2302.desc_court_owner:0 " — Egészen idáig eljöttél értem, [ROOT.Char.Custom('LoverPetName')|U]?\n\n[court_owner.GetTitledFirstName] egyik elzárt kertjében találok rá, miután egyszerű cselédek ruhájába öltözve [court_owner.Custom('ResidenceBuilding')] minden szegletét átkutatom érte."
+ seduce_outcome.2302.desc_not_court_owner:1 " — [ROOT.Char.Custom('LoverPetName')]?\n\n[target.GetTitledFirstName] egyik elzárt kertjében találok rá, miután egyszerű cselédek ruhájába öltözve [target.Custom('ResidenceBuilding')] minden szegletét átkutatom érte."
+ seduce_outcome.2302.desc_end:0 "Arca felderül, amikor meglát és ezt látva nekem is boldogság önti el a szívem.\n\nA vacak [ROOT.Char.Custom('GetClothingArticle')], amit magamra öltöttem, hogy ne ismerjenek rám, hamar a földre kerül és az egész éjszakát azzal töltjük, hogy bebizonyítsuk, nem utaztam idáig hiába!"
+ seduce_outcome.2302.a:0 "Érted akár százszor is megtenném ezt az utat!"
+ seduce_outcome.2302.b:0 "Amilyen jó volt, olyan hamar el is illant a varázs."
+
+ seduce_outcome.2303.t:0 "A szív suttogása"
+ seduce_outcome.2303.desc:0 " — [ROOT.Char.Custom2('ComplimentSentence', SCOPE.sC('target'))|U].\n\n — [owner.Custom('quirk_pos_adjective')|U] mosolyodra soha nem fogok ráunni — mondom, mire [target.GetTitledFirstName] halványan elpirul — ahogy az ölelésedre sem.\n\nGyengéd suttogásunk hamarosan teljesen érthetetlenné válik, helyét egy olyan beszéd veszi át, melyet sokkal világosabban lehet érteni."
+ seduce_outcome.2303.a:0 "Ki vagyok én, hogy egy ilyen szabatos [target.GetWomanMan]nek nemet mondjak?"
+ seduce_outcome.2303.b:0 "Kiváló párbeszéd volt, de a végére értünk."
+
+ seduce_outcome.2304.t:0 "A szabad ég alatt"
+ seduce_outcome.2304.desc:0 "[target.GetTitledFirstName] és én egymás mellett gugolunk, [ROOT.Char.Custom('LocalAnimalDesc')|l] [ROOT.Char.Custom('LocalAnimal')|l] nem is sejti, hogy milyen közel vagyunk hozzá. Azonban egyre nehezebben figyelek rá. Különösen azért, mert [target.GetFirstName] itt van mellettem és [target.Custom('GetClothingArticle')|l] folyton hozzám ér. Mikor nyúlok felé, hogy megöleljem, rájövök, hogy neki is #EMP valahol másutt#! járt az figyelme.\n\nMire [ROOT.Char.Custom('LocalAnimalArticle')] eltűnik [ROOT.Char.Custom('TerrainType')] határán, meztelen testünk egymást ölelve a puha földön nyugszik."
+ seduce_outcome.2304.a:0 "Számunkra az a legtermészetesebb, hogy együtt vagyunk!"
+ seduce_outcome.2304.b:0 "Az egyesülés célja a szétválás, ez az élet rendje."
+
+ seduce_outcome.2305.t:0 "A szerelmes levél"
+ seduce_outcome.2305.desc_opening:0 ""[letterAuthor.Custom2('love_letter', SCOPE.sC('love_letter_target'))]"
+ seduce_outcome.2305.desc_ending:0 ""\n\nAhogy elolvastam [target.GetTitledFirstName] levelét, azonnal útnak indultam a hálóterme felé."
+ seduce_outcome.2305.a:0 "Tettekkel fogok választ adni szavaira!"
+ seduce_outcome.2305.a_terrible:0 "#F Vagyis a szavai mögötti szándékra — mert maga a vers rettenetes!#!"
+ seduce_outcome.2305.a_okay:0 "#F És pótlom, ami hiányzik belőlük!#!"
+ seduce_outcome.2305.a_great:0 "#F Egy ilyen nagyyszerű szerzőt muszáj megjutalmazni!#!"
+ seduce_outcome.2305.a_amazing:0 "#F A tűzet, melyet a kiváló írása ébresztett, csak az ölelése olthat ki!#!"
+ seduce_outcome.2305.b:0 "Egyesülésünk egyszeri lesz, akár a verse."
+
+ seduce_outcome.2306.t:0 "A szeretett [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))|l]"
+ seduce_outcome.2306.desc:0 "A cselédeket elküldtem, ágyunkat a legszebb [SCOPE.Custom('SeductionObjectMultiple')|l] díszítik. Mikor [target.GetTitledFirstName] belép a hálótermünkbe [target.Custom('quirk_pos_adverb')] mosolyog, majd tétovázás nélkül hozzám lép.\n\nEzt követően újra megerősítjük egymást iránti elköteleződésünket a kezeinkkel, a szánkkal és minden végtagunkkal, amire egykoron [ROOT.Char.GetFaith.HighGodName] színe előtt esküt tettünk – talán egy kissé érzékibb módon, mint az eredetileg gondoltuk."
+ seduce_outcome.2306.a:0 "A házasság egysége mostantól a szív egysége is!"
+ seduce_outcome.2306.b:0 "A házastársi kötelék elég."
+
+ seduce_outcome.2307.t:0 "[target.Custom('InsultAdjective')|U] szeretőm"
+ seduce_outcome.2307.desc:0 "Ahogy [target.GetTitledFirstName] közeledik hozzám, nem tudom eldönteni, hogy a ruháit tépjem le róla, vagy az arcába csapjak, hogy eltüntessem azt az átkozott, [target.Custom('quirk_neg_adjective')] mosolyt róla. Megcsókol — próbára tesz! — én pedig közelebb húzom magamhoz — méltó válasz neki.\n\nA mellkasomban háborgó érzések az egész testemet átjárják; az éjszaka hátralévő részében sértéseket vágunk egymás fejéhez, majd gyöngyört okozunk egymásnak felváltva."
+ seduce_outcome.2307.a:0 "Csókolj meg újra, te [target.Custom('InsultAdjective')] [target.Custom('InsultNoun')]!"
+ seduce_outcome.2307.b:0 "Hagyj magamra, [target.Custom('InsultNounSexual')]."
+
+ seduce_outcome.2308.t:0 "A szeretett [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))|l]"
+ seduce_outcome.2308.desc_illigal:0 "Ahogy [target.Custom('ComplimentAdjective')|l] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))|l], [target.GetTitledFirstName] [target.Custom('quirk_pos_adverb')] rám mosolyog, könnyedén megfeledkezem arról, hogy a kettőnk vonzalmát egymás iránt sokan elítélik.\n\nAztán mikor [ROOT.Char.Custom('GetUpperClothingArticle')|l] meglazítva a kezei vándorútra indulnak testemen, rájövök, hogy igazából nem is érdekel. "
+ seduce_outcome.2308.desc_not_illigal:0 "Ahogy [target.Custom('ComplimentAdjective')|l] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))|l], [target.GetTitledFirstName] [target.Custom('quirk_pos_adverb')] rám mosolyog, képtelen vagyok tovább fenntartani az önmegtartóztatás látszatát. Szinte letépi [ROOT.Char.Custom('GetUpperClothingArticle')] rólam, miközben én a karjaimat a dereka köré fonom, ajkaimat a nyakára tapasztom és kínzó vágyamat az övőhez szorítom...\n\n"
+ seduce_outcome.2308.a:0 "A szerelem, amit [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))] érez [target.Custom2('RelationToHimHerPossessive', ROOT.Char)|l] iránt, kizárt, hogy tévedés legyen!"
+ seduce_outcome.2308.b:0 "Nem lehet más, csak [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('target'))|l]."
+
+ seduce_outcome.2309.t:0 "A kéj agóniája"
+ seduce_outcome.2309.desc_opening:0 "[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))], [target.GetTitledFirstName] már izgatottan vár rám."
+ seduce_outcome.2309.desc_ending:0 "[ROOT.Char.Custom2('sex_scene', SCOPE.sC('target'))]"
+ seduce_outcome.2309.a:0 "Ez túl jó volt ahhoz, hogy többször ne történjék meg."
+
+ seduce_outcome.2900.t:0 "[target_liege.GetTitledFirstNameNoTooltip] haragja"
+ seduce_outcome.2900.start.desc:0 "Amikor az üvöltések és a kutyaugatás megüti a fülem, úgy érzem [target_liege.Custom('FortifiedBuilding')] falai"
+ seduce_outcome.2900.capital.desc:0 "[capital.GetNameNoTierNoTooltip] irányából"
+ seduce_outcome.2900.end.desc:1 "kellemetlenül közel vannak még. Mielőtt bárki meglátnak, leszállok a lóról és a közeli [target_liege.Custom('OutdoorsHidingPlace')] mögött rejtőzöm el az út közelében.\n\nA szívem úgy dobol, mint egy harci dob miközben az üldözők elvágtatnak mellettem. — Gyorsan! [ROOT.Char.GetTitledFirstNameNoTooltip] még nem juthatott messzire!"
+ seduce_outcome.2900.a:0 "Mi lesz most velünk?"
+
+ seduce_outcome.3901.t:0 "Kígyó az udvarban"
+ seduce_outcome.3901.desc:0 "Azonnal tudom, valami nincs rendben, amikor meglátom a cseléd nyugtalan tekintetét. Valami rossz hírrel érkezett.\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U], azonnal velem kell jönnie! Méltóságod [owner.Custom2('HerHisCharacterIntroduction', ROOT.Char)] az előbb hagyta el sietve [target.Custom2('HerHisCharacterIntroduction', ROOT.Char)] szobáját!"
+ seduce_outcome.3900.a:0 "Ez csak egyetlen dolgot jelenthet!"
+
+ seduce_outcome.3000.desc:0 "Mikor titokban találkozunk, a legfőbb méltóság és én, a lényemet elönti az áhitat és a vágy, mely inkább evilági, mint spirituális. Soha korábban senki nem kapott Őfelségétől még így áldást, mint én.\n\nKezét felém nyújtja én pedig lehunyom a szemem és térdre rogyok előtte..."
+ seduce_outcome.3000.a:0 "A kezében tartja a testem királyságának kulcsát."
+
+ seduce_outcome.3010.desc:0 "[owner.GetTitledFirstName] két fajta szomjjal érkezik a hálótermembe - karjaiban sok üveg borral, hogy az elsőt ezzel csillapítsa. Nem tart soká meggyőznöm róla, hogy nekem is ez járt a fejemben.\n\nAz első csók megpecsételi a szövetséget, majd az ezt követő napot és éjszakát azzal töltjük, hogy iszunk, szeretkezünk, iszunk és újra szeretkezünk..."
+
+ seduce_outcome.3020.desc:0 "Az árnyékszék mindig kicsi helység és a levegője a nemrégiben kiürített dolgok undorító szagától bűzös. Ugyanakkor titkos, nagyon is titkos...\n\nKiéhezett tekintettel nézek [owner.GetTitledFirstName] testére miközben levetem a ruháimat. Ő is így tesz, s ahogy csókolni kezdjük egymást, elönt minket a vágy, mely miatt még a szűkös helyről és a minket körülvevő rettenetes látványról és szagokról is megfeledkezünk"
+
+ seduce_outcome.3030.a.desc:0 "[owner.GetTitledFirstName] étellel érkezik - rengeteg étellel. Tudja, hogy szeretem. Int a kezével én pedig fürgén kibújok a ruháimból és lefekszem. Alaposan megterít, sajt, gyümölcsök, méz mindenütt. Rajtam. Mellettem."
+ seduce_outcome.3030.alcohol.desc:0 "Majd édes bort önt a mellkasomra."
+ seduce_outcome.3030.b.desc:0 "\n\nEgy csók, egy érintés - majd mindkettőnket magukkal ragadják a testi gyönyörök. Miközben a testének íze és illata keveredik az ételével, önkéntelenül is lehúnyom a szememet és nevetek — micsoda édes élet!"
+
+ seduce_outcome.3040.desc:0 "Ahogy az árnyékok egyre hosszabbak lesznek [owner.GetTitledFirstName] alakját látom közeledni felém a vár falának arnyékában. [target.Custom('quirk_pos_adverb')|U] mosolyog miközben ezt suttogja: — Tudod, miért vagyok itt.\n\nFelé lépdelek. Előbb óvatosan, majd buzgón. Erősen ver a szívem, mikor közel húz magához. A fal árnyékában egymáséi leszünk, a felettünk járőröző őrök mit sem gyanítanak a szenvedélyünkről..."
+
+ seduce_outcome.3050.desc:0 "Este találkozunk, rejtve a világ kíváncsi tekintete elől. Fogadalmat tesz nekem: — Esküdjünk meg, úgy igazán, de titokban. Senki sem fogja tudni, csak mi ketten. Legyen ez egy tiszta házasság, magasztosabb annál, amit a hagyományok kényszerítenek ránk!\n\nBeleegyezőleg bólintok, a meghatódottság miatt szinte levegőt sem veszek. Majd az éjszaka védelmező leple alatt elháljuk nászunkat..."
+
+ seduce_outcome.3301.t:0 "A hálótermemben"
+ seduce_outcome.3301.desc:0 "Izgatott remegés fut végig a gerincemen, amikor a hálótermem csendjét egy kopogás töri meg. Lehet, hogy #EMP Ő#! az?\n\n[owner.GetTitledFirstName] áll az ajtó előtt, [owner.Custom('quirk_pos_adverb')] mosolyog, az arácra van írva, hogy miért van itt. Végre valahára! Ahogy átölel a tűz a mellkasomban hatalmas lángra kap és az éjszaka hátralévő részét forró és égető ködben töltöm."
+ seduce_outcome.3301.a:0 "Oh [owner.GetFirstNameNoTooltip], [owner.Custom('LoverPetName')], találkozzunk újra!"
+ seduce_outcome.3301.a.tt:0 "#F És újra, és újra és újra...!#!"
+ seduce_outcome.3301.b:0 "Ez a derék [owner.GetTitleTierName] tudja, mi kell egy [ROOT.Char.GetWomanMan|l]nek.."
+
+ seduce_outcome.3302.desc_opening:1 "Miközben a kertben sétálok magányosan, egy olyan csodálatos látvány fogad, melyre nem is számítottam, de szebb minden virágnál: [owner.GetTitledFirstName] az egy cseléd ruháját viselve egy [owner.Custom('quirk_pos_adjective')] mosollyal az arcán.\n\n"
+ seduce_outcome.3302.desc_court_owner:0 " — Semmi sem választhat el tőled, [ROOT.Char.Custom('LoverPetName')] – legkevésbé a távolság!"
+ seduce_outcome.3302.desc_not_court_owner:0 " — Semmi sem választhat el tőled, [ROOT.Char.Custom('LoverPetName')] – se a távolság, se [court_owner.GetTitledFirstName] maga!"
+ seduce_outcome.3302.desc_end:0 "\n\nSietve megszabadítom a szolgáló ruhájától, amit magára öltött. Majd a többitől is. Mégiscsak meg kell jutalmaznom, amiért eljött hozzám ilyen messzire!"
+ seduce_outcome.3302.a:0 "Soha többet ne legyünk távol egymástól sokáig!"
+
+ seduce_outcome.3303.t:0 "A szív suttogása"
+ seduce_outcome.3303.desc:0 " — [ROOT.Char.Custom2('ComplimentSentence', SCOPE.sC('owner'))|U].\n\n — [owner.Custom('quirk_pos_adjective')|U] mosolyodra soha nem fogok ráunni — mondom, mire [target.GetTitledFirstName] halványan elpirul — ahogy az ölelésedre sem.\n\nGyengéd suttogásunk hamarosan teljesen érthetetlenné válik, helyét egy olyan beszéd veszi át, melyet sokkal világosabban lehet érteni."
+ seduce_outcome.3303.a:0 "Ezt még sokszor meg kell beszélnünk!"
+
+ seduce_outcome.3304.desc:0 "[target.GetTitledFirstName] és én egymás mellett gugolunk, [ROOT.Char.Custom('LocalAnimalDesc')|l] [ROOT.Char.Custom('LocalAnimal')|l] nem is sejti, hogy milyen közel vagyunk hozzá. Azonban egyre nehezebben figyelek rá. Különösen azért, mert [target.GetFirstName] itt van mellettem és [target.Custom('GetClothingArticle')|l] folyton hozzám ér. Mikor nyúlok felé, hogy megöleljem, rájövök, hogy neki is #EMP valahol másutt#! járt az figyelme.\n\nMire [ROOT.Char.Custom('LocalAnimalArticle')] eltűnik [ROOT.Char.Custom('TerrainType')] határán, meztelen testünk egymást ölelve a puha földön nyugszik."
+ seduce_outcome.3304.a:0 "Számunkra az a legtermészetesebb, hogy együtt vagyunk!"
+
+ seduce_outcome.3305.desc:1 ""[letterAuthor.Custom2('love_letter', SCOPE.sC('love_letter_target'))]"\n\nA hálám, amit [owner.GetFirstName] iránt érzek, amiért ilyen verset írt nekem, elhalványul a szenvedélyhez képest, amivel megköszönöm neki."
+ seduce_outcome.3305.a:0 "A testünk együtt mondjon verset, [owner.Custom('LoverPetName')]!"
+
+ seduce_outcome.3306.t:0 "A szeretett [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))|U]"
+ seduce_outcome.3306.desc:0 "Amikor megtérek a hálóterembe, amit [owner.GetTitledFirstName] és én közösen használunk, váratlan (de örömteli) látvány fogad. Ágyunkat a legszebb [SCOPE.Custom('SeductionObjectMultiple')] díszítik, sőt [owner.GetFirstName] maga is rajta fekszik és [owner.Custom('quirk_pos_adverb')] mosolyog.\n\nEzt követően újra megerősítjük egymást iránti elköteleződésünket a kezeinkkel, a szánkkal és minden végtagunkkal, amire egykoron [ROOT.Char.GetFaith.HighGodName] színe előtt esküt tettünk – talán egy kissé érzékibb módon, mint az eredetileg gondoltuk."
+ seduce_outcome.3306.a:0 "A házasság egysége mostantól a szív egysége is!"
+
+ seduce_outcome.3307.t:0 "[owner.Custom('InsultAdjective')|U] szeretőm"
+ seduce_outcome.3307.desc:0 "Ahogy [target.GetTitledFirstName] közeledik hozzám, nem tudom eldönteni, hogy a ruháit tépjem le róla, vagy az arcába csapjak, hogy eltüntessem azt az átkozott, [target.Custom('quirk_neg_adjective')] mosolyt róla. Megcsókolom — próbára teszem! — Ő pedig közelebb húz magához — méltó válasz tőle.\n\nA mellkasomban háborgó érzések az egész testemet átjárják; az éjszaka hátralévő részében sértéseket vágunk egymás fejéhez, majd gyöngyört okozunk egymásnak felváltva."
+ seduce_outcome.3307.a:0 "Csókolj meg újra, te [target.Custom('InsultAdjective')] [target.Custom('InsultNoun')]!"
+ seduce_outcome.3307.b:0 "Ez a gyenge pillanatot jobb lesz hamar elfelejteni."
+
+ seduce_outcome.3308.t:0 "A szeretett [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))|U]"
+ seduce_outcome.3308.desc_illigal:0 "Ahogy [owner.Custom('ComplimentAdjective')] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetTitledFirstName] [owner.Custom('quirk_pos_adverb')] rám mosolyog, könnyedén megfeledkezem arról, hogy a kettőnk vonzalmát egymás iránt sokan elítélik.\n\nAztán mikor [ROOT.Char.Custom('GetUpperClothingArticle')] meglazítva kezei vándorútra indulnak testemen, rájövök, hogy igazából nem is érdekel. "
+ seduce_outcome.3308.desc_not_illigal:0 "Ahogy [owner.Custom('ComplimentAdjective')] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetTitledFirstName] [owner.Custom('quirk_pos_adverb')] rám mosolyog, képtelen vagyok tovább fenntartani az önmegtartóztatás látszatát. Szinte letépi [ROOT.Char.Custom('GetUpperClothingArticle')] rólam miközben én a karjaiba hanyatlok. Kezeit a derekam köré fonja, ajkait a nyakamra tapasztja és kíznó vágyát az enyémhez szorítja...\n\n"
+ seduce_outcome.3308.a:0 "Ez a szerelem egyszerűen nem lehet helytelen!"
+
+ seduce_outcome.3309.desc_opening:0 "[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetTitledFirstName] izgatottan lép hozzám."
+ seduce_outcome.3309.desc:0 "[ROOT.Char.Custom2('sex_scene', SCOPE.sC('owner'))]"
+
+ seduce_outcome.4001.t:0 "Az elutasítás fájdalma"
+ seduce_outcome.4001.incest.desc:0 " — [ROOT.Char.GetFirstNameNoTooltip] szeretlek, őszintén — mondja [target.GetTitledFirstName] s közben [target.Custom('quirk_pos_adverb')] mosolyog, miközben elutasít. — De a saját #EMP [target.Custom2('RelationToMe', SCOPE.sC('owner') )]#! vagy és ez... nos, ki tudja, mi lesz velünk ezek után."
+ seduce_outcome.4001.regular.desc:0 " — Egy [target.Custom2('ComplimentAdjectiveArticle', ROOT.Char)] [ROOT.Char.GetWomanMan] vagy [ROOT.Char.GetFirstNameNoTooltip], de nem vonzódom hozzád — mondja [target.GetTitledFirstName], majd [target.Custom('quirk_neg_present')]. — Csak [target.GetFaith.HighGodName] tudhatja, hogy mi lesz velünk ezek után."
+ seduce_outcome.4001.a:0 "Oh... Igen, értem..."
+
+ seduce_outcome.4002.desc:0 "Mikor késő este [target.GetTitledFirstName] hálótermébe lépek, nem egy édes ölelés, hanem egy [target.Custom('InsultNoun')] fogad megvető mosollyal az arcán!\n\n — Eddig elviseltem a nevetséges kísérleteidet, hogy elcsábíts, mert nem akartam udvariatlan lenni veled. De ezt már nem viselem el! Tartsd távol magad tőlem, te [ROOT.Char.Custom('InsultAdjective')] [ROOT.Char.Custom('InsultNounSexual')]!"
+ seduce_outcome.4002.a:0 "Nos, akkor te meg egy... [target.Custom('InsultAdjective')]... [target.Custom('InsultNounSexual')] vagy!"
+
+ seduce_outcome.4003.t:0 "Lebukás"
+ seduce_outcome.4003.plot.desc:0 "[target.GetTitledFirstName] ravasz mosollyal üdvözöl és sietve elkezdi lefejteni a rólam a ruháimat. Pár pillanattal később már teljesen meztelenül, remegve állok előtte. Azonban mikor megpróbálom viszonozni jóteteményét, ellök magától és kiabálni kezd!\n\n — Őrség! Egy idegen van a hálótermemben! #EMP Őrség!#!"\n\nAnyaszült meztelenül végigbotladozok a termen és sietve kimászok az ablakon."
+ seduce_outcome.4003.regular.desc:0 "Ahogy bemászom [target.GetTitledFirstName] szobájának ablakán, olyan rémült üvöltéssel üdvözöl, mely egészen meglep. Nem erre számítottam! Már nincs időm megállítani, az ajtóhoz rohan és szélesre tárja.\n\n — Segítség! Őrség! Egy idegen van a hálótermemben!\n\nMielőtt még rosszabbra fordul az este, ahogy érkeztem, úgy gyorsan visszamászok az ablakon keresztül."
+ seduce_outcome.4003.a.plot:0 "Az [target.Custom('InsultAdjectiveArticle')] [target.Custom('InsultNoun')] ezért még megfizet!"
+ seduce_outcome.4003.a.regular:0 "Talán rosszul ítéltem meg a szándékait."
+
+ seduce_outcome.4004.t:0 "Egy veszélyes játék"
+ seduce_outcome.4004.start.desc:0 "A szívem olyan hangosan ver, hogy majd kiesik a helyéről, amikor kopogni kezdeg."
+ seduce_outcome.4004.incest.desc:0 " — Drága [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target') )], ott vagy? Én vagyok – [ROOT.Char.GetFirstNameNoTooltip]!"
+ seduce_outcome.4004.end.desc:0 "\n\nAz ajtó csak résnyire nyílik, mögötte megjelenik [target.GetFirstName] elkínzott arca. — Bocsáss meg, [target.Custom2('RelationToMe', ROOT.Char)], de nem tudom megtenni. Szeretném, ha... Nem, nem lehet, túl veszélyes!\n\nElakad a szava, sietve megcsókol majd erősen bezárja az ajtót az arcom előtt!"
+ seduce_outcome.4004.sodomy.desc:0 " — [target.Custom('LoverPetName')|U], itt vagy? Én vagyok az – [ROOT.Char.GetFirstNameNoTooltip]!"
+ seduce_outcome.4004.a:0 "Mit számít, ki mit gondol? Kérlek, nyiss ajtót!"
+
+ seduce_outcome.4005.desc:0 "A lugas rácsai [target.GetTitledFirstName] ablaka alatt nem tűnnek túl erősnek, de semmi nem állhat közém és az agyékom vágyai közé! A nehéz mászás végeztével az ujjaim az ablakpárkányba kapaszkodnak.\n\n — [target.GetFirstNameNoTooltip]! Engedj be, [target.Custom('LoverPetName')]! Én vagyok az – [ROOT.Char.GetFirstNameNoTooltip]! Kopogok a spalettán, de nem történik semmi.\n\n — Minek nevezted a kedves [target_liege.Custom2('RelationToMe', SCOPE.sC('target'))], te [ROOT.Char.Custom('InsultAdjective')] [ROOT.Char.Custom('InsultNounSexual')]?! Felnézek. [target_liege.GetTitledFirstName] hajol ki az ablakon felettem!"
+ seduce_outcome.4005.a:0 "Ideje távoznom, azt hiszem!"
+
+ seduce_outcome.4900.desc:0 "Éppen a hálótermem felé tartok, hogy végre nyugovóra térjek, amikor valami neszezést hallok az egyik ablak irányából. Biztos csak a szél, gondolom magamban. Aztán a szél váratlanul beszélni kezd.\n\n – [target.GetFirstNameNoTooltip]! Engedj be, [target.Custom('LoverPetName')]! Én vagyok az – [owner.GetFirstNameNoTooltip]! Kinyitom a spalettákat és láss csodát, egy [owner.GetWomanMan|l] mászott fel [target.GetTitledFirstName] ablakához! Nem más, mint [owner.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)]!"
+ seduce_outcome.4900.a.family:0 "Minek nevezted a kedves [target_liege.Custom2('RelationToMe', SCOPE.sC('target'))], te [owner.Custom('InsultNounSexual')]?!"
+ seduce_outcome.4900.a.courtier:0 "[ROOT.Char.GetFaith.DevilName] nevére, hát nem szégyelled magad? Őrség!"
+
+ seduce_outcome.8101.t:1 "Egy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner') )] szerelme"
+ seduce_outcome.8101.desc:0 "Többé semmi kétség sem férhet hozzá. [owner.GetTitledFirstName] – a saját [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner') )] – többet akar, mint a rokonom lenni...\n\n"
+ seduce_outcome.8101.desc_positive:0 "Bár hazudnék, ha azt mondanám, hogy még soha nem gondoltam magam is ilyesmire, azért mégis meglepetésként ért, mikor végre rájöttem."
+ seduce_outcome.8101.desc_neutral:0 "Bár nagyra tartom és jó véleménnyel vagyok róla, azért mégis meglepetésként ért, mikor végre rájöttem."
+ seduce_outcome.8101.desc_negative:0 "Ennek az átkozott [ROOT.Char.Custom2('InsultNounSexual', SCOPE.sC('owner'))] számára semmi sem szent?"
+ seduce_outcome.8101.a:0 "Elég ebből! #EMP [owner.Custom2('RelationToYouPossessive', SCOPE.sC('target') )|U] #! vagyok!"
+ seduce_outcome.8101.c:0 "A világ tudni fog a beteges vágyaidról!"
+ seduce_outcome.8101.b:0 "Nos, mit ér az élet, ha néha nem azt tesszük, amihez kedvünk van?"
+ seduce_outcome.8101.b.tt:0 "Nem fogom elvenni [owner.GetFirstNameNoTooltip] kedvét attól, amit próbál elérni"
+
+ seduce_outcome.blocked_from_seduction:0 "Nem lesz lehetőségem megpróbálni újra [target.GetTitledFirstName] elcsábítását"
+
+ seduce_outcome.8102.t:0 "Az elutasítás fájdalma"
+ seduce_outcome.8102.desc:0 " – Elég ebből, [target.Custom2('RelationToMe', SCOPE.sC('owner') )]. [owner.Custom2('RelationToYouPossessive', SCOPE.sC('target') )|U] vagyok a magasságos [ROOT.Char.GetFaith.HighGodName] szerelmére!\n\n[target.GetFirstName] [target.Custom('quirk_neg_present')] miközben egyértelművé teszi, hogy elutasítja a romantikus közeledésemet."
+ seduce_outcome.8102.a:0 "Pedig biztos voltam benne, hogy van köztünk valami!"
+
+ seduce_outcome.8103.t:0 "Elutasítva és lebuktatva"
+ seduce_outcome.8103.desc:0 " – Felfordul a gyomrom tőled, [owner.GetFirstNameNoTooltip]. [owner.Custom2('RelationToYouPossessive', SCOPE.sC('target') )|U] vagyok a magasságos [ROOT.Char.GetFaith.HighGodName] szerelmére! Megígérem, hogy mindenki hallani fog a beteges perverziódról!\n\n[target.GetFirstName] [target.Custom('quirk_neg_present')] miközben egyértelművé teszi, hogy elutasítja a romantikus közeledésemet."
+ seduce_outcome.8103.a:0 "[target.Custom2('RelationToYouPossessive', SCOPE.sC('owner') )|U] nem ezt érdemli!"
+
+ seduce_outcome.4100.desc:0 "A szabadban sétálok, mikor meglátom, hogy [target.GetFirstName] a távolból int felém. Utána szaladok, majd mikor beérem együtt bújunk el a világ tekintete elől. Mohón fedezzük fel újra egymás testét miközben teljesen magukkal ragadnak a forró csókok és elakadó sóhajok. Váratlanul [target.GetFirstNameNoTooltip] elhúzódik tőlem, egyik ujját az ajkamra teszi.\n\n – Remek mulatság volt – mondja könnyedén miközben eltávolodik tőlem. – De már ráuntam erre a játékra, ideje, hogy "
+ seduce_outcome.4100.desc_married:0 "újra [target_spouse.GetTitledFirstName] [target_spouse.Custom2('RelationToHimHer', target)] legyek és eleget tegyek a kötelességeimnek."
+ seduce_outcome.4100.desc_fallback:0 "a céljaim elérése felé fordítsam a figyelmemet."
+ seduce_outcome.4100.a:0 " – Várj, ennek nem szabad így véget érnie!"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,64 @@
+﻿l_english:
+ #Host Main Event
+ feast_main_befriend.1001.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.1001.opening:1 "A csarnok végében az emelvényen elhelyezett főasztal, mely mindig a nemesség legelőkelőbb tagjainak a helye, hangosan megroppant, majd teljesen összeroskadt a rengeteg étel és más díszes dekorációk súlya alatt!\n\n"
+ feast_main_befriend.1001.getting_close:1 "Így mivel legkiválóbb vendégeimnek és nekem is a nemesség alacsonyabb rangú tagjai között kellett helyett foglalnom, egy idő után azt vettem észre, hogy új asztaltársam, [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('potential_friend'))], [potential_friend.GetTitledFirstName][potential_friend.Custom('HU_SHORT_TIER_ENDING')|L] nagyszerű beszélgetőpartner."
+ feast_main_befriend.1001.arrogant_guest:0 "[arrogant_guest.GetTitledFirstName][arrogant_guest.Custom('HU_SHORT_TIER_ENDING')|L] azonban rosszul kezelte a helyzetet, és mindenkinek elmondta, hogy szerinte rettenetes sértés, hogy olyan urak és hölgyek társaságában kénytelen étkezni, akik alig többek egyszerű közembereknél."
+ feast_main_befriend.1001.arrogant_kind_link:0 "Vele szöges ellentétben,"
+ feast_main_befriend.1001.kind_to_lower_nobility:0 "[kind_to_lower_nobility.GetTitledFirstName][kind_to_lower_nobility.Custom('HU_SHORT_TIER_ENDING')|L] alázatosan és kegyesen viselkedett az alantassabb vendégek társaságában."
+ feast_main_befriend.1001.really_hungry:0 "A legéhesebb meghívottakat arra buzdította, hogy mihamarabb látogassák meg őt az otthonában."
+ feast_main_befriend.1001.no_kind_target:0 "Ahogy előkelő és alacsonyabb származású nemesek összekeveredtek, egyszerre hallatszottak barátságos és ellenséges szóváltások olyan emberek között, akik csak nagyritkán kerülnek kapcsolatba egymással."
+ feast_main_befriend.1001.friendship:0 "\n\n[potential_friend.GetFirstNameNoTooltip] és én végül egész este beszélgettünk és mindketten megállapítottuk, hogy mindenképpen gondoskodnunk kell róla, hogy ne ez legyen az utolsó alkalom, hogy együtt étkeztünk és mulattunk!"
+ feast_main_befriend.1001.a:0 "Micsoda este!"
+ #Potential Friend Main Event
+ feast_main_befriend.2001.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.2001.opening:1 "$feast_main_befriend.1001.opening$"
+ feast_main_befriend.2001.getting_close:0 "Ami eleinte úgy tűnt, hogy egy katasztrófa, valójában szerencsét hozott számomra, mivel végül házigazdánk, [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] közelében ülhettem!"
+ feast_main_befriend.2001.arrogant_guest:0 "[arrogant_guest.GetTitledFirstName][arrogant_guest.Custom('HU_SHORT_TIER_ENDING')|L] azonban rosszul kezelte a helyzetet, és mindenkinek elmondta, hogy szerinte rettenetes sértés, hogy olyan urak és hölgyek társaságában kénytelen étkezni, akik alig többek egyszerű közembereknél."
+ feast_main_befriend.2001.arrogant_kind_link:0 "Vele szöges ellentétben,"
+ feast_main_befriend.2001.kind_to_lower_nobility:0 "[kind_to_lower_nobility.GetTitledFirstName][kind_to_lower_nobility.Custom('HU_SHORT_TIER_ENDING')|L] alázatosan és kegyesen viselkedett az alantassabb vendégek társaságában."
+ feast_main_befriend.2001.really_hungry:0 "[kind_to_lower_nobility.GetFirstName] folyton azt ismételgette a többi vendégnek, hogy igyekszik mindenkivel kedves lenni, aki majdnem olyan éhes, mint ő maga."
+ feast_main_befriend.2001.no_kind_target:0 "\n\nAhogy előkelő és alacsonyabb származású nemesek összekeveredtek, egyszerre hallatszottak barátságos és ellenséges szóváltások olyan emberek között, akik csak nagyritkán kerülnek kapcsolatba egymással."
+ feast_main_befriend.2001.friendship:0 "\n\nAz én helyemről, a kevésbé fontos asztaloktól nézve, a lakoma sikeres volt, nem kevéssé azért, mert [activity.GetOwner.GetFirstNameNoTooltip][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')] is úgy gondolta, hogy mindenképpen gondoskodnunk kell róla, hogy ne ez legyen az utolsó alkalom, hogy együtt étkeztünk és mulattunk!"
+ feast_main_befriend.2001.a:0 "Micsoda este!"
+ #Arrogant Guest Main Event
+ feast_main_befriend.2002.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.2002.arrogant_guest:1 "Azt hittem, csak képzelődök, amikor rájöttem, hogy a legelőkellőbb nemeseket az emelvényről átültetik a bárók és az egyszerű $knight_culture_player_plural_no_tooltip_lowercase$ közé. Mégis mire tart [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] engem? Egyszerű közembernek gondol?! Ahány embernek csak lehetett, elmondtam, hogy mi a véleményem a helyzetről, különös tekintettel azokra az álnemesekre körülöttem!"
+ feast_main_befriend.2002.disgusted_by_kindness:0 "\n\nMintha csak sót akartak volna hinteni a becsületemet ért sebre, [kind_to_lower_nobility.GetTitledFirstName][kind_to_lower_nobility.Custom('HU_SHORT_TIER_ENDING')|L] egész este dícsérték, hogy milyen 'kedves' és 'szerény' a többi vendéggel. Hát nicns neki önbecsülése?!"
+ feast_main_befriend.2002.a:0 "Akár egy paraszt mellé is kerülhettem volna."
+ feast_main_befriend.2002.because_of_hospitality_tenet:1 "Mivel a [Concept('faith','felekezeted')|E] előírja a vendégek nagy becsben tartását:"
+ #Kind to Nobility Main Event
+ feast_main_befriend.2003.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.2003.opening:0 "A csarnok végében az emelvényen elhelyezett főasztal, mely mindig a nemesség legelőkelőbb tagjainak a helye, hangosan megroppant, majd teljesen összeroskadt a rengeteg étel és más díszes dekorációk súlya alatt! Mindnyájan kénytelenek voltunk átülni az alacsonyabb rangú nemesek közé teremben."
+ feast_main_befriend.2003.arrogant_guest:0 "\n\n[arrogant_guest.GetTitledFirstName][arrogant_guest.Custom('HU_SHORT_TIER_ENDING')|L] azonban rosszul kezelte a helyzetet, és mindenkinek elmondta, hogy szerinte rettenetes sértés, hogy olyan urak és hölgyek társaságában kénytelen étkezni, akik alig többek egyszerű közembereknél."
+ feast_main_befriend.2003.kind_to_glutton:0 "\n\nÉn ezzel szemben nagy figyelmet szenteltem [glutton_target.GetTitledFirstName][glutton_target.Custom('HU_SHORT_TIER_ENDING')|L] személyének és telhetetlen étvágyának. Miközben mohón tépte az előtte lévő combról a húst, hagyta, hogy a zsír végigfolyjon az állán. Ahogy sorra adogattam neki a tányérokat, a jól ismert kielégíthetetlen éhség az én gyomromban is elkezdett hangosan korogni."
+ feast_main_befriend.2003.cannibal_kindness:1 "\n\nAz új helyemről közelről figyelhettem, ahogy bárók és $knight_culture_player_plural_no_tooltip_lowercase$ közönségesen tömték a pofájukat. Ahogy magam is megéheztem még azt is felajánlottam, hogy letöröljem valaki álláról a zsírt csak azért, hogy hozzáérhessek ahhoz a húsos, puha nyakhoz..."
+ feast_main_befriend.2003.kind_to_lower_nobility:1 "\n\nKülönösebb ellenszenv nélkül tekintettem végig a körülöttem ülő urak, hölgyek és $knight_culture_player_plural_no_tooltip_lowercase$ társaságán. Ahogy elbeszélgettem velük, rájöttem, hogy hasonló dolgok miatt aggódnak, hasonló dolgok zavarják őket és hasonló örömeik vannak, mint nekem a kiváltságos helyzetemben. Az este folyamán mind tányérom tartalmát, mint saját történeteimet megosztottam velük, hogy viszonozzam kedvességüket és figyelmességüket."
+ feast_main_befriend.2003.ending:0 "\n\nKésőbb [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] elmondta, hogy az összes vendég észrevette, hogy milyen alázatosan és kedvesen bántam alacsonyabb rangú asztaltársaimmal."
+ feast_main_befriend.2003.a:0 "Örülök, hogy megismerkedhettem ezekkel az emberekkel."
+ #Glutton Target Main Event
+ feast_main_befriend.2004.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.2004.arrogant_guest:0 "\n\n[arrogant_guest.GetTitledFirstName][arrogant_guest.Custom('HU_SHORT_TIER_ENDING')|L] azonban rosszul kezelte a helyzetet, és mindenkinek elmondta, hogy szerinte rettenetes sértés, hogy olyan urak és hölgyek társaságában kénytelen étkezni, akik alig többek egyszerű közembereknél."
+ feast_main_befriend.2004.kindness_from_other:0 "\n\nNekem abban a szerencsében volt részem, hogy [kind_to_lower_nobility.GetTitledFirstName][kind_to_lower_nobility.Custom('HU_SHORT_TIER_ENDING')|L] mellett kaptam helyet, így hosszasan beszélgettünk az órákig tartó evés élményéről. Természetesen csak akkor, amikor nem a belemet tömtem! Látszott, hogy [kind_to_lower_nobility.GetFirstName] egyre éhesebb lett, ahogy engem látott enni!"
+ feast_main_befriend.2004.a:0 "Végül minden remekül alakult."
+ #General Guest Main Event
+ feast_main_befriend.3001.t:1 "$feast_header$ Amikor a főasztal összeroskad"
+ feast_main_befriend.3001.arrogant_guest:0 "\n\n[arrogant_guest.GetTitledFirstName][arrogant_guest.Custom('HU_SHORT_TIER_ENDING')|L] azonban rosszul kezelte a helyzetet, és mindenkinek elmondta, hogy szerinte rettenetes sértés, hogy olyan urak és hölgyek társaságában kénytelen étkezni, akik alig többek egyszerű közembereknél."
+ feast_main_befriend.3001.kind_to_lower_nobility:0 "\n\n[kind_to_lower_nobility.GetTitledFirstName][kind_to_lower_nobility.Custom('HU_SHORT_TIER_ENDING')|L] alázatosan és kedvesen bánt alacsonyabb rangú asztaltársaival. A viselkedéséből mindnyájunknak lenne mit tanulni."
+ feast_main_befriend.3001.really_hungry:0 "Még a saját tányérján lévő ételt is felajánlotta a körülötte lévőknek, hogy hozzá egészséges, szilárd testalkatot kívánjon nekik."
+ feast_main_befriend.3001.ending:0 "\n\nAhogy előkelő és alacsonyabb származású nemesek összekeveredtek, egyszerre hallatszottak barátságos és ellenséges szóváltások olyan emberek között, akik csak nagyritkán kerülnek kapcsolatba egymással."
+ feast_main_befriend.3001.a:0 "Úgy érzem, tanultam ma valamit."
+ #Host End Event
+ feast_main_befriend.5002.t:1 "$feast_header$ Egy barátság"
+ feast_main_befriend.5002.desc:0 "Ahogy a vendégek lassan távoznak, úgy tűnik mindenki jól érezte magát. Annak különösen örülök, hogy [potential_friend.GetTitledFirstName][potential_friend.Custom('HU_SHORT_TIER_ENDING')|L] indulás előtt még külön elköszönt tőlem.\n\nMindketten tudjuk, hogy hamarosan újra találkozni fogunk."
+ feast_main_befriend.5002.a:0 "Micsoda [potential_friend.GetWomanMan]!"
+ #Potential Friend End Event
+ feast_main_befriend.5003.t:1 "$feast_header$ Egy barátság"
+ feast_main_befriend.5003.desc:0 "Mielőtt elindultam volna hazafelé a lakomáról, muszáj voltam [host_saying_goodbye.GetTitledFirstName][host_saying_goodbye.Custom('HU_SHORT_TIER_ENDING')|L] tudtára hozni, hogy milyen jól éreztem magam a társaságában. Felszólított, hogy ne ereszkedjek tovább féltérdre és barátságosan a vállamra tette a kezét, mikor elköszönt.\n\nBiztos vagyok benne, hogy hamarosan újra fogunk találkozni."
+ feast_main_befriend.5003.a:0 "Az egész eset különleges volt."
+ #General Guest End Event
+ feast_main_befriend.5004.t:1 "$feast_header$ Egy emlékezetes baleset"
+ feast_main_befriend.5004.desc:0 "Miközben a többi vendéggel együtt magam is készülök hazatérni, képtelen vagyok az elmúlt néhány napra anélkül gondolni, hogy el ne mosolyodjak.\n\nNagyszerű lakoma volt, ráadásul a hála ténynek, hogy különböző rangú meghívottakkal is kapcsolatba léptem, sok mindent másképpen látok már."
+ feast_main_befriend.5004.a:0 "A legközelebbi viszontlátásig, [ROOT.Char.Custom2('RelationToMe', SCOPE.sActivity('activity').GetOwner)]!"
+
+ #Druzsba fordítása 2020-2022

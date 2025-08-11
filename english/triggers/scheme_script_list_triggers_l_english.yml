@@ -1,0 +1,21 @@
+﻿l_english:
+
+ ALL_SCHEMES:0 "Minden cselszövés:"
+ ANY_SCHEME:0 "Bármelyik cselszövés:"
+ ALL_OF_MY_SCHEMES:1 "Az összes cselszövésed:"
+ ANY_OF_MY_SCHEMES:1 "Bármelyik cselszövésed:"
+ ALL_OF_THEIR_SCHEMES:0 "[CHARACTER.GetShortUIName] összes cselszövése:"
+ ANY_OF_THEIR_SCHEMES:0 "[CHARACTER.GetShortUIName] bármelyik cselszövése:"
+
+ ALL_SCHEME_AGENTS:0 "[SCHEME.GetFullActionName] cselszövés összes résztvevő tettestársa:"
+ ANY_SCHEME_AGENT:0 "[SCHEME.GetFullActionName] cselszövés bármelyik résztvevő tettestársa:"
+ scheme_progress_trigger:0 "Cselszövés előrehaladása"
+ scheme_success_chance_trigger:0 "Cselszövés sikerének esélye"
+ has_scheme_modifier_trigger:0 "A következő cselszövés-változóval rendelkezik"
+ scheme_power_resistance_difference_trigger:0 "Cselszövés-ellenállás különbség"
+ can_start_scheme_trigger:0 "Belekezdhet [Concept('scheme','cselszövésekbe')|E]"
+ is_scheme_exposed_trigger:0 "A [Concept('scheme','cselszövésre')|E] fény derült"
+
+ NOT_WANTS_TO_BE_SOULMATES:1 "[TARGET_CHARACTER.GetShortUIName] nem akar a lelkitársad lenni"
+
+ #Druzsba fordítása 2020-2022

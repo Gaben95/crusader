@@ -1,0 +1,302 @@
+﻿l_english:
+ cb_discount_prestige_10:0 "Minden [Concept('casus_belli','casus belli')|E] [prestige|El] költsége #P 10%#!-kal kevesebb"
+ cb_discount_piety_10:0 "Minden [Concept('casus_belli','casus belli')|E] [piety|El] költsége #P 10%#!-kal kevesebb"
+ individual_county_de_jure_cb:0 "[Concept('de_jure','De Jure')|E] [Concept('county','grófságra')|El] vonatkozó"
+ individual_duchy_de_jure_cb:0 "[Concept('de_jure','De Jure')|E] [Concept('duchy','hercegségre')|El] vonatkozó"
+ multiple_claim_wars:1 "Egyszerre több [Concept('claim','címigényt')|El] is érvényesíthetsz egy háborúban"
+ multiple_claim_wars_others:0 "Egy másik karakternek egyszerre több [Concept('claim','címigényét')|El] is érvényesítheted egy háborúban"
+ fabricate_claim_speed:0 "A " #V Címigény hamisítása#!" [councillor_task|El] #P 50%#!-kal gyorsabb"
+ promote_culture_speed:0 "A " #V Helyi kultúra megváltoztatása#!" [councillor_task|El] #P 15%#!-kal gyorsabb"
+ same_culture_group_reduced_factionalism:1 "Azok a [vassals|El], akik [Concept('culture','kultúrájának')|E] a [Concept('heritage','származása')|E] a Tiéddel közös, kevésbé hajlamosak [Concept('independence_factions','függetlenségi-pártokhoz')|E] csatlakozni"
+ reduce_develop_county_penalty_01:0 "A grófságok 20 pontnyi [Concept('development','fejlettségnél')|E] érik el a lehető legtöbb 'már [Concept('existing_development','meglévő fejlettségből')|E]' származó hátrányt"
+ reduce_develop_county_penalty_02:0 "A grófságok 35 pontnyi [Concept('development','fejlettségnél')|E] érik el a lehető legtöbb 'már [Concept('existing_development','meglévő fejlettségből')|E]' származó hátrányt"
+ reduce_develop_county_penalty_03:0 "A grófságok 55 pontnyi [Concept('development','fejlettségnél')|E] érik el a lehető legtöbb 'már [Concept('existing_development','meglévő fejlettségből')|E]' származó hátrányt"
+ reduce_develop_county_penalty_04:0 "A grófságok 90 pontnyi [Concept('development','fejlettségnél')|E] érik el a lehető legtöbb 'már [Concept('existing_development','meglévő fejlettségből')|E]' származó hátrányt"
+
+
+
+
+ unlock_tribal_economic_buildings:0 "Elérhetővé tesz minden [Concept('economic_buildings','gazdasági épületet')|E] a törzsi korszakból"
+ unlock_tribal_military_buildings:0 "Elérhetővé tesz minden [Concept('military_buildings','katonai épületet')|E] a törzsi korszakból"
+ unlock_tribal_fortification_buildings:0 "Elérhetővé tesz minden [Concept('fortification_buildings','erődítményt')|E] a törzsi korszakból"
+ unlock_early_medieval_economic_buildings:0 "Elérhetővé tesz minden [Concept('economic_buildings','gazdasági épületet')|E] a korai középkor korszakából"
+ unlock_early_medieval_military_buildings:0 "Elérhetővé tesz minden [Concept('military_buildings','katonai épületet')|E] a korai középkor korszakából"
+ unlock_early_medieval_fortification_buildings:0 "Elérhetővé tesz minden [Concept('fortification_buildings','erődítményt')|E] a korai középkor korszakából"
+ unlock_high_medieval_economic_buildings:0 "Elérhetővé tesz minden [Concept('economic_buildings','gazdasági épületet')|E] az érett középkor korszakából"
+ unlock_high_medieval_military_buildings:0 "Elérhetővé tesz minden [Concept('military_buildings','katonai épületet')|E] az érett középkor korszakából"
+ unlock_high_medieval_fortification_buildings:0 "Elérhetővé teszi minden [Concept('fortification_buildings','erődítményt')|E] az érett középkor korszakából"
+ unlock_late_medieval_economic_buildings:0 "Elérhetővé tesz minden [Concept('economic_buildings','gazdasági épületet')|E] a késő középkor korszakából"
+ unlock_late_medieval_military_buildings:0 "Elérhetővé tesz minden [Concept('military_buildings','katonai épületet')|E] a késő középkor korszakából"
+ unlock_late_medieval_fortification_buildings:0 "Elérhetővé tesz minden [Concept('fortification_buildings','erődítményt')|E] a késő középkor korszakából"
+ unlocks_naval_raiding:0 "Lehetővé teszi a tengeri [Concept('raid','fosztogatást')|E], ha az adott kultúra amúgy szárazföldön [Concept('raid','fosztogathat')|E]"
+ unlocks_sailable_major_rivers:1 "Lehetővé teszi a hajózást a fontosabb folyókon"
+
+ unlock_march_contract:0 "Lehetővé teszi az #high $special_contract_march_short$#! különleges tételét a [Concept('feudal_contract','feudális szerződésben')|E]"
+ unlock_scutage_contract:0 "Lehetővé teszi a #high $special_contract_scutage_short$#! különleges tételét a [Concept('feudal_contract','feudális szerződésben')|E]"
+ unlock_palatinate_contract:0 "Lehetővé teszi a #high $special_contract_palatinate_short$#! különleges tételét a [Concept('feudal_contract','feudális szerződésben')|E]"
+ unlock_fortification_rights_contract:0 "Lehetővé teszi a #high $fortification_rights$#! különleges tételét a [Concept('feudal_contract','feudális szerződésben')|E]"
+ unlock_coinage_rights_contract:0 "Lehetővé teszi a #high $coinage_rights$#! különleges tételét a [Concept('feudal_contract','feudális szerződésben')|E]"
+
+##############
+# Tribal Era #
+##############
+
+ #Military
+ innovation_motte:0 "Földhalomvárak"
+ innovation_motte_desc:0 "Egyszerű mégis hatékony megoldás, hogy a várainkat mesterségesen kialakított földhalmokra építjük, és ezzel komoly előnyre tehetünk szert ellenségeinkkel szemben."
+
+ innovation_catapult:0 "Onágerek"
+ innovation_catapult_desc:0 "Bár kezelésük nehéz és külön szaktértelmet igényel, valamint sok idő tellik el két lövés között, ezek a torziós hajítógépek mégis nagyon hasznosak, mert segítségükkel úgy támadhatunk egy erődítményt, hogy közben a védők íjainak lővátolságán kívül maradhatunk."
+
+ innovation_barracks:0 "Kaszárnyák"
+ innovation_barracks_desc:0 "Ha külön arra a célra húzunk fel épületeket, hogy katonáinkat megfelelően elszállásolhassuk, akkor mindig lesz elég helyünk, hogy az egyre növekvő létszámú seregünket ellássuk."
+
+ innovation_mustering_grounds:0 "Kiképzőterek"
+ innovation_mustering_grounds_desc:0 "Pusztán az a tény, hogy vannak emberek, akik hajlandók harcolni értünk, még nem elég ahhoz, hogy megnyerjünk egy háborút. Viszont ha külön arra a célra jelölünk ki és tartunk fenn területeket, ahol embereink gyülekezni és gyakorlatozni tudnak, akkor olyan magabiztos és tapasztalt harcosaink lesznek, akik hozzá tudnak minket segíteni a győzelemhez."
+
+ innovation_bannus:0 "Bannus"
+ innovation_bannus_desc:0 "A ban ( #weak latinul bannus#!) jogkör eredetileg arra adott felhatalmazást, hogy valaki katonákat vezessen egy ütközet során. Ez később kibővült és méltóságainknak arra is fennhatóságot biztosít, hogy szabad embereket hadra fogjanak, ezzel megteremtve a kibővített sorozás és egy nagyobb hadseregek jogi alapját."
+
+ innovation_quilted_armor:0 "Vászonvértek"
+ innovation_quilted_armor_desc:0 "Ezek a tucatnyi réteg vászonból összeszőtt, vastagon bélelet vértek még egy nyílvesszőt is meg tudnak állítani, ugyanakkor olcsó megoldást jelentenek akár egész egységnyi katona felszerelésére és felkészítésére egy ütközetre."
+
+ #Civic
+ innovation_gavelkind:0 "Felosztásos örökösödés"
+ innovation_gavelkind_desc:0 "Jólét és stabilitás elképzelhetetlen egymás nélkül egy államom belül. Az uralkodó halála után ahelyett, hogy a nemesség tagjai igyekeznének egymást kijátszani és megragadni a hatalmat, jobban járunk, ha egy előre meghatározott, egyenlő örökösödési rendszert vezetünk be, ezzel megszüntetve a szokásos bizonytalanságot, ami ilyenkor korábban elkerülhetetlen volt."
+
+ innovation_crop_rotation:0 "Vetésforgó"
+ innovation_crop_rotation_desc:0 "A hagyományos kétnyomásos gazdálkodásból a háromnyomásos rendszerre váltva úgy tudunk évről évre egyre több termést betakarítani, hogy azzal végleg kimerítenénk földjeinket."
+
+ innovation_city_planning:0 "Várostervezés"
+ innovation_city_planning_desc:0 "Ha az új településeket és településrészeket először megtervezzük és csak utána kezdünk bele az építkezésekbe, akkor kiemelt fontosságú helyekre olyan városokat telepíthetünk, melyek nemcsak hatékonyabbak, de vonzóbb látványt is nyújtanak a korábbi, véletlenszerűen kialakítattokhoz képest."
+
+ innovation_casus_belli:0 "Casus belli"
+ innovation_casus_belli_desc:0 "Generációkon keresztül az erősebb jogán vezettük államunkat, ám ha sikerül megfelelő, valódi jogalapot teremtenünk háborúinkhoz, akkor elkerülhetjük szomszédaink haragját és az ezzel gyakran párhuzmos ellencsapásait is."
+
+ innovation_plenary_assemblies:0 "Közgyűlések"
+ innovation_plenary_assemblies_desc:0 "A hatékony kormányzás érdekében időről időre az állam összes szabad emberét össze kell hívnunk, hogy a törvénykezéssel kapcsolatos kérdéseket megvitassuk és döntéseket hozzunk. A jelenlét kötelező és azok, akik mégsem jelennek meg büntetésre számíthatnak, valamint elvesztik minden jogukat, hogy befolyásolhassák a folyamatot később."
+
+ innovation_development_01:0 "Közművek"
+ innovation_development_01_desc:0 "Ha támogatjuk a középületek és közművek (utak, csatonák) megfelelő kiépítését, akkor településeink gyorsabban tudnak majd növekedni, így biztosítva népünk jólétét az elkövetkező generációk során."
+
+ innovation_currency_01:0 "Pénz"
+ innovation_currency_01_desc:0 "Az árucsere lassú és nehézkes folyamat; ezzel szemben egy mindenki által elismert fizetőeszköz - például kagylók vagy aranyrögök - kedvezően hatnának a kereskedelem alakulására és elősegítenék az új gondolatok elterjedését az állam területén."
+
+ innovation_ledger:0 "Főkönyv"
+ innovation_ledger_desc:0 "Ahogy az általunk irányított földek gyarapodnak, úgy van egyre inkább szükségünk arra, hogy számot tudjunk adni vagyonunkról. Ha pontosan vezetjük az ingóságaink listáját, mindig tudni fogjuk, hogy milyen erőforrások állnak rendelkezésünkre."
+
+ #Regional
+ innovation_viking_tradition:0 "Viking fosztogatók"
+ innovation_viking_tradition_desc:0 "Az északi vidékek népei hosszú ideje sikeresen kereskednek szomszédaikkal, ám ugyancsak régóta fosztogatják is falvaikat, városaikat. Kevesen mernek szembeszállni egy ellenséggel, aki figyelmeztetés nélkül csap le a folyók partjai felől és a viking fosztogatók pont ennek a harcmodornak a mesterei."
+
+ innovation_longboats:1 "Hosszúhajók"
+ innovation_longboats_desc:1 "Hosszúhajóink rendkívüli vízi alkalmatosságok, melyek bárhol, akár még a háborgó tengereken is használhatók, így rendkívüli mozgékonyságot biztosítanak katonáink számára a szárazföldek között."
+
+ innovation_war_camels:0 "Harci tevék"
+ innovation_war_camels_desc:0 "A tevék otthonosan mozognak a sivatagos területeken, de alapvetően békés állatok, nem valók a harctérre. A tenyésztők és az idomárok azonban tudnak ezen változtatni, így olyan sokoldalú "teve lovasságot" tudunk csatarendbe állítani, melynek segítségével a száraz vidékek urai lehetünk."
+
+ innovation_elephantry:0 "Harci elefántok"
+ innovation_elephantry_desc:0 "Az elefántokat nehéz fogságban szaporítani, így minden mahoutnak (elefánthajcsárnak) magának kell egy vadon élő példányt fogságba ejtenie és beidomítania. Érthető módon tehát ezeknek az állatoknak a vezetése egy ütközetben kifejezetten nehéz feladat, egy külön szakma, amit mi tökélyre szeretnénk fejleszteni."
+
+ innovation_wootz_steel:0 "Wootz acél"
+ innovation_wootz_steel_desc:0 "Szokták nevezni még hinduwani vagy seric acélnak is ezt a kiváló minőségő, szénben gazdag ötvözetet, melyből nagyszerű fegyvereket lehet kovácsolni. A wootz acél kereskedőkön keresztül a világ minden pontjára eljutott és sokan a valaha készített legjobbnak tartják. A történelem folyamán többször felkeltett arab, egyiptomi, kínai, sőt római mesterek érdeklődését is."
+
+ innovation_african_canoes:0 "Nyugat-afrikai kenuk"
+ innovation_african_canoes_desc:0 "A nagyszerű nyugat-afrikai kenuk kiválóan alkalmasak a folyókon való hajózásra, így segítségükkel gyorsan és hatékonyan tudunk katonákat szállítani bárhová, ahol szükség van rájuk."
+
+ innovation_table_of_princes:0 "Hercegek asztala"
+ innovation_table_of_princes_desc:0 "A 'Hercegek asztala' a bohémiai uralkodók hagyomány szerinti székhelye. A szokások szerint a mindenki által elismert jogos uralkodó mindig ennél az asztalnál foglalt helyet. A szeniorátus örökösödési rendben az elhunyt uralkodó címeit mindig a dinasztiájának legidősebb tagja örökölte."
+ unlock_single_heir_dynasty_house_changing:0 "Bármilyen [crown_authority|El] mellett lehetővé teszi a $single_heir_dynasty_house$ örökösödést"
+
+
+ tradition_visigothic_codes_name:0 "$innovation_visigothic_codes$"
+ tradition_visigothic_codes_desc:0 "$innovation_visigothic_codes_desc$"
+ innovation_visigothic_codes:0 "Vizigót törvények"
+ innovation_visigothic_codes_desc:0 "Bár az ősi vizigót hagyományok többsége már feledésbe merült, a Pireneusok gyermekei még emlékeznek a régvolt szokások egy részére, például arra, hogy hogyan osszák fel földjeiket fiaik és lányaik között praktikusan és igazságosan."
+ unlock_equal_succession_changing:0 "Bármilyen [crown_authority|El] mellett lehetővé teszi az $equal_law$ örökösödési [Concept('law','törvényt')|E]"
+
+######################
+# Early Medieval Era #
+######################
+
+ #Military
+ innovation_battlements:0 "Fogazott mellvédek"
+ innovation_battlements_desc:0 "A központi lakótorony megerősítése mellett fontos, hogy erős, védőoromzattal megerősített külső falakkal (és rajtuk posztoló íjászokkal) erősítsük meg várainkat a támadókkal szemben."
+
+ innovation_mangonel:0 "Mangonelek"
+ innovation_mangonel_desc:0 "A jelenlegi hajítógépeinkhez képest figyelemreméltó előrelépést jelentenek ezek a húzott parittya eleve alapján működő mangonelek, melyeket lényegesen gyorsabban lehet újratölteni, mint a torziós onágereket."
+
+ innovation_burhs:0 "Gródok"
+ innovation_burhs_desc:0 "Ezek az állam területén mindenütt megtalálható, megerősített települések, a gródok a háborúk alatt megfelelő pontok lehetnek az besorozott újoncok megszervezésére és kiképzésére, béke idején pedig az államvezetés központjai lehetnek."
+
+ innovation_house_soldiers:0 "Uradalmi katonák"
+ innovation_house_soldiers_desc:0 "Ahogy a nemesi családjaink egyre nagyobb hatalomra tesznek szert, úgy egyre gyakrabban van szükségük hűséges katonákra, akik segítenek keresztül vinni akaratukat minden helyzetben. Ha kialakítunk egy rendszert, melyben minden fontos család saját katonákkal rendelkezik, akkor szükség idején az egyszeri besorozott parasztokhoz képest lényegesen jobban felszerelt és tapasztaltabb harcosaink is lesznek."
+
+ innovation_horseshoes:0 "Patkó"
+ innovation_horseshoes_desc:0 "Az a ló, amelyiknek megsérül a patája nagyon hamar le is sántul és többé nem lesz képes dolgozni vagy egy harcossal a hátán csatába vágtatni. Ha bronz vagy vas patkóval védjük a hátasaink patáit, akkor gondoskodhatunk róla, hogy sokáig lesznek egészségesek és hasznosak."
+
+ innovation_arched_saddle:0 "Kápás nyereg"
+ innovation_arched_saddle_desc:0 "A könnyűlovasság fontos tényező minden ütközetben, de valójában nem használják ki a legerősebb hátasokban rejlő igazi lehetőségeket. Azonban ezekkel a magas, kápás nyergekkel végre erősen páncélozott, nehéz kopjával felszerelt harcosokból álló lovasságot hozhatunk létre, akik képesek kihasználni a vágtató állatok lendületét és súlyát, amikor az ellenség sorait megrohamozzák."
+
+ #Civic
+ innovation_hereditary_rule:0 "Örökletes utódlás"
+ innovation_hereditary_rule_desc:0 "Ha minden uralkodó halála után az államot egyenlő, független részekre osztjuk az örökösök között, azzal népünk egységét is megbontjuk. Ahelyett, hogy minden generáció után szétszakítanánk az államot, az örökletes utódlás rendszerével kialakíthatunk egy stabil és gazdag központi régiót, melyre nem vonatkoznak az ilyenkor megjelenő bizonytalanságok."
+
+ innovation_manorialism:0 "Uradalmi rendszer"
+ innovation_manorialism_desc:0 "Azzal, hogy a földbirtoklás joga kizárólag társadalom felső rétegének kiváltsága, hatalmas tömegek maradtak munka nélkül. Az uradalmi rendszer keretei között szabad emberek adókért cserébe megművelhetik a földjeink egy részét, akik pedig nem tudnak fizetni, azok röghöz kötött jobbágyként állhatnak a szolgálatunkba."
+
+ innovation_royal_prerogative:0 "Királyi kiváltságok"
+ innovation_royal_prerogative_desc:0 "Tekintve, hogy uralkodóink vállaira az állam irányításának teljes felelőssége nehezedik, így érthető, hogy bizonyos csak rájuk érvényes privilégiumokra is számíthatnak."
+
+ innovation_chronicle_writing:0 "Krónikák"
+ innovation_chronicle_writing_desc:0 "Felmenőink nagyszerű tettei többé nem csak szájhagyomány útján fognak generációról generációra öröklödni. Fel fogjuk jegyezni családunk minden fontos eredményét, egyrészt azért hogy inspirációt jelentsenek a leszármazottaink számára, másrészt hogy bizonyítsák címigényünket olyan területekre, amiknek jog szerint hozzánk kellene tartozniuk."
+
+ innovation_armilary_sphere:0 "Gyűrűs teke"
+ innovation_armilary_sphere_desc:0 "Ezzel a mozgó gyűrűk gömb alakú rendszeréből kialakított műszerrel feltérképezhetjük, sőt meg is jósolhatjuk az égbolt mozgását. Bár ez a tudás önmagában is rendkívül érdekes, emellett segítségével harcosaink még a partoktól távol is magabiztosan vezethetik hajóinkat."
+
+ innovation_baliffs:0 "Tiszttartók"
+ innovation_baliffs_desc:0 "A király nem lehet ott egyszerre mindenhol. Azonban tiszttartókon keresztül az egész állam területén érvényesíthetjük a király törvényeit, így nagyobb területet tudunk hatékonyan irányítani, mint korábban bármikor."
+
+ innovation_development_02:0 "Közösségi kormányzat"
+ innovation_development_02_desc:0 "A nagyobb településeknek egyre gyakrabban kell fokozottan összetett problémákkal megbírkozniuk. Ha megerősítjük a helyi gyülések fennhatóságát, akkor bizonyos kérdéseket már maguk is meg tudnak majd oldani anélkül, hogy a királynak bele kellene avatkoznia."
+
+ innovation_currency_02:0 "Pénzverés"
+ innovation_currency_02_desc:0 "A szabályozás nélküli fizetőeszközöket nehéz befolyásolni, ráadásul könnyen és gyorsan változik az értékük. A meghátorozott súlyú, királyi pecséttel ellátott vert érmék azonban új lendületet adhatnak a kereskedelemnek az állam területén."
+
+ #Regional
+
+ innovation_reconquista:0 "Reconquista"
+ innovation_reconquista_desc:0 "Túl sokáig voltunk az egymás ellen folytatott háborúkkal elfoglalva és közben tűrtük a hitetleneket Hispánia területén. Eljött az idő, hogy közös erővel örökre elűzzük őket a földjeinkről!"
+
+ innovation_stem_duchies:0 "Stammesherzogtum"
+ innovation_stem_duchies_desc:0 "Bár különböző törzsekből származunk, mégis mind egyetértük az egység és az együttműködés fontosságában. Függetlenség helyett stabilitásra kell törekednünk, ha biztonságot és jólélet szeretnénk hátrahagyni az utódnainknak."
+
+ innovation_ghilman:0 "Ghilman"
+ innovation_ghilman_desc:0 "A ghilmanok háborúk foglyokból lett elszánt rabszolga-katonák, akik nemcsak hűségesebbek, de olcsóbbak is, mint a hétköznapi zsoldosok."
+
+#####################
+# High Medieval Era #
+#####################
+
+ #Military
+ innovation_hoardings:0 "Fedett gyilokjárók"
+ innovation_hoardings_desc:0 "Ezek a várfalak tetejére épített fa szerkezetek némileg túl is lógnak a fal síkján. Takarásukból a védők viszonylagos biztonságból használhatják íjaikat, vagy zúdíthatnak köveket és forró olajat a támadókra anélkül, hogy az ellenség íjászaitól kellene tartaniuk."
+
+ innovation_trebuchet:0 "Torbocsinek"
+ innovation_trebuchet_desc:0 "Az ellensúlyos torbocsin egy mérnöki csoda, nehéz lövedékeit távolabbra képes kilőni, mint bármilyen korábba hajítógép."
+
+ innovation_castle_baileys:0 "Várudvar"
+ innovation_castle_baileys_desc:0 "Bár minden vár szive a központi lakótorony, ez távolról sem az egyetlen fontos része az erődítményeknek. Ha istállókat, fegyverraktárakat és hasonló elengedhetetlen épületeket helyezünk el a fallal körülvett, biztonságos várudvarra, akkor a körülményektől függetlenül mindig jól el tudjuk szállásolni és fel tudjuk szerelni katonáinkat."
+
+ innovation_men-at-arms:0 "Hivatásos katonák"
+ innovation_men-at-arms_desc:0 "Rátermett lovasokra és jó fegyverfogatókra mindig szükség van, de nem mindig van belőlük elég. A rendszeres zsoldnak hála mindig számíthatunk ezeknek a tapasztalt harcosoknak, hivatásos katonáinknak a szolgálataira, főleg az elkerülhetetlen háborúk idején."
+
+ innovation_knighthood:0 "Lovagok"
+ innovation_knighthood_desc:0 "Ha lovagi rangra emeljük legjobb harcosainkat és arany helyett birtokokkal fizetünk a szolgálataikért, akkor nem csak méltó jutalomban részesítjük őket, de egyúttal biztosíthatjuk hűségüket a korona íránt."
+
+ innovation_advanced_bowmaking:0 "Korszerű íjgyártás"
+ innovation_advanced_bowmaking_desc:0 "Bár hagyományosan minden íjász maga készítette és tartotta karban fegyverét, idővel az erre szakosodott mesterek új fajta, erősebb és összetettebb íjakat kezdtek gyártani. Az új technológiák támogatásával ezekből az íjkészítőkből a hadsereg rendkívül fontos beszállítói válhatnak."
+
+ #Civic
+
+ innovation_heraldry:0 "Heraldika"
+ innovation_heraldry_desc:0 "Ha bátorítjuk a különböző címerek és más felségjelvények elterjedését, melyekkel a nemesi dinasztiák azonosíthatják magukat, akkor azok tagjai inkább fognak magukra egy nagy egész részeként tekinteni és talán több időt szentelnek majd a család hírnevének javítására, mint a személyes státuszuk növelésére."
+
+ innovation_windmills:0 "Szélmalmok"
+ innovation_windmills_desc:0 "A függőleges szélmalmokkal lényegesen hatékonyabbn tudjuk felhasználni a szél erejét, mint korábban, így jelentősen csökkentve a különböző gabonafélék leörléséhez és feldolgozásához szükséges időt és energiát."
+
+ innovation_divine_right:0 "Szent jog"
+ innovation_divine_right_desc:0 "Itt az ideje, hogy tudomásul vegye mindenki, az égi akarat juttatta uralkodóinkat a trónjukhoz, így bárki aki ellenük fordul, valójában magával az istenséggel száll szembe."
+
+ innovation_land_grants:0 "Földadományok"
+ innovation_land_grants_desc:0 "A föld maga a legértékesebb jutalom, amivel egy alattvalónkat megjutalmazhatjuk, de sajnos az általunk irányított terület is véges. Azonban, ha engedélyt adnánk ott, annak a műveletlen területnek a felszántására... ugyan, kinek lenne kifogása? Azonban ha a döntés mégis konfliktushoz vezetne végül, mi teljesen jogosan csak a saját alattvalóinkat védenénk!"
+
+ innovation_scutage:0 "Scutagium"
+ innovation_scutage_desc:0 "Az alattvalóinktól mindig is elvártuk a katonai szolgálatot, azonban néhányan ezt nem képesek vagy nem akarják teljesíteni. Ha lehetőséget biztosítunk nekik, hogy a kötelezettségeiket vas helyett arannyal fizessék meg, akkor biztosak lehetünk benne, hogy mindenkitől megkapjuk, ami jár."
+
+ innovation_guilds:0 "Céhek"
+ innovation_guilds_desc:0 "Ahogy az általunk irányított terület egyre növekszik, így válik egyre kevésbé hatékonnyá közvetlenül irányítani minden kereskedelmi tevékenységet. Ha kiváltságleveleket adományozunk különöző kereskedő szervezeteknek és iparosoknak, akkor a fokozott szabadságukért cserébe gondoskodnak majd róla, hogy számunkra továbbra is jövedelmező legyen a tevékenységük."
+
+ innovation_development_03:0 "Városiasodás"
+ innovation_development_03_desc:0 "Róma, Bizánc és Delhi nagyszerű vársai sokáig egy különleges, megközelíthetetlen örökség relikviáiként emelkedtek ki a többi település közül. Ahogy egyre javul az állam infrastruktúrája és egyre nő a lakosság lélekszáma, végre mi is létrehozhatunk olyan településeket, melyek versenyre kelhetnek ezekkel az ősi urbánus központokkal."
+
+ innovation_currency_03:0 "Bankok"
+ innovation_currency_03_desc:0 "A különösen nagy vagy drága kereskedelmi tevékenységek gyakran kezelhetetlenül sok, nehéz pénzt igényelnek. Ha ezt a vagyont biztonságos letétbe helyezhetjük és akár úgy is gazdát cserélhet, hogy magukat az érméket mozgatni kellene, akkor hatalmas mennyiségű termékkel lehet majd sokkal könnyebben kereskedni."
+
+ #Regional
+
+ innovation_east_settling:0 "Ostsiedlung"
+ innovation_east_settling_desc:0 "A keleti vidékek gyéren lakottak ám természeti erőforrásokban gazdagok. Ha arra bátorítjuk alattvalóinkat, hogy arra terjeszkedjenek és hozzanak létre új falvakat, akkor idővel népünk növekedni és gazdagodni fog."
+
+ innovation_seigneurialism:0 "Seigneurialism"
+ innovation_seigneurialism_desc:0 "Ha a felelősség egy részét a helyi nemességre bízzuk, akkor amellett, hogy ők maguk boldogabbak lesznek, a mi erőforrásaink is felszabadulnak, így jobban tudunk figyelni a saját uradalmunkra."
+
+ innovation_muladi:0 "Muladi"
+ innovation_muladi_desc:0 "A világ minden táján rengeteg ember kénytelen elhagyni otthonát a különböző háborúk, fosztogatások és üldöztetések miatt. Ha tekintet nélkül a származásukra befogadjuk ezeket a szerencsétlen lelkeket a földjeinkre, akkor színes és gazdag társadalmat hozhatunk létre."
+
+ innovation_french_peerage:0 "Főnemesek"
+ innovation_french_peerage_desc:0 "Ha törvényesen is elismerjük az állam legelőkellőbb nemesi származású hűbéreseit, akkor erősíteni fogjuk hűségüket a koronához."
+
+#####################
+# Late Medieval Era #
+#####################
+
+ #Military
+ innovation_machicolations:0 "Machikolációk"
+ innovation_machicolations_desc:0 "A kőből épült machikolációk ugyanazt a funkciót töltik be, mint a korábbi palánkok a várfalak felett, ám lényegesen tartósabbak és sokkal nagyobb védelmet biztosítanak a védők számára a gyilokjárókon"
+
+ innovation_bombard:0 "Mozsárágyúk"
+ innovation_bombard_desc:0 "A puskaporos fegyverek elterjedésével végre képesek vagyunk átlépni a különböző emelőkarok és kötélcsigák szabta határokon. Ezek az új ostromfegyverek olyan erővel és hatékonysággal képesek az ellenség falait lerombolni, amiről őseink még álmodni sem mertek volna."
+
+ innovation_royal_armory:0 "Királyi fegyvertár"
+ innovation_royal_armory_desc:0 "Ahogy a hadseregünk létszáma folyamatosan növekszik, fontos hogy minden egyes katona számára megfelelő fegyvert és felszerelést biztosítsunk. A királyi fegyvertár intézményének létrehozásával pont ezt segíthetjük elő, hiszen így rengeteg szükséges eszközt készíttethetünk és raktározhatunk hatékonyan."
+
+ innovation_standing_armies:0 "Állandó hadseregek"
+ innovation_standing_armies_desc:0 "A katonai sorozásnak hála rengeteg katona áll rendelkezésünkre, ám nem számít milyen alaposan próbáljuk felkészíteni és felszerelni őket, mindig gyengébben fognak teljesíteni, mint a hivatásos katonák. Ha egy kellően nagy állandó sereget hozunk létre, gondoskodhatunk róla, hogy az állam érdekeit mindig a legkiválóbb harcosok érvényesítik."
+
+ innovation_sappers:0 "Utászok"
+ innovation_sappers_desc:0 "Nem számít, milyen erősek az ellenség falai, ha át lehet fúrni a földet alattuk. Az ellenséges erődítmények aláaknázása utászokkal egy kifejezetten hatékony módja még a legerősebb védelem áttörésének is."
+
+ innovation_plate_armor:0 "Lemezvértek"
+ innovation_plate_armor_desc:0 "A személyes védelem mindenek felett álló formája, egy jól elkészített lemezvért a tagolt illesztések miatt még nagyobb mozgásszabadságot biztosít viselőjének, mint a korábbi típusok, miközben a legtöbb ellenséges fegyver teljesen hatástalan vele szembe."
+
+ #Civic
+
+ innovation_primogeniture:0 "Primogenitúra"
+ innovation_primogeniture_desc:0 "Egy királyság, egy örökös. Bár az uralkodó fiatalabb gyermekei családottak lesznek, hogy megtagadták tőlük örökségüket, mégis így lehet egy stabil államot megvédeni attól, hogy egy esetleges örökösödési válság szétszakítsa."
+
+ innovation_cranes:0 "Emelődaruk"
+ innovation_cranes_desc:0 "A mérnöki tudomány egy elfelejtett csodája, a taposókerekes daru már a rómaiaknak is nagy hasznára vált, mikor birodalmukat felépítették, és nem lesz ez másként a mi esetünkben sem."
+
+ innovation_noblesse_oblige:0 "Noblesse Oblige"
+ innovation_noblesse_oblige_desc:0 "Nobless oblige ("a név kötelez") - a nemesi rang nem csak privilégiumokról és jogosultságokról szól; emellett szolgálatot is jelent az állam felé, kötelezettséget a mindenkori helyes és igazságos viselkedésre. Ha egyértelművé tesszük, hogy mik az elvárásaink a társadalom elitjével szemben, akkor egy olyan eszményt alakíthatunk ki, melyre mindnyájan törekedhetünk, sőt közös erővel tehetünk eléréséért."
+
+ innovation_rightful_ownership:0 "Jogos birtoklás"
+ innovation_rightful_ownership_desc:0 "Égi jogunk, hogy államunk minden de jure földjét birtokoljuk, és itt az ideje, hogy a világ elfogadja ezt a követelést. Több nem fognak minket visszatartani különböző idejétmúlt egyezmények és felesleges illemszabályok."
+
+ innovation_ermine_cloaks:0 "Hermelin palástok"
+ innovation_ermine_cloaks_desc:0 "Bárki magának követelhet egy címet, ám ahhoz, hogy valaki igazi uralkodó legyen, fontos, hogy magasztosságot és tiszteletet sugározzon alattvalói felé. Az új hermelin palástjaink a király öltözés részeit képezik, és minden bizonnyal el fogják érni a kívánt hatást."
+
+ innovation_court_officials:0 "Udvari tisztviselők"
+ innovation_court_officials_desc:0 "Államunk akkorára nőt, hogy még a kisebb nemesek sem képesek minden ügyüket hatékonyan kezelni. Ha különböző tisztviselőket és bürkokratákat alkalmazunk az alantasabb udvari feladatok elvégzésére, akkor biztosak lehetünk benne, hogy az állam fogaskerekei továbbra is akadálymentesen forognak."
+
+ innovation_development_04:0 "Reneszánsz gondolatok"
+ innovation_development_04_desc:0 "A különböző természettudományok, a logika és más filozófiai irányzatok rohamos fejlődésével városaink az oktatás és a felfedezések csodálatos központjaivá váltak. A hatalmas jelentőségű technológiai és kulturális előrelépések korábban elképzhetetlen lehetőségeket hoztak karnyújtásnyi közelségbe."
+
+ innovation_currency_04:0 "Kötelezvények"
+ innovation_currency_04_desc:0 "A korábbi pénzrendszer fejlődésével és a papír kötelezvények elterjedésével alattvalóink gyorsan és biztonságosan kereskedhetnek termékeikkel és szolgáltatásaikkal akár nagy távolságokon belül is anélkül, hogy nehéz fémpénzt kellene magukkal cipelniük."
+
+ #Regional
+
+ innovation_wierdijks:0 "Wierdijks"
+ innovation_wierdijks_desc:0 "Erős és megbízható védőgátakra lesz szükségünk, ha a németalföldi régióban szeretnénk élni és boldogulni. Az új technológiák, melyek a földgátakat megvédik a különböző vízinövényektől egyben erősebbé és tartósabbá is fogják tenni őket."
+
+ innovation_condottieri:0 "Condottieri"
+ innovation_condottieri_desc:0 "Központi elhelyezkedése és gazdag vidékei miatt Itália a különböző munka nélkül maradt zsoldos csapatok gyakori úti célja lett. Így ha már amúgy is itt vannak, akkár jobb árakat is kialkudhatunk náluk, mint amit egyébként mások fizetnek a szolgálataikért."
+
+ innovation_deccan_unity:0 "Dekkán egység"
+ innovation_deccan_unity_desc:0 "Az új hiedelmek és vallások beáramlása a társadalmunk különböző rétegeibe egyértelművé tette, hogy a korábbi független regionális államformánk hibás volt. Jobban járunk, ha vallásunk más követőivel egységbe tömörülve igyekszünk egy erős és tartós államot létrehozni, mely képes ellenállni mindenfajta külső nyomásnak."
+
+ students_of_knighthood:0 "Azok a gyermekek, akik tanulmányaikat a [martial|El] [Concept('education_focus','neveltetési fokusszal')|E] zárják, még egy további '$trait_education_martial_prowess$' [Concept('trait','jellemzőt')|E] is kapnak."
+
+#Druzsba fordítása 2020-2022 - frissítve 2021.03.16

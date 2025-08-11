@@ -1,0 +1,164 @@
+﻿l_english:
+ murder_save_header:0 "Megakadályozott gyilkosság -"
+ murder_save.failure_known_owner_tt:0 "[owner.GetTitledFirstNameNoTooltip] nem tudott meggyilkotatni"
+ murder_save.failure_unknown_owner_tt:0 "Valakinek nem sikerült meggyilkotatni engem"
+ murder_save.used_up_guile_legacy_5_save:0 "Elhasználja a következő védelmet: [GetDynastyPerk('guile_legacy_5').GetName]"
+ murder_save.dynasty_member_used_guile_legacy_5_save:0 "Gyilkossági kísérlet"
+ murder_save.dynasty_member_used_guile_legacy_5_save_desc:0 "[target.GetTitledFirstName] túlélt egy gyilkossági kísérletet, mert a következő megvédte: [GetDynastyPerk('guile_legacy_5').GetName]!"
+
+ murder_save.0001.t:1 "$murder_save_header$ A szerelem közbeszólt"
+ murder_save.0001.opening:1 "Az átkozott [target.GetTitledFirstName] elleni merényletem meghiúsult!\n\nA bérgyilkos bejutott a hálószobájába, de ott"
+ murder_save.0001.rel_to_me:0 " - [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('lover'))] - "
+ murder_save.0001.end:0 "[lover.GetTitledFirstName], társaságában találta, akiről kiderült, hogy a szeretője volt!\n\n[lover.GetFirstName] azonnal [target.GetFirstName] védelmére kelt, és a dulakodás végére ő és a bérgyilkos is holtan terültek el a földön."
+ murder_save.0001.a:0 "Most már soha nem fogom tudni elintézni."
+ murder_save.0001.b:0 "Új terve lesz szükségem..."
+
+ murder_save.1001.desc:0 " — Egy ujjal sem érhetsz hozzá! — üvöltötte [lover.GetTitledFirstName], majd a helységbe kivont tőrrel belépő sötét figurára vetette magát.\n\nMicsoda átok és szerencse egyszerre, hogy pont velem volt aznap este. Nélküle én most halott lennék, ám az így kibontakozott dulakodás után a karjaim közt vérzett ki a halott bérgyilkos mellett."
+ murder_save.1001.a:0 "Miféle kegyetlen degenerált állhat e mögött?"
+ murder_save.1001.b:0 "[owner.GetTitledFirstNameNoTooltip], ezért még megfizetsz!"
+ murder_save.1001.c:0 "Inkább [lover.GetFirstNameNoTooltip], mint én!"
+
+ murder_save.0002.t:2 "$murder_save_header$ Szerelmes [SCOPE.Custom('VenomousCreatureAttackPlural')|l]ások"
+ murder_save.0002.opening:0 "[target.GetTitledFirstName] nem halt meg!\n\n[SCOPE.Custom('VenomousCreature')|U], amit az átkozott [target.GetTitleTierName] ágyába rejtettek, nem rá csapott le, hanem valaki másra! Helyette"
+ murder_save.0002.rel_to_me:0 " - [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('lover'))] - "
+ murder_save.0002.end:0 "[lover.GetTitledFirstName], a szeretője fekszik most holtan!"
+
+ murder_save.1002.desc:1 " — Gyere az ágyba, [lover.Custom('LoverPetName')]...\n\nMár hallgatnék is szeretőm szavára, amikor váratlanul felvisít. — Mi történt?! — kiáltok rá. De csak akkor kapok választ a kérdésemre, amikor addig hánykolódik és dobálja magát össze-vissza, mígnem megjelenik [SCOPE.Custom('VenomousCreatureType')] a lepedők között.\n\nMire az orvos megérkezik, a teste már kezd kihűlni és lemerevedni. A hideg ráz a gondolattól, hogy az [SCOPE.Custom('VenomousCreatureType')] azért volt itt, hogy velem végezzen."
+
+ murder_save.0003.t:1 "$murder_save_header$ Bérgyilkos"
+ murder_save.0003.desc:0 "[target.GetTitledFirstName] nem halt meg!\n\nA bérgyilkos eljutott az átkozott [target.GetTitleTierName] hálószobájáig, de nem is akárki, pont [broken_person.GetTitledFirstName] a segítségére sietett! Bár [target.GetFirstName] pokollá tette az életét, ő mégis az életét adta, hogy megvédje. A felbérelt emberem most holtan fekszik és [target.GetFirstName] tovább él."
+ murder_save.0003.a:0 "Micsoda igazságtalan világban élünk!"
+ murder_save.0003.b:0 "Egy új tervre van szükségem!"
+
+ murder_save.1003.desc:0 "[broken_person.GetTitledFirstName] próbál közömbösnek látszódni, miközben a bérgyilkos közeledik hozzám.\n\n — Ide vezettél egy bérgyilkost a szobámba, [broken_person.GetFirstNameNoTooltip]? Azok után, hogy többször is örökös hűséget ígértél az üvöltéseid között? A tekintete köztem és a támadó kivont fegyvere között cikáz.  — Szörnyű csalódást okozol nekem. Ugye nem akarod, hogy igazán csalódjak benne?\n\nValami megváltozik a tekintetében. Üvöltve a behatolóra veti magát. A dulakodás végére mindketten holtan fekszenek előttem."
+ murder_save.1003.a:0 "Vegyük úgy, hogy megfelelő büntetést kaptál, [broken_person.GetFirstNameNoTooltip]."
+
+ murder_save.0004.t:1 "$murder_save_header$ Rajtaütés"
+ murder_save.0004.desc:0 "[target.GetTitledFirstName] nem halt meg!\n\nA felbérelt haramiák a tervnek megfelelően megtámadták az átkozott [target.GetTitleTierName] kíséretét, de végül nem tudták legyőzni őket! Még akár sikerrel is járhattak volna, ha nincs az az istenverte csataló, amit akkora becsben tart!"
+ murder_save_failure_warhorse_tt:0 "[target.GetFirstNameNoTooltip] csatalova a sebei miatt elpusztul"
+
+ murder_save.1004.opening:0 "A testőrségem kíséretében utazom, amikor váratlanul kiáltások ütik meg a fülem a közeli fák felől. — Támadás! Hozzátok elém az átkozott [ROOT.Char.GetTitleTierName] fejét!\n\nMegtámadtak minket!\n\nRáadásul nem hétköznapi útonállókkal van dolgunk, akik csak aranyat akarnak. Ezek a haramiák az életemre törnek! Szerencsére ez a nagyszerű [ROOT.Char.Custom('HorseStoryMareStallion')] alattam, megbízható hátasom tudja mi a dolga! Ágaskodik, táncol és rúg - minden támadót távol tart tőlem, míg az testőrségem rendezi sorait és legyőzi a támadókat."
+ murder_save.1004.warhorse_dies:0 "\n\nCsak amikor már véget ér a kézitusa, akkor rogy össze [ROOT.Char.Custom('WarhorseStoryName')] alattam és akkor veszem észre a testét borító mély sebeket. Az utolsó erejével is próbált megmenteni..."
+ murder_save.1004.a:0 "Ezeket a haramiákat valaki megfizette! De ki?"
+ murder_save.1004.b:0 "Egyértelmű, hogy ki áll ennek a hátterében!"
+ murder_save.1004.c:0 "Ki fogom deríteni, hogy ki tette ezt!"
+ murder_save.1004.d:0 "Egy nagyszerű lovat vesztettem el miattad, [owner.GetFirstNameNoTooltip]!"
+ murder_save_warhorse_dies_to_thugs:0 "#F [THIS.Char.Custom('WarhorseStoryName')] elpusztul a sebei miatt#!"
+
+ murder_save.0005.t:1 "$murder_save_header$ Szörnyű lárma"
+ murder_save.0005.desc:0 "A cselszövők eljutottak egészen [target.GetTitledFirstName] cellájáig, ám ő meglátva a támadókat rettenetes lármát csapott. Lefizetni a börtönőrt egy dolog, de úgy tenni, mintha minden rendben volna, amikor az egész várnép felébredt a zajtól egészen más kérdés!\n\nA bérgyilkosaim sebesen visszavonultak, s így [target.GetFirstName] sértetlen maradt..."
+
+ murder_save.1005.desc:0 "Fogalmam sincs, hogy kik a csuklyás alakok, akik váratlanul megjelennek a cellámban, de abban biztos vagyok, hogy azért vannak itt, hogy bántsanak. Arra viszont biztos nem számítanak, hogy valaki majd meg fog védeni.\n\n — Kapd el őket! — kiáltom, és a hűséges [ROOT.Char.Custom('prison_pet')|l] már rájuk is veti magát, készen áll, hogy akár az élete árán is megvédjen! Pontosan tudom, hogy semmi esélyük sincs a kis barátom ellen, így hangos üvöltésekkel és kiáltásokkal kísérem őket, ahogy rettegve menekülnek előle!\n\nHamarosan megjelenik a börtönőr is, hogy egy alapos veréssel elhallgattasson, de így legalább még mindig élek."
+ murder_save.1005.a:0 "Neked köszönhetem az életem, [ROOT.Char.Custom('prison_pet')]."
+ murder_save.1005.b:0 "Nem hiába adtad az életed, [ROOT.Char.Custom('prison_pet')]!"
+
+ murder_save.0006.t:1 "$murder_save_header$ Testőrök"
+ murder_save.0006.opening:0 ""Felbérelt segítőim" sikeresen rajtaütöttek [target.GetTitledFirstName] kíséretén, ám amivel nem számoltam, az a testőr volt, akit"
+ murder_save.0006.spouse:0 "[spouse.GetTitledFirstName] nevelt számára."
+ murder_save.0006.no_spouse:0 "a házastársa nevelt számára."
+ murder_save.0006.end:0 "\n\nRettenetesen bátran és utálatosan jól harcolt, így [target.GetFirstName] számára nem ez volt élete utolsó napja."
+
+ murder_save.1006.opening:0 "A kíséretemmel együtt utazam, amikor egy csapat haramia támad ránk váratlanul! Szerencsére a testőröm, akit"
+ murder_save.1006.spouse:0 "[spouse.GetTitledFirstName]"
+ murder_save.1006.no_spouse:0 "a házastársam"
+ murder_save.1006.end:0 "nevelt számomra, bátran harcol és megvéd.\n\nAhogy egyre elkeseredettebben, utolsó emberig küzdenek, rájövök, hogy ezek az útonállók nem az aranyaimért vannak itt, hanem az életemet akarják kioltani! Bár végül menekülőre fogják, a személyes testőrségem alig néhány tagja marad életben a támdás végére."
+
+ murder_save.0007.t:1 "$murder_save_header$ Szőrös testőr"
+ murder_save.0007.desc:0 "[target.GetTitledFirstName] nem halt meg!\n\nBár [SCOPE.Custom('VenomousCreature')|l] az átkozott [target.GetTitleTierName] ágyában sokáig lesben állt, ám mielőtt lecsaphatott volna [target.GetFirstNameNoTooltip] macskája óriási zajt csapva összeverekedett vele!"
+ murder_save_failure_cat_tt:0 "[target.GetFirstNameNoTooltip] elpusztul a sebei miatt"
+
+ murder_save.1007.opening:1 "Ahogy belépek a hálószobámba, azonnal látom, hogy kedves macskám, [THIS.Char.Custom('CatStoryName')] rettentő izgatott – fel s alá járkál az ágyam körül, szemmel láthatóan valami nagyon felkeltette az érdeklődését. Aztán akár egy [THIS.Char.Custom('CatFurColor')] villám, úgy veti rá magát valamire a takaróim között. Egy pillanattal később már én is látom mi az! Az [SCOPE.Custom('VenomousCreatureType')|U] mostanáig az ágyamban rejtőzködött!"
+ murder_save.1007.cat_dies:0 "\n\nA szörnyű lény nem adja olcsón a bőrét! Mire [THIS.Char.Custom('CatStoryName')] végre elharapja a torkát, már ő maga is menthetetlen állapotba kerül."
+ murder_save.1007.a:0 "Az életemet köszönhetem neked, [THIS.Char.Custom('CatStoryName')]!"
+ murder_save.1007.b:0 "Nem is kérdés, ki állt emögött!"
+ murder_save.1007.c:0 "Ki fogom deríteni, hogy ki tette ezt!"
+ murder_save.1007.d:0 "Ezért még megfizetsz, [owner.GetFirstNameNoTooltip]!"
+ murder_save_creepy_crawlies_cat_dies:0 "[THIS.Char.Custom('CatStoryName')] elpusztul a sebei miatt"
+
+ murder_save.0008.t:1 "$murder_save_header$ Szőrös testőr"
+ murder_save.0008.desc:1 "Az átkozott [target.GetTitledFirstName] elleni merényletem meghiúsult!\n\nBár a bérgyilkos eljutott a hálószobájáig, azonban mielőtt lesújtott volna rá, egy kutya elkezdett ugatni! A nyomorult [target.GetTitleTierName] kutyája, amire annyira büszke, hamar elkergette a merénylőt."
+
+ murder_save.1008.desc:0 "Ahogy belépek a hálószobámba, kedves kutyám, [THIS.Char.Custom('DogStoryName')] hangosan ugatni kezd, majd ráveti magát egy árnyékra a helységben... egy árnyékra, mely esetlenül megbotlik az állat súlya alatt! [THIS.Char.Custom('DogStoryName')] addig üldözi a szerencsétlen bérgyilkos-jelöltet, míg vissza nem szólítom a lábamhoz."
+ murder_save.1008.a:0 "Megmentetted az életem, [THIS.Char.Custom('DogStoryName')]!"
+
+ murder_save.0009.t:1 "$murder_save_header$ Családi kapcsolatok"
+ murder_save.0009.desc:0 "Az átkozott [target.GetTitledFirstName] meggyilkolására szervezett cselszövés az utolsó pillanatban darabjaira hullott!\n\nÚgy tűnik a szervezkedés több pontját is felfedték a fondorlatos [target.GetDynasty.GetBaseName]-dinasztia támogatói, majd egy tragikus estén egyszerre csaptak le és mindenkit megállítottak még azelőtt, hogy bármi történhetett volna!"
+ murder_save.0009.a:0 "Vissza kell vonulnom még azelőtt, hogy bosszút akarnának állni!"
+ murder_save.0009.b:0 "Ami elveszett, azt vissza is lehet szerezni."
+ murder_save.targets_guile_legacy_save_used_up:0 "[target.GetShortUIName|U] életét többször nem menthetik meg a [GetDynastyPerk( 'guile_legacy_5' ).GetName]"
+
+ murder_save.1009.opening:0 "Megakadályoztak egy merényletet ellenem!"
+ murder_save.1009.owner_discovered:0 "\n\n[owner.GetTitledFirstName] gondosan eltervezett mindent, de arra nem gondolt, hogy a cselszövésének több pontját is felfedték már korábban a büszke [target.GetHouse.GetNameNoTooltip]-ház támogatói!"
+ murder_save.1009.owner_not_discovered:0 "\n\nSzerencsére bárki is állt emögött az aljas támadás mögött, hiába tervezett el mindent gondosan, de arra nem gondolt, hogy a cselszövésének több pontját is felfedték már korábban a büszke [target.GetHouse.GetNameNoTooltip]-ház támogatói!"
+ murder_save.1009.end:0 "\n\nA merénylet darabjaira hullot még az előtt, hogy bármi történhetett volna, én pedig újra biztonságban vagyok."
+ murder_save.1009.a:0 "A családom mentette meg az életem!"
+
+ # Saved by a Varangian
+ murder_save.0010.t:0 "$murder_save_header$ Varégok"
+ murder_save.0010.desc:0 "Az átkozott [target.GetTitledFirstName] elleni merényletem meghiúsult!\n\nAz egyik barbár varég állított meg a bérgyilkosom! Úgy tűnik, a nyomorult [target.GetTitleAsNameNoTooltip] testőrsége megbízhatóbb, mint gondoltam..."
+ murder_save.0010.varangian_dies:0 "\n\nLegalább a tervezett merénylő elintézte a testőrt! [varangian.GetTitledFirstName] nem fog többet fejfájást okozni."
+ murder_save.0010.a:0 "Már soha nem fogom elkapni!"
+ murder_save.0010.b:0 "Új terv kell..."
+
+ murder_save.1010.desc:0 "Egy bérgyilkos tört az életemre! Szerencsére, [varangian.GetFirstName], a Varég testőrségem egyik tagja, pont a hálószobám előtt volt, amikor a támadás történt és azonnal közbelépett. Hamar elbánt a behatolóval így egyáltalán nem esett bántódásom."
+ murder_save.1010.varangian_dies:0 "Sajnos azonban, [varangian.GetFirstNameNoTooltip] maga is halálosan megsebesült miközben engem védett."
+ murder_save.1010.owner_discovered:0 "\n\nKétség sem lehet afelől, hogy [owner.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] állt emögött!"
+ murder_save.1010.a:0 "Ki szervezhette meg ezt az aljas támadást ellen?"
+ murder_save.1010.b:0 "Ezért még megfizet!"
+
+ murder_save.0011.t:0 "$murder_save_header$ Egy éhes macska"
+ murder_save.0011.desc:1 "Az átkozott [target.GetTitledFirstName] elleni merényletem meghiúsult!\n\nPedig minden a tervnek megfelelően történt, ott volt a méreg, a kacsa, a tálalás... de aztán a macskája ellopott egy falatot a tányérjáról még azelőtt, hogy lett volna ideje enni róla! Mikor az állat szörnyű kínok között döglött meg a szeme láttára, úgy döntött, hogy inkább nem kívánja az ételt."
+ murder_save_poison_cat_tt:0 "[target.GetFirstNameNoTooltip] macskája elpusztul a méreg miatt"
+
+ murder_save.1011.desc:0 "Ahogy leülök az asztalhoz, a macskám, [THIS.Char.Custom('CatStoryName')] felugrik az ölembe és mancsával a tányérom felé nyúl. Hagyom, hogy egy darab ételt lesodorjon magának, majd egyből tovább is áll.\n\nPont amikor végre enni kezdenék, hangos, fájdalmas nyávogás üti meg a fülemet. [THIS.Char.Custom('CatStoryName')] a földön fetreng, kínlódó hangjai egyre gyengébbek, ahogy lassan elpusztul. Mérgezett volt az ételem?!"
+ murder_save_poison_cat_dies:0 "[THIS.Char.Custom('CatStoryName')] megmentette az életed, de belehalt a mérgezésbe"
+
+ murder_save.0012.t:0 "$murder_save_header$ Egy éhes kutya"
+ murder_save.0012.desc:1 "[target.GetTitledFirstName] nem halt meg!\n\nPedig minden a tervnek megfelelően történt, ott volt a méreg, a kacsa, a tálalás... de aztán a kutyája kinyörgött magának egy falatot a tányérjáról még az előtt, hogy ő maga evett volna az ételből! Mikor az állat szörnyű kínok között döglött meg a szeme láttára, úgy döntött, hogy inkább nem kér belőle."
+ murder_save_poison_dog_tt:0 "[target.GetFirstNameNoTooltip] kutyája elpusztul a méreg miatt"
+
+ murder_save.1012.desc:0 "Ahogy leülök az asztalhoz, a kutyám, [THIS.Char.Custom('DogStoryName')] könyörgő tekintete követi minden mozdulatom. Óvatosan leejtek egy falatot a tányéromról a földre az orra elé.\n\nPont amikor végre enni kezdenék, hangos, fájdalmas nyüszítés üti meg a fülem. [THIS.Char.Custom('DogStoryName')] a földön fetreng, kínlódó hangjai egyre gyengébbek, ahogy lassan elpusztul. Mérgezett volt az ételem?!"
+ murder_save_poison_dog_dies:0 "[THIS.Char.Custom('DogStoryName')] megmentette az életed, de belehalt a mérgezésbe"
+
+ murder_save.0013.t:0 "$murder_save_header$ Egy ínyenc orra"
+ murder_save.0013.desc:0 "[target.GetTitledFirstName] nem halt meg!\n\nPedig minden a tervnek megfelelően történt, ott volt a méreg, a [target.Custom('GetExpensiveMeal')]... de aztán észrevette, hogy valami nincs rendben. A kedvenc ételét próbáltuk megmérgezni, de feltűnt neki, hogy szokatlan az illata és így nem evett belőle."
+
+ murder_save.1013.desc:0 "Ahogy asztalhoz ülök a kedvenc ételem mellé, valami furcsa szag csapja meg az orrom. Enyhe savanyú illat terjeng a szokásos aromák alatt, azt hiszem, valami nincs rendben a fűszerezéssel... Mikor a szakácsot kérdezem, azt mondja, mindent a szokásos módon készített. Nem tudok megszabadulni a gondolattól, hogy valaki megpróbált megmérgezni!"
+
+ murder_save.0014.t:0 "$murder_save_header$ Rettenetes ráismerés"
+ murder_save.0014.desc:0 "[target.GetTitledFirstName] túlélte a támadást!\n\nKiderült, hogy az ostoba bérgyilkos nem tudta, hogy beszéli az átkozott [owner.GetCulture.GetLanguage.GetNameNoTooltip|l] nyelvet és füle hallatára beszélt a cselszövés részleteiről."
+
+ murder_save.1014.desc:0 "Egyik este éppen a lefekvéshez készülődök, amikor meghallom, ahogy két cseléd suttogva beszél valamiről a közelben. Beletelik pár másodpercbe míg rájövök, hogy [ROOT.Char.GetCulture.GetLanguage.GetNameNoTooltip|l] helyett az ékes [owner.GetCulture.GetLanguage.GetNameNoTooltip|l] nyelven beszélnek. Biztos vagyok benne, hogy azt hiszik, nem értem őket.\n\n — Várjuk meg, amíg elalszik. Aztán majd te őrködsz míg én elvágom a torkát.\n\nSietve elhagyom a szobámat és szólok az őröknek, hogy bérgyilkosok vannak a szobámban. [ROOT.Char.GetFaith.HighGodName|l] nevének hála, hogy beszélem az ősi [owner.GetCulture.GetLanguage.GetNameNoTooltip|l] nyelvet!"
+
+ murder_save.1014.a:0 "Szóval kitől érkezhettek [owner.GetCulture.GetLanguage.GetNameNoTooltip|l] nyelven beszélő bérgyilkosok?"
+ murder_save.0015.t:0 "$murder_save_header$ Egy megfelelő kegytárgy"
+ murder_save.0015.desc:0 "[target.GetTitledFirstName] túlélte a támadást! Szemtanúk elmondása szerint a birtokában lévő [this_artifact.GetName] segítségével brutálisan lemészárolta a bérgyilkost, akit utána küldtünk."
+
+ murder_save.1015.start_desc:0 "[attempted_assassin.GetFirstName|U] kilép az árnyak közül, kezében egy tőrrel. Kétségbeesetten nézek körbe és keresek valamit - bármit! - amit fegyverként tudnék használni, míg a tekintetem meg nem akad valamin!"
+
+ murder_save.1015.blunt_artifact.desc:0 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. Megragadom és ezzel védem ki az első szúrást, majd egy gyors mozdulattal bezúzom vele [attempted_assassin.GetFirstNameNoTooltip] koponyáját. Az első ütést még sok másik követi.\n\nVégül kimerültem hátrébb lépek, a vértől és agyvelőtől mocskos [SCOPE.Custom('ThisArtifactType')] a földre hull a kezemből."
+
+ murder_save.1015.sculpture_artifact.desc:1 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. Először hátrébb húzódok [attempted_assassin.GetFirstNameNoTooltip] elől, megvárom a megfelelő pillanatot, majd a súlyos [SCOPE.Custom('ThisArtifactType')] egészét ráborítom.\n\nA dicső [this_artifact.GetNameNoTooltip] alól gyomorforgató hang hallatszik, ahogy [attempted_assassin.GetFirstNameNoTooltip] testét összezúzza."
+
+ murder_save.1015.chest_artifact.desc:0 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. Lassan hátrább húzódok és [attempted_assassin.GetFirstNameNoTooltip] követ a nyitott [SCOPE.Custom('ThisArtifactType')] felé. A megfelelő pillanatban megragadom a fejét és a láda fedele alá nyomom, majd teljes erőből rácsapom. A törékeny koponya gyomorforgató hangot ad ki, ahogy összeroppan az ütés alatt.\n\nMég három vagy négy alkalommal rávágok, csakhogy biztos legyek a dolgomban, majd hátrálok pár lépést és hagyom, hogy a test magatehetetlenül elterüljön a földön."
+
+ murder_save.1015.actual_weapon_artifact.desc:1 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. [attempted_assassin.GetFirstNameNoTooltip] teljesen elsápad, mikor meglátja, hogy fegyver van nálam. A megbízható [SCOPE.Custom('ThisArtifactType')|l] segítségével könnyedén lefegyverzem."
+
+ murder_save.1015.strangling_artifact.desc:0 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. Egy gyors mozdulattal kitérek egy szúrás elől majd a kezembe kapott [SCOPE.Custom('ThisArtifactType')|l] díszes anyagát a támadó nyaka köré tekerem.\n\nEzek után már csak néhány perc dulakodás következik, majd a bérgyilkos teste élettelenül a földre zuhan."
+
+ murder_save.1015.small_artifact.desc:0 "$murder_save.1015.start_desc$ A csodás [this_artifact.GetName]. Megragadom, majd a bérgyilkosra vetem magam és egy mozdulattal lenyomom a csecsebecsét a torkán.\n\nÖklendezve elejti a kést, majd térdre rogy és a torkát kaparja miközben kétségbeesetten próbál levegőt venni. Amikor végül az őrök megérkeznek akaratlanul is emlékeztetem magam, hogy találnom kell valakit, aki majd kivágja a testből, különben a kis [this_artifact.GetName] ott marad."
+
+ murder_save.1015.throne_start.desc:0 "Egy este ahogy az üres trónteremben sétálok fel s alá, váratlanul [attempted_assassin.GetFirstName] lép ki az árnyak közül kezében egy késsel. Éppenhogy sikerül elkerülnöm az első támadását, majd elkapom a fejét és teljes erőből újra s újra verni kezdem"
+
+ murder_save.1015.throne_artifact.desc:0 "$murder_save.1015.throne_start.desc$ a csodás [this_artifact.GetName] kemény [this_artifact.GetFeatureText('generic_material_wood')|l]fa oldalába. A korábban tökéletesen tiszta [this_artifact.GetFeatureText('generic_material_cloth')|l] most vértől és kivert fogaktól mocskos."
+
+ murder_save.1015.throne_special_artifact.desc:0 "$murder_save.1015.throne_start.desc$ a legendás [this_artifact.GetName] karfájába.\n\nAhogy a vér beborítja a trónt, azon kapom magam, hogy gondolatban már azon aggódok, hogy a cselédek képesek lesznek-e eltűntetni a vér nyomait."
+
+ new_artifact_loc:0 "[this_artifact.GetDesc]\n\nMegakadályoztak vele egy gyilkossági kísérletet [target.GetTitledFirstName] ellen."
+
+ new_artifact_loc_banner:0 "[this_artifact.GetDesc]\n\nAz egyik sarkában vérfoltokat lehet látni, mert megakadályoztak vele egy gyilkossági kísérletet [target.GetTitledFirstName] ellen."
+
+ death_by_artifact:0 "egy kegytárggyal gyilkolták meg"
+ death_by_artifact_killer:0 "egy kegytárggyal gyilkolták meg [TARGET_CHARACTER.GetUIName]"
+
+ #Druzsba fordítása 2020-2022

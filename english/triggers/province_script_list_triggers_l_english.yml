@@ -1,0 +1,24 @@
+﻿l_english:
+
+ ALL_PROVINCES:0 "Az összes báróság:"
+ ANY_PROVINCE:0 "Bármelyik báróság:"
+
+ ALL_REALM_PROVINCES:0 "Az összes báróság az államon belül:"
+ ANY_REALM_PROVINCE:0 "Bármelyik báróság az államon belül:"
+ ALL_OF_MY_REALM_PROVINCES:1 "Az összes báróság az általam vezetett államon belül:"
+ ANY_OF_MY_REALM_PROVINCES:1 "Bármelyik báróság az általam vezetett államon belül:"
+ ALL_OF_THEIR_REALM_PROVINCES:0 "Az összes báróság [CHARACTER.GetShortUIName] államán belül:"
+ ANY_OF_THEIR_REALM_PROVINCES:0 "Bármelyik báróság [CHARACTER.GetShortUIName] államán belül:"
+
+ any_realm_county:0 "Bármelyik grófság az államon belül:"
+ any_realm_county_count_greater_or_equal:0 "Bármelyik [county|El] az [Concept('realm','államon')|E] belül, mely legalább:"
+ any_realm_county_count_less_or_equal:0 "Bármelyik [county|El] az [Concept('realm','államon')|E] belül, mely legfeljebb:"
+ any_realm_county_count_equal:0 "Bármelyik [county|El] az [Concept('realm','államon')|E] belüle, mely:"
+
+ any_sub_realm_county:0 "Bármelyik grófság egy alárendelt államban:"
+
+ county_opinion:0 "Népszerűség: $OPINION|=V$"
+ county_control_rate:0 "Fennhatóság mértéke"
+ num_county_followers:0 "Grófság-követők száma: $NUM|V0$"
+
+ #Druzsba fordítása 2020-2022

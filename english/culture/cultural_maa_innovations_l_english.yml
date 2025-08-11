@@ -1,0 +1,170 @@
+﻿l_english:
+
+ # Tribal Era
+ culture_parameter_unlock_maa_ayyar:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('ayyar').GetName]"
+ culture_parameter_unlock_maa_metsanvartija:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('metsanvartija').GetName]"
+ culture_parameter_unlock_maa_horse_archers:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('horse_archers').GetName]"
+ culture_parameter_unlock_maa_mubarizun:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('mubarizun').GetName]"
+ culture_parameter_unlock_maa_mulaththamun:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('mulaththamun').GetName]"
+ culture_parameter_unlock_maa_archers_of_the_nile:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('archers_of_the_nile').GetName]"
+ culture_parameter_unlock_maa_hussar:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('hussar').GetName]"
+ culture_parameter_unlock_maa_horn_warrior:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('horn_warrior').GetName]"
+ culture_parameter_unlock_maa_bush_hunter:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('bush_hunter').GetName]"
+ culture_parameter_unlock_maa_shomer:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('shomer').GetName]"
+ culture_parameter_unlock_maa_sahel_horsemen:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('sahel_horsemen').GetName]"
+ culture_parameter_unlock_maa_zbrojnosh:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('zbrojnosh').GetName]"
+ culture_parameter_unlock_maa_guinea_warrior:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('guinea_warrior').GetName]"
+ culture_parameter_unlock_maa_chu_ko_nu:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('chu_ko_nu').GetName]"
+ culture_parameter_unlock_maa_bondi:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('bondi').GetName]"
+ culture_parameter_unlock_maa_vigmen:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('vigmen').GetName]"
+ culture_parameter_unlock_maa_varangian_veterans:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('varangian_veterans').GetName]"
+ culture_parameter_unlock_maa_longbowmen:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('longbowmen').GetName]"
+ culture_parameter_unlock_maa_huscarls:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('huscarl').GetName]"
+ culture_parameter_unlock_maa_huanch_vaulter:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('guanch_vaulter').GetName]"
+
+ # Early Medieval Era
+ culture_parameter_unlock_maa_khandayat:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('khandayat').GetName]"
+ culture_parameter_unlock_maa_garudas:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('garudas').GetName]"
+ culture_parameter_unlock_maa_cataphract:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('cataphract').GetName]"
+ culture_parameter_unlock_maa_monaspa:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('monaspa').GetName]"
+ culture_parameter_unlock_maa_druzhina:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('druzhina').GetName]"
+ culture_parameter_unlock_maa_mountaineer:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('mountaineer').GetName]"
+ culture_parameter_unlock_maa_abudrar:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('abudrar').GetName]"
+ culture_parameter_unlock_maa_palace_guards:0 "A következő [Concept('men_at_arms','hivatásos katonák')|E] sorozását teszi lehetővé: [GetMaA('palace_guards').GetName]"
+
+ #Military
+ tradition_hird_name:0 "$innovation_hird$"
+ tradition_hird_desc:0 "$innovation_hird_desc$"
+ innovation_hird:0 "Hirdek"
+ innovation_hird_desc:0 "A tehetősebb családoknál szolgáló fegyveres testőrség kultúránk hasznos szokásának bizonyult az idők során. Az erre a hagyományra épített formalizált rendszer akár azt is lehetővé teheti, hogy több századnyi huskárl is szolgáljon a seregeinkben."
+
+ innovation_zweihanders:0 "Zweihanderek"
+ innovation_zweihanders_desc:1 "Ezek az óriási kétkezes kardok egyaránt alkalmasak egy támadó $knight_culture_player_no_tooltip_lowercase$ ártalmatlanítására vagy egy gyalogos formáció szétzilálására, így forgatóik remekül kiegészíthetik a saját pikás egységeinket."
+
+ #innovation_longbows:0 "Hosszúíj"
+ #innovation_longbows_desc:0 "Íjkészítőink a környéken sok helyen megtalálható szívós tiszafából olyan erős hosszúíjakat tudnak gyártani, melyek használatát fiatalkortól kezdve éveken keresztül kell gyakorolni. Bár rengeteg idő vesz igénybe, mégis megéri, mert ellenségeink íjászaihoz képest a mieink messzebbre tudnak lőni és nyilak a vastagabb vérteket és páncélokat is átütik."
+
+ innovation_adaptive_militia:0 "Sokoldalú milíciák"
+ innovation_adaptive_militia_desc:1 "A gudendagot és a hasonló fegyvereket viszonylag olcsón és könnyen lehet előállítani, ám ennek ellenére meglepően hatékonyak akár egy lovasrohammal szemben is. Segítségükkel városi milíciáinknak egy vagy akár több jól páncélozott $knight_culture_player_plural_no_tooltip_lowercase$ számára is komoly fenyegetést jelenthetnek."
+
+ innovation_valets:0 "Fegyverhordozók"
+ innovation_valets_desc:1 "Ha létrehozunk egy szabályozott rendszert, amiben minden nemesi származású lovaskatonákat egy fegyverhordozó kíséri, akkor a szolgálatunkban minden $knight_culture_player_plural_no_tooltip_lowercase$ jobb fegyverekkel és péncélokkal vonulhat csatába."
+
+ innovation_pike_columns:0 "Pikás formációk"
+ innovation_pike_columns_desc:0 "A különböző szálfegyverek, köztük a pikák mindig is hatékony eszközök voltak, amíg védekezésről volt szó, ám helyet változtatni vagy támadni csak nehezen lehet velük. Újfajta formációk és hadrend kialakításával ezeket a hátrányokat is lehet ellensúlyozni így növelve a győzelem esélyét egy-egy összecsapás során."
+
+ innovation_legionnaires:0 "Légiók"
+ innovation_legionnaires_desc:1 "A Birodalom restaurálásával párhuzamosan itt az ideje, hogy helyre állítsuk róma elit harcosainak, a félelmetes légióknak a központi szerepét is a hadseregünkben!"
+
+ innovation_desert_tactics:0 "Sivatagi taktikák"
+ innovation_desert_tactics_desc:0 "A Levante egy ismeretlen vidék számunkra, mely nem kedvez a tradicionális lovas hadviselésnek. Jobban tesszük, ha alkalmazkodunk az új otthonunk adottságaihoz és seregeinket olyan lovassággal erősítjük meg, mely magabiztosan mozog ezen a terepen is."
+
+ innovation_caballeros:0 "Kaballérok"
+ innovation_caballeros_desc:0 "Az andalúziai telivérek magabiztosabban mozognak és harcolnak az ibériai nehéz terepen, mint más fajták. Ha lovasságunk egy részét csak ilyen lovakkal látjuk el, akkor komoly előnyre tehetünk szert egy esetleges összecsapásban."
+
+ innovation_cataphracts:0 "Kataphraktok"
+ innovation_cataphracts_desc:0 "A tetőtől talpig páncélba bújtatott, félelmetes kataphrakt lovasságunk lándzsáikat előreszegezve szemből képesek letarolni szinte bármilyen gyalogos alakulatot."
+
+ innovation_hobbies:0 "Hobelar lovasok"
+ innovation_hobbies_desc:1 "Kelta hobbilovaink és lovasaik gyorsak és agilisek - tökéletesen alkalmasak felderítésekre és rajtaütésekre olyan nehézen járható vidékeken, ahova az ellenséges $knight_culture_player_plural_no_tooltip_lowercase$ inkább be sem teszik a lábukat."
+
+ innovation_rectilinear_schiltron:0 "Szögletes schiltronok"
+ innovation_rectilinear_schiltron_desc:0 "A hagyományos ívelt pikás formációk kiválóan használhatók egy pont védelmére, de nehezen manőverezhetők és csak korlátozottan alkalmasak támadásra. Bár csak rendkívül fegyelmezett csapatok alkalmasak a feladatra, a szögletes schiltron formáció lényegesen hatékonyabb mind egy támadó, mind egy védekező helyzetben."
+
+ tradition_forest_wardens_name:0 "$innovation_forest_wardens$"
+ tradition_forest_wardens_desc:0 "$innovation_forest_wardens_desc$"
+ innovation_forest_wardens:0 "Az erdők őrei"
+ innovation_forest_wardens_desc:0 "Az őseink generációkon keresztül éltek ezekben erdőkben, de most idegenek, betolakodók veszélyeztetik azt. A több évszázadon keresztül felhamozott tapasztalat az erdőkben folytatott harcokból nagy hasznunkra lesz, hogy megvédjük ősi otthonunkat."
+
+ innovation_compound_bows:0 "Összetett íjak"
+ innovation_compound_bows_desc:0 "A fa, szaru és ín rétegekből készült összetett íjaink sokkal kisebbek mint hagyományos, elterjet társaik, de ugyanolyan erő kifejtésére alkalmasak. A kisebb méretük miatt kényelmesen lehet velük lőni akár lovaglás közben is, így hála ennek a technológiának seregeinket igazán pusztító hatású lovasíjászokkal tudjunk megerősíteni."
+
+ tradition_khadga_puja_name:0 "Khadga Puja"
+ tradition_khadga_puja_desc:0 "Ennek a kultúrának a tagjai rituális imádattal tisztelik a kétkezes kardokat és a hozzájuk kapcsolódó harcművészetet, így számos erős, rátermett harcos kerül ki soraikból. A nehéz kardnak hála hatékonyan szállnak szembe ellenséges gyalogsággal és lovassággal egyaránt."
+ innovation_khandayats:0 "Khandazsátok"
+ innovation_khandayats_desc:0 "Messze földön híres harcosaink különleges kardjaikkal, a khandákkal otthonosan mozognak a dzsungelekben és hatékonyan veszik fel a harcot a legtöbb ellenséges könnyűgyalogossal."
+
+ tradition_garuda_warriors_name:0 "Garuda harcosok"
+ tradition_garuda_warriors_desc:0 "Ennek a kultúrának a legkiemelkedőbb harcosaiból garudák lesznek, akikkel szemben elvárás, hogy mindig az utolsó leheletükig harcoljanak. Sőt, még azok is, akik egy garudát szolgálnak, meg kell, hogy haljanak - akár csatában, akár a saját kezük által - ha a vezetőjük elesik."
+
+ tradition_futuwaa_name:0 "$innovation_futuwaa$"
+ tradition_futuwaa_desc:0 "$innovation_futuwaa_desc$"
+ innovation_futuwaa:0 "Futuwaa"
+ innovation_futuwaa_desc:0 "Fiataljaink olyan csoportokbe kezdenek tömörülni, ahol kiemelt szerepet kap az erő, a harciasság és a helyes viselkedés. Ha támogatnánk ezeket a csoportosulásokat, akkor háború idején rengeteg tettrekész fiatal csatlakozna örömmel a seregeinkhez."
+
+ tradition_land_of_the_bow_name:0 "Az íjak földje"
+ tradition_land_of_the_bow_desc:0 "Hála a Nílus közelségének és a saját találékonyságuknak, a núbiaiak nemzedékeken keresztül éltek bőségben ezeken a gazdag vidékeken. Szinte pontosan ilyen hosszú ideje az íj a legfontosabb fegyverük, mellyel képesek magukat megvédeni a környező sivatagok fosztogatóitól."
+
+ tradition_desert_ribat_name:0 "Sivatagi ribatok"
+ tradition_desert_ribat_desc:0 "Ennek a kultúrának a tagjai gyakran építenek megerősített sivatagi menedékhelyeket, ahol az igazhitűek kapcsolatba léthetnek a szabad éggel és a homokkal. Ez az életmód jámbor ám rátermett sivatagi harcosokká teszi őket, akik között sok a csodatevő és a kuruzsló."
+
+ tradition_mubarizuns_name:0 "$innovation_mubarizuns$"
+ tradition_mubarizuns_desc:0 "$innovation_mubarizuns_desc$"
+ innovation_mubarizuns:0 "Mubarizun"
+ innovation_mubarizuns_desc:0 "A Rásidún hadsereg legendás harcosait követve a mi mubarizum katonáink is egyaránt rátermetten harcolnak egy formáció részeként és önállóan is hála alapos kiképzésüknek."
+
+ tradition_hussar_name:0 "$innovation_hussar_raids$"
+ tradition_hussar_desc:0 "$innovation_hussar_raids_desc$"
+ innovation_hussar_raids:1 "Konni lovasok"
+ innovation_hussar_raids_desc:1 "Konni lovasaink gyorsan és kíméletlenül csapnak le az ellenség gyenge pontjaira, hogy aztán ugyanolyan gyorsan visszahúzódjanak a biztonságba. Ha önálló regimentekbe szervezzük őket, akkor hatékonyan tudják majd az ellenséget zaklatoni egy-egy nagyobb összecsapás előtt és után."
+
+ tradition_druzhina_name:0 "$innovation_druzhina$"
+ tradition_druzhina_desc:0 "$innovation_druzhina_desc$"
+ innovation_druzhina:0 "Druzsinák"
+ innovation_druzhina_desc:0 "Termetes varég harcosok hosszú ideje szolgálnak uralkodóink testőrségében. Hála ennek a hagyománynak, viszonylag könnyen át tudjuk őket szervezni, hogy hadseregünk nehézgyalogságához csatlakozzanak."
+
+ tradition_horn_mountain_skirmishing_name:0 "$innovation_mountain_skirmishing$"
+ tradition_horn_mountain_skirmishing_desc:0 "$innovation_mountain_skirmishing_desc$"
+ innovation_mountain_skirmishing:0 "Hegyvidéki hadviselés"
+ innovation_mountain_skirmishing_desc:0 "Afrika szarvának hegyvidékei a legtöbb hadsereg számára komoly logisztikai kihívást jelentenek, ám a mi tapasztalt előcsatározóink könnyedén alkalmazkodnak ezekhez a körülményekhez és visszavonulásra kényszerítenek bármilyen betolakodót."
+
+ tradition_bush_hunting_name:0 "$innovation_bush_hunting$"
+ tradition_bush_hunting_desc:0 "$innovation_bush_hunting_desc$"
+ innovation_bush_hunting:0 "Bozót-harcosok"
+ innovation_bush_hunting_desc:0 "Bár a bozótus vidék alapvetően nehéz terep, egyben rengeteg lehetőséget is teremt azoknak, akik tudják hol keressék és hogyan használják ki azokat. Ha megfelelően felkészítjük íjászainkat a kiképzésük során erre, akkor az később nagy hasznukra lesz, amikor ilyen területen bocsátkoznak harcba az ellenséggel."
+
+ tradition_mobile_guards_name:0 "$innovation_mobile_guards$"
+ tradition_mobile_guards_desc:0 "$innovation_mobile_guards_desc$"
+ innovation_mobile_guards:0 "Védekező taktikák"
+ innovation_mobile_guards_desc:0 "Népünket korábban többször leigázták és kiűzték lakhelyéről. Bár elkeserítő, ezek az események mégis ahhoz vezettek, hogy katonáink sokkal hatékonyabban őrzik minden visszavonuló sereg utolsó sorait és sikeresen tudják csökkenteni az ilyenkor gyakran bekövetkező rajtaütések hatását."
+
+ innovation_alpine_supremacy:0 "Magaslati fennhatóság"
+ innovation_alpine_supremacy_desc:0 "Otthonunk hegyvidékei egészen más szemléletet, logisztikát és harcmodort követelnek meg katonáinktól, mint a környező síkságok. Ha sikerül tovább erősítenünk ezt a hagyományt, mi lehetünk a hegyek megkérdőjelezhetetlen urai."
+
+ innovation_sahel_horsemen:0 "Száhil lovasok"
+ innovation_sahel_horsemen_desc:0 "A Száhil övezet egy száraz, sivatagos vidék, ahol a nagy távolságokat leggyakrabban lóháton teszik meg az emberek. A száhil lovasok könnyű vértet viselnek és dobódárdákkal okoznak nagy károkat az ellenség soraiban. Gyorsaságuk mellett magabiztosan mozognak a legszárazabb, legsivatagosabb terepen is."
+
+ innovation_bamboo_bows:0 "Bambusz íj"
+ innovation_bamboo_bows_desc:0 "Az indiai gyalogság egyik legősibb hagyományos fegyvere a bambusz íj, melyet olcsó előállítani, könnyű szállítani és használni egyaránt. Mivel emellett ez számos vadásznak is a kedvenc fegyvere, így az indiai seregekben sosincs hiány a tapasztalt íjászokból."
+
+ innovation_zbrojnosh:0 "Zbrojnosh"
+ innovation_zbrojnosh_desc:0 "Otthonunk erdős hegyei és domjai egészen különleges szemléletet igényelnek, ha a hadviselésről van szó. Katonáink, a zbrojnoshok pontosan tudják, hogyan használják ki a terep adottságait és már többször bizonyították, hogy rátermett harcosok és akár egy nagyobb létszámú sereget is képesek legyőzni."
+
+ tradition_upland_skirmishing_name:0 "$innovation_upland_skirmishing$"
+ tradition_upland_skirmishing_desc:0 "$innovation_upland_skirmishing_desc$"
+ innovation_upland_skirmishing:0 "Magasföldi hadviselés"
+ innovation_upland_skirmishing_desc:0 "Az erdős szavanna dombjai generációk óta az otthonunkat jelentik. A felmenőink már megtanítottak minket arra, hogy hogyan használjuk ki ennek a terepnek az adottságait és most, hogy gyakran fosztogatók jelennek meg a határainkon, végre hasznát is vehetjük ennek a tudásnak, hogy megvédjük magunkat."
+
+ innovation_sarawit:0 "Sarawit"
+ innovation_sarawit_desc:0 "A felföldek, ahol őseink letelepedtek, egészen különleges hozzáállást igényelnek a mezőgazdasághoz. A teraszos termőföldek azonban arra is megtanítottak minket, hogy újfajta katonai taktikákat fejlesszünk ki, ami aztán a sarawit harcosaink tudnak bevetni az ellenséggel szemben."
+
+ tradition_mountain_herding_name:0 "Hegyvidéki állattartás"
+ tradition_mountain_herding_desc:0 "Ennek a kultúrának a tagjai a hűvösebb hegyek között rendezkedett be az egyébként száraz vidékeken. Ezeknek a felföldeknek a pásztorai és a földművelői egyben kitartó, erős harcosok is; szívós munkájuknak hála népük idővel virágozni kezdett magasan a sivatag felett."
+ innovation_desert_mountain_herding:0 "Sivatagos hegyvidékek hagyományai"
+ innovation_desert_mountain_herding_desc:0 "Ősidők óta kísérletezünk különböző módszerekkel, hogy jószágainkat ezen a barátságtalan vidéken minél jobban tartsuk. A túlélésért folytatott küzdelem megedzette népünket és a legszívósabb, legerősebb harcosainkból kialakult egy különleges réteg, az abudrarok."
+
+ tradition_burman_royal_army_name:0 "Királyi hadsereg"
+ tradition_burman_royal_army_desc:0 "$innovation_royal_army_tradition_desc$"
+ innovation_royal_army_tradition:0 "Királyi hadsereg hagyománya"
+ innovation_royal_army_tradition_desc:0 "Fővárosunk védelmét hosszú ideje állandó hadsereg biztosítja. Az így kinevelt szívós harcosok remekül elboldogulnak a különböző kiegészítő csapatokkal, például a harci elefántokkal."
+
+ innovation_repeating_crossbow:0 "Chu-ko-nu"
+ innovation_repeating_crossbow_desc:1 "A chu-ko-nu néven emlegetett ismétlő számszeríj valójában zseniális újítás és hála az egyszerű szerkezetnek, bárki tudja használni. Bár a lövedékek ereje és hatótávolsága nem éri el más távolsági fegyverek teljesítményét, tűzgyorsasága ezt kárpótolja, így kiválóan alkalmas egy-egy pont védelmének biztosítására."
+
+ innovation_men_at_arms:0 "Hivatásos katonák"
+ innovation_men_at_arms_desc:0 "Állandó hadsergek kiképzése és felszerelése, akik aztán az uralkodó közvetlen irányítása alatt maradnak, komoly előrelépést jelent egy központosított hatalmi rendszer kialakításához."
+
+ innovation_pole_vault:0 "Rúdugrók"
+ innovation_pole_vault_desc:0 "A rúdugrás egy egyszerű találmány, ami azonban rengeteg gyakorlást és nagy ügyességet igényel. Egy rátermett ugró képes áthajítani magát széles szakadékok és magas kövek, sőt néhány erődítmény falai felett is."
+
+ #Druzsba fordítása 2020-2022

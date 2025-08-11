@@ -1,0 +1,133 @@
+﻿l_english:
+
+# Reclaiming Britannia, by Linnéa Thimrén
+ british_isles.0001.t:0 "[reclaimer.GetCulture.GetNameNoTooltip|U] Britannia"
+ british_isles.0001.desc:0 "Túl sokáig volt nagyszerű szigetünk idegenek uralma alatt, de végre ismét a kelták kezében a birodalom! Kinézek a mezőkre és olyan, mintha hosszú évek óta most először ragyogna a nap; olyan mintha a bőség és egészség földje, Tír na nÓg, maga is üdvözölne minket. Őseink hegyei és völgyei újra a csodás [ROOT.Char.GetCulture|l] kultúra irányítása alatt állnak."
+ british_isles.0001.custom:0 "Az összes [county|El] Britannia területén"
+ british_isles.0001.a:0 "Dicsőség az ősöknek!"
+
+ british_isles.0002.desc:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('reclaimer'))|U] [reclaimer.GetName][reclaimer.Custom('HU_TIER_ENDING')|L] kikáltotta a Kelta Britannia újjászületését.\n\nÉvszázados idegen elnyomás után a Brit-szigeteket újra eredeti birtokosaik irányítják."
+ british_isles.0002.a:0 "[reclaimer.GetCulture.GetNameNoTooltip] átok szállt a vidékre..."
+ british_isles.0002.b:0 "Britannia újra a miénk!"
+
+# Restoring the Danelaw, by Linnéa Thimrén
+ british_isles.1001.t:0 "A helyreállított törvények"
+ british_isles.1001.desc:0 "Hála nekem, Danelaw királysága újjászületett; ezt a vidéket újra [restorer.GetCulture.GetName|l] törvények szerint fogják irányítani!\n\nOlyan legendás, egykorvolt bajnokok nyomdokaiban járok, Guðrum és Véresbárdú Erik és [restorer.GetFaith.WarGodName] nevére esküszöm, nem fogom hagyni, hogy a királyság újra az angolszászok kezére kerüljön!"
+ british_isles.1001.a:0 "Új korszak kezdődik ma!"
+
+ british_isles.1002.t:0 "Danelaw királysága"
+ british_isles.1002.desc_same_culture:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('restorer'))|U] [restorer.GetName][restorer.Custom('HU_TIER_ENDING')|L] végül elérte célját, hála neki Danelaw királysága újjászületett! A nagy sziget egy része újra [restorer.GetCulture.GetCollectiveNounNoTooltip] irányítása alatt áll."
+ british_isles.1002.desc:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('restorer'))|U] [restorer.GetName][restorer.Custom('HU_TIER_ENDING')|L] és hitvány fosztogatói sikeresen elfoglalták a nagy sziget egy részét és kikiáltották Danelaw királyságának újjászületését.\n\nAz csak idővel fog kiderülni, hogy ezúttal tovább marad-e Anglia [restorer.GetCulture.GetCollectiveNounNoTooltip] irányítása alatt, mint a korábbi kísérletek alkalmával..."
+ british_isles.1002.a:0 "[restorer.GetCulture.GetNameNoTooltip] átok szállt a vidékre."
+ british_isles.1002.b:0 "Győzelem [restorer.GetCulture.GetCultureHead.Custom('HU_Culture_Character_A_AZ')|l] [restorer.GetCulture.GetCollectiveNounNoTooltip] számára!"
+ british_isles.1002.c:0 "Hm, [restorer.GetCulture.GetCollectiveNounNoTooltip]? Én is közéjük tartozom mostantól!"
+
+# Embrace English Culture, by Linnéa Thimrén
+ british_isles.2001.t:0 "Többé nem [embracer_former_culture.GetNameNoTooltip|l]"
+ british_isles.2001.desc:0 "Már rég elmúlt az az idő, amikor mi, [embracer.GetCulture.GetCollectiveNounNoTooltip|l] Franciországot az otthonunknak tekintettük. A gyermekeink itt születtek és itt élnek a szászok között. Számukra Normandia csak egy távoli, elmosódott kép Britannai partjain túl.\n\nMiközben lassan felvettük a helyi szokásokat, aközben népünk hagyományai is elterjedtek a szász földeken. A kettő keverékéből pedig megszületett egy új, független angol öntudat."
+ british_isles.2001.a:0 "Éljenek soká az angolok!"
+
+ british_isles.2002.desc:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('embracer'))|U] [embracer.GetName][embracer.Custom('HU_TIER_ENDING')|L] — sőt, egész családja és a hűbéresei is — Albion hívó szavára hallgatva felvették az angol kultúrát."
+ british_isles.2002.a:0 "Csak idő kérdése volt."
+ british_isles.2002.b:0 "Árulók!"
+
+# Request Laudabiliter, by Flavio Verna
+ british_isles.3001.t:0 "Dicsérettel kinyilatkozzuk,"
+ british_isles.3001.desc:0 "Szándékod, hogy az anyaszentegyház óvó szeretetét és isteni birodalmát kiterjeszd Írország barbár törzseire is, igaz és jámbor. Eképpen a római katolikus egyház felszólít, hogy az Úr akaratának megfelelően foglald el, vedd irányításod alá a szigetet.\n\nHa valamilyen szerencsétlenség révén nem érnéd meg a szent kampány győzedelmes befejeztét, akkor az égi küldetés jogos örökösödre száll. Legyen ez a jámbor [scoped_ruler.GetHouse.GetBaseNameNoTooltip]-ház feladata az idők végezetéig, vagy amíg az isteni akarat beteljesül és Írország egésze [scoped_ruler.GetCulture.GetNameNoTooltip|l] alatt nem áll."
+ british_isles.3001.a:0 "Készüljön a flotta!"
+ british_isles.3002.t:0 "Igény Írországra"
+ british_isles.3002.desc.irish:0 "Őszentsége [scoped_pope.GetFirstName] pápa, Jézus Krisztus földi helytartója és Szent Péter égi trónjának örököse úgy határozott, hogy [scoped_ruler.GetFullName][scoped_ruler.Custom('HU_TIER_ENDING')|L] isteni akarattól fogva Eire és benne az összes törzs uralkodója.\n\nBármely ír méltóság, aki dacolni merne a pápai parancsolattal és nem lenne hajlandó alávetni magát annak, az [scoped_ruler.GetTitledFirstName][scoped_ruler.Custom('HU_SHORT_TIER_ENDING')|L] személyével, annak [scoped_ruler.GetCulture.GetName|l] seregeivel, sőt magával a Mindenhatóval kerül konfliktusba."
+ british_isles.3002.a:0 "Majd még meglátjuk!"
+ british_isles.3002.b:0 "Értem..."
+
+# Refound Dumnonia, by Ewan Cowhig Croft
+ british_isles.4001.t:0 "A [founder.GetPrimaryTitle.GetAdjectiveNoTooltip] királyság újjászületett"
+ british_isles.4001.desc:0 "[founder.GetPrimaryTitle.GetNameNoTierNoTooltip] nem bánik kesztyűs kézzel a betolakodókkal, jöjjenek azok bárhonnan is. Évszázadokon keresztül küzdöttünk ellenük, harcoltunk, hogy visszaszerezzük az otthonunkat. Ravaszságomnak és rátermettségemnek hála, sikerült visszaszereznem az ősi Dumnonia földjeit, ezzel újra megalapítva [founder.GetPrimaryTitle.GetNameNoTierNoTooltip] királyságát.\n\nAz idegeneket visszaszorítottuk, a régi Britannia pusztulását túléltük és most itt állunk, erősen, készen, hogy szembeszálljunk bármivel, amit [founder.GetFaith.DevilName] ellenünk próbálna küldeni. Bármi is történjék [founder.GetPrimaryTitle.GetNameNoTierNoTooltip] élni fog!"
+ british_isles.4001.a:0 "Corineus büszke mása lettem!"
+ british_isles.4001.b:0 "Egyedül a királyságom cíem számít."
+ british_isles.4002.desc:0 "Évszázados küzdelmek lezárásaként [founder.GetFullName][founder.Custom('HU_TIER_ENDING')|L] sikerrel szorította vissza a sziget idegen hódítóit és élesztette fel Dumnonia ősi királyságát, melyet a helyiek [founder.GetPrimaryTitle.GetNameNoTier] néven emlegetnek.\n\nBár valószínűtlen, hogy a Brit-szigetek más méltóságai el fogják tűrni ezt az újonnan kikiáltott államot az ősi jogok alapján sajátjuknak vélt földeken, [founder.GetCulture.GetCultureHead.Custom('HU_Culture_Character_A_AZ')|l] [founder.GetPrimaryTitle.GetAdjective|l] már sokkal nagyobb betolakodó seregeket is visszavert, mint amit ebben a korban bárki képes lenne kiállítani. Ettől függetlenül, ők bölcsen már készülnek a kegyetlen ellen hadjáratok visszaverésére..."
+ british_isles.4002.a:0 "Onen hag oll! (Mindenki!)"
+ british_isles.4002.b:1 "Vissza fogjuk őket szórítani Land's Endig."
+ british_isles.4002.c:0 "Kis királyságok alakulnak és pusztulnak bármikor."
+
+
+ british_isles.1011.t:0 "Egy hihetetlen alku"
+ british_isles.1011.nord:0 "Anglia egy nehezen irányítható, ám csábítóan termékeny vidék — a telek enyhék, a nyarak esősek; tökéletes otthon hódító telepesek és harcosok számára.\n\nÁm a versengés a többi északi méltósággal valamint a helyi uralkodókkal évről évre egyre kiélezettebb. Mindnyájan igyekszünk biztosan megvetni a lábunkat a szigeten, foggal körömmel kiharcolni magunknak saját birtokainkat, egy saját kiskirályságot. De eddig egyikünk sem volt képes valódi győzelmet aratni a többiek felett"
+ british_isles.1011.brit:0 "Az északi fosztogatók évről évre egyre több kárt okoznak. Egyre több telepesük érkezik, egyre távolabb fosztogatnak partjaink mentén és mindeközben a papság egyre több tagját mészárolják le.\n\nDe még ennek ellenére sem sikerül szövetségre lépnünk az idegen fenyegetéssel szemben. Az északi hódítók és az angolszász méltóságok keserű büszkesége mellett nehéz elképzelni, hogy valaha is lesz egész Angliának királya."
+ british_isles.1011.outro:0 "\n\nEllenségem, [ntd_recipient.GetTitledFirstName][ntd_recipient.Custom('HU_SHORT_TIER_ENDING')|L] egyben a legfontosabb riválisom is, hogy ennek a vidéknek az ura legyen. Ha rá tudnám venni, hogy #EMP felosszuk#! az országot, ahelyett, hogy versengünk az irányításáért, akkor kevesen tudnának szembe szállni közös akaratunkkal..."
+ british_isles.1011.a:0 "Hmm. Menjen neki a levél!"
+ british_isles.1011.a.tt:0 ""
+ british_isles.1011.b:0 "Egy levél és egy baráti kézfogás"
+ british_isles.1011.b.above_applies.tt:0 "#BOL Az előző megállapodás minden feltétele érvényes#!"
+ british_isles.1011.b.offer_faith.tt:0 "Azt is felajánlod, hogy segítesz neki áttérni a [Concept('faith','vallásodra')|E] és hogy [Concept('friends','barátokká')|E] váltok"
+ british_isles.1011.c:0 "A diplomácia a gyávák fegyvere!"
+ british_isles.1011.c.tt:0 ""
+
+ british_isles.1021.t:0 "$british_isles.1011.t$"
+ british_isles.1021.intro:0 "[ntd_actor.GetTitledFirstName][ntd_actor.Custom('HU_SHORT_TIER_ENDING')|L] talán a legfontosabb riválisom, hogy Anglia vidékeinek ura legyen.\n\nÍgy a saját kezével írott és a pecsétjével lezárt levél, amit kaptam tőle, valószínűleg a legutolsó dolog, amire számítottam, hogy megtörténik ma.\n\n"
+ british_isles.1021.nord:0 "Legnagyobb ellenségem felajánlotta, hogy elismerné, sőt támogatná egy önálló skandináv állam, egy királyság létrehozását a Brit-szigeteken, melynek rangja megegyezne az övével. Ezeken a földenek én és a népem más tagjai uralkodnának az #EMP általam#! diktált törvények szerint."
+ british_isles.1021.brit:0 "Legnagyobb ellenségem felajánlotta, hogy elismerne Anglia uralkodójaként, feltéve, hogy cserébe támogatom az általa birtokolt területeken egy önálló skandináv állam kikiáltását, melynek rangja megegyezne az enyémmel."
+ british_isles.1021.outro:0 "\n\nBe kell vallanom, hogy a gondolat, hogy egy királyi korona kerül a fejemre kifejezetten... érdekes."
+ british_isles.1021.a:0 "Úgy érted egy korona, amit senki nem vonhat kétségbe?"
+ british_isles.1021.a.accepted:0 "Az alku megköttetett"
+ british_isles.1021.a.accepted.tt:0 "[ntd_recipient.GetTitledFirstNameNoTooltip][ntd_recipient.Custom('HU_SHORT_TIER_ENDING')] és Te felosztjátok a királyságot egymás közt"
+ british_isles.1021.b:0 "Talán... talán #EMP tényleg#! itt az ideje változtassunk..."
+ british_isles.1021.b.above_applies.tt:0 "$british_isles.1011.b.above_applies.tt$"
+ british_isles.1021.b.accepted.critical:0 "Az alku #EMP és#! a barátság is megköttetett"
+ british_isles.1021.b.accepted.critical.tt:0 "$british_isles.1021.a.accepted.tt$"
+ british_isles.1021.c:0 "Micsoda ostobaság! Most láhatja az egész világ, milyen gyáva!"
+ british_isles.1021.c.rejected:0 "Az alku elutasíttatott"
+ british_isles.1021.c.rejected.tt:0 "Az egész világ megismerte hitványságodat"
+ british_isles.1021.invalidation.t:0 "Az általad javasolt alku többé nem érvényes"
+ british_isles.1021.invalidation.tt:0 "A 'Döntések-ablakon' keresztül újra próbálkozhatsz vele"
+
+ negotiate_the_danelaw_each_way_effect.accepted:0 "Ha az alku megköttetik"
+ negotiate_the_danelaw_each-way_effect.rejected:0 "Ha az alku elutasíttatik"
+ negotiate_the_danelaw_accept_effect.partition_active.tt:0 "$k_england$ és $k_danelaw_article$$k_danelaw$ új határait a [de_jure_partitioned|El] során kijelölik"
+ negotiate_the_danelaw_accept_effect.de_jure_holdings_recognised.tt:0 "Minden $k_england_adj$ [duchy|El], melynek területén [ntd_nord.GetTitledFirstName][ntd_nord.Custom('HU_SHORT_TIER_ENDING')|L] akár egyetlen [Concept('county','grófságot')|E] is birtokol, $k_danelaw_article$$k_danelaw$ [de_jure|El] részévé válik "
+ negotiate_the_danelaw_accept_effect.independent_holdings_recognised.tt:0 "Minden független $k_england_adj$ [duchy|El], melynek [Concept('ruler','birtokosa')|E] az $north_germanic_group$-[Concept('culture','kultúrcsaládhoz')|E] vagy egy $germanic_religion_adherent$ [Concept('faith','felekezethez')|E] tartozik, $k_danelaw_article$$k_danelaw$ [de_jure|El] részévé válik"
+ negotiate_the_danelaw_accept_effect.riled_independents_list:0 "Minden független méltóság $k_england$ területén"
+ TRUCE_SIGNED_PARTITION:1 "\nA királyság felosztásának részeként fegyverszünet köttettik\n\n"
+
+ resolve_danelaw_partition_effect.adjust_de_jures.tt:0 "$k_danelaw_article|U$$k_danelaw$ minden [de_jure|El] része, a [Concept('de_jure_drift_drifted','de jure átrendeződés')|E] eredményeként Angliához tartozik"
+ resolve_danelaw_partition_effect.coa_changed.tt:0 "$k_england$ $k_danelaw_article$$k_danelaw$ címerét fogja használni"
+ resolve_danelaw_partition_effect.all_claimants:0 "Minden címkövetelő"
+
+ formalise_the_daneland_effect.partition_status.tt:0 "Többé senki nem gondolja, hogy $k_england$ és $k_danelaw_article$$k_danelaw$ a [de_jure_partitioned|El] miatt kapcsolatban állnának egymással "
+ formalise_the_daneland_effect.adjust_de_jures.tt:0 "$k_danelaw_article|U$$k_danelaw$ minden [de_jure|El] része a [Concept('de_jure_drift_drifted','de jure átrendeződés')|E] eredményeként Danelandhoz tartozik "
+ formalise_the_daneland_effect.all_claimants:0 "Minden címkövetelő"
+
+ british_isles.1022.t:0 "$british_isles.1011.t$"
+ british_isles.1022.desc:0 "Hogy biztosítsák saját személyes hatalmukat, úgy tűnik, hogy [ntd_actor.GetTitledFirstName][ntd_actor.Custom('HU_SHORT_TIER_ENDING')|L] és [ntd_recipient.GetTitledFirstName][ntd_recipient.Custom('HU_SHORT_TIER_ENDING')|L] ördögi alkut kötöttek, melyben felosztották egymás között Anglia királyságát!\n\nEttől kezdve minden olyan terület, mely skandináv méltóságok uralkodása alatt áll $k_danelaw_article$$k_danelaw$ királyságához fog tartozni, míg az összes többi grófság elismerten Angliához."
+ british_isles.1022.a:0 "Micsoda arcátlan elárulása ez saját népüknek?"
+ british_isles.1022.a.tt:0 "$k_england$ és $k_danelaw_article$$k_danelaw$ új [Concept('de_jure_partitioned','de jure')|E] határai ki lesznek jelölve"
+
+ british_isles.1051.t:0 "Egyesített [partition_winner.GetTierAsNameNoTooltip|l]"
+ british_isles.1051.desc:0 "Elérkezett a nap, amikor senki nem vonhatja kétségbe, hogy én vagyok [england.GetNameNoTierNoTooltip] igazi [victor.GetTitleAsNameNoTooltip][victor.Custom('HU_TIER_ENDING')]. Most hogy a másik, hamis királyság már nem jelent akadályt, szinte biztos lehetek benne, hamarosan én leszek az Brit-szigetek legjelentősebb uralkodója."
+ british_isles.1051.a:0 "Egy királyság, egy [victor.GetTitleAsNameNoTooltip|l]!"
+ british_isles.1051.a.tt:0 "$k_england$ and $k_danelaw_article$$k_danelaw$ [Concept('de_jure_partition','de jure felosztása')|E] ezzel véget ért"
+
+ british_isles.1052.t:0 "$british_isles.1051.t$"
+ british_isles.1052.desc:0 "[loser.GetFaith.FateGodName|U] gonosz módon elbánt ma velem és győzelemre vezette [victor.GetTitledFirstName][victor.Custom('HU_SHORT_TIER_ENDING')|L] seregeit az Angliáért vívott csatában.\n\nBár többé nem követelhetem magamnak a földeket, melyeket egykor uraltam, de addig ez az ügy nem zárult le, míg egyetlen leszármazottamban is elég erő van, hogy kardot ragadjon érte."
+ british_isles.1052.a:0 "#EMP Lesz#! még ezért elszámolás!"
+ british_isles.1052.a.tt:0 "$british_isles.1051.a.tt$"
+
+ british_isles.1053.t:0 "$british_isles.1051.t$"
+ british_isles.1053.desc:0 "A közelmúlt történései miatt [victor.GetTitledFirstName][victor.Custom('HU_SHORT_TIER_ENDING')|L] az egyetlen komolyan vehető uralkodó, aki magának követelheti Anglia trónját. Bár egyelőre nem mindenki hajt fejet önként a diadalmas méltóságnak, de legalább azt kijelenthetjük, hogy elméletben Anglia újra egyesült."
+ british_isles.1053.a:0 "Végre stabilitás lesz Angliában?"
+ british_isles.1053.a.tt:0 "$british_isles.1051.a.tt$"
+
+ british_isles.1061.t:0 "A királyság új törvényei"
+ british_isles.1061.desc:0 "Sok-sok év telt el azóta, hogy az első északiak megérkeztek ezekre a termékeny partokra. Az azóta eltelt időben bőségesen volt vérontás, erőszak és ellenségeskedés, de ezzel együtt kereskedés, fejlődés és alkalmazkodás is.\n\nAz egykori telepesek leszármazottai már nem igazi skandinávok, ahogy az eredeti lakosok sem ugyanazok az angolszászok, akikkel a legkorábbi hódítók találkoztak.\n\nNehéz lenne megmondani, hogy kik is vagyunk mi együt valójában.\n\nAz viszont bizonyos, hogy egyszerre vagyunk az összes felmenőnk minden tette és szokása — legyen az jó vagy rossz — és hogy mostantól közös a jövőnk és közös az otthonunk: $k_daneland$."
+ british_isles.1061.a:0 "Közösen fogjuk írni a jövőnket!"
+
+ british_isles.1062.t:0 "$british_isles.1061.t$"
+ british_isles.1062.desc:0 "Az a korcs! Az a nyomorult! az [founder.Custom('InsultAdjective')], az [founder.Custom('InsultAdjective')] #EMP az [founder.Custom('InsultNoun')]!#!\n\nBár $k_england$ és $k_danelaw_article$$k_danelaw$ királyságai túl léteztek párhuzamosan, mégis #EMP mindenki#! tudta, hogy egy napon újra fognak egyesülni.\n\nEgészen máig.\n\nEgy eltúlzott, dagályos ceremónia keretében [founder.GetTitledFirstName][founder.Custom('HU_SHORT_TIER_ENDING')|L] hivatalosan is lemondott mindenfajta követeléséről Anglia királyságával kapcsolatban, ám ezzel együtt annak a reményét is megszüntette, hogy királyságomat valaha is könnyedén újra lehetne egyesíteni $k_danelaw_article$$k_danelaw$-val!"
+ british_isles.1062.a:0 "A föld, amin uralkodik valamikor $k_england_adj$ része vol, és az is #EMP lesz#! egyszer újra."
+
+ british_isles.1063.t:0 "$british_isles.1061.t$"
+ british_isles.1063.desc:0 "$k_england$ földjein éveken keresztül [england.GetTitledFirstName][england.Custom('HU_SHORT_TIER_ENDING')|L] és [founder.GetTitledFirstName][founder.Custom('HU_SHORT_TIER_ENDING')|L] osztozkodtak. Bár elfogadták és elismerték egymást azonos rangú uralkodóként, kimondatlanul mindenki tudta, hogy mindkét méltóság célja a másik elpusztítása, hogy így egyesíthesse újjá $k_england$ királyságát.\n\nÍgy volt ez egészen eddig.\n\n[founder.GetTitledFirstNameNoTooltip][founder.Custom('HU_SHORT_TIER_ENDING')] nagy horderejű kijelentést tett, melyben a világ tudomására hozta, hogy lemond mindenfajta követeléséről Anglia királyságával kapcsolatban, és hogy mostantól egy teljesen független és önálló birodalom uralkodója."
+ british_isles.1063.a:0 "Talán innentől kicsit békésebb lesz a vidék..."
+ british_isles.1063.a.tt:0 "$british_isles.1051.a.tt$"
+
+ #Druzsba fordítása 2020-2022

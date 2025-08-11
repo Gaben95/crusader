@@ -1,0 +1,44 @@
+﻿l_english:
+ pilgrimage_sympathetic_towards_faiths_modifier:0 "Megértő a hitetlenekkel"
+ pilgrimage_disdainful_towards_faiths_modifier:0 "Megveti a hitetleneket"
+
+ pilgrimage_foreign_guards_modifier:0 "Idegen őrök"
+ pilgrimage_foreign_guards_modifier_desc:1 "Ez a karakter távoli, idegen vidékek népei közül bérelt fel magának személyes testőröket"
+
+ pilgrimage_divine_protection_modifier:0 "Égi védelem"
+ pilgrimage_divine_protection_modifier_desc:1 "Ez a karakter szinte minden védelem nélkül mégis biztonságosan szelt át idegen vidékeket"
+
+ new_pilgrimage_companions_modifier:0 "Változatos utazótársak"
+ new_pilgrimage_companions_modifier_desc:1 "Ez a karakter rengetegféle emberrel utazott együtt a zarándoklata alatt"
+
+ pilgrimage_completely_lost_modifier:0 "Elveszett"
+ pilgrimage_completely_lost_modifier_desc:1 "Ez a karakter teljesen elveszett a zarándoklata alatt"
+
+ showy_about_pilgrimage_modifier:0 "Színpadias zarándoklat"
+ showy_about_pilgrimage_modifier_desc:1 "Ez a karakter gondoskodott róla, hogy mindenki tudja, mennyire áhitatos volt a zarándoklata"
+
+ pilgrimage_worldly_modifier:0 "Világi zarándoklat"
+ pilgrimage_worldly_modifier_desc:1 "Ez a karakter sokat tanult a világ dolgairól a zarándoklata során"
+
+ dedicated_to_pilgrimage_modifier:1 "Elszánt zarándok"
+
+ hajj_halq_modifier:0 "Halq"
+ hajj_halq_modifier_desc:0 "Ennek a karakternek a fejé kopaszra borotválták, mely annak jele, hogy nemrégiben járta végig a Haddzst."
+
+ pilgrimage_armed_pilgrimages_modifier:0 "Elszánt zarándok"
+ pilgrimage_armed_pilgrimages_modifier_desc:0 "Ez a karakter úgy volt zarándoklaton, hogy közben vallásának egyik központi eleme a [GetFaithDoctrine('tenet_armed_pilgrimages').GetBaseName|l] [core_tenet|El]."
+ pilgrimage_mendicant_preachers_modifier:0 "A szegénység útja"
+ pilgrimage_mendicant_preachers_modifier_desc:0 "Ez a karakter úgy volt zarándoklaton, hogy közben a vallásának egyik központi eleme a [GetFaithDoctrine('tenet_mendicant_preachers').GetBaseName|l] [core_tenet|El]."
+ pilgrimage_pentarchy_modifier:0 "Püspökök székhelye"
+ pilgrimage_pentarchy_modifier_desc:0 "Ez a karakter úgy volt zarándoklaton, hogy közben a vallásának egyik központi eleme a [GetFaithDoctrine('tenet_pentarchy').GetBaseName|l] [core_tenet|El]."
+ pilgrimage_struggle_submission_modifier:0 "Az önkéntes alávetettség jele"
+ pilgrimage_struggle_submission_modifier_desc:0 "Ez a karakter úgy volt zarándoklaton, hogy közben a vallásának egyik központi eleme a [GetFaithDoctrine('tenet_struggle_submission').GetBaseName|l] [core_tenet|El]."
+ pilgrimage_ancestor_worship_modifier:0 "Az ősök nyomában"
+ pilgrimage_ancestor_worship_modifier_desc:0 "Ez a karakter úgy volt zarándoklaton, hogy közben a vallásának egyik központi eleme az [GetFaithDoctrine('tenet_ancestor_worship').GetBaseName] [core_tenet|El]."
+
+ pilgrimage_religious_reflections_modifier:0 "Egy kuruzslóval találkozott"
+
+ pilgrimage_rest_and_good_health_modifier:0 "Pihentető utazás"
+ pilgrimage_rest_and_good_health_modifier_desc:0 "Ez a karakter nagyon nem erőlteti meg magát az utazás alatt."
+
+ #Druzsba fordítása 2020-2022

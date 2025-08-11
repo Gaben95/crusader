@@ -1,0 +1,311 @@
+﻿l_english:
+ witch.1001.message:0 "Beavatás a feketemágiába"
+ child_witch_conversion_success_effect.desc:0 "[child.GetFirstNameNoTooltip] elköteleződik"
+ child_witch_conversion_failure_effect.desc:0 "[child.GetFirstNameNoTooltip] bizonytalan marad"
+ child_witch_conversion_critical_failure_effect.desc:0 "[child.GetFirstNameNoTooltip] felfedi a titkomat"
+ child_witch_conversion_critical_failure_effect.liege.desc:0 "[child.GetFirstNameNoTooltip] felfedi a gyámja titkát"
+
+ witch.1002.t:0 "A fogékony időszak"
+ witch.1002.desc:0 "[child.Custom2('MyCharacterIntroduction', ROOT.Char)|U] a gyermekkor és a felnőtté válás határán lebeg. Hála nekem, eleget tud, hogy megértse az igazságot, és még elég fiatal, hogy nyitott legyen befogadni azt. Ha azt szeretném, hogy [ROOT.Char.GetFaith.WitchGodName] szolgálatába álljon, akkor most kell cselekednem."
+ witch.1002.a:0 "Meg kell ismernie [ROOT.Char.GetFaith.WitchGodName] tanításait."
+ witch.1002.b:0 "[child.GetFirstNameNoTooltip] egy veszett ügy."
+
+ witch.1003.t:0 "Rejtett tudás"
+ witch.1003.desc:0 "Vannak bizonyos dolgok, amikről soha senki más nem beszélt velem csak [guardian.Custom2('MyCharacterIntroduction', ROOT.Char)]. Egyszer sem időzött el sokáig egyik ilyen témán sem, én pedig jobbnak láttam, nem kérdezősködni feleslegesen.\n\nAzonban a mai este más, mint az eddigiek, érzem. Amikor leülünk olvasni, óvatosan felteszi nekem a kérdést, hogy van-e olyan téma, ami különösen érdekel..."
+ witch.1003.a:0 "Igen, mondj el mindent! Kérlek!"
+ witch.1003.b:0 "Nem, azt hiszem, nincs..."
+ witch.1003.c:0 "Ez istenkáromlás!"
+
+ witch.2001.t:1 "$convert_to_witch$ — Eljött az idő"
+ witch.2001.start.desc:0 "Bár megtettem minden tőlem telhetetőt, hogy felkészítsem rá, mégsem kényszeríthetem, [target.GetFirstName] maga kell, hogy rájöjjön az igazságra."
+ witch.2001.secrecy.desc:0 "[owner.GetFaith.WitchGodName|U] támogatásáért imádkozom, és reménykedek benne, hogy [target.GetFirstNameNoTooltip] érdeklődését felkeltették az ártatlan beszélgetéseink és a szent szövegek, amiket a hálószbájában hagytam neki."
+ witch.2001.no_secrecy.desc:0 "[owner.GetFaith.WitchGodName|U] támogatásáért imádkozom, és reménykedek benne, hogy [target.GetFirstNameNoTooltip] érdeklődését felkeltették hosszú beszélgetéseink és a szent szövegek, amiket neki adtam."
+ witch.2001.end.desc:0 "\n\nMost pedig felkeresem és meghívom [owner.GetFaith.WitchGodName] közösségébe — vagy végleg felhagyok a tervemmel."
+ witch.2001.a:0 "Megérdemli, hogy maga döntsön."
+ witch.2001.b1:0 "Túlságosan kockázatos lenne."
+ witch.2001.b2:0 "[target.GetFirstNameNoTooltip] még nem áll készen."
+ witch.2001.a.tt:1 "Az eredeti tervednek megfelelően kísérletet teszel arra, hogy [target.GetShortUIName]#high [target.Custom('HU_SHORT_TIER_ENDING')|L]#! [owner.GetFaith.WitchGodName] kövőjévé váljon."
+
+ witch.2002.t:0 "[owner.GetFaith.WitchGodName|U] szolgája"
+ witch.2002.start.desc:0 "Mikor kinyitom a szemem a sötétben, azonnal valami baljós érzés fog el. Valaki figyel?\n\n — Készen állsz, hogy kebledre öleld az igazságot, [ROOT.Char.GetFirstNameNoTooltip]?"
+ witch.2002.discovery.desc:0 "Rögtön megismerem a hangot. [owner.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] az."
+ witch.2002.no_discovery.desc:0 "Felülök, rögtön teljesen éber vagyok. Próbálok körbenézni és kideríteni az ismeretlen hang forrását, de csak árnyékokat látok körbe."
+ witch.2002.end.desc:0 "\n\n — [owner.GetFaith.WitchGodName|U] áldását adja rád, gyermek. Elfogadod?"
+ witch.2002.a:0 "Teljes szívemből!"
+ witch.2002.b:0 "Hallani sem akarok róla! Takarodj, démon!"
+ witch.2002.c:0 "A világ meg fogja ismerni bűnödet, [owner.GetFirstNameNoTooltip]!"
+
+ witch.2003.t:1 "$convert_to_witch$ — Egy új novícius"
+ witch.2003.desc:0 "Miközben egy rövid imát mormolok [owner.GetFaith.WitchGodName] tiszteletére, [target.GetFirstName] alvó alakját figyelem. Ahogy az utolsó suttógó szavak elhagyják az ajkamat, ébredezni kezd, mintha öntudatlanul ezt a pillanatot várta volna.\n\nMikor az árnyékból kilépve felajánlom neki [owner.GetFaith.WitchGodName] áldását, [target.GetFirstNameNoTooltip] szemében nincs félelem vagy tétovázás. Nem, helyette lelkes és őszinte beleegyezéssel fogadja a lehetőséget."
+
+ witch.2003.a:0 "Légy üdvözölve a közösségünkben, testvérem."
+ witch.2003.b:0 "Végre felfedhetem előtte a valódi énemet."
+ witch.2003.b.tt:0 "[target.GetShortUIName|U]#high [target.Custom('HU_SHORT_TIER_ENDING')|L]#! csak akkor vehet részt egy Nagyszertartáson, ha ismeri a [Concept('secret','titkodat')|E]"
+ witch.2003.c:0 "Egyedül kell boldogulnia neki."
+
+ witch.2003.message:0 "A mágus felfedi magát előttem"
+
+ witch.2004.t:1 "$convert_to_witch$ — Egy tudatlan elme és egy fagyos szív"
+ witch.2004.start.desc:0 "[target.GetFirstName] megébred miközben bemászok az ablakán. — Ki van ott? — kérdezi bizonytalan hangon.\n\n — A nevem egyáltalán nem fontos — felelek neki. — [owner.GetFaith.WitchGodName|U] szolgálatában vagyok itt.\n\n"
+ witch.2004.discovered.desc:0 "[target.GetFirstNameNoTooltip] hunyorogva néz rám. — [ROOT.Char.GetFirstNameNoTooltip], te vagy az? '[owner.GetFaith.WitchGodName|U]'? Mi ez az őrültség?!"
+ witch.2004.not_discovered.desc:0 "[target.GetFirstNameNoTooltip] sietve kipattan az ágyból és keresni kezd valamit az éjjeliszekrényén. Valószínűleg nem valami jót. — Hallani sem akarok a hazugságaidról. Takarodj, démon! — kiáltja [target.GetFirstNameNoTooltip], én pedig azonnal menekülőre fogom."
+ witch.2004.a:0 "Elnézést kérek, rossz hálószoba!"
+
+ witch.2005.end.desc:0 " — [ROOT.Char.GetFirstNameNoTooltip], te vagy az? '[owner.GetFaith.WitchGodName|U]'? [target.GetLiege.Custom2('MyCharacterIntroduction', target)|U] hallani fog az istenkáromlásodról!"
+ witch.2005.a:0 "Kérlek, félreérted az egészet!"
+ witch.2005.a.tt:0 "Valójában, lehetséges, hogy #EMP pontosan#! érti az egészet..."
+
+ witch.2006.t:0 "$convert_to_witch$ — A ráismerés"
+ witch.2006.desc:0 "Miközben bemászom az ablakán, hogy [owner.GetFaith.WitchGodName] által rám bízott küldetésemet teljesítsem, azt veszem észre, hogy [target.Custom2('MyCharacterIntroduction', ROOT.Char)] nincs az ágyában. Vajon hol leh...\n\n — Ki az?!\n\nA hang forrása felé fordulok és legnagyobb meglepetésemre [target.GetTitledFirstName] alakját látom magam előtt, amint egy a padlóra vésett pentagram fölé görnyed."
+ witch.2006.a:0 "Oh, hogy te már...! Nos, üdvözöllek, testvérem!"
+
+ witch.2007.t:0 "A rejtőzködő szövetséges"
+ witch.2007.desc:0 "[owner.GetFaith.WitchGodName|U] éjszakai rituáléjának közepén járok, amikor egy váratlan zajra leszek figyelmes magam mögött. Ki lehet az? Egy rabló? Egy látogató? Egy bérgyilkos?!\n\nAhogy hirtelen körbefordulok szemtől szemben találom magam a hivatlan vendéggel, aki nem más mint [owner.Custom2('MyCharacterIntroduction', ROOT.Char)] éjfekete köpenybe öltözve, rajta [owner.GetFaith.WitchGodName] semmi mással össze nem téveszthető jelképével — ez az új tagok beavatásánál ez a szokásos öltözet."
+ witch.2007.a:1 "Erre nem lesz szükség, #EMP testvérem#!!"
+
+ witch.2010.t:1 "$convert_to_witchcraft_key$ — Valaki hallgatózott"
+ witch.talk.2010:1 "[target.GetFirstName] és én órákon keresztül beszélgetünk [owner.GetFaith.WitchGodName] lényéről és tanításairól. Ahogy lassan pirkad és az ég alján megjelennek a felkelő nap fényei, úgy mi is elbúcsúzunk egymástól."
+ witch.leave.2010:0 "Miután [target.GetFirstName] megismerkedett [ROOT.Char.GetFaith.WitchGodName] bölcseségének alapjaival és megkapta a saját grimoárját, készülök, hogy távozzak."
+ witch.end.2010:0 "\n\nAhogy kinyitom a hálószoba ajtaját, sebesen távolodó lépések hangját hallom a folyósó másik végéből. Talán valaki hallgatózott végig?"
+ witch.2010.a:0 "[ROOT.Char.GetFaith.HighGodName] legyen átkozott!"
+ witch.2010.a.tt:1 "Valaki tudomást szerzett a [Concept('secret','titkodról')|E]"
+ witch.2010.message:0 "Felfedezett titok"
+
+ convert_to_witchcraft_key:0 "Megismertetés a feketemágiával"
+ convert_to_witchcraft_interaction:1 "$convert_to_witchcraft_key$ #weak (cselszövés)#!"
+ convert_to_witchcraft_interaction_desc:0 "Kísérletet teszel, hogy megismertesd [recipient.GetShortUINameNoTooltip]#high [recipient.Custom('HU_SHORT_TIER_ENDING_T')]#! [actor.GetFaith.WitchGodName] tanításaival"
+ convert_to_witchcraft:2 "$convert_to_witchcraft_key$"
+ convert_to_witchcraft_desc:0 "Rajtam keresztül [SCHEME.GetTarget.GetShortUINameNoTooltip]#high [recipient.Custom('HU_SHORT_TIER_ENDING')]#! meg fog ismerkedni [SCHEME.GetOwner.GetFaith.WitchGodName] tanításaival és a saját magában rejlő valódi lehetőségekkel."
+ convert_to_witchcraft_desc_general:0 "A célpont rajtad keresztül megismerkedik a feketemágiával és benne rejlő valódi lehetőségekkel."
+ convert_to_witchcraft_action:0 "Megismertetés"
+ convert_to_witchcraft_interaction_notification:0 "Megismertetés a feketemágiával"
+ convert_to_witchcraft_scheme_invalidated_title:0 "@scheme_icon! A 'megismertetés a feketemágiával' cselszövés véget ér"
+ convert_to_witchcraft_general_desc:1 "Egy cselszövés, mely során a célpontot megismertetik a feketemágiával abban a reményben, hogy a menedék létszáma növekedjen."
+
+
+ ### REVEAL AS WITCH INTERACTION ###
+ reveal_as_witch_interaction:0 "Felfeded mágus mivoltod"
+ reveal_as_witch_interaction_desc:0 "Egy hozzád hasonló [GetTrait('witch').GetName( GetNullCharacter )|l] tudomására hozod, hogy Te is [actor.GetFaith.WitchGodName] szolgálatában állsz"
+
+ witch.2900.t:0 "[actor.Custom2('AppropriateGreetingPositive', ROOT.Char )]"
+ witch.2900.desc:1 "Mindig is nagyon sokra tartottalak és úgy érzem, tudnod kell rólam valamit, amit eddig az egész világ elől rejtve tartottam.\n\nÉn magam is [actor.GetFaith.WitchGodName] szolgálja vagyok, én is az Ő tanításainak megértésére szenteltem az életem. Nagyon bízom benne, hogy közös érdeklődésünk mi magunkat is közelebb hoz egymáshoz.\n\nA furfangos [actor.GetFaith.WitchGodMistressMaster] vigyázó tekintete kövessen mindenfelé!"
+ witch.2900.a:0 "Egyre többen vagyunk!"
+
+ witch.2901.t:0 "[recipient.Custom2('AppropriateGreetingPositive', ROOT.Char )]"
+ witch.2901.desc:0 "Nagy örömmel tölt el a tudat, hogy Te is a furfangos [ROOT.Char.GetFaith.WitchGodMistressMaster] szolgálatában állsz! Vigyázó tekintete kövessen mindenfelé és mutassa neked az igaz utat!"
+ witch.2901.a:0 "És vigyázzó tekintete Téged is kövessen!"
+
+ ####GRAND RITE####
+
+ #Activity & decision
+ host_witch_ritual_decision:0 "Nagyszertartást szervezel"
+ host_witch_ritual_decision_desc:0 "Ezen az estén együtt fogjuk [ROOT.Char.GetFaith.WitchGodName] nagyszerűségét imádni és együtt fogunk kísérletet tenni legfontosabb tanításainak a megértésére! A Nagyszertartás kiváló lehetőség, hogy a hozzám hasonló mágusok találkozzanak és ismereteiket, tudásukat megosszák egymással."
+ host_witch_ritual_decision_tooltip:0 "Szertartás megszervezése"
+ host_witch_ritual_decision_confirm:0 "Kezdődjék a szertartás!"
+ activity_witch_ritual:0 "A Nagyszertartás"
+ activity_witch_ritual_name:0 "[ACTIVITY.GetOwner.GetName|U][ACTIVITY.GetOwner.Custom('HU_TIER_ENDING_ANAK')|L] Nagyszertartása"
+ activity_witch_ritual_owner:0 "Házigazda"
+ activity_witch_ritual_desc:1 "[ACTIVITY.GetOwner.GetFaith.WitchGodName|U] összes igaz szolgája meghívást kapott, hogy együtt ünnepelje a [ROOT.Char.GetFaith.WitchGodMistressMaster] hatalmát és együtt tegyenek kísérletet legfontosabb tanításainak megértésére."
+
+ host_witch_ritual_decision_cooldown:0 "Nem fogok tudni másik Nagyszertartást szervezni a következő #N 10 évben#!"
+
+ #Invitation
+ witch.3001.t:0 "Kedves testvérem, [ROOT.Char.GetFirstNameNoTooltip],"
+ witch.3001.desc:0 "Eljött a hithű [host.GetHouse.GetBaseNameNoTooltip]-ház Nagyszertartásának ideje. Csatlakozz hozzánk, hogy együtt ünnepelhessük [ROOT.Char.GetFaith.WitchGodName] hatalmát, együtt énekelhessük nevét és együtt próbáljuk megérteni legnagyobb titkait egy egész teliholdas éjszakán keresztül!"
+ witch.3001.a:0 "Már alig várom!"
+ witch.3001.b:0 "Szívesebben ennék meg nagy lábasnyi csigát."
+
+ #Uninvited guest
+ witch.3003.t:1 "$activity_witch_ritual$ — Egy hívatlan vendég"
+ witch.3003.desc:0 "Ahogy a meghívott mágusok lassan érkeznek a szertartás helyszínéül szolgáló [capital.GetNameNoTooltip] területére, felfedezek egy ismeretlen arcot köztük.\n\nÜdvözlésemre [inviter.Custom2('MyCharacterIntroduction', ROOT.Char)] bemutatja nekem az ismeretlen [new_guest.GetWomanMan]t, aki [new_guest.GetFirstName] névre hallgat. Mint kiderül, régi ismerősök és [inviter.GetFirstNameNoTooltip] örülne, ha [new_guest.GetFirstNameNoTooltip] is csatlakozhatna a szertartáshoz."
+ witch.3003.a:0 "Minél többen, annál jobb!"
+ witch.3003.b:0 "[new_guest.GetFirstNameNoTooltip], az egyik díszvendégem leszel."
+ witch.3003.c:0 "Sajnálom, de a Nagyszertartás egy zártkörű rendezvény."
+
+ #No one attended
+ witch.3002.t:0 "$activity_witch_ritual$ — Az elköteleződés hiánya"
+ witch.3002.desc:0 "Egyetlen ismerősöm sem fogadta el a meghívásom. Nem is érdemlik meg [ROOT.Char.GetFaith.WitchGodName] áldásait!"
+ witch.3002.a:0 "Hamarosan meg fogják ismerni [ROOT.Char.GetFaith.WitchGodName] haragját!"
+
+ #Starting event
+ every_grand_rite_participant:0 "$activity_witch_ritual$ minden vendége"
+ witch.3010.t:1 "$activity_witch_ritual$ — Felkel a telihold"
+ witch.3010.desc:0 "Ahogy a sápadt hold lassan az égbolt tetejére emelkedik jelezve [ROOT.Char.GetFaith.WitchGodName] közelgő érkezését, érzem, ahogy a testemet különös energiák járják át. A máglya körüli alakok némák és mozdulatlanok. Várják, hogy megtörténjen, aminek meg kell történnie.\n\nMivel én vagyok az összejövetel házigazdája, így rám hárul a feladat, hogy megkezdjem a rituálét. Úgy döntök, hogy... "
+ witch.3010.a:0 "Egy ősi grimoárból fogok felolvasni."
+ witch.3010.a.great:0 "A fordításom lenyűgöző"
+ witch.3010.a.poor:0 "A fordításom gyenge"
+ witch.3010.b:0 "Hang- és árnyjátékkal kápráztatom el a vendégeket."
+ witch.3010.b.great:0 "A trükkök rendkívül látványosak"
+ witch.3010.b.poor:0 "A trükkök nevetségesek"
+ witch.3010.c:0 "Az előadóképességemre hagyatkozok és improvizálok."
+ witch.3010.c.great:0 "Az improvizált előadásom bámulatos"
+ witch.3010.c.poor:0 "Az improvizált előadásom zavaros"
+ witch.3010.d:0 "Áldozatot mutatok be."
+ witch.3010.e:0 "A hagyományos imákat adom elő."
+ witch.3010.e.tt:0 "[activity.GetName] a várt módon folytatódik"
+
+ #What to do after the rite
+ witch.3014.host.great_translation.desc:0 "A régi szavak furcsák, idegenek, mégis ösztönösen megértem őket. Bűvös alakzatokból szőnek varázslatos hálót tele szépséggel és igéretekkel. A vendégeim le vannak nyűgözve.\n\nAhogy egy határozott mozdulattal lezárom a grimoárt, a hirtelen kitörő üdvrivalgásuk tölti meg a tisztást."
+ witch.3014.host.poor_translation.desc:0 "Nem számít, mennyire igyekszem, nem vagyok képes megfejteni az ősi szavak értelmét. A vendégeim lelkesedése lassan zavaradottsággá, majd kétségbeeséssé válik. Mielőtt még kellemetlenebb helyzetbe hoznám magam, gyorsan kitalálok egy kevésbé nevetséges befejezést az előadásomnak. A tömeg gyorsan feloszlik, amint végeztem."
+ witch.3014.host.great_tricks.desc:0 "[ROOT.Char.GetFaith.WitchGodName|U] a bölcseség számos formájával ruházza fel hűs követőit. Ezek egyike az érzék, hogy mikor használjon az ember apró trükköket a kívánt hatás elérése érdekében. Néhány tükör, egy pár kürt és lelkes tanítvány segítségével látványos előadást teremtek. A levegőt megtölti az izgalom és a félelem bódító elegye. Nem emlékszem, mikor éreztem magam utoljára ennyire jól!"
+ witch.3014.host.poor_tricks.desc:0 "Mikor a szobámban gyakoroltam, a trükkjeim remekül sikerültek, de ma este az idegesség és a lámpaláz felülkerekedett rajtam. Senkit sem sikerült meggyőznöm — sőt, valaki a hátsó sorokban folytottan el is nevette magát. Mielőtt még kellemetlenebb helyzetbe hoznám magam, gyorsan kitalálok egy kevésbé nevetséges befejezést az előadásomnak."
+ witch.3014.host.great_improvisation.desc:0 "Ahogy beszédemmel végigvezetem a tömeget a ceremónián, folyamatosan figyelem a reakcióikat és annak alapján alakítom a szavaimat. Egy kis idő elteltével az izgatottságuk, a szenvedélyes kiáltásaik engem is magukkal sodornak a csodálatos végkifejlethez. Együtt érünk el lelkesedés csúcspontjára, együtt üvöltjük a Holdnak [ROOT.Char.GetFaith.WitchGodName] nevét."
+ witch.3014.host.poor_improvisation.desc:0 "Talán mégis jobb lett volna alaposan felkészülnöm. Az improvizált beszédem minden igyekezetem ellenére unalmas és csapongó. Érzem, hogy folyamatosan csökken a tömeg lelkesedése, a figyelmük elkalandozik, így végül átvezetem az előadást egy hagyományos imádságba. A tömeg gyorsan feloszlik, amint végeztem."
+ witch.3014.host.offering.desc:0 "Mindnyájan tudjuk, hogy [ROOT.Char.GetFaith.WitchGodName] mennyire kedveli a drága ételeket és italokat. Az asztalok szinte roskadoznak a cukros sütemények, a drága borok, az egzotikus gyömölcsök és a habos édességek alatt. Együtt ajánljuk fel a legjavát Neki, majd mi is nekifogunk a maradéknak."
+ witch.3014.host.fallback.desc:0 "A régi imák szövegei bár nem a legkimunkáltabbak, egyszerűnek sem lehet nevezni őket; rövidek és lényegretörőek, [ROOT.Char.GetFaith.WitchGodName] legszentebb, legfontosabb igazságait fogalmazzák meg. Amikor az ember újra elmondja őket, olyan érzés fogja el, mint gyermekként édesanyja biztonságos ölelése."
+ witch.3014.guest.start.desc:0 "A szertartás estéjén összegyűlünk egy mindentől távol eső tisztáson. A nagy máglya melegen tart mindnyájunkat, az izgatottságot és a feszültséget szinte tapintani lehet a levegőben."
+ witch.3014.guest.good.desc:0 "[host.GetTitledFirstName][host.Custom('HU_SHORT_TIER_ENDING')|L] nagyszerű előadást tart nekünk. Az ősi imák szabadon áradnak az ajkaink közül, mindenki érzi a bennük rejlő mágikus szimmetriát, a szépséget és a reményt. A tömeg hamarosan táncolni kezd, az izgalom sebesen sodor minket a végkifejlet felé. Együtt érünk el a lelkesedés csúcspontjára, együtt üvöltjük a Holdnak [ROOT.Char.GetFaith.WitchGodName] nevét."
+ witch.3014.guest.bad.desc:0 "[host.GetTitledFirstName][host.Custom('HU_SHORT_TIER_ENDING')|L] kínos, kellemetlen előadást tart nekünk. Mindent megtesz, hogy az este különleges legyen, de a próbálkozásai nem járnak sikerrel. Legalább a többi meghívott között van néhány érdekes karakter..."
+ witch.3014.guest.fallback.desc:0 "[host.GetTitledFirstName][host.Custom('HU_SHORT_TIER_ENDING')|L] ügyesen használja a megfelelő szavakat a megfelelő pillanatban, az előadásában nincs hiba. Az ősi imák szabadon áradnak az ajkain közül, ám a valódi szépség és erő, ami általában átjárja ezeket a pillanatokat, most hiányzik. [host.GetTitledFirstNameNoTooltip][host.Custom('HU_SHORT_TIER_ENDING')] derék módon ellátta a feladatát, de valami mégis hiányzott."
+ witch.3014.host.end.desc:0 "\n\nMost hogy a szertartás legfontosabb része véget ért, a vendégeim és én szabadon folytathatjuk az estét."
+ witch.3014.guest.end.desc:0 "\n\nMost hogy a szertartás legfontosabb része véget ért, szabadon folytathatjuk az estét."
+ witch.3014.a:0 "[herbalist.GetFirstNameNoTooltip] és én elvégezünk néhány kísérletet gyógynövényekkel."
+ witch.3014.a.knowledge:0 "[herbalist.GetFirstNameNoTooltip] tanít nekem valamit"
+ witch.3014.a.inspiration:0 "A beszélgetés ösztönzően hat rám"
+ witch.3014.b.start:0 "[teacher.GetFirstNameNoTooltip] tanácsát kérem, hogyan tudnám fejleszteni"
+ witch.3014.b.diplomacy:0 "a személyes varázsomat."
+ witch.3014.b.martial:0 "tudásomat a hadviselés művészetében."
+ witch.3014.b.stewardship:0 "tudásomat a kereskedelem tudományában."
+ witch.3014.b.intrigue:0 "magamat, hogy ügyesebb cselszövő legyek."
+ witch.3014.b.learning:0 "a költészetemet."
+ witch.3014.c:0 "Megosztom [ROOT.Char.GetFaith.WitchGodName] érzéki ajándékait valakivel."
+ witch.3014.c.tt:1 "Megpróbálsz találni valakit, akit hasonló késztetések hajtanak"
+ witch.3014.d:0 "[new_guest.Custom('ComplimentAdjective')|U] [new_guest.GetFirstNameNoTooltip] társaságában töltöm az időmet."
+ witch.3014.e:0 "Hol van [sex_partner.Custom('LoverPetName')]? Vágyom az érintésére..."
+ witch.3014.d.move_in:0 "Nagyszerűen kijövünk egymással"
+ witch.3014.d.friend:0 "Kellemesen tellik együtt az idő"
+ witch.3014.d.enemy:0 "Heves vitába keveredünk"
+ witch.3014.f:1 "Nevess, igyál, táncolj — élvezd [ROOT.Char.GetFaith.WitchGodName] minden ajándékát!"
+
+ #Regular seduction event
+ witch.3015.t:0 "$activity_witch_ritual$ — A tó mellett"
+ witch.3015.start.desc:0 "[ROOT.Char.GetFaith.WitchGodName|U] ereje lüktet az ereimben miközben a közeli fák közt sétálok. Nyögések és sóhajtások egész kórusa üti meg a fülemet — úgy látszik, nem csak én vágyom társaságra ma éjszaka.\n\n"
+ witch.3015.new_guest.desc:0 "Kicsivel később, ahogy a holdfényes tópartra érek, új ismerősöm, [sex_partner.GetFirstName], áll velem szemben."
+ witch.3015.regular.desc:0 "Kicsivel később, ahogy a holdfényes tópartra érek [sex_partner.Custom2('MyCharacterIntroduction', ROOT.Char)] áll velem szemben."
+ witch.3015.end.desc:0 "A szemébe nézek és hirtelen minden világossá válik. Ez [ROOT.Char.GetFaith.WitchGodName] akarata. [sex_partner.GetFirstName] int, hogy menjek közelebb..."
+ witch.3015.a:0 "Imádkozzunk együtt."
+ witch.3015.b:0 "Én... én valaki mást kerestem."
+ witch.3015.b.tt:1 "Egyedül töltöd az estét"
+
+ #Lover/spouse seduction event
+ witch.3016.t:0 "$activity_witch_ritual$ — A megfelelő alkalom"
+ witch.3016.end.desc:0 "Egy ismerős hang szólít meg, [sex_partner.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] az. Ahogy megfordulok és találkozunk a tekintetünk, hirtelen minden világossá válik. Mi ketten... ez csak [ROOT.Char.GetFaith.WitchGodName] akarata lehet. Nekünk együtt kell lennünk."
+ witch.3016.a:0 "Örökké!"
+ witch.3016.b:0 "Én... én nem állok készen erre."
+
+ #Soulmate seduction event
+ witch.3017.end.desc:0 "Nem figyeltem, hogy [sex_partner.GetFirstName] merre ment, de nem is volt rá szükségem. Úgy vonzódom hozzá, mint a delejes kő a vashoz. Mikor rátalálok, nincs meglepetés gyönyörű szemében — csak szerelem és vágy."
+ witch.3017.a:0 "Annyira vágytam rád!"
+ witch.3017.b:0 "Bocs... bocsánat, elfelejtettem valamit!"
+
+ #End events
+ witch.3098.t:0 "$activity_witch_ritual$ — A legközelebbi viszontlátásig"
+ witch.3098.start.desc:0 "A vendégeim és én "
+ witch.3098.end.desc:0 "együtt imádtuk [ROOT.Char.GetFaith.WitchGodName] lényét, miközben megosztottuk egymással szent tudásunk egy részét és mély barátságokat kötöttünk. Az elmémben izgatottan cikáznak az új gondolatok, a testem fájdalmasan kívánja a pihenést. Egy puha ágy gondolata soha nem volt még ennyire csábító számomra."
+ witch.3098.a:0 "[ROOT.Char.GetFaith.WitchGodName|U] óvó tekintete vezessen minket a következő Nagyszertartásig."
+ witch.3099.start.desc:0 "A többi vendég és én"
+ witch.3099.tt:0 "A Nagyszertartás végeztével hazatérsz"
+
+
+ ########################
+ # ONGOING WITCH EVENTS #
+ ########################
+
+ ### Court chaplain / other clergy is an idiot ###
+ witch.4001.t:0 "Égi ítélet"
+ witch.4001.start.desc:0 "[annoying_clergy.Custom2('MyCharacterIntroduction', ROOT.Char)|U] kezd rettenetesen idegesíteni! Minden pillanatban a kedvenc témájáról beszél, ami nem más, mint [annoying_clergy.GetFaith.HighGodName] és az ő tanításai.\n\nKülönösen arra szereti mindenki figyelmét felhívni, hogy [annoying_clergy.GetFaith.HighGodNameAlternate]"
+ witch.4001.forgiving.desc:0 "szerint a megbocsátás gyengeség."
+ witch.4001.deceitful.desc:0 "meg fogja büntetni a hazudozó, hamis embereket."
+ witch.4001.gluttonous.desc:0 "meg fogja büntetni azokat, akik a jó étkek és italok örömeit élvezik."
+ witch.4001.wrathful.desc:0 "meg fogja büntetni azokat, akik könnyen haragra gerjednek."
+ witch.4001.greedy.desc:0 "meg fogja büntetni azokat, akik a vagyont hajszolják."
+ witch.4001.arbitrary.desc:0 "megköveteli tőlünk, hogy legyünk igazságosak egymással."
+ witch.4001.sadistic.desc:0 "meg fogja büntetni azokat, akik kegyetlenek másokkal."
+ witch.4001.craven.desc:0 "meg fogja büntetni azokat, akik óvatosak vagy gyávák."
+ witch.4001.lustful.desc:0 "meg fogja büntetni a paráznákat és a házasságtörőket."
+ witch.4001.vengeful.desc:0 "megköveteli tőlünk, hogy odatartsuk a másik orcánkat."
+ witch.4001.arrogant.desc:0 "szerint az, hogy valaki büszke az eredményeire, valójában bűn."
+ witch.4001.fallback.desc:0 "meg fogja büntetni a bűnösöket."
+ witch.4001.witch.desc:0 "De miért is kellene hallgatnom rá, amikor [ROOT.Char.GetFaith.WitchGodName] mindnyájunkat elfogad, olyannak, amilyenek vagyunk, minden erényünkkel és hibánkkal együtt? Micsoda szomorú, szánalmas életet élhet [annoying_clergy.GetFirstNameNoTooltip]!"
+ witch.4001.impious.desc:0 "[annoying_clergy.GetFaith.HighGodName] egy önkényes barom!"
+ witch.4001.a:0 "[capital.GetNameNoTooltip|U] határain belül mindenki rajta fog nevetni!"
+ witch.4001.a.tt:0 "[annoying_clergy.GetFaith.HighGodName] nem az egyetlen, aki ítélkezhet mások felett!"
+ witch.4001.a.success:0 "[annoying_clergy.GetShortUINameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|V] nevetség tárgya lesz miattad"
+ witch.4001.a.failure:0 "[annoying_clergy.GetShortUINameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|V] felfedezi a cselszövésedet"
+ witch.4001.c:0 "Ha kitudódik, micsoda ájtatos kis hülye, majd kevesebbet fog prédikálni."
+ witch.4001.b:0 "Mire ennek az egésznek a végére érünk, már maga sem fogja tudni, hogy kibe higgyen."
+ witch.4001.b.success:0 "[annoying_clergy.GetShortUINameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|V] elveszti hitét [annoying_clergy.GetFaith.HighGodName] lényében"
+ witch.4001.b.neutral:0 "[annoying_clergy.GetShortUINameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|V] bizonytalan"
+ witch.4001.b.neutral.tt:0 "Befejezheted a kísérletet, vagy megpróbálhatod újra"
+ witch.4001.b.failure:0 "[annoying_clergy.GetShortUINameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|V] nem jár sikerrel"
+ witch_4001_corruption_success_effect.tt:0 "Mivel ismered [annoying_clergy.GetShortUIName]#high [annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L]#! [Concept('secret','titkát')|E], így bármikor [Concept('blackmail','megzsarolhatod')|E] vele"
+ witch.4002.witch.desc:0 "[ROOT.Char.GetFaith.WitchGodName|U] bizonyosan támogatta a tervemet, mert az jobban sült el, mint amire számítottam!\n\n"
+ witch.4002.impious.desc:0 "A tervem tökéletes volt!\n\n"
+ witch.4002.gluttonous.desc:0 "[annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] az összes finomságot felfalta, amit a hálószobájába küldtem, mit sem sejtve a különleges bódító hatású füszerekről. Nem sokkal ezután a városban ténferget, arcán lekvár foltokkal és sütemény morzsákkal, míg végül álomba merült a helyi [annoying_clergy.GetFaith.HouseOfWorship] lépcsőin!"
+ witch.4002.lustful.desc:0 "Írtam egy kifejezetten közönséges verset, melynek tárgya [lustful_desc.Custom2('MyCharacterIntroduction', ROOT.Char)] és '[lustful_desc.Custom('ObjectifiedFeature')]' volt, majd [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] aláírását hamisítottam alá és elküldtem [lustful_desc.GetFirstName] hálószobájába. Természetesen #EMP nem#! örült az ajándéknak, és nemtetszésének hangot is adott."
+ witch.4002.craven.desc:0 "Míg [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] aludt, egy patkányt bújtattam be az ágyneműje alá. Alig volt időm elrejtőzni, mert szinte azonnal sikoltozva ébredt, kivetette magát az ágyból és kirohant az ajtón — anyaszült meztelenül!"
+ witch.4002.vengeful.desc:0 "Az írnok, akit lefizettem, addig győzködte, míg végül [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] elhitte, hogy [vengeful_desc.Custom2('MyCharacterIntroduction', ROOT.Char)] valóban a háta mögött sértegette őt. Az elkövetkező napokban [annoying_clergy.GetFirstNameNoTooltip] minden alkalmat megragadott, hogy goromba és sértő módon viselkedjen vele. Végül [vengeful_desc.GetFirstNameNoTooltip] szembesítette, és rákérdezett a gonosz viselkedésének okára. [annoying_clergy.GetFirstNameNoTooltip] egyszerűen semmit nem tudott felhozni mentségként."
+ witch.4002.wrathful.desc:0 "Korábban tudomást szereztem róla, hogy [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] kifejezetten kellemetlenül viselkedik, amikor részeg, sőt azt is megtudtam róla, hogy vonzódik az egyik szolgálómhoz. Megparancsoltam a [wrathful_desc.GetWomanMan]nek, hogy vigyen egy drága és rendkívül erős szeszes italt [annoying_clergy.GetTitledFirstNameNoTooltip][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')] szobájába, aki egy esetleges jutalom reményében alaposan leitatta az ostobát pont az esti [annoying_clergy.Custom('GetReligiousRite')] előtt."
+ witch.4002.arrogant.desc:0 "Bár igyekszik leplezni, pontosan tudom, hogy [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] számára nagyon fontos, hogy hogy néz ki. Még azt is megtudtam, hogy minden reggel ugyanazzal a kenőccsel keni be a bőrét. Így belopakodtam a hálószobájába és olyan növények reszelékét kevertem bele a csodaszerbe, melyektől [annoying_clergy.GetTitledFirstNameNoTooltip] arca másnap telis-tele lett kiütésekkel!"
+ witch.4002.end.desc:0 "\n\nAz udvar tagjai semmi másról nem beszéltek a rákövetkező estén. [annoying_clergy.GetFirstNameNoTooltip] soha nem fogja túltenni magát a történteken!"
+ witch.4002.a:0 "Megérdemelte!"
+
+ witch.4003.desc:0 "[annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] hálószobája mögötti rejtett folyosón meghúzódva, széles mosollyal az arcomon hallgatom [annoying_clergy.Custom('InsultAdjectiveArticle')] [annoying_clergy.Custom('WomanMan')] sóhajtozását. Beleolvasott a vastag könyvbe, amit az ágyán hagytam, sőt le sem tudta tenni.\n\nA lapokban elrejtett igazság úgy tűnik megrengetette a hitét. — Oh, [annoying_clergy.GetFaith.HighGodName]! Küldj egy jelet! Hittem benned, a tanításaid szerint éltem, de most... Csak az ellentmondásokat látom, az önámítást, a... a hazugságokat!\n\n[annoying_clergy.GetTitledFirstNameNoTooltip] hangja elcsuklik és csak a zokogás hallatszik ki a helységből."
+ witch.4003.a:0 "Ideje távoznom, amit akartam, azt elértem."
+ witch.4003.b:0 "[annoying_clergy.GetTitledFirstNameNoTooltip] készen áll, hogy szembesüljön az igazsággal."
+ witch.4003.c:0 "[annoying_clergy.GetTitledFirstNameNoTooltip] a tanítványom lesz!"
+
+ witch.4004.desc:0 "Ártatlan teológiai kérdéseim leple alatt sikerült kételyeket ébresztenem [annoying_clergy.GetTitledFirstName][annoying_clergy.Custom('HU_SHORT_TIER_ENDING')|L] szívében. Beszélgetéseink során egyre bizonytalanabb válaszokat ad és aggódva néz maga elé, amikor azt hiszi, hogy senki sem látja. Érzem, hogy egyre erősebben kételkedik a hitében.\n\nMég nem tartunk itt, még nem, de tudom, hogy hamarosan #EMP meg fog törni#!."
+ witch.4004.a:0 "Érdemes ezzel foglalkoznom."
+ witch.4004.b:0 "Hasznosabb dolgokra kellene fordítanom az időmet."
+
+ witch.4005.desc:0 "Egy számos kellemetlen igazságot megfogalmazó, vastag könyvet hagytam [annoying_clergy.GetTitledFirstName] hálószobájában, de később láttam, hogy a tűzre veti miután elolvasott belőle pár oldalt. Az eset úgy érzem, megerősítette a hitét — többé nem érzem rajta a korábbi bizonytalanságot."
+ witch.4005.a:0 "Amúgy sem volt érdemes az időmre."
+
+#PERSONAL WITCH RITUAL
+ witch.4010.t:0 "[ROOT.Char.GetFaith.WitchGodName|U] számos ajándéka"
+ witch.4010.desc:0 "Az áldozati ajándékaimat a földre öntöm; gyógynövényekből készült italokat, tejet és nézet. Miközben a felszálló füst az orromat csípi, szemeimet lehúnyva a hold felé emelem karjaimat.\n\n — [ROOT.Char.GetFaith.WitchGodMistressMaster|U]! Minden igazság tudója, minden hatalom birtokosa! Kérlek, fogadd el szerény áldozatomat és vezess az utamon!\n\n[ROOT.Char.GetFaith.WitchGodName] segítségét kérem, hogy áldjon meg..."
+ witch.4010.a:0 "Tehetséggel a szerelem művészetében."
+ witch.4010.b:0 "Tapintattal és venzerővel."
+ witch.4010.c:0 "Egy hadvezér tehetségével."
+ witch.4010.d:0 "Tehetséggel a gazdálkodás mesterségében."
+ witch.4010.e:0 "Az árnyak támogatásával."
+ witch.4010.f:0 "Bölcsességgel és tudással."
+ witch.4010.g:0 "Egy bajvívó szerencséjével."
+ witch.4010.h:0 "Békével."
+
+# Witch friends: prayer, by Mathilda Bjarnehed
+ witch.4020.t:0 "Adni és kapni"
+ witch.4020.two_witches.desc:0 "[prayer_witch_1.Custom2('MyCharacterIntroduction', ROOT.Char)|U] és [prayer_witch_2.Custom2('MyCharacterIntroduction', ROOT.Char)] az udvaromba érkezett, hogy közösen vegyünk részt a következő"
+ witch.4020.one_witch.desc:0 "[prayer_witch_1.Custom2('MyCharacterIntroduction', ROOT.Char)|U] az udvaromba érkezett, hogy közösen vegyünk részt a következő"
+ witch.4020.full_moon.desc:0 "holdtölte rituáléján"
+ witch.4020.new_moon.desc:0 "újhold rituáléján"
+ witch.4020.equinox.desc:0 "napéjegyenlőség rituáléján"
+ witch.4020.solstice.desc:0 "napforduló ritáléján"
+ witch.4020.end.desc:0 "[ROOT.Char.GetFaith.WitchGodName] tiszteletére. Mint házigazdának, az én feladatom, hogy a ceremóniát vezessem."
+ witch.4020.a:0 "Bölcs [ROOT.Char.GetFaith.WitchGodMistressMaster|U], szálljon béke és megértés [prayer_witch_1.GetFirstNameNoTooltip] lelkére!"
+ witch.4020.b:0 "Áldd meg [prayer_witch_2.GetFirstNameNoTooltip] nevét!"
+ witch.4020.c:0 "Minden titkok [ROOT.Char.GetFaith.WitchGodMotherFather], engem támogass!"
+
+ witch.4030.t:0 "Bőrkötéses titkok"
+ witch.4030.no_friend.desc:1 "Nemrégiben kaptam egy vastag, különös könyvet az egyik ismerősömtől. Bár az írásjelek furcsák és ismeretlenek voltak számomra, ám a bőrkötést [ROOT.Char.GetFaith.WitchGodMistressMaster|U] semmi mással össze nem téveszthető szimbólumai díszítették.\n\nEgyelőre csak az első néhány oldal tartalmát tudtam megfejteni, ám már azok is rendkívül érdekesek voltak."
+ witch.4030.friend.desc:1 "A kedves [ROOT.GetCharacter.Custom2('RelationToMe' , SCOPE.sC('witch_friend'))], [witch_friend.GetTitledFirstName][witch_friend.Custom('HU_SHORT_TIER_ENDING')|L] egy vastag, különös könyvet adott nekem. Az írásjelek furcsák és ismeretlenek voltak számomra, ám a [ROOT.Char.GetFaith.WitchGodMistressMaster|U] semmi mással össze nem téveszthető szimbólumai díszítették a bőrkötést.\n\nCsak az első néhány oldal tartalmát tudta megfejteni, ám már azok is rendkívül érdekesek voltak."
+
+ witch.4030.friend.a:0 "Együtt meg fogjuk fejteni az összes titkát."
+ witch.4030.no_friend.a:0 "Meg fogom fejteni az összes titkát, nem számít meddig tart!"
+ witch.4030.b:0 "Ismerek valakit, aki rengeteget fizetne ezért."
+ witch.4030.c:0 "Még [convince_target_1.GetTitledFirstNameNoTooltip][convince_target_1.Custom('HU_SHORT_TIER_ENDING')] érdeklődését is fel fogják kelteni ezek a titkok."
+ witch.4030.c.success:0 "[convince_target_1.GetShortUIName|U]#high [convince_target_1.Custom('HU_SHORT_TIER_ENDING')|L]#! komoly érdeklődést tanusít a könyv iránt"
+ witch.4030.c.failure:0 "[convince_target_1.GetShortUIName|U]#high [convince_target_1.Custom('HU_SHORT_TIER_ENDING')|L]#! elégeti a könyvet"
+ witch.4030.d:0 "[convince_target_2.GetTitledFirstNameNoTooltip][convince_target_2.Custom('HU_SHORT_TIER_ENDING')] biztos, hogy #EMP nagyon#! kíváncsi lesz erre."
+ witch.4030.d.success:0 "[convince_target_2.GetShortUIName|U] komoly érdeklődést tanusít a könyv iránt"
+ witch.4030.d.failure:0 "[convince_target_2.GetShortUIName|U] elégeti a könyvet"
+
+ witch.4031.start.desc:0 "A [convince_target.GetTitledFirstName][convince_target.Custom('HU_SHORT_TIER_ENDING')] hálószobája mögött titkos folyosóról tökéletes rálátásom van a könyvre, amit az asztalán hagytam. Tekintete azonnal a különös tárgyra szegeződik, amint belép a helységbe, úgy mintha annak varázsereje lenne.\n\n"
+ witch.4031.end.desc:0 "Amint [convince_target.GetFirstNameNoTooltip][convince_target.Custom('HU_SHORT_TIER_ENDING')] végzett a már lefordított oldalak elolvasásával, izgatottan kezd fel s alá járkálni a szobában. Végül úgy tűnik nem tud ellenállni a könyv csábításának, visszasiet az íróasztalához, leül és íróeszközt ragad."
+ witch.4031.a:0 "Így is van, barátom. Ásd bele magad a szövegbe..."
+
+ witch.4032.end.desc:0 "[convince_target.GetFirstNameNoTooltip][convince_target.Custom('HU_SHORT_TIER_ENDING')] ki sem nyitja a könyvet. Mikor meglátja rajta a különös szimbólumokat, rémülten elakad a lélegzete, majd azonnal tűzbe veti."
+ witch.4032.a:0 "#EMP Ne!#! [ROOT.Char.GetFaith.HighGodName|U] verje meg ezt a gerinctelen idiótát!"
+
+ #Druzsba fordítása 2020-2022

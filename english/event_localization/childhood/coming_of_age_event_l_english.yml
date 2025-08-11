@@ -1,0 +1,81 @@
+﻿l_english:
+ coming_of_age.0001.t:0 "A gyermekkor vége"
+ coming_of_age.0001.educator_university:0 "Hála [educator.GetTitledFirstName][educator.Custom('HU_SHORT_TIER_ENDING')|L] türelmes, bátorító munkájának és az egyetem doktorainak,"
+ coming_of_age.0001.educator:0 "Hála [educator.GetTitledFirstName][educator.Custom('HU_SHORT_TIER_ENDING')|L] türelmes, bátorító munkájának,"
+ coming_of_age.0001.desc1:0 "a gyermekkori tanulmányaim végére értem, melynek központjában [ROOT.Char.Custom('education_focus_child')|l] tudománya állt."
+ coming_of_age.0001.desc1_good_trait:0 "Bár a környezetem komoly elvárásokat támasztott velem szemben, az eredményeim sajnos még csak a közelébe sem értek azoknak."
+ coming_of_age.0001.desc1_bad_trait:0 "Bár az eredményeim nem lettek túl jók, ezen alapvetően senki sem lepődött meg. Nos, legalább nem pazarolom tovább értelmetlenül az időmet!"
+ coming_of_age.0001.desc1_fallback_trait:0 "Bár nem értem el sokat, mégis megkönnyebbülés végre látni a munka eredményét."
+ coming_of_age.0001.desc2:0 "a gyermekkori tanulmányaim végére értem, melynek központjában [ROOT.Char.Custom('education_focus_child')|l] tudománya állt."
+ coming_of_age.0001.desc2_good_trait:0 "Csalódott vagyok az eredményeim miatt, azt hiszem ennél sokkal többet is elérhettem volna."
+ coming_of_age.0001.desc2_bad_trait:0 "Egész jó eredményeket értem el — figyelembe véve, hogy a téma nem állt igazán soha közel hozzám és nem is voltam különösebben tehetséges."
+ coming_of_age.0001.desc2_fallback_trait:0 "Az eredményeim nem nagyszerűek, de lehettek volna rosszabbak is."
+
+ coming_of_age.0001.desc3:0 "a gyermekkori tanulmányaim végére értem, melynek központjában [ROOT.Char.Custom('education_focus_child')|l] tudománya állt."
+ coming_of_age.0001.desc3_good_trait:0 "Bár a téma legösszetettebb részeit soha nem sikerült teljesen megértenem, mégis azt mondhatom, hogy a környezetem büszke lehet rám, nem hoztam szégyent magamra, az eredményeim kifejezetten jók lettek!"
+ coming_of_age.0001.desc3_bad_trait:0 "Bár a téma legösszetettebb részeit soha nem sikerült teljesen megértenem, mégis azt mondhatom, hogy mindenki szerény elvárási ellenére az eredményeim kifejezetten jók lettek!"
+ coming_of_age.0001.desc3_fallback_trait:0 "Bár a téma legösszetettebb részeit soha nem sikerült teljesen megértenem, mégis azt mondhatom, hogy jó eredményeket értem el."
+
+ coming_of_age.0001.desc4:0 "[ROOT.Char.Custom('education_focus_child')|U] területén szerzett tudásom messze túlszárnyalja a társaim eredményeit."
+ coming_of_age.0001.desc4_good_trait:0 "Bár eleve tehetséges voltam a témában, az eredményeim így is bámulatosak!"
+ coming_of_age.0001.desc4_bad_trait:0 "Sikerült meghazudtolnom mindenki szerény elvárásait és elértem azt, amire mindenki azt hitte, hogy lehetetlen! [ROOT.Char.Custom('education_focus_child')|U] tudományát bámulatos szinten kitanultam!"
+ coming_of_age.0001.desc4_fallback_trait:0 "Nagyszerű érzés volt ilyen alaposan elmélyedni a témában."
+
+ coming_of_age.0001.patronaged_spouse_plus_1.desc:0 "[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] végig figyelemmel kísérte a tanulmányaimat és nagyban hozzájárult [ROOT.Char.Custom('education_focus_child')] tudományában elért eredményeimhez."
+ coming_of_age.0001.patronaged_spouse_plus_2_or_more.desc:0 "[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] végig felügyelte a tanulmányaimat és segítségével olyan szintű tudás birtokosává váltam, melyről korábban álmodni sem mertem volna."
+
+
+ coming_of_age.0001.relationships:0 "\n\nMost hogy a világ szemében felnőtt lettem, gyakran azon kapom magam, hogy elgondolkozom mindazokon az embereken, akik nagy hatással voltak rám, akik miatt az a [ROOT.Char.GetWomanMan|l] lettem, aki."
+ coming_of_age.0001.friend:0 "\n[friend.GetFirstName] barátsága alapvetően határozta meg fiatal éveimet, és azt hogy még most is bármikor számíthatok rá, igazán fontos nekem."
+ coming_of_age.0001.crush:0 "\n[crush.GetFirstName] és én sok szép órát töltöttünk együtt, hála neki rengeteget tanultam magamról és a szerelemről."
+ coming_of_age.0001.bully1:0 "\n[bully.GetTitledFirstName][bully.Custom('HU_SHORT_TIER_ENDING')|L] megkeserítette a gyerekkorom egy részét, ezt a terhet még ma is cipelem. Bármikor találkozok vele, azonnal rosszra fordul a hangulatom."
+ coming_of_age.0001.bully2:0 "\n[bully.GetTitledFirstName][bully.Custom('HU_SHORT_TIER_ENDING')|L] megkeserítette a gyerekkorom egy részét, ezt a terhet még ma is cipelem. Időnként még hallani vélem, ahogy nevetett, amikor a kedvenc játékom — egy [ROOT.Char.Custom('child_favorite_toy_indefinite')|l] — a darabjaira tört, amikor szándékosan rálépett."
+ coming_of_age.0001.victim1:1 "\nVajon [victim.GetTitledFirstName][victim.Custom('HU_SHORT_TIER_ENDING')|L] emlékszik még arra, milyen komiszul bántam vele, amikor gyerekek voltunk?"
+ coming_of_age.0001.victim2:0 "\nMég most is itt van előttem [victim.GetTitledFirstName][victim.Custom('HU_SHORT_TIER_ENDING')|L] rémült arca, ahogy a kedvenc játéka — egy [victim.Custom('child_favorite_toy_indefinite')] — darabokra törik miután szándékosan ráléptem."
+ coming_of_age.0001.relationships_end:0 "\n\nÁm most, hogy felnőtt lettem ideje, hogy hátat fordítsak ezeknek a gyerekes szórakozásoknak és az előttem álló feladatokra koncentráljak."
+ coming_of_age.0001.no_relationships:0 "\n\nAhogy visszatekintek a gyermekévekre, rá kell, hogy jöjjek, hogy igazán senkihez nem kerültem közel... Bár láttam a többi gyereket, ahogy a barátaikkal játszanak és a szerelemről súgdolóznak, én ezt soha nem tapasztaltam meg.\n\nÁm egészen biztos vagyok benne, hogy az előttem álló évek még sok barátságot és lehetőséget tartogatnak számomra!"
+
+ coming_of_age.0001.a:0 "[ROOT.Char.GetTitledFirstNameNoTooltip][ROOT.Char.Custom('HU_SHORT_TIER_ENDING')|L], kész [ROOT.Char.GetWomanMan|l] vagy már!"
+ coming_of_age.0001.tt.1:1 "Még nagyon sokat kell fejlődnöd [THIS.Char.Custom('education_focus_child')] tudományában!\n"
+ coming_of_age.0001.tt.2:1 "Még meg kell tanulnod pár dolgot [THIS.Char.Custom('education_focus_child')] tudományában\n"
+ coming_of_age.0001.tt.3:1 "Meglehetősen jó eredményeket értél el [THIS.Char.Custom('education_focus_child')] területén!\n"
+ coming_of_age.0001.tt.4:1 "Nagyszerű eredményeket értél el [THIS.Char.Custom('education_focus_child')] területén!\n"
+ coming_of_age.0001.tt.5:2 "[crush.GetFirstNameNoTooltip][crush.Custom('HU_SHORT_TIER_ENDING')|L] iránti rajongásodat sose fogod elfelejteni: #P +20#! ponttal jobb vélemény"
+ coming_of_age.0001.tt.7:1 "[victim.GetTitledFirstNameNoTooltip][victim.Custom('HU_SHORT_TIER_ENDING')|L] és Te még sokáig emlékezni fogtok egymásra: #N -5#! ponttal rosszabb vélemény"
+ coming_of_age.0001.tt.9:1 "[bully.GetTitledFirstNameNoTooltip][bully.Char.Custom('HU_SHORT_TIER_ENDING')|L] és Te még sokáig emlékezni fogtok egymásra: #N -10#! ponttal rosszabb vélemény"
+
+ coming_of_age.1001.t:0 "[educated_child.GetFirstNameNoTooltip] már nem gyerek"
+ coming_of_age.1001.desc_university:0 "Most hogy [educated_child.GetFirstName] elérte a felnőtt kor határát, az egyetemi tanulmányi is lassan befejeződnek.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')]"
+ coming_of_age.1001.desc:0 "Most hogy [educated_child.GetFirstName] elérte a felnőtt kor határát, lassan az én gyámságomra sem lesz szüksége többé.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')]"
+ coming_of_age.1001.patronaged_spouse_plus_1.desc:0 "\n\n[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] jótékony, ösztönző hatása [educated_child.GetFirstName] tanulmányaira tagadhatatlan. Támogatása révén a gyermek olyan eredményeket ért el, amire csak az én gyámságom alatt soha nem lettem volna képes."
+ coming_of_age.1001.patronaged_spouse_plus_2_or_more.desc:0 "\n\n[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] maga is rendkívül fontos támogatást nyújtott a gyermeknek tanulmányai során, nélkül [educated_child.GetFirstName] soha nem ért volna el ilyen jó eredményeket."
+ coming_of_age.1001.a:0 "Olyan hamar felnőnek!"
+
+ coming_of_age.1002.t:0 "[educated_child.GetFirstNameNoTooltip] már nem gyerek"
+ coming_of_age.1002.desc:0 "Büszkeséggel tölt el a tudat, hogy [educated_child.Custom('GetDaughterSonPossessive')] többé nem gyerek.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')]"
+ coming_of_age.1002.patronaged_spouse_plus_1.desc:0 "\n\n[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] jótékony, ösztönző hatása [educated_child.GetFirstName] tanulmányaira tagadhatatlan. Olyan bölcsességel és tudással vértezte fel a gyermeket, melynek nagy hasznát fogja venni a jövőben."
+ coming_of_age.1002.patronaged_spouse_plus_2_or_more.desc:0 "\n\n[patronage_spouse_tutor.GetTitledFirstName][patronage_spouse_tutor.Custom('HU_SHORT_TIER_ENDING')|L] rendkívül fontos támogatást nyújtott a gyermeknek tanulmányai soránnélkül [educated_child.GetFirstName] soha nem ért volna el ilyen jó eredményeket."
+
+ coming_of_age.1003.t:0 "A tanulmányok vége"
+ coming_of_age.1003.standard:0 "Növendékem, [educated_child.GetTitledFirstName][educated_child.Custom('HU_SHORT_TIER_ENDING')|L] többé nem gyerek, így lassan eljön az idő, hogy búcsút vegyünk egymástól.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')]"
+ coming_of_age.1003.rank_1:0 "\n\nBiztos vagyok benne, hogy a szülei nagyon fognak örülni, hogy a tanulmányai végére ért."
+ coming_of_age.1003.rank_2:0 "\n\nBár az eredményei nem tökéletesek, mégis biztos vagyok benne, hogy a szülei nem fognak panaszkoni a tanulmányaira.."
+ coming_of_age.1003.rank_3:0 "\n\nEgészen biztos vagyok benne, hogy a szülei elégedettek lesznek az eredményeivel."
+ coming_of_age.1003.rank_4:0 "\n\nA szülei bizonyára rendkívül büszkék lesznek gyermekük eredményeire!"
+ coming_of_age.1003.a:0 "A legközelebbi viszontlátásig, [educated_child.GetFirstName]."
+
+ coming_of_age.0003.desc_child_start:1 " $knight_culture_player_adjective_no_tooltip_lowercase$i tanulmányaim eközben "
+ coming_of_age.0003.desc_child_1:0 "el lettek hanyagolva, alig tanultam valamit az oktatóimtól."
+ coming_of_age.0003.desc_child_2:0 "elfogadhatóan alakultak. Még néhány engedetlen parasztot is sikerült helyre tennem az évek során."
+ coming_of_age.0003.desc_child_3:0 "sikeresen haladtak, számos útonállót és banditát levágtam már ifjú korom ellenére."
+ coming_of_age.0003.desc_child_4:1 "nagyszerűen haladtak, én lettem az egyik legfélelmetesebb $knight_culture_player_no_tooltip_lowercase$ az állam határain belül."
+
+ coming_of_age.1004.t:0 "A tanulmányok vége"
+ coming_of_age.1004.desc:0 "Növendékem, [educated_child.GetTitledFirstName][educated_child.Custom('HU_SHORT_TIER_ENDING')|L] többé nem gyerek, így lassan eljön az idő, hogy búcsút vegyünk egymástól.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')]"
+ coming_of_age.1004.a:0 "A legközelebbi viszontlátásig, [educated_child.GetFirstName]."
+
+ coming_of_age.1005.t:0 "A tanulmányok vége"
+ coming_of_age.1005.desc:0 "Növendékem, [educated_child.GetTitledFirstName][educated_child.Custom('HU_SHORT_TIER_ENDING')|L] többé nem gyerek, így lassan eljön az idő, hogy búcsút vegyünk egymástól.\n\n[educated_child.Custom('GoodOrBadChildhoodTraitMatch')] [educated_child.Custom('DescribingEducationOutcome')] [educated_child.Custom('DescribingEducationOutcomeProwess')]"
+ coming_of_age.1005.a:0 "A legközelebbi viszontlátásig, [educated_child.GetFirstNameNoTooltip]."
+
+ #Druzsba fordítása 2020-2022

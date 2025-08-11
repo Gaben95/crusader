@@ -1,0 +1,70 @@
+﻿l_english:
+ every_guest_scope_tt:0 "Az összes vendég"
+
+ feast.0010.desc:0 "Hogy miért fogadtad el a meghívásomat, hogy utána mégis [other_host.GetTitledFirstName][other_host.Custom('HU_SHORT_TIER_ENDING')|L] lakomáján vegyél részt, nem érthetem, de emlékezni fogok rá."
+ feast.0010.a:0 "Sajnálatos."
+
+ feast.1501.opening:0 "[sender.Custom2('AppropriateGreeting', ROOT.Char)]"
+ feast.1501.opening_desc:0 "Örömmel kérlek, csatlakozz a lakomához, melyet udvaromban, [barony.GetNameNoTier] várában tervezek megtartani!"
+ feast.1501.host_likes_me:0 "Remélem, jelen tudsz lenni az eseményen, mert nélküled szegényebb lenne a társaság."
+ feast.1501.host_gets_along_with_me:0 "Mint elismert [ROOT.Char.GetTitleTierName], lekötelezne a jelenléted."
+ feast.1501.host_dislikes_me:0 "Úgy tervezem, hogy minden ismert személy jelen lesz, amibe sajnos te is beletartozol."
+ feast.1501.a:0 "Természetesen ott leszek."
+ feast.1501.b:0 "Részt fogok venni. De nem örömmel."
+ feast.1501.c:0 "Sajnálattal kell közölnöm, hogy nem érek rá."
+ feast.1501.d:0 "Nem! Kizárt dolog!"
+
+ feast.1502.desc:0 "Ezennel meghívlak a lakomára, melyet [barony.GetNameNoTier] közelében, az udvaromban rendezek! Nagyszerű esemény lesz, méltó dicső személyed jelenlétéhez."
+ feast.1502.a:0 "Örömmel fogadom a meghívást."
+ feast.1502.b:0 "Fontosabb dolgom is akad."
+
+ feast.1503.desc:0 "Ezennel meghívlak a lakomára, melyet [barony.GetNameNoTier] közelében, az udvaromban rendezek! Nagyszerű esemény lesz, kiváló ételekre és csodálatos szórakoztatásra számíts."
+ feast.1503.a:0 "Örömmel fogadom a meghívást."
+ feast.1503.b:0 "Fontosabb dolgom is akad."
+
+ feast.2001.t:0 "$feast_header$ Egy vidám összejövetel"
+ feast.2001.t_murder:0 "$feast_header$ Az aljas társaság"
+ feast.2001.desc:0 "A vendégek lassan mind összegyűlnek a nagyteremben; a nemes hölgyek és urak az állam minden szegletéből érkeztek.\n\nA hangulat kiváló, mindenki izgatottan várja, hogy kezdetét vegye a lakoma!"
+ feast.2001.desc_murder_feast:0 "Ahogy a vendégek lassan összegyülnek a nagyteremben, egyesével végigmérem őket. [enemy_1.GetTitledFirstName][enemy_1.Custom('HU_SHORT_TIER_ENDING')|L], [enemy_2.GetTitledFirstName][enemy_2.Custom('HU_SHORT_TIER_ENDING')|L]... mind az ellenségeim — mind az állam ellenségei!\n\nMiközben a szolgák begyújtják a nagy tűzhelyet, váratlan ráismerés tör rám; talán ez itt a nagy lehetőség, hogy megtisztítsam a világot az istenverte létezésüktől?"
+ feast.2001.a:0 "Legyetek üdvözölve barátaim!"
+ feast.2001.a.tt:0 "Kezdetét veszi a lakoma."
+ feast.2001.b:0 "Mindnyájan a házam vendégei, nem érheti őket bántódás."
+ feast.2001.c:0 "Most mindenki meg fogja tapasztalni az otthonom #EMP forró#! vendégszeretetét."
+ feast.2001.c.tt:0 "Kezdetét veszi a lakoma, és remélhetőleg a végére mindenki... tűzbe jön a boldogságtól."
+ feast.2001.d:0 "Természetesen a nekem kedves vendégek el fogja kerülni a balszerencse."
+ feast.2001.c.people_to_spare:0 "Mindenkit figyelmezteni fogok, aki fontos nekem."
+
+ feast.2002.t:0 "A be nem teljesített ígéret"
+ feast.2002.desc:0 "Micsoda katasztrófa!\n\nA rengeteg készülődés ellenére, a meghívótt vendégek egy olyan lakomára érkeztek, ahol hiányzott a házigazda!\nMind hazatértek, én pedig bizonyára szörnyű benyomást tettem rájuk."
+ feast.2002.a:0 "Ezt később még megbánhatom."
+
+ feast.2003.t:0 "A szegényes ünnepség"
+ feast.2003.desc:0 "Ezt nem tudom elhinni. A rengeteg készülődés és a kiküldött meghívók ellenére sem érkezett egyetlen vendég sem a lakomámra.\n\nDe mit számít? Egyedül fogom élvezni a remek ételeket és a jó bort, egyetlen társaságom pedig a lépéseim visszhangja lesznek a nagyteremben!"
+ feast.2003.a:0 "Valóban ennyire egyedül lennék?"
+ feast.2003.b:0 "Valójában egy kicsit meg is könnyebültem."
+
+ feast.2501.t:0 "A szívélyes fogadtatás"
+ feast.2501.likes_host:0 "Mikor a vendégek mind összegyűltek a nagyteremben, nagylelkű házigazdánk, [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] szívélyesen üdvözölte a megjelenteket a lakomán."
+ feast.2501.dislikes_host:0 "Mikor a vendégek mind összegyűltek a nagyteremben, [activity.GetOwner.Custom('InsultAdjective')] házigazdánk, [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] üdvözölte a megjelenteket a lakomán."
+ feast.2501.a.gluttonous:0 "Ide érzem a konyha illatait!"
+ feast.2501.a.drunkard:0 "Merre vannak a hordók?!"
+ feast.2501.a.gregarious:0 "Alig várom, hogy mindenkivel beszélgethessek!"
+ feast.2501.a.shy:0 "Nagyon sokal eljöttek..."
+ feast.2501.a:0 "Nagyon fogom élvezni!"
+ feast.2501.b:0 "Remélem, érdemes volt eljönnöm."
+
+ feast.2502.t:1 "$feast_header$ Házigazda nélkül"
+ feast.2502.desc:0 "Felháborító! [activity.GetOwner.GetTitledFirstName][activity.GetOwner.Custom('HU_SHORT_TIER_ENDING')|L] nem jelent meg a saját lakomáján!\n\nA bolondját próbálja járatni tán velünk?"
+ feast.2502.a:0 "Csak az időnket pazarultuk!"
+
+ feast.5003.t:0 "$feast_header$ Az ünneplés vége"
+ feast.3601.desc:1 "[host.Custom2('MyCharacterIntroduction', ROOT.Char)|U] halálával az lakoma azonnal véget ér.\n\nMiközben a lesúlytott vendégek sorban távoznak, halkan imádkozom, hogy [ROOT.Char.GetFaith.HighGodNameAlternate] olyan szívélyesen üdvözölje [host.GetFirstName] lelkét [ROOT.Char.GetFaith.PositiveAfterLife] kapujában, ahogyan ő üdvözölte korábban vendégeit az otthonában."
+ feast.3601.a:0 "Pedig annyira vidám lakoma volt!"
+ feast.3601.a.tt:1 "#F Egészen addig, amíg... a házigazda meg nem halt.#!"
+
+ feast.5004.desc:0 "Mivel börtönbe vetettek így az általam szervezett lakoma elmarad. Oh, az a rengeteg idő, amit a szervezéssel töltöttem... mind kárbaveszett!"
+ feast.5002.a:1 "Nincs házigazda, nincs lakoma."
+
+ feast.5005.desc:0 "[host.Custom2('MyCharacterIntroduction', ROOT.Char)|U] börtönbe került, így az általa szervezett lakomát el kell halasztani. Micsoda szerencsétlen időzítés!"
+
+ #Druzsba fordítása 2020-2022

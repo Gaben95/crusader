@@ -1,0 +1,53 @@
+﻿l_english:
+ bm_1066_hastings:0 "Anglia sorsa"
+ bm_1066_hastings_desc:2 "A gyermektelen III. (Hitvalló) Eduárd halála után Anglia olyan örökösödési válságba sodródott, amilyenre korábban még nem volt példa.\n\nAz üresen maradt trónra hárman is igényt tartottak: Harold Godwinson wessexi herceg, Fattyú Vilmos normandiai herceg, és III. (Keménykezű) Harald norvég király. A kibontakozó eseményeket II. Svend Ulfsson dán király és III. Malcolm skót király is árgus tekintettel figyelte, készen, hogy a gyengeség legapróbb jeleit is kihasználják.\n\n#bold Ki fog győztesen kikerülni a történelem ezen viharos szakaszából?#!"
+
+ bookmark_hastings_england:0 "II. Harold"
+ bookmark_hastings_england_desc:2 "Harold Godwinson egy jelentős nemesi ház feje volt, valamint a jogos utód nélkül meghalt korábbi király, III. (Hitvalló) Eduárd sógora. A nemesség által királlyá választott Haroldnak két komoly kihívóval is szembe kellett néznie; tulajdon száműzött testvére által feltüzelt norvég király, és normandia móhó hercege is magának követelte frissen szerzett trónját!\n\n#bold Egy nagy sereggel és az angolszász nemesség támogatásával a hátad mögött, képes vagy megmutatni a két kalandornak, milyen az, amikor sokat akar a szarka...?#!"
+
+ bookmark_hastings_england_alt_tostig:0 "$Tostig$"
+ bookmark_hastings_england_alt_eadgifu:0 "$Eadgifu$ $nick_the_fair$"
+
+ bookmark_hastings_normandy:0 "Fattyú Vilmos"
+ bookmark_hastings_normandy_desc:1 "A Normandiai-ház az északi vikingekig vezeti vissza gyökereit, akik több mint 200 évvel ezelőtt vetették meg lábukat az európai kontinens nyugati felén. Most II. Vilmos, normandia hercege azt tervezi, hogy családját Anglia uralkodó dinasztiájává emeli. Meggyőződése, hogy követelése a trónra jogos, hiszen a korábbi király, III. Eduárd azt neki igérte és később ezt maga Harold Godwinson is elismerte. Viszont most, hogy Eduárd halott, Harold esküjét megszegve a saját fejére helyezte a koronát!\n\n#bold Vilmos hadban áll Angliával. Képes vagy elég katonát az oldalara állítani és megszerezni azt, ami jogszerint már a tiéd?#!"
+
+ bookmark_hastings_normandy_alt_robert:0 "$Robert$ $nick_the_curthose$"
+ bookmark_hastings_normandy_alt_william:0 "$William$ $nick_the_red$"
+
+ bookmark_hastings_norway:0 "III. (Keménykezű) Harald"
+ bookmark_hastings_norway_desc:1 "Harald, aki bár egészen fiatal korától kezdve komoly tehetséget mutatott a hadviselés művészetében, nemrég sikertelen kísérltetett tett a dán korona megszerzésére. Most azonban a nagy tenger másik partjára szegezi tekintetét; egy ősi megállapodás szerint Anglia trónja őt illeti, hiszen az előző király jogos utód nélkül halt meg. Ám ehelyett az angolszászok Harald Godwinsont választották királyuknak! Szerencsére a hamis királynak sok az ellensége, köztük tulajdon fivére, Tosting Godwinson, aki Norvégiában él száműzetésben...\n\n#bold Kihasználva Anglia jogtalan királyának bizonytalan helyzetét, meg tudod szerezni ennek a varég vikingnek az irányítást az egész Északi-tenger felett?#!"
+
+ bookmark_hastings_norway_alt_olaf:0 "$Olaf$"
+ bookmark_hastings_norway_alt_ingegerd:0 "$Ingegerd$"
+
+ bookmark_hastings_denmark:0 "II. Svend Ulfsson"
+ bookmark_hastings_denmark_desc:1 "Svend közeli rokonságban áll mind Anglia mind Norvégia uralkodóházaival, így jogos követelést támaszt mindkét trónra. Sajnos azonban seregei gyengék és fegyelmezetlenek, így egy hódító háború megindítása túlságosan is kockázatos lenne. Azonban másképpen is valóra tudja váltani az ember az álmait...\n\n#bold Ha gyermekeid erős családok tagjaival házasodnának, azok megbízható katonai szövetségeket jelentenének - olyan katonai szövetségeket, melyekkel fel lehetne építeni egy birodalmat, mely az egykori Rómával vetekedne!#!"
+
+ bookmark_hastings_denmark_alt_harald:0 "$Harald$ $nick_the_whetstone$"
+ bookmark_hastings_denmark_alt_knud:0 "$Knud$"
+
+ bookmark_hastings_scotland:0 "III. Malcolm"
+ bookmark_hastings_scotland_desc:1 "III. Malcom, vagy ahogy Skóciában ismerik, a "Nagy Főnök", pozíciója bizonytalan, ám rengeteg lehetőséget rejt. Délen Northumbria gazdag vidékei védtelenek és könnyű célpontot jelenthetnek, amíg Angliában az ökösödési háborúk le nem zárulnak. Ugyanakkor a királynak a saját országában is szemben kell néznie ellenségekkel, a hatalmát megkérdőjelező északi fosztogatókkal és a gael felföldiekkel.\n\n#bold A Brit-szigetek rengeteg veszélyt és lehetőséget rejtenek: tudsz úgy halászni a zavarosban, hogy a végén igazán jól járj?#!"
+
+ bookmark_hastings_scotland_alt_duncan:0 "$Duncan$"
+ bookmark_hastings_scotland_alt_donald:0 "$Donald$ $nick_the_fair$"
+
+ war_1066_Norman_Conquest:0 "Norman hódító háború Angliáért"
+ war_1066_Harald_Invasion:0 "Anglia norvég inváziója"
+ war_1066_Seljuk_Invasion:0 "Örményország szeldzsuk inváziója"
+ war_1066_Sinhalese_Rebellion:0 "Singaléz felkelés"
+
+ debug_bm_1340_history:0 "#D History Debug: 1340#!"
+ debug_bm_1340_history_desc:0 "Run this to debug history files up until 1340"
+
+ ### CHARACTERS
+
+ # 1066
+ KING_MALCOLM:0 "III. Malcolm"
+ KING_HAROLD:0 "II. Harold"
+ EADGIFU:0 "Szép Eadgifu"
+ BASTARD_WILLIAM:0 "Fattyú Vilmos"
+ KING_SVEND:0 "II. Svend Ulfsson"
+ KING_HARALD:0 "III. (Keménykezű) Harald"
+
+ #Druzsba fordítása 2020-2022

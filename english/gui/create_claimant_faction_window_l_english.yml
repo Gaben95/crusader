@@ -1,0 +1,8 @@
+﻿l_english:
+ CREATE_CLAIMANT_FACTION_NO_CLAIMANT_IN_REALM:0 "@warning_icon!#X Nem tartózkodik [CHARACTER.GetShortUIName][CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L] államának területén!#!"
+ CREATE_CLAIMANT_FACTION_NO_CLAIMANT_UNLANDED:0 "@warning_icon!#X Nem földnélküli!#!"
+ CREATE_CLAIMANT_FACTION_INVITE:0 "#T Meghívás címkövetelőnek#!"
+ CREATE_CLAIMANT_FACTION_SELECT_CLAIMANT:0 "@warning_icon!#X Nem választottál címkövetelőt!#!"
+ CREATE_CLAIMANT_FACTION_SELECT_TITLE:0 "@warning_icon!#X Nem válaszottál címet!#!"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,91 @@
+﻿l_english:
+ knight_culture_player:0 "[GetPlayer.Custom( 'KnightCulture' )]"
+ knight_culture_player_plural:0 "[GetPlayer.Custom( 'KnightCulturePlural' )]"
+ knight_culture_player_no_tooltip:0 "[GetPlayer.Custom( 'KnightCultureNoTooltip' )]"
+ knight_culture_player_plural_no_tooltip:0 "[GetPlayer.Custom( 'KnightCulturePluralNoTooltip' )]"
+ knight_culture_player_no_tooltip_lowercase:0 "[GetPlayer.Custom( 'KnightCultureNoTooltipLowercase' )]"
+ knight_culture_player_plural_no_tooltip_lowercase:0 "[GetPlayer.Custom( 'KnightCulturePluralNoTooltipLowercase' )]"
+ knight_culture_player_plural_possessive_no_tooltip_lowercase:0 "[GetPlayer.Custom( 'KnightCulturePluralPossessiveNoTooltipLowercase' )]"
+ knight_culture_player_adjective_no_tooltip_lowercase:0 "[GetPlayer.Custom( 'KnightCultureAdjectiveNoTooltipLowercase' )]"
+
+  # No tooltip versions
+ knight_default_no_tooltip:0 "Lovag"
+ knight_default_no_tooltip_plural:0 "Lovagok"
+
+ knight_faris_no_tooltip:0 "Faris"
+ knight_faris_no_tooltip_plural:0 "Farisok"
+
+ knight_baghatur_no_tooltip:0 "Baghatur"
+ knight_baghatur_no_tooltip_plural:0 "Baghaturok"
+
+ knight_shoorveer_no_tooltip:0 "Shoorveer"
+ knight_shoorveer_no_tooltip_plural:0 "Shoorveerek"
+
+ knight_aswaran_no_tooltip:0 "Aswar"
+ knight_aswaran_no_tooltip_plural:0 "Aswarok"
+
+ knight_hetaeria_no_tooltip:0 "Hetaeria"
+ knight_hetaeria_no_tooltip_plural:0 "Hetaeriák"
+
+ knight_champion_no_tooltip:0 "Bajnok"
+ knight_champion_no_tooltip_plural:0 "Bajnokok"
+
+  # Lowercase versions
+ knight_default_no_tooltip_lowercase:0 "lovag"
+ knight_default_no_tooltip_lowercase_plural:0 "lovagok"
+ knight_default_no_tooltip_lowercase_plural_possessive:0 "lovagot"
+ knight_default_no_tooltip_lowercase_adjective:0 "lovagias"
+
+ knight_faris_no_tooltip_lowercase:0 "faris"
+ knight_faris_no_tooltip_lowercase_plural:0 "farisok"
+ knight_faris_no_tooltip_lowercase_plural_possessive:0 "farist"
+ knight_faris_no_tooltip_lowercase_adjective:0 "farisi"
+
+ knight_baghatur_no_tooltip_lowercase:0 "baghatur"
+ knight_baghatur_no_tooltip_lowercase_plural:0 "baghaturok"
+ knight_baghatur_no_tooltip_lowercase_plural_possessive:0 "baghaturt"
+ knight_baghatur_no_tooltip_lowercase_adjective:0 "baghaturi"
+
+ knight_shoorveer_no_tooltip_lowercase:0 "shoorveer"
+ knight_shoorveer_no_tooltip_lowercase_plural:0 "shoorveerek"
+ knight_shoorveer_no_tooltip_lowercase_plural_possessive:0 "shoorveert"
+ knight_shoorveer_no_tooltip_lowercase_adjective:0 "shoorveeri"
+
+ knight_aswaran_no_tooltip_lowercase:0 "aswar"
+ knight_aswaran_no_tooltip_lowercase_plural:0 "aswarok"
+ knight_aswaran_no_tooltip_lowercase_plural_possessive:0 "aswarokot"
+ knight_aswaran_no_tooltip_lowercase_adjective:0 "aswari"
+
+ knight_hetaeria_no_tooltip_lowercase:0 "hetaeria"
+ knight_hetaeria_no_tooltip_lowercase_plural:0 "hetaeriák"
+ knight_hetaeria_no_tooltip_lowercase_plural_possessive:0 "hetaeriát"
+ knight_hetaeria_no_tooltip_lowercase_adjective:0 "hetaeria"
+
+ knight_champion_no_tooltip_lowercase:0 "bajnok"
+ knight_champion_no_tooltip_lowercase_plural:0 "bajnokok"
+ knight_champion_no_tooltip_lowercase_plural_possessive:0 "bajnokot"
+ knight_champion_no_tooltip_lowercase_adjective:0 "bajnoki"
+
+  #Game Concept versions
+ knight_default:0 "[Concept( 'knight', '$knight_default_no_tooltip$' )|E]"
+ knight_default_plural:0 "[Concept( 'knight', '$knight_default_no_tooltip_plural$' )|E]"
+
+ knight_faris:0 "[Concept( 'knight', '$knight_faris_no_tooltip$' )|E]"
+ knight_faris_plural:0 "[Concept( 'knight', '$knight_faris_no_tooltip_plural$' )|E]"
+
+ knight_baghatur:0 "[Concept( 'knight', '$knight_baghatur_no_tooltip$' )|E]"
+ knight_baghatur_plural:0 "[Concept( 'knight', '$knight_baghatur_no_tooltip_plural$' )|E]"
+
+ knight_shoorveer:0 "[Concept( 'knight', '$knight_shoorveer_no_tooltip$' )|E]"
+ knight_shoorveer_plural:0 "[Concept( 'knight', '$knight_shoorveer_no_tooltip_plural$' )|E]"
+
+ knight_aswaran:0 "[Concept( 'knight', '$knight_aswaran_no_tooltip$' )|E]"
+ knight_aswaran_plural:0 "[Concept( 'knight', '$knight_aswaran_no_tooltip_plural$' )|E]"
+
+ knight_hetaeria:0 "[Concept( 'knight', '$knight_hetaeria_no_tooltip$' )|E]"
+ knight_hetaeria_plural:0 "[Concept( 'knight', '$knight_hetaeria_no_tooltip_plural$' )|E]"
+
+ knight_champion:0 "[Concept( 'knight', '$knight_champion_no_tooltip$' )|E]"
+ knight_champion_plural:0 "[Concept( 'knight', '$knight_champion_no_tooltip_plural$' )|E]"
+
+  #Druzsba fordítása 2020-2022

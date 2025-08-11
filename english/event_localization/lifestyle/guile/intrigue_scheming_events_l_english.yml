@@ -1,0 +1,417 @@
+﻿l_english:
+ available_because_of_dread_tt:0 "Ez a lehetőség a körülötted kialakult [dread|El] miatt adott"
+ intrigue_lifestyle_perk_indication:2 "Lehetséges, hogy szerzel egy [Concept('intrigue_lifestyle','fondorlat')|E]-[Concept('perk','készséget')|E]"
+ intrigue_scheming_focus_point_clear_gain:0 "Gyarapodnak az ismereteid a [Concept('intrigue_lifestyle','fondorlat')|E] tudományában"
+
+# Play Robin Hood, by Linnéa Thimrén
+ intrigue_scheming.1001.t:0 "[county.GetNameNoTierNoTooltip] panasza"
+ intrigue_scheming.1001.desc:0 " — A csapatoknak ellátmányra van szüksége! Mit számít, ilyenkor, hogy a parasztok [county.GetNameNoTier] közelébe egy kis faluban éheznek!\nA tanácsosaim heves vitáját még a helység elhagyása után is hallom egy ideig. Kicsitt odébb [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], [county.GetNameNoTierNoTooltip] lakosságának képviselője fáradt szemmel köszönt, ahogy közeledek hozzá."
+ intrigue_scheming.1001.a:0 "Tessék. Ez a rendelet majd megvéd tőlük."
+ intrigue_scheming.1001.b:0 "Mit számt egy falu, ha a nagy egészt figyeljük?"
+
+# Invent code for messages, by Linnéa Thimrén
+ intrigue_scheming.1011.t:0 "A szükséges titoktartás"
+ intrigue_scheming.1011.desc:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U]!\nAhogy megfordulok [council_member.GetTitledFirstName][council_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] alakját látom futva közeledni. — Egy újabb küldöncöt öltek meg, [ROOT.Char.Custom('RandomMyLadyLord')|U] — mondja miközben levegőért kapkod. — A táskát és a levelet is ellopták, ami nála volt.\n\nEz a harmadik alkalom idén, rendkívül bosszantó. Lehetséges, hogy az ellenségeim olvassák a levelezésemet a hűbéreseimmel?"
+ intrigue_scheming.1011.a:0 "Találj egy kriptográfust, azonnal el kell kezdenünk dolgozni!"
+ intrigue_scheming.1011.a.flavor:0 "Egy kriptográfussal együtt ki fogunk dolgozni egy kódrendszert az üzeneteim számára."
+ intrigue_scheming.1011.b:0 "Éberebbnek kell lennem a jövőben."
+
+ intrigue_scheming.1012.desc:0 "A késő esti órák lassan kora reggelbe fordulnak, és úgy tűnik, hogy a kriptográfus, [cryptographer.GetTitledFirstName][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')|L] és én még távolról sem értünk a munka végére.\n\n"
+ intrigue_scheming.1012.desc_archimedes:0 " — Hamar végére érnénk ennek a lélekölő munkának, ha lenne itt egy példány Arkhimédész írásaiból a sifrírozásról. Az a tanulmány oldalakon keresztül részletezi a titkosírást és..."
+ intrigue_scheming.1012.desc_al_kindi:0 " — Hamar végére érnénk ennek a lélekölő munkának, ha lenne egy itt egy példány Al-Kindi írásaiból a kriptográfiáról. Az a tanulmány oldalakon keresztül részletezi a titkosírást és..."
+ intrigue_scheming.1012.desc_ending:0 "\n[cryptographer.GetTitledFirstName][council_member.Custom('﻿HU_SHORT_TIER_ENDING')|L] motyogását már csak félálomban hallom."
+ intrigue_scheming.1012.a:0 "Rengeteg mindent meg kell beszélünk még..."
+ intrigue_scheming.1012.a.duel_success:0 "[cryptographer.GetTitledFirstNameNoTooltip][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')] és én sikeresen létrehozunk egy új kódot"
+ intrigue_scheming.1012.a.duel_failure:0 "[cryptographer.GetTitledFirstNameNoTooltip][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')] nem képes megtanítani a tudományára"
+ intrigue_scheming.1012.b:0 "Ébressz fel, ha jutottál valamire."
+
+ intrigue_scheming.1013.desc_alive:0 "Végre kész vagyuk! Számos hosszú megbeszélés és még hosszabb, tevékeny éjszaka után kijelenthetem, hogy [cryptographer.GetTitledFirstName][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')|L] és a munka végére értünk.\n\n"
+ intrigue_scheming.1013.desc_dead:0 "A kriptográfus elvesztése ellenére is kijelenthetem, hogy végre kész vagyok!\n\n"
+ intrigue_scheming.1013.desc_transposition:0 "Ez a meglehetősen egyszerű rendszer, mely során felcseréljük a betűket minden szóban, jó szolgálatot fog tenni. A legfontosabb, hogy az üzenet címzettje képes legyen megérteni a szöveget különösebb késedelem nélkül."
+ intrigue_scheming.1013.desc_substitution:0 "Ez a rendszer tökéletesen megfelel a céljainknak, mivel minden betűt számokkal helyettesít, így az ellenségeink azt fogják hinni, hogy amit látnak, teljesen értelmetlen!"
+ intrigue_scheming.1013.desc_cipher:0 "Ez a titkosírás rendkívül hasznos lesz, mert az ellenségeink minden megszerzett üzenetre azt fogják hinni, hogy egy idegen nyelven íródott!"
+ intrigue_scheming.1013.a:0 "Soha senki nem fogja tudni megfejteni ezt!"
+ intrigue_scheming.1013.a.tt:2 "Szerzel #T [THIS.Var('intrigue_exp_gain_value').GetValue]#! [Concept('intrigue_rigueint','latfondor')|E] tapasztalati pontot"
+ intrigue_scheming.1013.b.tt:2 "Szerzel #T [THIS.Var('intrigue_exp_gain_value').GetValue]#! [Concept('intrigue_9_14_20_18_9_7_21_5','11 24 22 6 24 30 19 1 33)'|E] tapasztalati pontot"
+ intrigue_scheming.1013.c.tt:2 "Szerzel #T [THIS.Var('intrigue_exp_gain_value').GetValue]#! [Concpet('intrigue_lqwuljxh','hőóeőtncú')|E] tapasztalati pontot"
+
+ intrigue_scheming.1014.desc_alive:0 "Sajnos bármennyire igyekeztem, képtelen voltam megérteni és elsajátítani [cryptographer.GetTitledFirstName][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')|L] titokzatos kriptográfus tudományát.\n\nBár a bölcs [cryptographer.GetWomanMan|l] biztosított róla, hogy a kód, amit kidolgozott rendkívül biztonságos, mégsem tudok megszabadulni a gondolattól, hogy itt lett volna a lehetőség a képességeim fejlesztésére és én ezt mégis elmulasztottam."
+ intrigue_scheming.1014.desc_dead:0 "[cryptographer.GetTitledFirstName][cryptographer.Custom('﻿HU_SHORT_TIER_ENDING')|L] halálával az erőfeszítéseimet, hogy kidolgozzak egy olyan kódot, amivel biztonságosan üzenhetek bárkinek, egyelőre félre kell tennem.\n\nCsak reménykedhetek benne, hogy hamarosan újabb lehetőség adódik, amive megpróbálhatom megerősíteni az udvartartásom védelmét."
+ intrigue_scheming.1014.a:0 "Milyen kár..."
+
+# Hired spies construct a report of your castle's weaknesses, by Linnéa Thimrén
+ intrigue_scheming.1201.t:0 "Minden rés és zug"
+ intrigue_scheming.1201.desc:0 "A holdnélküli, sötét éjszakákon [ROOT.Char.Custom('FortifiedBuilding')|l] folyosóin az árnyékok szinte életre kelnek. A váratlan látogatók okozta aggódalom minden őrizetlenül hagyott sarok után egyre csak növekszik bennem.\n\nHa én magam képes vagyok észrevenni a hibákat, még belegondolni is rossz, hogy más, hasonló beállítottságú emberek mire lehetnek képesek it!"
+ intrigue_scheming.1201.a:0 "Fel fogok bérelni egy csapat... #EMP óvatos#! szakértőt."
+ intrigue_scheming.1201.b:0 "Az én szakértelmem elég önmagában!"
+
+ intrigue_scheming.1202.desc:0 " — Mutatom, ezt kell tennie méltóságodnak...\n[hired_spy.GetTitledFirstName][hired_spy.Custom('﻿HU_SHORT_TIER_ENDING')|L], az óvatos tudományok #EMP szakértője#! [ROOT.Char.Custom('FortifiedBuilding')|l] minden szegletét bejárta és közben alaposan ráijesztett minden cselédre és udvaroncra, ahogy váratlanul kilépett egy-egy sötét sarokból.\n\nMiközben a jegyzetei fölé györnyed, lassan alakot ölt a részletes terv, ami a fokozott biztonságunkról fog gondoskodni."
+ intrigue_scheming.1202.a:0 "Máris nagyobb biztonságban érzem magam!"
+ intrigue_scheming.1202.b:0 "Lenne még feladatom egy magadfajta ember számára."
+ intrigue_scheming.1202.b.tt:1 "[hired_spy.GetTitledFirstName][hired_spy.Custom('﻿HU_SHORT_TIER_ENDING')|L] az udvarodban marad"
+ intrigue_scheming.1202.c:0 "Erről nem tudhat akárki természetesen."
+
+# Meet a merchant from a far away land, by Linnéa Thimrén
+ intrigue_scheming.1401.t:0 "Érdekességek messziföldről"
+ intrigue_scheming.1401.desc_opening:0 "Miközben a helyi piacot meglátogatom, egy távoli vidékről érkezett kereskedőn akad meg a tekintetem.\n\n — Jöjjön közelebb bátran, [ROOT.Char.Custom('RandomMyLadyLord')]! Csodálja meg ezeket a kincseket, amiket ezen a vidéken még senki sem láthatott!"
+ intrigue_scheming.1401.desc1:0 "Nagyon kellett vigyáznom magamra, hogy ezeket a szépségeket elhozzam idáig, bizony. Egyszer sem alhattam nyugodtan az úton."
+ intrigue_scheming.1401.desc2:0 "Úgy szereztem őket, hogy egyszerűen kisétáltam az őrök között, akik azzal voltak megbízva, hogy ezeket a szépségeket őrizzék. Nálam jobban senki nem ismeri ki az embereket szavamra mondom."
+ intrigue_scheming.1401.desc3:0 "Mikor megszereztem őket, Teljesen el kellett vegyülnöm a helyiek között. Rettenetes élmény volt."
+ intrigue_scheming.1401.desc_ending:0 "\n\nEz a kereskedő lehet, hogy nem csak ezekkel a távoli földekről származó csodákkal tudna szórakoztatni."
+ intrigue_scheming.1401.a:0 " — Biztos nagyon érdekes lehet ennyit utazni a világban!"
+ intrigue_scheming.1401.a.tt:1 "#F Ráveszed a kereskedőt, hogy ossza meg bölcsességeit veled.#!"
+ intrigue_scheming.1401.a.success:1 "Sikerül meggyőzni a kereskedőt"
+ intrigue_scheming.1401.a.failure:1 "Nem sikerül meggyőzni a kereskedőt"
+ intrigue_scheming.1401.b:0 "El fog mondani #EMP mindent#!, amit tud!"
+ intrigue_scheming.1401.b.penalty:1 "A parasztokat feldühíti a viselkedésed"
+ intrigue_scheming.1401.c:0 " — Ez elég kell, hogy legyen. A kacatokra és a pletykákra is."
+
+# Potential to turn a secret into a hook — or other things, by Petter Vilberg
+ intrigue_scheming.1601.t:0 "A dolgok, amikről tudunk"
+ intrigue_scheming.1601.desc:0 "Hazudnék, ha azt mondanám, hogy nem okozott egy kis örömöt látni, ahogy [blackmailed_vassal.GetTitledFirstName][blackmailed_vassal.Custom('﻿HU_SHORT_TIER_ENDING')|L] feszengeni kezdett, mikor elmondtam neki, hogy mit tudok.\n\nKésőbb, mikor félre von, hogy négyszemközt beszéljünk, az aggódó [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('blackmailed_vassal'))] tudni szeretné, hogy mit tehet az ügyért."
+ intrigue_scheming.1601.a:0 "Egy kis arany rengeteg mindent meg tud oldani."
+ intrigue_scheming.1601.b:0 "Van valaki, akit szeretnék lenyűgözni..."
+ intrigue_scheming.1601.c:0 "Nincs mit tenni. Azt akarom, hogy folyton aggódj."
+
+# Gain Intrigue Mentor, by Linnéa Thimrén
+ intrigue_scheming.2001.t:0 "A tanító"
+ intrigue_scheming.2001.desc:0 " — Arra lettem figyelmes, hogy méltóságod komolyan érdeklődik a... cselszövések művészete iránt. Talán segíthetek, hogy még többet tanuljon, [ROOT.Char.Custom('RandomMyLadyLord')].\n\n[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('future_mentor') )|U], [future_mentor.GetTitledFirstName][future_mentor.Custom('﻿HU_SHORT_TIER_ENDING')|L] [future_mentor.Custom('quirk_pos_adverb')] mosolyog, miközben csatlakozik hozzám a kertben. [future_mentor.GetFirstNameNoTooltip|U] híres a tudásáról és én #EMP valóban#! szeretném bővíteni az ismereteimet a fondorlat tudományában."
+ intrigue_scheming.2001.a:0 " — Taníts!"
+ intrigue_scheming.2001.b:0 "Ostobaság lenne bízni egy hozzá hasonlóban."
+
+# Sneaky person seeks you out (might be an agent), by Linnéa Thimrén
+ intrigue_scheming.2101.t:0 "Egy érdekes lehetőség"
+ intrigue_scheming.2101.desc:0 " — Úgy hallottam, [ROOT.Char.Custom('RandomMyLadyLord')], hogy méltóságodnak szüksége lehet valakire az enyémhez hasonló... képességekkel - mondja új ismerősöm, [sneaky_person.GetTitledFirstName][sneaky_person.Custom('﻿HU_SHORT_TIER_ENDING')|L] miközben mosolyogva közeledik hozzám.\n\n — Ha szükség lenne a szolgálataimra, méltóságodnak csak egy szavába kerül."
+ intrigue_scheming.2101.a:0 "Talán pont rád van szükségem."
+ intrigue_scheming.2101.b:0 "Egy ilyen [sneaky_person.GetWomanMan]re nincs szükségem."
+
+ intrigue_scheming.2102.t:0 "A hűséges [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sneaky_person') )|U]"
+ intrigue_scheming.2102.desc:0 "A folyosó egyik árnyékos sarkába húzódva állok és nézem, ahogy az új [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sneaky_person') )], [sneaky_person.GetTitledFirstName][sneaky_person.Custom('﻿HU_SHORT_TIER_ENDING')|L] eltűnik az éjszakában.\n\nEgy újabb éjszaka, egy újabb titokzatok találkozó és én egyre jobban gyanakszom erre a [sneaky_person.GetWomanMan]re."
+ intrigue_scheming.2102.a:0 "[sneaky_person.GetFirstNameNoTooltip], mire készülsz?!"
+ intrigue_scheming.2102.a.tt:1 "[sneaky_person.GetFirstNameNoTooltip|U] nem veszi észre, hogy utána szaglászol"
+ intrigue_scheming.2102.b.tt:1 "[sneaky_person.GetFirstNameNoTooltip|U] rájön, hogy próbálsz minél többet megtudni róla"
+ intrigue_scheming.2102.b:0 "Biztos csak feleslegesen aggódok."
+
+ intrigue_scheming.2103.desc_not_noticed:0 "[sneaky_person.GetFirstNameNoTooltip|U] [sneaky_person_scheme_owner.GetTitledFirstName][sneaky_person_scheme_owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] szolgálatában áll?!\n\n[sneaky_person.GetTitledFirstName][sneaky_person.Custom('﻿HU_SHORT_TIER_ENDING')|L] szobájában találok egy levelet, ami után többé nem beszélgetünk egyszerű félreértésről. Ellenem szervezkedett, miközben eljátszotta a hűséges [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sneaky_person') )] szerepét, hogy ne gyanakodjak rá."
+ intrigue_scheming.2103.desc_noticed:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], mit tehetek méltóságodért?\n\nMinden igyekezetem ellenére, nem sikerül kiderítenem semmi gyanúsat [sneaky_person.GetTitledFirstName][sneaky_person.Custom('﻿HU_SHORT_TIER_ENDING')|L] körülményeiről, leszámítva a furcsa éjszakai szokásait."
+ intrigue_scheming.2103.a:0 "Börtönbe vele!"
+ intrigue_scheming.2103.b:0 "Felszólítod, hogy távozzon."
+ intrigue_scheming.2103.c:0 "Nos, mindnyájunknak vannak... #EMP szükségletei#!."
+
+# Servants and Masters, by Petter Vilberg
+ intrigue_scheming.3001.t:0 "Cselédek és urak"
+ intrigue_scheming.3001.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L], [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] [new_target.Custom2('RelationToHimHer', SCOPE.sC('hooked_courtier'))], sokkal tartozik nekem. Ráadásul, ha jól osztom a lapokat, akár még többet is elérhetek vele.\n\nTalán [hooked_courtier.GetFirstName] segítségével még [new_target.GetTitleTierName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] is az irányításom alá kerülhet!"
+ intrigue_scheming.3001.a:0 "[hooked_courtier.GetFirstNameNoTooltip] a kémem lesz!"
+ intrigue_scheming.3001.a.tt:1 "Ha [new_target.GetFirstNameNoTooltip] rejteget titokat:\n   Az egyik titkát megtudod"
+ intrigue_scheming.3001.b:0 "Így tudod egészen biztosan kideríteni [new_target.GetFirstNameNoTooltip] titkait..."
+ intrigue_scheming.3001.b.tt:1 "Ha [new_target.GetFirstNameNoTooltip] rejteget titokat:\n   Az egyik titkát megtudod\nHa nem:"
+ intrigue_scheming.3001.b.success:0 "Titok hamisítása befejezve"
+ intrigue_scheming.3001.b.success_tt:0 "[hooked_courtier.GetFirstNameNoTooltip] 'talál' néhány 'bizonyítékot' [new_target.GetFirstNameNoTooltip] titkairól"
+ intrigue_scheming.3001.b.failure:0 "A rágalmazási kísérlet kiderül"
+ intrigue_scheming.3001.c:0 "Egy gyönyörű csapda központi eleme leszel, [hooked_courtier.GetFirstNameNoTooltip]!"
+ intrigue_scheming.3001.c.success:0 "Megrendezett gyilkosság"
+ intrigue_scheming.3001.c.failure_secret:0 "A csapda nem vált be"
+ intrigue_scheming.3001.c.failure:0 "A csapdára fény derült"
+ intrigue_scheming.3001.c.failure.tt:1 "[new_target.GetFirstNameNoTooltip] megtudja, hogy hogyan kapcsolódsz a gyilkossághoz"
+ intrigue_scheming.3001.d:0 "Hozd tudomására, hogy bármikor könnyedén árthatsz neki."
+ intrigue_scheming.3001.d.success:0 "A hírnevem megelőz"
+ intrigue_scheming.3001.d.failure:0 "Üres fenyegetések"
+ intrigue_scheming.3001.z:0 "Indíts el néhány platykát arról, hogy milyen félelmetes vagyok."
+
+ intrigue_scheming.3003.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] elvégezte a feladatát! Hála neki, tudomást szereztem [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] titkáról. Ezzel [hooked_courtier.GetFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] törlesztette a tartozását felém."
+ intrigue_scheming.3003.a:0 "Nem is volt annyira rossz, mint azt korábban gondoltad - nem igaz?"
+ intrigue_scheming.3003.b:0 "Most pedig térjünk a zsarolásra..."
+
+ intrigue_scheming.3004.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem talált semmit, amit [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] rejtegetne a világ elől. Ennek ellenére, az ostoba meg van arról győződve, hogy pusztán a sikertelen erőfeszítéseivel már visszafizette a tartozását nekem!"
+ intrigue_scheming.3004.a:0 "Mégsem lennék annyira félelmetes mint gondoltam?"
+
+ intrigue_scheming.3013.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem talált semmit, amit [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] rejtegetne a világ elől, így még szerencse, hogy fel voltam készülve erre az eshetőségre és magam gondoskodtam róla, hogy mégis legyen valami.\n\nVáratlanul [new_target.GetFirstName] körül megjelent számos kellemetlen pletyka, és meglepő módon minden terhelő bizonyíték az én kezemben van."
+ intrigue_scheming.3013.a:0 "Segíts magadon és [ROOT.Char.GetFaith.TricksterGodName] is megsegít."
+
+ intrigue_scheming.3014.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem talált semmit, amit [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] rejtegetne a világ elől. Sajnos a pletykák, amiket gondos tervezgetés után én magam indítottam el, nem keltették fel az emberek érdeklődését, így senki nem hinné el a vádakat, amiket ezekre alapozva az átkozott [new_target.GetTitleTierName] ellen felhoznék.\n\nSőt, ami még kellemetlenebb, hogy a hamis pletykákról kiderül, hogy tőlem erednek!"
+ intrigue_scheming.3014.a:0 "Mit számít néhány ártalmatlan hazugság barátok közt?"
+
+ intrigue_scheming.3021.desc:0 "A sikolyokat [new_target.GetFirstNameNoTooltip] szobájából [new_target.Custom('ResidenceBuilding')|l] minden pontján lehetett hallani. A rohanva érkező cselédek a megdöbbent és zavarodott [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] társaságában már csak [hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] véres holttestét és mellette [new_target.GetFirstNameNoTooltip] kését találták.\n\n — A kertben voltam egyedül. Higgyetek nekem! - próbálja győzködni a gyülekező udvaroncokat. De ki az aki egy ilyen ostoba kifogást valaha elhinne?"
+ intrigue_scheming.3021.a:0 "Imádok ajándékokat elrejteni az ismerőseimnek!"
+
+ intrigue_scheming.3022.desc:0 "A gyilkosság, melyet megpróbáltam úgy intézni, hogy [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] lehessen az egyetlen lehetséges elkövető, végül katasztrofálisan sült el! [hooked_courtier.GetFirstName] még élt, amikor a szolgák rátaláltak vérben úszó testére az átkozott [new_target.GetTitleTierName] szobájában.\n\nAhogy [new_target.GetFirstName] is megérkezett, [hooked_courtier.GetFirstName] már csak egyetlen szót tudott mondani. — [ROOT.Char.GetTitledFirstName]..."
+ intrigue_scheming.3022.a:0 "Saját kezemmel ölném meg, ha nem tettem volna már meg!"
+
+ intrigue_scheming.3023.desc:0 "Pedig annyira tökéletes volt a terv... [hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] kivérzett testét [new_target.GetTitleTierName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] szobájában kellett volna megtalálnia a cselédeknek, elvágott torka mellett az átkozott [new_target.GetTitleTierName] saját késével. Mindezt egy olyan időpontban, amikor egyetlen alibit sem tudott volna felmutatni.\n\nAzonban legalább féltucat szolga megerősítette, hogy aznap, amikor a gyilkosság történt [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] az otthonától távol, lovagolni volt, így gyakorlatilag lehetetlenné vált, hogy őt vádolja bárki."
+ intrigue_scheming.3023.a:0 "Remek áldozat volt. Micsoda pazarlás!"
+
+ intrigue_scheming.3031.desc:0 "Rengeteg előnnyel jár, hogy mindenki tudja rólam, hogy bármilyen eszközökkel, de megszerzem, amit akarok. Mivel a sok hűbéresem és cselédem már retteg tőlem, így a többieket sem kell sokáig győzködni, hogy csatlakozzanak a megfélemlítettek táborához.\n\nMár az is bőven elég volt, hogy [hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy este egy levelet adott [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] kezébe, rajta a címeres pecsétemmel. Az átkozott [new_target.GetTitleTierName|l] mostmár érti, hogy milyen messzire ér a kezem."
+ intrigue_scheming.3031.a:0 "Szinte sajnálom. Szeretem győzködni az embereket..."
+
+ intrigue_scheming.3032.desc:0 "[hooked_courtier.GetTitledFirstName][hooked_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy este egyedül kereste fel [new_target.GetTitledFirstName][new_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] szobáját és egy levelet adott neki, melyen a címeres pecsétem volt. Reméltem, hogy ebből megérti, milyen messzire ér el a kezem. Azonban nem sikerült elérnem, amit akartam. Helyette az átkozott [new_target.GetTitleTierName] elkezdte mindenkinek elégedetten mesélni, hogy milyen 'üres fenyegetésekkel' zaklaton!"
+ intrigue_scheming.3032.a:0 "Lehet, hogy megmutatom, mennyire üres fenyegetések valójában..."
+
+
+# The Weight of Influence, by Petter Vilberg
+ intrigue_scheming.3041.t:0 "A befolyás súlya"
+ intrigue_scheming.3041.desc:0 "Bár nagyon elégedett vagyok, hogy [vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] milyen alázatosan megtesz mindent értem, [liege_target.Custom2('RelationToHimHer', SCOPE.sC('liege_target'))], [liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING')|L], még nem áll a befolyásom alatt. Szerencsére [vassal_target.GetFirstName] pont egy olyan [vassal_target.GetWomanMan], aki tökéletesen megfelel a feladatra, hogy ezen változtassunk."
+ intrigue_scheming.3041.a:0 "Minden hűbérúr felelős az alattvalói cselekedeteiért...."
+ intrigue_scheming.3041.a.success:0 "Félelem a következményektől"
+ intrigue_scheming.3041.a.failure:0 "Közönyös"
+ intrigue_scheming.3041.b:0 "[vassal_target.GetFirstNameNoTooltip] segíteni fog, hogy [liege_target.GetFirstNameNoTooltip] rettegjen tőlem!"
+ intrigue_scheming.3041.b.torture_desc:0 "[vassal_target.GetFirstNameNoTooltip] lehet, hogy ez után már nem lesz a régi"
+ intrigue_scheming.3041.b.success:0 "A határozott, biztos két mindig sikerrel jár!"
+ intrigue_scheming.3041.b.failure:0 "[liege_target.GetFirstNameNoTooltip] nem ijedt meg"
+ intrigue_scheming.3041.c:0 "Segítségre van szükségem, hogy elérjem a céljaimat."
+
+ intrigue_scheming.3042.desc:0 "[liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] döbbenten néz rám, mintha [vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] árulására #EMP egyáltalán nem#! lehetett volna számítani. — Te hajlandó vagy egy ilyen... ilyen [ROOT.Char.Custom('InsultNoun')|l] minden parancsának engedelmeskedni?!\n\n[vassal_target.GetFirstName] teszi a dolgát és szigorúan bólogat — ahogy azt korábban megbeszéltük. Mosolyogva fordulok az új bábom felé. — Egy percre se gondold, hogy [vassal_target.GetFirstNameNoTooltip] az egyetlen."
+ intrigue_scheming.3042.a:0 "Nos, mit is kezdjek most veled..."
+
+ intrigue_scheming.3043.desc:0 " — Ne gondold, hogy ilyen könnyen rám lehet ijeszteni! — mondja [liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] ingerülten. Eközben [vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] úgy tűnik próbálja magát minél kisebbre összehúzni, magabiztosságnak, mellyel korábban támogatásáról biztosított, már nyoma sincs a viselkedésében.\n\nAz átkozott [liege_target.GetTitleTierName|l] a remény utolsó szikráját is kioltja egy rövid kijelentéssel. — A hűbéreseim tudják, kinek tartoznak hűséggel. [vassal_target.GetFirstName] mély hallgatását csak ennek megerősítéseként lehet érteni."
+ intrigue_scheming.3043.a:0 "Lehet, hogy túlbecsültem a lehetőségeimet..."
+
+ intrigue_scheming.3051.desc:0 "[vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] hívásával sikerült [liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING_T')|L] a börtönébe csábítanom. Én pedig ott vártam, készen, hogy megkínozzam a házigazdánkat és ezzel érzékeltessem a hatalmamat. Ám [liege_target.GetFirstName] nem úgy reagált, mint amire számítottam.\n\n — Az ember azt gondolhatja, hogy méltóságod most tesz ilyet először!\nLegnagyobb megdöbbenésemre maga kezdett hozzá a kínzáshoz és napfelkeltéig életben tartotta [vassal_target.GetFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING_T')|L]. De egy perccel sem tovább."
+ intrigue_scheming.3051.a:0 "Micsoda rettenetes munka!"
+ intrigue_scheming.3051.b:0 "Rengeteget tanultam ebből!"
+
+ intrigue_scheming.3052.desc:0 "[vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] hívásával sikerült [liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING_T')|L] a börtönébe csábítanom. Én pedig ott vártam rá, hogy felfedjem előtte, hogy a házigazdánk a saját otthonának fogja.\n\nLehetséges, hogy kicsit túlzásba vittem a dolgot és elragadtattam magam miközben a szánalmas [vassal_target.GetTitleTierName|l] életét a kezemben tartottam, ám mégis sikerült az egészet úgy alakítanom, hogy egyértelművé tettem, hogy mindenkitől elvárom a teljes engedelmességet."
+ intrigue_scheming.3052.a:0 "[liege_target.GetFirstNameNoTooltip] még [vassal_target.GetFirstNameNoTooltip] üvöltései mellett is megértette, mint akarok mondani."
+
+ intrigue_scheming.3053.desc:0 "[vassal_target.GetTitledFirstName][vassal_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] hívásával sikerült [liege_target.GetTitledFirstName][liege_target.Custom('﻿HU_SHORT_TIER_ENDING_T')|L] a börtönébe csábítanom. Én pedig ott vártam rá, hogy felfedjem előtte, hogy a házigazdánk a saját otthonának fogja.\n\nSajnos azonban [liege_target.GetFirstName] nem rettent meg a kínzás látványától hiába számítottam erre. — Az aberált fajtád soha nem fog tudni rám ijeszteni, [ROOT.Char.GetTitledFirstName][ROOT.Char.Custom('﻿HU_SHORT_TIER_ENDING')|L]!"
+ intrigue_scheming.3053.a:0 "Még [vassal_target.GetFirstNameNoTooltip] esdeklő könyörgése sem tud ezek után felvidítani."
+
+# Fabricate Bastardy, by Petter Vilberg
+ intrigue_scheming.3061.t:0 "Zavaros származás"
+ intrigue_scheming.3061.desc:0 "Napok óta megszállott módjára tanulmányozom a jelentéktelen [target.GetDynasty.GetBaseName] vérvonalat és most már biztos vagyok benne, hogy korábbi sejtésem beigazolódott. Teljességgel kizárt, hogy [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] képes lenne minden kétséget kizáróan bizonyítani [target.Custom2('RelationToHimHer', SCOPE.sC('heir'))], [heir.GetTitledFirstName][heir.Custom('﻿HU_SHORT_TIER_ENDING')|L] származását!\n\nAhol pedig nincs elég bizonyíték, ott bizonyítékokat lehet gyártani... Itt az idő, hogy újragondoljuk az igazságot [heir.GetFirstName] felmenőiről!"
+ intrigue_scheming.3061.a:0 "[new_father.GetTitledFirstNameNoTooltip][new_father.Custom('﻿HU_SHORT_TIER_ENDING')|L] kiváló apa lesz neki.."
+ intrigue_scheming.3061.b:0 "[mother.GetTitledFirstName][mother.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy cseléddel hált?! Micsoda szégyen!"
+ intrigue_scheming.3061.c:0 "És én leszek a főszereplő!"
+ intrigue_scheming.3061.d:0 "Valami másra jó lesz még a család történetének átvizsgálása."
+ intrigue_scheming.3061.success:0 "Új bizonyíték"
+ intrigue_scheming.3061.c.success_tt:0 "Képes leszek azt állítani, hogy [heir.GetTitledFirstNameNoTooltip][heir.Custom('﻿HU_SHORT_TIER_ENDING')] az én fattyam"
+ intrigue_scheming.3061.failure:0 "Megrontott vérvonalak"
+ intrigue_scheming.3061.a.success_tt:0 "Képes leszek azt állítani, hogy [heir.GetTitledFirstNameNoTooltip][heir.Custom('﻿HU_SHORT_TIER_ENDING')] [new_father.GetTitledFirstNameNoTooltip][new_father.Custom('﻿HU_SHORT_TIER_ENDING')] fattya"
+ intrigue_scheming.3061.b.success_tt:0 "Képes leszek azt állítani, hogy [heir.GetTitledFirstNameNoTooltip][heir.Custom('﻿HU_SHORT_TIER_ENDING')] [commoner_target.GetTitledFirstNameNoTooltip][commoner_target.Custom('﻿HU_SHORT_TIER_ENDING')] fattya"
+
+ intrigue_scheming.3062.opening:0 "Pont ahogy reméltem a pletyka hamar szárnyra kapott. Senki sem biztos semmiben — de hiszen ez a lényeg!"
+ intrigue_scheming.3062.ending:0 "A kémeim szerint már maga [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] is gyanakvással tekint [heir.GetTitledFirstName][heir.Custom('﻿HU_SHORT_TIER_ENDING')|L] vonásaira és bizalmatlan ellenszevvel [new_father.GetTitledFirstName][new_father.Custom('﻿HU_SHORT_TIER_ENDING')|L] külsejére."
+ intrigue_scheming.3062.a:0 "Nyilvánosságra hozom a 'bizonyítékokat'!"
+ intrigue_scheming.3062.b:0 "Nem jó az időzítés."
+ intrigue_scheming.3062.b.tt:1 "#F Megtartod magadnak ezt a 'titkot' még egy időre#!"
+
+ intrigue_scheming.3063.opening:0 " — Ez a pletyka teljesen nevetséges! [ROOT.Char.GetTitledFirstName][ROOT.Char.Custom('﻿HU_SHORT_TIER_ENDING')|L] egyszerűen hitvány pletykákat terjeszt.\n\nA kémeim szerint [new_father.GetTitledFirstName][new_father.Custom('﻿HU_SHORT_TIER_ENDING')|L] tagadja, hogy [heir.GetTitledFirstName][heir.Custom('﻿HU_SHORT_TIER_ENDING')|L] az ő gyermeke lenne."
+ intrigue_scheming.3063.ending:0 "\n\nÚgy tűnik, hogy [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] sem gondolja, hogy bármi igazság lehet a pletykában, sőt kijelentette, hogy egy szégyenteljes hazudozó vagyok, akiből hiányzik minden tisztelet és becsület a dolgot igazságos mivolta iránt."
+ intrigue_scheming.3063.a:0 "Kikérem magamnak! Nincs bennem egy szikrányi szégyen sem!"
+
+ intrigue_scheming.3064.ending:0 "A kémeim szerint már maga [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] is elbizonytalanodott és gyanaksávval méregeti [mother.GetTitledFirstName][mother.Custom('﻿HU_SHORT_TIER_ENDING')|L], [heir.GetTitledFirstName][heir.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [commoner_target.GetTitledFirstName][commoner_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] vonásait."
+
+ intrigue_scheming.3065.opening:0 " — Mintha egy olyan közönséges cseléd, mint [commoner_target.GetTitledFirstName][commoner_target.Custom('﻿HU_SHORT_TIER_ENDING')|L] valaha hozzám érhetne!\n\nA kémeim szerint [mother.GetTitledFirstName][mother.Custom('﻿HU_SHORT_TIER_ENDING')|L] egyetlen másodpercig sem késlekedett cáfolni a pletykát, amit róla próbáltam terjeszteni."
+
+ intrigue_scheming.3066.desc:0 "Az időpontok, az utazások, a lehetőségek a titkos találkozókra... mind megvolt, és a pletyka, amit én kezdtem el terjeszteni, még [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] szívében is kétségeket ébresztett [heir.GetTitledFirstName][heir.Custom('﻿HU_SHORT_TIER_ENDING')|L] származásával kapcsolatban.\n\nMár csak idő kérdése, hogy valaki arra a következtetésre jut, hogy akár én is lehettem..."
+ intrigue_scheming.3066.a:0 "Gyere apuhoz, [heir.GetFirstNameNoTooltip]!"
+ intrigue_scheming.3066.b:0 "Majd idővel. Majd idővel..."
+
+ intrigue_scheming.3067.opening:0 "Annak ellenére, hogy milyen pletykákat terjesztettem [mother.GetTitledFirstName][mother.Custom('﻿HU_SHORT_TIER_ENDING')|L] múltjáról, valójában nem számítottam rá, hogy személyesen találkozunk.\n\n — Hogy mersz ilyen mocskos dolgokat állítani rólam és a gyermekemről?! A szavai alig okoznak fájdalmat ahhoz a pofonhoz képest, ami az arcomon csattan. — Ez volt az első és az utolsó alkalom, hogy hozzám érhettél!"
+ intrigue_scheming.3067.a:0 "Talán rosszul ítéltem meg, hogy kivel állok szemben..."
+
+# Interrogation, by Sean Hughes
+ intrigue_scheming.4021.t:0 "Vallatás"
+ intrigue_scheming.4021.desc:0 "A különböző értesüléseim alapján arra jutottam, hogy [prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] nagy valószínűséggel rejteget egy titkot előlem. Mivel jelenleg a börtönöm 'vendége', így kiváló lehetőségem nyílik arr, hogy bármilyen számomra kedves módszerrel kiderítsem, mi az amit, tud és én még nem..."
+ intrigue_scheming.4021.a:0 "Felajánlod neki a szabadságát az információért cserébe."
+ intrigue_scheming.4021.a.success:0 "[prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] elfogadja az ajánlatot"
+ intrigue_scheming.4021.a.failure:0 "[prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem fogadj el az ajánlatot"
+ intrigue_scheming.4021.b:0 "Néhány ravasz kérdéssel talán kideríthetem..."
+ intrigue_scheming.4021.b.success:0 "[prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L]  összezavarodik és elárulja, hogy mit tud"
+ intrigue_scheming.4021.b.failure:0 "[prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L]  sikeresen ellenáll a trükkjeimnek"
+ intrigue_scheming.4021.c:0 "Kilátásba helyezed, hogy megkínoztatod, ha nem árulja el a titkot!"
+ intrigue_scheming.4021.c.success:0 "A fenyegetéseim hatására [prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] megijed és mindent elmondd"
+ intrigue_scheming.4021.c.failure:0 "[prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem jön zavarba a fenyegetéseim hallatán"
+ intrigue_scheming.4021.success:0 "Megtudom a [Concept('secret','titkot')|E], amit [prisoner.GetTitledFirstName][prisoner.Custom('﻿HU_SHORT_TIER_ENDING')|L] eddig rejtegetett"
+ intrigue_scheming.4021.failure:0 "Semmi fontosat nem tudok meg"
+
+# Passing Suspicion, by Sean Hughes
+ intrigue_scheming.4040.t:0 "Halvány gyanú"
+ intrigue_scheming.4040.desc:0 "Közismert, hogy az udvaroncok minding áskálódnak és összeesküvéseket szerveznek, ám ezt akár a saját hasznomra is fordíthatnám.\n\nHa sikerülne elérnem, hogy az udvartartásom tagjai folyamatosan egymásra gyanakodjanak és egymás ellen küzdjenek, akkor nem lesznek se erőforrásaik, se idejük, hogy ellenem szervezkedjenek!"
+ intrigue_scheming.4040.a:0 "Azonnal elkezdek terjeszteni néhány pletykák!"
+ intrigue_scheming.4040.a.success:0 "A pletykáknak hála az udvaroncok nem bíznak egymásban"
+ intrigue_scheming.4040.a.success.tt:0 "[courtier_1.GetFirstName], [courtier_2.GetFirstName] és [courtier_3.GetFirstName] [Concept('opinion','véleménye')|E] kölcsönösen #N [EmptyScope.ScriptValue('medium_positive_opinion')|N0]#! ponttal romlik egymásról."
+ intrigue_scheming.4040.a.success.desc:0 "Az általam indított pletykák miatt számos udvaroncom tekint mostantól bizalmatlanul a többiekre"
+ intrigue_scheming.4040.a.failure:0 "A pletykákat senki nem veszi komolyan és értelmetlen hazugságoknak tekintik őket"
+ intrigue_scheming.4040.a.failure.tt:1 "Az általam indított pletykákat senki nem veszi komolyan és értelmetlen hazugságoknak tekintik őket"
+ intrigue_scheming.4040.b:0 "Ha ráveszek néhányat, hogy nekem kémkedjen, akkor biztonságban leszek."
+ intrigue_scheming.4040.c.dread:0 "Az udvaroncaim pontosan tudják, hogy jobb nem szövetkezni ellenem!"
+ intrigue_scheming.4040.c.dread.tt:1 "Ez a lehetőség a téged övező [Concept('dread','rettegés')|E] mértéke miatt lehetséges."
+
+# Information Brokering, by Sean Hughes
+ intrigue_scheming.4050.t:0 "Titkok kereskedője"
+ intrigue_scheming.4050.desc.start:0 "Úgy vélem, [buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] rendkívül érdekesnek találná azt a titkot, amit nemrégiben tudtam meg, miszerint"
+ intrigue_scheming.4050.desc.lover:1 "[buyer.Custom2('RelationToHimHerPossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] ágyában tölti az éjszakáit..."
+ intrigue_scheming.4050.desc.incest:2 "[buyer.Custom2('RelationToHimHerPossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [owner.Custom2('RelationToHimHer', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] szexuális viszonyt folytatnak..."
+ intrigue_scheming.4050.desc.pregnancy:1 "[buyer.Custom2('RelationToHimHerPossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] gyermekét hordja a szíve alatt..."
+ intrigue_scheming.4050.desc.bastard:3 "[buyer.Custom2('RelationToHimHerPossessive', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] valójában [target.GetRealFather.GetTitledFirstName] gyermeke..."
+ intrigue_scheming.4050.desc.murderattempt:0 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] állt [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] sikertelen gyilkossági kísérletének hátterében..."
+ intrigue_scheming.4050.desc.murderattemptself:0 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] állt az ellene elkövetett sikertelen gyilkossági kísérlet hátterében..."
+ intrigue_scheming.4050.desc.murder:0 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] gyilkosa nem más, mint [buyer.Custom2('RelationToHimHer', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L]..."
+ intrigue_scheming.4050.desc.end:0 "\n\nTalán még arra is hajlandó lenne, hogy valami jelentős dolgot ajánljon fel a tudásért cserébe?"
+ intrigue_scheming.4050.a:0 "Ha elég sok aranyat ígér, elmondom neki, amit tudok."
+ intrigue_scheming.4050.b:0 "Egy titok egy titokért - ez így korrekt."
+ intrigue_scheming.4050.b.tt:1 "[buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] el fog mondani neked egy titkot, amiről tud"
+ intrigue_scheming.4050.c:0 "Egy szívességért cserébe megosztom vele a titkot."
+ intrigue_scheming.4050.c.rival:0 "Legyen ez a béke forrása innentől közöttünk."
+ intrigue_scheming.4050.c.opinion:0 "Csak a jóakaratára vágyom, semmi másra."
+ intrigue_scheming.4050.d:0 "A tudás hatalom és nem fogok csak úgy lemondani róla."
+ intrigue_scheming.4050.success:0 "[buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] elfogadja az ajánlatomat"
+ intrigue_scheming.4050.failure:0 "[buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] nem fogadja el az ajánlatomat"
+
+ intrigue_scheming.4051.desc.start:0 "[seller.GetTitledFirstName][seller.Custom('﻿HU_SHORT_TIER_ENDING')|L] felkeresett és azt állította, hogy valami egészen különös dolgot fedezett fel, pontosabban azt, hogy"
+ intrigue_scheming.4051.desc.lover:0 "az egyik közeli rokonom egy házasságtörő kapcsolatot folytat."
+ intrigue_scheming.4051.desc.bastard:0 "komoly veszélybe sodorhatom a vérvonalam tisztaságát, ha nem teszek megfelelő lépéseket azonnal."
+ intrigue_scheming.4051.desc.murderattempt:0 "ki állt a szerencsétlen [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] ellen elkövetett, sikertelen gyilkossági kísérlet hátterében."
+ intrigue_scheming.4051.desc.murderattemptself:0 "ki állt az ellenem elkövetett, sikertelen gyilkossági kísérlet hátterében."
+ intrigue_scheming.4051.desc.murder:0 "ki volt [buyer.Custom2('RelationToMePossessive', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] gyilkosa."
+ intrigue_scheming.4051.desc.incest:0 "a rokonságom két tagja vérfertőző kapcsolatot folytat!"
+ intrigue_scheming.4051.desc.middle:0 "Felajánlotta, hogy elmond mindent, amit csak tud, sőt bizonyítékokat is nyújt, ha cserébe"
+ intrigue_scheming.4051.desc.gold:0 "fizetek neki egy nagy erszény aranyat."
+ intrigue_scheming.4051.desc.secret:0 "elárulok neki egy másik, általam ismert titok minden részletét."
+ intrigue_scheming.4051.desc.favor:0 "megígérem, hogy tartozni fogok neki egy szívességgel, amit a jövőben bármikor számon kérhet rajtam."
+ intrigue_scheming.4051.desc.rival:0 "végre félre tudjuk tenni a korábbi nézeteltéréseinket és békét végleg békét kötünk."
+ intrigue_scheming.4051.desc.opinion:0 "biztosítom arról, hogy a jövőben is jóakarattal fordulok felé."
+ intrigue_scheming.4051.a:0 "Tudnom kell az igazságot!"
+ intrigue_scheming.4051.a.tt:1 "Megtudod egy eddig ismeretlen titok részleteit"
+ intrigue_scheming.4051.a.opinion:0 "Igazán nagyvonaló ajánlat!"
+ intrigue_scheming.4051.b:0 "Vannak dolgok, amiket jobb nem bolygatni..."
+
+ intrigue_scheming.4052.desc:0 "Azzal hogy azt állítottam, hogy a birtokomban lévő titkok túl jelentősek ahhoz, hogy csak úgy figyelmen kívül hagyja őket [buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] végül beleegyezett az ajánlatomba. Ha tovább szaglászok mások háza tájékán, talán még több ilyen üzletet is köthetek a jövőben..."
+ intrigue_scheming.4052.a:0 "Annyi itt még a lehetőség!"
+
+ intrigue_scheming.4053.desc:0 "Nehéz megmondani, hogy [buyer.GetTitledFirstName][buyer.Custom('﻿HU_SHORT_TIER_ENDING')|L] hitt-e nekem vagy sem, amikor azt mondtam neki, hogy tudok bizonyos dolgokat a családjáról. De bárhogy is legyen, nem volt hajlandó elfogadni az ajánlatomat és végül üres kézzel kellett távoznom a megbeszélésünkről."
+ intrigue_scheming.4053.a:0 "Majd valahol máshol veszem hasznát ennek a tudásnak..."
+
+ intrigue_scheming.4054.desc.start:0 "Miután megvizsgáltam a dokumentumokat, amiket [seller.GetTitledFirstName][seller.Custom('﻿HU_SHORT_TIER_ENDING')|L] küldött nekem, többé nem férhet kétség hozzá, hogy"
+ intrigue_scheming.4054.desc.lover:1 "[buyer.Custom2('RelationToMePossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] ágyában tölti az éjszakáit!"
+ intrigue_scheming.4054.desc.incest:1 "[buyer.Custom2('RelationToMePossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] és [buyer.Custom2('RelationToMePossessive', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy ideje szexuális viszonyt folytat!"
+ intrigue_scheming.4054.desc.pregnancy:1 "[buyer.Custom2('RelationToMePossessive', SCOPE.sC('owner'))], [owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] gyermekét hordja a szíve alatt!"
+ intrigue_scheming.4054.desc.bastard:2 "[buyer.Custom2('RelationToMePossessive', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] valójában [target.GetRealFather.GetTitledFirstName] gyermeke!"
+ intrigue_scheming.4054.desc.murderattempt:0 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] állt a szerencsétlen [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] ellen elkövetett sikertelen gyilkossági kísérlet hátterében!"
+ intrigue_scheming.4054.desc.murderattemptself:0 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] az ellenem elkövetett sikertelen gyilkossági kísérlet hátterében!"
+ intrigue_scheming.4054.desc.murder:1 "[owner.GetTitledFirstName][owner.Custom('﻿HU_SHORT_TIER_ENDING')|L] [buyer.Custom2('RelationToMePossessive', SCOPE.sC('target'))], [target.GetTitledFirstName][target.Custom('﻿HU_SHORT_TIER_ENDING')|L] gyilkosa!"
+ intrigue_scheming.4054.a:0 "Legalább most már tudom."
+ intrigue_scheming.4054.a.incest:0 "Fertelmes! [ROOT.Char.GetFaith.HighGodName|U] nevének meggyalázása!"
+ intrigue_scheming.4054.a.incest.deviant:0 "Ooh, nagyon izgalmas!"
+ intrigue_scheming.4054.a.incest.accepted:0 "Mi is ezzel a probléma pontosan?"
+ intrigue_scheming.4054.a.murder:0 "Az a sunyi rohadék!"
+ intrigue_scheming.4054.a.bastard:0 "Elárultak!"
+
+# Special Chain — Convince Courtier to Share Spy-Secrets
+ intrigue_scheming_special.1001.t:0 "Feltűnés nélkül"
+ intrigue_scheming_special.1001.desc:0 "Egy kihallgatott suttogás és egy elkapott ravasz pillantás volt az utolsó elem, amivel a rejtvény megoldás végleg összeállt. [ROOT.GetCharacter.Custom2('RelationToMePossessive', SCOPE.sC('courtier_spy'))|U], [courtier_spy.GetTitledFirstName][courtier_spy.Custom('﻿HU_SHORT_TIER_ENDING')|L] sokkal jártasabb a cselszövések tudományában, mint azt mindenkivel elhiteti.\n\nA tudat, hogy egy ilyen [courtier_spy.GetWomanMan|l] él az udvaromban, meglehetősen nyugtalanná tesz. Azonban, ha sikerül elnyernem a bizalmát, rengeteget tanulhatok tőle."
+ intrigue_scheming_special.1001.a:0 "Meggyőzöm, hogy minket ugyanabból a fából faragtak!"
+ intrigue_scheming_special.1001.b:0 "Túl veszélyes, #EMP én#! nem bízhatok #EMP benne#!."
+ intrigue_scheming_special.1001.c:0 "Azonnal mennie kell!"
+
+ intrigue_scheming_special.1002.desc:0 "Napokig várok az alkalomra, ám végül sikerül #EMP véletlenül#! úgy intéznem mindent, hogy [courtier_spy.GetTitledFirstName][courtier_spy.Custom('﻿HU_SHORT_TIER_ENDING')|L] és én egyedül maradjunk. — [courtier_spy.GetTitledFirstNameNoTooltip][courtier_spy.Custom('﻿HU_SHORT_TIER_ENDING')], szerettem volna—\n — Tegyük fel, hogy méltóságod besétál egy helységbe és a házastársát találja ott, ahogy egy fiatal apróddal kiabál, amiért az elejtett egy tányért. Mit tesz ilyenkor, [ROOT.Char.Custom('RandomMyLadyLord')|U]?\n\nMegpróbál talán próbára tenni? Talán itt az alkalom, hogy bebizonyítsam neki, hogy mennyire hasonlítunk egymásra."
+ intrigue_scheming_special.1002.a:0 "Megbüntetném az apródot, természetesen."
+ intrigue_scheming_special.1002.b:0 "Mindenki követ el hibákat. Megbocsátanék az apródnak."
+ intrigue_scheming_special.1002.c:0 "Mindkettőjüket alaposan kérdőre vonnám."
+ intrigue_scheming_special.1002.d:0 "Biztos vagyok benne, hogy nélkülem is meg tudnák oldani a helyzetet."
+ intrigue_scheming_special.1002.e:0 "Arra bátorítanám őket, hogy beszéljék meg - az mindent megold."
+ intrigue_scheming_special.1002.f:0 "Kiabálás? Harc? Olyan gyorsan távoznék, ahogy csak lehet."
+ intrigue_scheming_special.1002.g:0 "Csatlakoznék az ordibáláshoz!"
+ intrigue_scheming_special.1002.h:0 "Megkérném mindkettőjüket, hogy mindják el mi történt."
+
+ intrigue_scheming_special.1003.desc_good:0 " — Hm. Egy ideig vár, gondolkozik, majd folytatja.\n\n"
+ intrigue_scheming_special.1003.desc_bad:0 " — Hm. Egy ideig vár és olyan fintor ül ki az arcára, mintha valami savanyú ízt érezne, majd folytatja.\n\n"
+ intrigue_scheming_special.1003.desc:0 " — Méltóságod az ellenség felé vezeti a seregét. Amikor éppen tábort verne, egy tiszt közelít hozzá és azt kérdezi, hogy mit tegyen azzal a kémmel, amit nemrég fogtak el."
+ intrigue_scheming_special.1003.a:0 "Példát statuálnék vele!"
+ intrigue_scheming_special.1003.b:0 "Először is gondoskodnék róla, hogy jó bánásmódban részesül."
+ intrigue_scheming_special.1003.c:0 "Egy kém? Mit számít? Indulás tovább!"
+ intrigue_scheming_special.1003.d:0 "Biztos vagyok benne, hogy a tiszt tudná, hogy mi a teendő."
+ intrigue_scheming_special.1003.e:0 "Beszélnék a kémmel, hogy lássam, mit tud."
+ intrigue_scheming_special.1003.f:0 "Megkérném a tisztet, hogy rendezze el maga és hagyjon békén."
+ intrigue_scheming_special.1003.g:0 "Egy kém?! Mi soha— Ez soha nem történhet meg újra!"
+ intrigue_scheming_special.1003.h:0 "Természetesen a kém sok mindent tud, amit idővel el is fog árulni."
+
+ intrigue_scheming_special.1004.desc_good:0 "[courtier_spy.GetFirstNameNoTooltip|U] bólint, majd belekezd a következő kérdésbe.\n\n"
+ intrigue_scheming_special.1004.desc_bad:0 "[courtier_spy.GetFirstNameNoTooltip|U] összevonja a szemöldökét, tekintete hirtelen hűvös és elutasító lesz.\n\n"
+ intrigue_scheming_special.1004.desc:0 " — Tegyük fel, hogy méltóságod úgy dönt, hogy az egyik grófság területén megemeli az adókat — majd arról hall, hogy az egyik hűbérese nyíltan megkérdőjelezi a döntést. Hogy reagál erre?"
+ intrigue_scheming_special.1004.a:0 "A büntetés az egyetlen megoldás."
+ intrigue_scheming_special.1004.b:0 "Mindenkinek lehet véleménye, nem érdekelne az ügy."
+ intrigue_scheming_special.1004.c:0 "Senki nem kérdőjelezheti meg a döntésem. Kérdőre vonnám."
+ intrigue_scheming_special.1004.d:0 "Ha a hűbéresem szerint rossz döntés, akkor valószínűleg tényleg az."
+ intrigue_scheming_special.1004.e:0 "A hűbéres minden hibájáról tudna innentől az egész udvar."
+ intrigue_scheming_special.1004.f:0 "Figyelmen kívül hagynám. Nincs szükség egy újabb jelenetre."
+ intrigue_scheming_special.1004.g:0 "Nos, kérdőre vonnám. Hangosan."
+ intrigue_scheming_special.1004.h:0 "A vélemény-különbséget párbeszéddel kell feloldani."
+
+ intrigue_scheming_special.1099.desc_won:0 "[courtier_spy.GetFirstNameNoTooltip|U] arcán megjelenik egy meglepően barátságos mosoly. — Úgy tűnik, méltóságod egy olyan [ROOT.Char.GetWomanMan|l], aki képes bölcs döntéseket hozni.\n\n[courtier_spy.Custom('quirk_pos_present')|U], majd halk léptekkel tovább indul a folyosón. — [ROOT.Char.Custom('RandomMyLadyLord')|U], kérem tartson velem. Sok mindent meg kell beszélnünk."
+ intrigue_scheming_special.1099.desc_lost:0 "[courtier_spy.GetFirstNameNoTooltip|U] a homlokát ráncolja, majd tesz egy lépést hátra. — Hálás lennék, ha méltóságod nem próbálna velem újra így szóba elegyedni.\n\nMielőtt bármit tudnék mondani, már el is indult tovább a folyosón, minden lépésével egyre több árnyékba burkolózva."
+ intrigue_scheming_special.1099.a:0 "Jobb, ha folytatom ezt a színjátékot - egyelőre."
+ intrigue_scheming_special.1099.b:0 "Valóban rendkívül titokzatok."
+
+# Special Chain — Root out secrets at your court, by Linnéa Thimrén
+ intrigue_scheming_special.1301.t:0 "Baljós árnyak"
+ intrigue_scheming_special.1301.desc:0 "Léptek visszhangja a sötét folyosókon, szétszórt iratok a dolgozószobámban és a szemem sarkában táncoló árnyékok..."
+ intrigue_scheming_special.1301.desc_mentor_or_other:0 "\n\n — Méltóságod úgy véli, hogy valaki követi? [ROOT.GetCharacter.Custom2('RelationToMe' , SCOPE.sC('mentor_or_other'))], [mentor_or_other.GetTitledFirstName][mentor_or_other.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy ideig gondolkozik, majd bólint maga előtt. —#EMP Én#! is észre vettem néhány gyanús dolgot [ROOT.Char.Custom('FortifiedBuilding')|l] falai között mostanában."
+ intrigue_scheming_special.1301.a:0 "Ki kell derítenem, mi történik!"
+ intrigue_scheming_special.1301.b:0 "Gondoskodni fogok róla, hogy többet ne kelljen aggódnom."
+
+ intrigue_scheming_special.1302.desc:0 "Az egyik ritkábban használt, sötét folyosón, mely elvezet a legtöbb hálószobához és [ROOT.Char.Custom('FortifiedBuilding')|l] kertjéhez is, csendben várok és figyelek.\n\n#EMP Vajon ostobaság volt ide jönnöm? Talán, ha#!- Léptek. Csendben közelednek a folyosón majd egy alak bontakozik ki az árnyak közül.\n\nMit keres itt [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L]?"
+ intrigue_scheming_special.1302.a:0 "Azonnal kérdőre vonom!"
+ intrigue_scheming_special.1302.a.tt:1 "Ha [sneaky_courtier.GetFirstName] egy cselszövés része, akkor felfeded annak létezését\nHa nem, akkor a próbálkozásod, hogy megtaláld a kémet, kudarcba fullad"
+ intrigue_scheming_special.1302.b:0 "Biztosra kell mennem. Követem, bárhová megy."
+ intrigue_scheming_special.1302.b.tt1:1 "[sneaky_courtier.GetFirstNameNoTooltip|U] nem vesz észre"
+ intrigue_scheming_special.1302.b.tt2:1 "[sneaky_courtier.GetFirstNameNoTooltip|U] észre veszi, hogy követed"
+ intrigue_scheming_special.1302.c:0 "Nem fedem fel a kilétem, biztos nem őt keresem."
+ intrigue_scheming_special.1302.c.tt:1 "Tovább keresed a kémet."
+
+ intrigue_scheming_special.1303.desc_exposed:0 "Többet nem is kell követnem, hogy kiderítsem, mire készül - már mindenki tudja, hogy [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] egy kém!\n\nRemélhetőleg legközelebb, még hamarabb észre fogom venni az árulkodó jeleket... Keményen meg kellett dolgoznom ezért a tudásért!"
+ intrigue_scheming_special.1303.desc_sneak_win:0 "Sikerül hang nélkül követnem [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] alakját. Sietve megy végig a folyosókon, majd néhány perccel később elsétál a szobám előtt, ki [ROOT.Char.Custom('FortifiedBuilding')|l] kertjébe."
+ intrigue_scheming_special.1303.desc_sneak_win_spy:0 "Sikerül hang nélkül követnem az alakját és ahogy közeledünk a szobámhoz, érzem, hogy a szívem a torkomban dobog.\n\nNem sokkal később a hálóm zárának kattanása visszhangzik végig a folyosón."
+ intrigue_scheming_special.1303.desc_sneak_fail:0 "Feltűnés nélkül követem [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] alakját, és ahogy közeledünk a hálószobámhoz és [ROOT.Char.Custom('FortifiedBuilding')|l] kertjéhez, érzem, hogy a szívem a torkomban dobog. Mit csinál itt? Amíg elgondolkozom, meglököm az egyik vázát, ami a folyosót díszíti, az pedig hangos csattanással törik darabokra a padlón.\n\nAz ezt követő zaj szinte teljesen elnyomja sietős lépteinek hangját, melyek lassan elhalnak a folyosókon így [sneaky_courtier.GetFirstNameNoTooltip] hamarosan teljesen belevész az éjszakába."
+ intrigue_scheming_special.1303.a:0 "Kérdőre vonod!"
+ intrigue_scheming_special.1303.b:0 "Legyen átkozott! Jobban kell figyelnem."
+ intrigue_scheming_special.1303.c:0 "Nos, #EMP valóban#! csodás ez az éjszaka."
+ intrigue_scheming_special.1303.c.tt:1 "Sikerül megnyugtatnod magadat és sokat tanultál az ügyből.\n"
+ intrigue_scheming_special.1303.d:0 "Hamarabb vettem észre az árulkodó jeleket legalább!"
+
+ intrigue_scheming_special.1304.desc_found:0 "Tudtam! Pont elég időm volt még arra, hogy visszahúzódjak az árnyak ölelésébe, amikor [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] elhaladt mellettem a folyosón és egyenesen a szobám felé vette az irányt.\n\nA zár halk kattanását, ahogy feltörte hamarosan [sneaky_courtier.GetTitledFirstNameNoTooltip] riadt sikkantása követi ahogy a vállára teszem a kezem."
+ intrigue_scheming_special.1304.desc_not_found:0 "Ahogy tellik az idő, a folyosó teljes némaságba burkolózik. Nem hallani egyetlen suttogást, nem látni egyetlen baljós árnyat sem.\n\nLehet, hogy mégis követnem kellett volna [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] alakját?"
+ intrigue_scheming_special.1304.a:0 " — Azt hiszem, a legjobb az lesz, ha most velem jössz."
+ intrigue_scheming_special.1304.b:0 "Lehet, hogy eleve nem is volt semmi veszély?"
+
+ intrigue_scheming_special.1350.desc:0 "Most, hogy [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] már nincs köztünk, soha nem fogom megtudni, hogy ellenem áskálódott vagy sem... Ettől függetlenül, rengeteget tanultam abból, hogy megpróbáltam kideríteni és legközebb már nem fogok kétségek között maradni!"
+ intrigue_scheming_special.1350.a:0 "Vajon a halála egy áldás vagy csak véletlen egybeesés?"
+
+ intrigue_scheming_special.1398.desc:0 " — Miért vádol ilyesmivel méltóságod?! — kérdezi [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L], hangját eltorzítja [sneaky_courtier.Custom('GeneralTemperament')]. — Csak ki akartam menni a kertbe egy kis friss levegőre.\n\nMost, hogy látom a tekintetében, mennyire megbántottam, nem is értem, hogy egyáltalán hogy gondolhattam, hogy ő lenne a kém."
+ intrigue_scheming_special.1398.a:0 "Remélem, egyszer megbocsát nekem."
+
+ intrigue_scheming_special.1399.desc:0 "A kezemet a vállára teszem mire [sneaky_courtier.GetTitledFirstName][sneaky_courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] villámgyorsan felém fordul. Mivel titkos küldetésének kellős közepén kaptam rajta, így meg sem próbálja védeni magát.\n\nEz az egész eset nagyon sok mindenre megtanított a bizalomról és az éberségről, így most már jobban figyelek a környezetemre mint bármikor korábban!"
+
+
+# An Anonymous Informant by Chad Uhl
+ realm_has_more_than_2_siegeable_holdings_trigger_desc:0 "Kettő vagy több ellenséges települést ostrom alá lehet venni"
+ realm_has_more_than_2_siegeable_holdings_trigger_desc_not:0 "Kettőnél kevesebb ellenséges települést lehet csak ostrom alá venni"
+
+ intrigue_scheming.1801.t:0 "Egy névtelen besúgó"
+ intrigue_scheming.1801.desc:0 "A [spymaster.GetCouncilTitle|l] a szolgálatomban, [spymaster.GetFirstName] sietve lép a szobámba és egy névtelen levelet nyom a kezembe, ami nemrégiben érkezett hozzá. Úgy tűnik, különleges lehetőségünk adódott arra, hogy információkat szerezzünk [enemy.GetTitledFirstName] védelméről.\n\nA következő áll a levélben:\n\n"Ha tudni akarod [enemy.GetFirstNameNoTooltip] védelmének gyengeségeit, jöjjön a [spymaster.GetCouncilTitle], [spymaster.GetFirstNameNoTooltip] és találkozzon velem [meeting_place.GetNameNoTier] közelében két hét múlva. Rengeteg aranyat küldj vele."
+ intrigue_scheming.1801.a:0 "Őrültség lenne, nem utána járni ennek."
+ intrigue_scheming.1801.b:0 "Csak nyerészkedni akar valaki."
+
+ intrigue_scheming.1802.intro_desc:0 "[spymaster.GetFirstName] visszatért a találkozóról a névtelen besúgóval. Arcán komoly kifejezéssel egy tekercs pergamentet terít elém, melyen látszólag az ellenség védelmének gyengeségei vannak feltűntetve."
+ intrigue_scheming.1802.g_high_skill_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nAmennyire ennyiből meg tudom ítélni, az információk [enemy.GetFirstName] védelmi vonalairól valódiak."
+ intrigue_scheming.1802.g_medium_skill_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nAz ábrák és a megjegyzések logikusak, ám néhány részlet nem illik bele abba, amit már most tudunk [enemy.GetFirstName] általános stratégiájából."
+ intrigue_scheming.1802.decent_skill_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nA dokumentum nem tűnik hamisítványnak, de úgy érzem, valami nincs rendben vele..."
+ intrigue_scheming.1802.fallback_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nSzinte lehetetlen eldönteni, hogy ezek a tervek eredetiek vagy hamisítványok."
+ intrigue_scheming.1802.a:0 "Figyelembe veszed az információt."
+ intrigue_scheming.1802.b:0 "Figyelmen kívül hagyod az információt."
+
+ intrigue_scheming.1803.f_high_skill_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nAhogy ránézek a dokumentumra, több olyan kirívó hibát is észreveszek rajta azonnal, melyek miatt biztos vagyok benne, hogy nem eredeti. Átvertek!"
+ intrigue_scheming.1803.f_medium_skill_desc:0 "$intrigue_scheming.1802.intro_desc$\n\nBár néhány rész logikus, de sok helyen a leírás és az ábrák nem egyeznek azzal, amit már tudunk [enemy.GetFirstName] védelmének részleteiről."
+
+ intrigue_scheming.1803.a:0 "Figyelembe veszed az információt."
+ intrigue_scheming.1803.b:0 "Figyelmen kívül hagyod az információt."
+
+ intrigue_scheming.1804.genuine_info_desc:0 "Most érkezett üzenet a csapatoktól, akik [barony.GetNameNoTier] falait tartják ostrom alatt az átkozott [enemy.GetTitledFirstName] ellen vívott háborúban. Állításuk szerint a névtelen besúgótól érkezett információk valódiak és helyesek voltak!\n\n[enemy.GetFirstNameNoTooltip] védelmét ismerve, [enemy.Custom('FortifiedBuilding')] nagyon hamar elesett. Mostmár biztosak lehetünk a győzelemben!"
+ intrigue_scheming.1804.fake_info_desc:0 "Most érkezett üzenet a csapatoktól, akik [barony.GetNameNoTier] falait tartják ostrom alatt az átkozott [enemy.GetTitledFirstName] ellen vívott háborúban. Állításuk szerint a névtelen besúgótól érkezett információk tévesek voltak!\n\nEttől függetlenül [enemy.Custom('FortifiedBuilding')] mégis elesett, de az előttünk álló feladat nem lesz egyszerű."
+ intrigue_scheming.1804.rejected_fake_info_desc:0 "Most érkezett üzenet a csapatoktól, akik [barony.GetNameNoTier] falait tartják ostrom alatt az átkozott [enemy.GetTitledFirstName] ellen vívott háborúban. Állításuk szerint a névtelen besúgótól érkezett információk tévesek voltak!\n\n[ROOT.Char.GetFaith.HighGodName] nevére mondom, még szerencse, hogy nem vettem figyelembe azokat a hamis dokumentumokat!"
+ intrigue_scheming.1804.a:0 "Jó vásár volt, ha mondhatok ilyet magamnak."
+ intrigue_scheming.1804.b:0 "Ki kell tartanunk!"
+ intrigue_scheming.1804.c:0 "Jól döntöttem."
+ intrigue_scheming.1804.custom_tt:0 "Te és minden hadvezéred"
+
+ #Druzsba fordítása 2020-2022

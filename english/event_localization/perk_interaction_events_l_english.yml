@@ -1,0 +1,13 @@
+﻿l_english:
+ perk_interaction.0002.t:0 "Egy címkövetelő a földjeimre!"
+ perk_interaction.0002.same_faith:0 "Valami felfoghatatlan okból [actor.GetFaith.AltPriestTermPlural] jóváhagyta [actor.GetTitledFirstName][actor.Custom('HU_SHORT_TIER_ENDING')|L] egyértelműen koholt, hamis címkövetelését [target.GetName][target.Custom('HU_TITLE_ENDING_AERT')|L]!"
+ perk_interaction.0002.other_faith:0 "[actor.GetFaith.GetAdherentNamePluralNoTooltip|U] [actor.GetFaith.GetAdjective] hit sarlatán papjai nyilvánosan is kifejezték támogatásukat [actor.GetTitledFirstName][actor.Custom('HU_SHORT_TIER_ENDING')|L] egyértelműen koholt, hamis címkövetelése mellett [target.GetName][target.Custom('HU_TITLE_ENDING_AERT')|L]!"
+ perk_interaction.0002.a:1 "Majd megmutatom neki, hogy kivel húzott ujjat..."
+
+ perk_interaction.0102.actor_toast.t:0 "[recipient.GetFirstNameNoTooltip] elleni küzdelmed többé nem érvényes"
+ perk_interaction.0102.recipient_toast.t:0 "[actor.GetFirstNameNoTooltip] elleni küzdelmed többé nem érvényes"
+ perk_interaction.0102.bout_invalidated.tt:0 "A változó körülmények miatt kénytelen vagy visszakozni"
+ perk_interaction.0101.victor_toast.t:0 "[sc_loser.GetFirstNameNoTooltip] alul maradt veled szemben"
+ perk_interaction.0101.loser_toast.t:0 "[sc_victor.GetFirstNameNoTooltip] legyőzött"
+
+ #Druzsba fordítása 2020-2022

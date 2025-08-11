@@ -1,0 +1,42 @@
+﻿l_english:
+ councillor_spouse_diplomacy.1001.desc:0 "A család hírneve"
+ councillor_spouse_diplomacy.1002.desc:0 "Testvérharc csillapítva"
+ councillor_spouse_diplomacy.1003.desc:0 "Testvéri kapcsolatok javítva"
+ councillor_spouse_diplomacy.1004.desc:0 "Diplomáciai tanulmányok"
+ councillor_spouse_diplomacy.1004.desc_diplo_councillor:0 "A derék [councillor.GetTitleAsName|l] tanítványa"
+ councillor_spouse_diplomacy.1005.desc:0 "Diplomáciai gyakorlat"
+ councillor_spouse_diplomacy.1006.desc:0 "Hála [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] kemény munkájának, most már sokkal jobban tud beszélni az emberekkel."
+ councillor_spouse_diplomacy.1007.desc:0 "Barátságos kapcsolatok"
+
+ councillor_spouse_diplomacy.2001.t_female:1 "Házastárs — Egy szimpatikus kisasszony"
+ councillor_spouse_diplomacy.2001.t_male:1 "Házastárs — Egy szimpatikus fiatalember"
+ councillor_spouse_diplomacy.2001.desc_mother:0 "[councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] a rá jellemző [councillor.Custom('quirk_pos_noun')] utal a [ROOT.Char.Custom('ChildChildrenGender')] viselkedésére. — A mi gyermekünk nem maradhat megfelelő jegyes nélkül."
+ councillor_spouse_diplomacy.2001.desc:0 "[councillor.GetTitledFirstName|U][councillor.Custom('HU_SHORT_TIER_ENDING')|L] a rá jellemző [councillor.Custom('quirk_pos_noun')] utal a [ROOT.Char.Custom('ChildChildrenGender')] viselkedésére. — Méltóságod gyermeke nem maradhat megfelelő jegyes nélkül."
+ councillor_spouse_diplomacy.2001.desc_end:0 "Ha kezembe vehetem a nevelését, előbb-utóbb a kérők a várudvar végéig fognak sorakozni miatta!"
+ councillor_spouse_diplomacy.2001.a:0 "Az örökösöm, [child_heir.GetTitledFirstNameNoTooltip][child_heir.Custom('HU_SHORT_TIER_ENDING')|L], jó hasznát venné tanításodnak."
+ councillor_spouse_diplomacy.2001.b:0 "Mindegyikükre ráférni némi jó nevelés."
+ councillor_spouse_diplomacy.2001.b.all_kids:0 "Az összes egyedülálló gyermekem:"
+ councillor_spouse_diplomacy.2001.c:0 "Inkább engem taníts meg a megfelelő viselkedési szabályokra!"
+
+ councillor_spouse_diplomacy.2002.t:1 "Házastárs — Könnyen összebarátkoznak"
+ councillor_spouse_diplomacy.2002.desc:0 " — A következő generáció méltóságai közötti kapcsolat egyengetése egy olyan kötelességünk, melyet nem szabad figyelmen kívül hagynunk — mondja [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L].\n\n — Biztos vagyok benne, hogy [child_heir.GetTitledFirstName][child_heir.Custom('HU_SHORT_TIER_ENDING')|L] számára hasznos lenne megismerkedni a legbefolyásosabb hűbéresek gyermekeivel."
+ councillor_spouse_diplomacy.2002.a:0 "[vassal_heir_1.GetTitledFirstNameNoTooltip][vassal_heir_1.Custom('HU_SHORT_TIER_ENDING')] úgy hírlik, hogy egy rendes [vassal_heir_1.Custom('WomanManGirlBoy')]."
+ councillor_spouse_diplomacy.2002.b:0 "[vassal_heir_2.GetTitledFirstNameNoTooltip][vassal_heir_2.Custom('HU_SHORT_TIER_ENDING')] bizonyára jó hatással lenne rá!"
+ councillor_spouse_diplomacy.2002.c:0 "Jó dolgokat hallani [vassal_heir_3.GetTitledFirstNameNoTooltip][vassal_heir_3.Custom('HU_SHORT_TIER_ENDING')] viselkedéséről."
+ councillor_spouse_diplomacy.2002.d:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('child_heir'))|U] remekül fog boldogulni egyedül is."
+
+ councillor_spouse_diplomacy.2003.t:1 "Házastárs — Egy lehetőség a békére"
+ councillor_spouse_diplomacy.2003.desc:0 "Amint meglátom [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('rival'))], [rival.GetTitledFirstName][rival.Custom('HU_SHORT_TIER_ENDING')|L] alakját a [ROOT.Char.GetFaith.HouseOfWorship] másik végében, azonnal sarkon fordulok, ám meglepetésemre [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] [councillor.Custom('quirk_pos_adverb')] int az átkozott [rival.Custom('InsultNoun')] felé.\n\n — Beleegyezett egy találkozóba semleges területen. Nem szerencsés, hogy két [SCOPE.Custom('PersonalityGetSharedTraitDescriptionFromFlag')] [ROOT.Char.Custom2('WomenMenPeople', SCOPE.sC('rival'))] mint ti ellenségeskedik egymással. Nem lenne ideje fátylat borítani múltra és a régi sérelmekre?"
+ councillor_spouse_diplomacy.2003.a:0 "Talán igazad van..."
+ councillor_spouse_diplomacy.2003.b:0 "Majd az oltárt borítom az arcára!"
+ councillor_spouse_diplomacy.2003.c:0 "Szerinted ő [SCOPE.Custom('PersonalityGetSharedTraitDescriptionFromFlag')]?! Hadd meséljem el, hogy milyen is valójában..."
+
+ councillor_spouse_diplomacy.2004.t:1 "Házastárs — Egy készséges címkövetelő"
+ councillor_spouse_diplomacy.2004.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] lelkesen vezet egy [claimant.GetWomanMan]t elém.\n\n — Fenséges [ROOT.Char.GetTitleTierName|l], hadd mutassam be méltóságodnak [claimant.GetTitledFirstName][claimant.Custom('HU_SHORT_TIER_ENDING')|L] személyét, aki jogos követelést formál [title_to_claim.GetName][title_to_claim.Custom('﻿HU_TITLE_ENDING_ANAK')|L] címére.\n\n[claimant.GetFirstName] mélyen meghajol előttem, majd így szól. — Köszönöm a megtiszteltetést, [claimant.Custom2('RelationToMeAddress', ROOT.Char)]. Sajnos [title_to_claim.GetNameNoTier] soha nem lesz az enyém egy... támogató nélkül."
+ councillor_spouse_diplomacy.2004.a:0 "Talán segíthetek ezen a problémán."
+ councillor_spouse_diplomacy.2004.a.tt:0 "#F Ha [claimant.GetFirstNameNoTooltip] az udvaromban fog élni, akkor a megfelelő időben hadat üzenhetek a követelésére hivatkozva.#!"
+ councillor_spouse_diplomacy.2004.b:0 "Sok sikert kívánok!"
+ councillor_spouse_diplomacy.2004.c:0 "Fogda. Friss pergament. Futár [current_holder.GetTitledFirstNameNoTooltip][current_holder.Custom('HU_SHORT_TIER_ENDING')|L] vára felé. Ebben a sorrendben."
+ councillor_spouse_diplomacy.2004.c.tt:0 "#F Hála nekem, [current_holder.GetTitleTierName][current_holder.Custom('HU_SHORT_TIER_ENDING')|L] tudomást fog szerezni róla, hogy [claimant.GetFirstNameNoTooltip] többé nem jelent veszélyt számára.#!"
+
+ #Druzsba fordítása 2020-2022

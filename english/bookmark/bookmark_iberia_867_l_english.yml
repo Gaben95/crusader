@@ -1,0 +1,37 @@
+﻿l_english:
+
+ # Bookmark Loc
+ bm_867_iberia:1 "Harc Ibériáért"
+ bm_867_iberia_desc:3 "Ibéria régi urainak hatalma egyre bizonytalabb.\n\nÉszakon Asztúria nagyravágyó hűbéresei a függetlenségükről álmodoznak.\n\nDélen Andalúzia bár kívülről erősnek tűnik, ám saját vidékein belül az elégedetlenkedők egyre határozottabb hangjaival kell szembe néznie. A határ menti katonai körzetekben teljes önállóságról suttognak és az uralkodó Omajjád-dinasztiát cselszövések gyengítik.\n\nMindeközben éhes idegen hatalmak sóvárogva szemlélik Ibéria gazdag földjeit.\n\n#bold A harc Ibériáért már évszázadok óta tart és most új szakaszba lép, s azt hogy a vége vérontás vagy testvéries megbékélés lesz, még senki sem tudja."
+ war_867_Vimara_conquest_Portucale:0 "Háború Vimara [Concept('claim','címigényével')|E] Portugáliáért"
+ war_Andalusian_Rebellion:0 "Határ menti körzetek lázadása"
+
+ # Wilfred the Hairy Loc
+ bookmark_fp2_iberia_wilfred_the_hairy:0 "$GuifrE_$, $nick_the_hairy$"
+ bookmark_fp2_iberia_sunyer:0 "$Sunyer$"
+ bookmark_fp2_iberia_bernat_of_gothia:0 "$Bernat$"
+ bookmark_fp2_iberia_wilfred_the_hairy_desc:0 "Miután $GuifrE_$ apját és a nagybátyját Toulouse hercege meggyilkolta, a frankok királya minden földjüket elkobozta s így Ő és az unokatestvérei mindenüket elvesztették.\n\nHúsz év telt el azóta és a világ nagyot változott. $GuifrE_$ újra birtkolja apja földjeit és a kuzinja is visszaszerezte azt, ami születésénél fogva őt illeti. Ráadásul hűbéruruk az unokatestvére annak az embernek, aki megölte a szüleiket.\n\n#bold Te igazán mindenkinél jobban tudod, hogy a sors egyik pillanatról a másikra vehet igazán váratlan fordulatokat, s így most valami nagyobbról álmodozol — a célod nem más, mint $d_barcelona$.#!"
+
+# Lupp ibn Musa / Lope Musez
+ bookmark_fp2_iberia_lupp_ibn_musa:1 "$Lubb$ Muzez"
+ bookmark_fp2_iberia_lupp_ibn_musa_desc:0 "A dicső Banu Qasi-dinasztia - Caius Cassius fiai - egykoron az Ebro völgyének teljes területét irányításuk alatt tartották. Azonban $Lubb$ nagyszerű apjának halála óta nehéz idők járnak a nemzetségre, s az újonnan átnevezett Banu Musa-ház tagjai Tudelába, ősi székhelyükre visszaszorulva nyalogatják sebeiket és tervezgetik, hogyan hódítsák vissza déli földjeiket.\n\n#bold Képes leszel visszaszerezni azt, ami egykoron a Banu Qasi-é volt s ezzel visszaállítani a dinasztia régmúlt dicsőségét?#!"
+
+ bookmark_fp2_iberia_lubb_ibn_musa_alt_mohamed:0 "Mohamed"
+ bookmark_fp2_iberia_lubb_ibn_musa_alt_oria:0 "Oria"
+
+ #Mendo Guterres of Santiago
+ bookmark_fp2_iberia_mendo_guterres:0 "Gutierrez $Hermenexildo$ gróf"
+ bookmark_fp2_iberia_mendo_guterres_desc:0 "$Hermenexildo$ gróf III. Adelfonso király egyik jelentősebb hűbérese, aki Galícia déli vidékeit irányítja páratlan hatékonysággal. A hűbérura iránt tanusított megkérdőjelezhetetlen hűségének hála sikeresen gazdagította családja ősi földjeit eddig – de vajon tényleg be kell érnie ennyivel?\n\n#bold Egyre nagyobb figyelmet fordítva dél felé vajon képes leszel meghódítani Portugália földjeit és megalapítani annak egyik legbefolyásosabb dinasztiáját?#"
+
+ bookmark_fp2_iberia_mendo_guterres_alt_arias:0 "$Arias$"
+ bookmark_fp2_iberia_mendo_guterres_alt_ermesinda:0 "Hermesinda Gatónez"
+
+ bookmark_fp2_iberia_ibn_marwan:0 "Ibn Marwan"
+ bookmark_fp2_iberia_ibn_marwan_desc:0 "Abd al-Rahman ibn Marwan egy igazi kalandor, akinek meglehetősen problémása a kapcsolata az urával, az Omajjád szultánnal. Azonban a földjein élő mozarabok támogatják és elfogadják, s felvetődik a kérdés, hogy talán közelebb áll hozzájuk és felekezetükhöz, mint a sajátjaihoz. Bár jelentős hatalomra tett szert Badajoz területén, mégis nyugaton a fanatikus Banu Danis nemzetség tagjai egyre ellenségesebben tekintenek rá és arra, hogy az alsó határvidékeket uralja.\n\n#bold Talán egy szövetség III. Alfonso királlyal, Asztúria opportunista uralkodójával segíthet, hogy egy saját koronát szerezz magadnak?#"
+ bookmark_fp2_iberia_ibn_marwan_alt_surunbaqi:0 "Sa'dun portó emírje"
+ bookmark_fp2_iberia_ibn_marwan_alt_rahman:0 "Abd al-Rahman"
+
+ bookmark_fp2_iberia_adanis_ibn_awsaga:0 "Adanis emír"
+ bookmark_fp2_iberia_adanis_ibn_awsaga_desc:0 "A berber Banu Danis-dinasztia hamar komoly hatalomra és befolyásra tett szert miután az Omajjád szultán azzal bízta meg őket, hogy megvédjék a nyugati partvidéket a viking fosztogatóktól. Adanis emír hatalmas erődítményeket épített Alcácerben és Coimbrában, de nyugtalanul tekint az uralma alatt élő mozarabokra, akik legnagyobb ellenségét, Ibn Marwant támogatják.\n\n#bold Képes vagy megszilárdítani a hatalmadat és a dicső jövő felé vezetni a berbereket Andalúziában?#"
+ bookmark_fp2_iberia_ibn_awsaga_alt_masud:0 "Mas'ud ibn Adanis"
+ bookmark_fp2_iberia_ibn_awsaga_alt_yahya:0 "Yahya ibn Adanis"

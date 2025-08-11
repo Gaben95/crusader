@@ -1,0 +1,23 @@
+﻿l_english:
+ GOTO_CHARACTER:0 "#T Mutasd [Character.GetShortUINameNoTooltip]#high [Character.Custom('HU_SHORT_TIER_ENDING')]#! tartózkodási helyét#!\n[Character.GetLocationDesc]"
+ CHARACTER_INTERACTION_ITEM_TOOLTIP_HEADER:0 "$NAME|T$"
+ SHOW_MORE_INTERACTIONS_TT:0 "#T Mutasd a többi [CharacterInteractionCategory.GetDescription]#! lehetőséget"
+ PIN_TT:1 "#T [Select_CString( Character.IsPinned, 'Elengedés', 'Kitűzés' )]\n#!A kezelőfelület jobb felső sarkába kitűzhetsz magadnak egy emlékeztetőt erről a karakterről, így bármikor gyorsan ellenőrizheted, hogy éppen mi történik vele"
+ interaction_category_diplomacy:0 "Diplomácia"
+ interaction_category_friendly:0 "Személyes"
+ interaction_category_hostile:0 "Rosszakaratú"
+ interaction_category_vassal:0 "Hűbéresek és udvaroncok"
+ interaction_category_religion:0 "Vallás"
+ interaction_category_house_head:0 "Családfő"
+ interaction_category_prison:0 "Börtön"
+ interaction_category_uncategorized:0 "Minden más #D (DEBUG)#!"
+
+ INTERACTION_SENDER:0 "Kezdeményező"
+ INTERACTION_RECIPIENT:0 "Címzett"
+ INTERACTION_SPOUSE:0 "Házastárs"
+ INTERACTION_CONCUBINE:0 "Ágyas"
+
+ INTERACTION_SHOW_ACCEPT_EFFECTS:0 "Ha elfogadja"
+ INTERACTION_SHOW_DECLINE_EFFECTS:0 "Ha elutasítja"
+
+ #Druzsba fordítása 2020-2022

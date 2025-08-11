@@ -1,0 +1,57 @@
+﻿l_english:
+
+ RELIGION_TAG_TRIGGER:0 "A nagyobb $RELIGION|V$ része"
+
+ FAITH_FERVOR_GLOBAL:0 "A [fervor|El] $COMPARATOR$, mint $NUM|V0$"
+ NOT_FAITH_FERVOR_GLOBAL:0 "A [fervor|El] #bold nem#! $COMPARATOR$, mint $NUM|V0$"
+ FAITH_FERVOR_THIRD:0 "Az összes [FAITH.GetAdjective] [Concept('fervor','buzgalma')|E] $COMPARATOR$, mint $NUM|V0$"
+ NOT_FAITH_FERVOR_THIRD:0 "Az összes [FAITH.GetAdjective] [Concept('fervor','buzgalma')|E] #bold nem#! $COMPARATOR$, mint $NUM|V0$"
+
+ FAITH_VIRTUES_GLOBAL:0 "$NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ NOT_FAITH_VIRTUES_GLOBAL:0 "Kevesebb, mint $NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ FAITH_VIRTUES_FIRST:1 "$NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezzel"
+ NOT_FAITH_VIRTUES_FIRST:1 "Kevesebb, mint $NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezzel"
+ FAITH_VIRTUES_THIRD:0 "[CHARACTER.GetUIName][CHARACTER.Custom('﻿HU_TIER_ENDING')] $NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ NOT_FAITH_VIRTUES_THIRD:0 "[CHARACTER.GetUIName][CHARACTER.Custom('﻿HU_TIER_ENDING')] kevesebb, mint $NUM|V0$ [virtuous|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+
+ FAITH_SINS_GLOBAL:0 "$NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ NOT_FAITH_SINS_GLOBAL:0 "Kevesebb, mint $NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ FAITH_SINS_FIRST:1 "$NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezzel"
+ NOT_FAITH_SINS_FIRST:1 "Kevesebb, mint $NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezzel"
+ FAITH_SINS_THIRD:0 "[CHARACTER.GetUIName][CHARACTER.Custom('﻿HU_TIER_ENDING')] $NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+ NOT_FAITH_SINS_THIRD:0 "[CHARACTER.GetUIName][CHARACTER.Custom('﻿HU_TIER_ENDING')] kevesebb, mint $NUM|V0$ [sinful|El] [Concept('traits','jellemzővel')|E] rendelkezik"
+
+ HOLY_SITES_CONTROLLED_GLOBAL:0 "$NUM|V0$ [Concept('holy_sites','szent helyet')|E] tart az ellenőrzése alatt"
+ NOT_HOLY_SITES_CONTROLLED_GLOBAL:0 "Kevesebb, mint $NUM|V0$ [Concept('holy_sites','szent helyet')|E] tart az ellenőrzése alatt"
+ HOLY_SITES_CONTROLLED_FIRST:1 "$NUM|V0$ [Concept('holy_sites','szent helyet')|E] tartasz az ellenőrzésed alatt"
+ NOT_HOLY_SITES_CONTROLLED_FIRST:1 "Kevesebb, mint $NUM|V0$ [Concept('holy_sites','szent helyet')|E] tartasz az ellenőrzésed alatt"
+ HOLY_SITES_CONTROLLED_THIRD:0 "Az összes [FAITH.GetAdjective] együtt $NUM|V0$ [Concept('holy_sites','szent helyet')|E] tart az ellenőrzése alatt"
+ NOT_HOLY_SITES_CONTROLLED_THIRD:0 "Az összes [FAITH.GetAdjective] együtt kevesebb, mint $NUM|V0$ [Concept('holy_sites','szent helyet')|E] tart az ellenőrzése alatt"
+
+ RELIGION_IS_SAME_AS:0 "Ugyanazt a [Concept('religion','vallást')|E] követi, mint [TARGET_CHARACTER.GetShortUIName]"
+ NOT_RELIGION_IS_SAME_AS:0 "Nem ugyanazt a [Concept('religion','vallást')|E] követi, mint [TARGET_CHARACTER.GetShortUIName]"
+ I_HAVE_SAME_RELIGION:1 "Ugyanazt a [Concept('religion','vallást')|E] követed, mint [TARGET_CHARACTER.GetShortUIName]"
+ NOT_I_HAVE_SAME_RELIGION:1 "#bold Nem#! ugyanazt a [Concept('religion','vallást')|E] követi, mint [TARGET_CHARACTER.GetShortUIName]"
+ THEY_HAVE_SAME_RELIGION:0 "[CHARACTER.GetShortUIName|U] ugyanazt a [Concept('religion','vallást')|E] követi, mint [TARGET_CHARACTER.GetShortUIName]"
+ NOT_THEY_HAVE_SAME_RELIGION:0 "[CHARACTER.GetShortUIName|U] nem ugyanazt a [Concept('religion','vallást')|E] követi, mint [TARGET_CHARACTER.GetShortUIName]"
+
+ IT_HAS_DOMINANT_RULING_GENDER_TRIGGER:0 "[CHARACTER.Custom('HU_Faith_Character_A_AZ')|U] [FAITH.GetName|l] [Concept('doctrines','dogmái')] lehetővé teszik, hogy az egyes [Concept('rulers','méltóságok')] [Concept('titles','címeket')] adományozzanak [CHARACTER.GetWomenMen|l] számára"
+ NOT_IT_HAS_DOMINANT_RULING_GENDER_TRIGGER:0 "[CHARACTER.Custom('HU_Faith_Character_A_AZ')|U] [FAITH.GetName|l] [Concept('doctrines','dogmái')] #bold nem#! teszik lehetővé, hogy az egyes [Concept('rulers','méltóságok')] [Concept('titles','címeket')] adományozzanak [CHARACTER.GetWomenMen|l] számára"
+
+ I_HOLD_AT_LEAST_COUNT_HOLY_SITES_OF_FAITH:2 "Az [realm|El] határain belül legalább $VALUE|0V$ olyan [FAITH.GetAdjective|l] [holy_site|El] található, melyet [FAITH.GetAdjectiveNoTooltip|l] méltóságok [Concept('holders','birtokolnak')|E]"
+ I_DO_NOT_HOLD_AT_LEAST_COUNT_HOLY_SITES_OF_FAITH:2 "Az [realm|El] határain belül #bold nincs#! legalább $VALUE|0V$ olyan [FAITH.GetAdjective|l] [holy_site|El], melyet [FAITH.GetAdjectiveNoTooltip|l] méltóságok [Concept('holders','birtokolnak')|E]"
+
+ NOT_RELIGION_TAG_TRIGGER:0 "A [Concept('faith','felekezeted')] #bold nem#! a nagyobb $RELIGION|V$ része"
+
+ CAN_LEGITIMIZE_BASTARDS_IN_FAITH:0 "[CHARACTER.Custom('HU_Faith_Character_A_AZ')|U] [CHARACTER.GetFaith.GetName|l] lehetővé teszi [bastards|El] [Concept('legitimized','törvényesítését')|E]"
+ CANNOT_LEGITIMIZE_BASTARDS_IN_FAITH:0 "[CHARACTER.Custom('HU_Faith_Character_A_AZ')|U] [CHARACTER.GetFaith.GetName|l] #EMP nem#! teszi lehetővé [bastards|El] [Concept('legitimized','törvényesítését')|E]"
+
+ CANNOT_CREATE_HOF_TITLE_AT_OR_ABOVE_LIEGE_TIER:0 "Nem válhat belőled [head_of_faith|El], ha ezzel magasabb vagy azonos [Concept('title_rank','rangra')|E] emelkednél, mint a [Concept('liege','hűbérurad')|E]"
+ CHAR_CAN_ONLY_CREATE_ONE_FAITH:0 "Korábban már létrehoztad vagy megreformáltad egy [Concept('faith','felekezet')|E] hitét ezzel a karakterrel!"
+
+ has_forced_defender:0 "Egy rákényszerített védekező vagy"
+ has_pledged_attacker:0 "Egy elkötelezett támadó vagy"
+ they_have_pledged_as_attacker:0 "Elkötelezett támadó a felekezeted által vívott [GREAT_HOLY_WAR.GetName|l]ban"
+ has_pledged_defender:0 "Egy elkötelezett védekező vagy"
+
+ #Druzsba fordítása 2020-2022

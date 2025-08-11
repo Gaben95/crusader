@@ -1,0 +1,38 @@
+﻿l_english:
+
+ ALL_CLAIMANTS:0 "Minden [claimant|El]"
+ ANY_CLAIMANT:0 "Bármelyik [claimant|El]"
+
+ ANY_CHILD:0 "Bármelyik gyermek:"
+ ANY_CHILD_FIRST:0 "Bármelyik gyermekem:"
+ ANY_CHILD_THIRD:0 "[CHARACTER.GetShortUIName] bármelyik gyermeke:"
+ ALL_CHILDREN:0 "Minden gyermek:"
+ ALL_CHILDREN_FIRST:0 "Minden gyermekem:"
+ ALL_CHILDREN_THIRD:0 "[CHARACTER.GetShortUIName] minden gyermeke:"
+ COUNT_EQ_CHILDREN:0 "Pontosan $COUNT$ gyermek:"
+ COUNT_EQ_CHILDREN_THIRD:0 "[CHARACTER.GetShortUIName] $COUNT$ gyermeke:"
+ COUNT_GT_EQ_CHILDREN:0 "$COUNT$ gyermek:"
+ COUNT_GT_EQ_CHILDREN_THIRD:0 "[CHARACTER.GetShortUIName] $COUNT$ gyermeke:"
+
+ ALL_COURTIERS:0 "Minden udvaronc:"
+ ANY_COURTIERS:0 "Bármelyik udvaronc:"
+ ALL_OF_MY_COURTIERS:0 "Minden udvaroncom:"
+ ANY_OF_MY_COURTIERS:0 "Bármelyik udvaroncom:"
+ ALL_OF_THEIR_COURTIERS:0 "[CHARACTER.GetShortUIName] összes udvaronca:"
+ ANY_OF_THEIR_COURTIERS:0 "[CHARACTER.GetShortUIName] bármelyik udvaronca:"
+
+ ALL_HOOKED_CHARACTERS:0 "Minden [Concept('hooked','hurokba')|E] kényszerített karakter"
+ ANY_HOOKED_CHARACTER:0 "Bármelyik [Concept('hooked','hurokba')|E] kényszerített karakter"
+ ALL_OF_THEIR_HOOKED_CHARACTERS:0 "Minden karakter, akit [CHARACTER.GetShortUIName] hurokba kényszerített:"
+ ANY_OF_THEIR_HOOKED_CHARACTERS:0 "Bármelyik karakter, akit [CHARACTER.GetShortUIName] hurokba kényszerített:"
+
+ ANY_FAITH_HOLY_SITE:0 "Bármelyik [FAITH.GetAdjective|l] [holy_site|El]"
+
+ ANY_HELD_TITLE:0 "Bármelyik viselt [title|El]:"
+ ANY_OF_MY_HELD_TITLES:0 "Bármelyik általam viselt [title|El]:"
+ ANY_HELD_TITLE_COUNT:0 "$PARAMETERS$ viselt [title|El]:"
+ ANY_OF_MY_HELD_TITLES_COUNT:0 "$PARAMETERS$ a [Concept('titles','címeim')|E] közül:"
+ ANY_HELD_TITLE_PERCENT:0 "$PARAMETERS$ viselt [title|El]:"
+ ANY_OF_MY_HELD_TITLES_PERCENT:0 "$PARAMETERS$ a viselt [Concept('titles','címeim')|E] közül:"
+
+ #Druzsba fordítása 2020-2022

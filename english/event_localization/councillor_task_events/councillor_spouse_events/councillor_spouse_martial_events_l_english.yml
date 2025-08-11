@@ -1,0 +1,53 @@
+﻿l_english:
+ councillor_spouse_martial.0001.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] lelkesíti az újoncokat"
+
+ councillor_spouse_martial.0002.message:0 "Segítség a sereg szervezésében"
+
+ councillor_spouse_martial.0003.message:1 "Ösztönző [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))|U]"
+
+ councillor_spouse_martial.0004.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] bátorítja a lovagiasságot"
+
+ councillor_spouse_martial.0005.message:0 "Kedvező tárgyalások zsoldosokkal"
+
+ councillor_spouse_martial.0006.message:0 "Gondoskodik rólam"
+
+ councillor_spouse_martial.0007.message:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] ápolja a sebeket"
+
+ councillor_spouse_martial.0008.message:0 "Félelmetes jelenlét"
+
+ councillor_spouse_martial.0009.message:0 "Harci gyakorlatok"
+
+ councillor_spouse_martial.1001.t:1 "Házastárs — A lovagi torna napja"
+ councillor_spouse_martial.1001.desc:2 "A nap fényesen ragyog az ég tetején és az izgatott helyiek kiváncsian gyülekeznek a [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('councillor'))] által szervezett torna helyszíne körül. Az összes $knight_culture_player_no_tooltip_lowercase$ lelkes éljenzéssel fogadja, amikor [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] ünnepélyesen megkezdi a tiszteletükre rendezett eseményt - én pedig kivételesen a háttérben maradok és csak figyelem az eseményeket.\n\nViszont nem fogom az egész napot a trónhoz szögezve tölteni, az biztos!"
+ councillor_spouse_martial.1001.a:2 "Én is hangos kiáltásokkal biztatom a küzdő feleket!"
+ councillor_spouse_martial.1001.commanders:2 "Az összes $knight_culture_player_no_tooltip_lowercase$"
+ councillor_spouse_martial.1001.b:0 "Ez egy kiváló alkalom, hogy [child.GetFirstNameNoTooltip] tanuljon pár fogást!"
+ councillor_spouse_martial.1001.b.education_tt:0 "Hozzájárulok [child.GetFirstNameNoTooltip] katonai neveltetéséhez"
+ councillor_spouse_martial.1001.c:0 "Ezt a napot a #EMP mi#! tiszteletünkre rendezték, kedvesem!"
+
+ councillor_spouse_martial.1002.t:1 "Házastárs — A nevemben cselekszik"
+ councillor_spouse_martial.1002.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] rengeteg időt tölt azzal, hogy a személyes testőrségével együtt bejárja az állam különböző pontjait. Számos kérdésben tud dönteni és rendelkezni helyettem, ráadásul a fegyvereseim, akik [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] minden lépését követik, jó emlékeztetőt jelentenek mindenki számára, hogy én vagyok a vidék jogos ura."
+ councillor_spouse_martial.1002.a:0 "A hűséges [councillor.GetTitleAsNameNoTooltip][councillor.Custom('HU_SHORT_TIER_ENDING')|L] és én készen állunk, hogy megvédjük az államot bárkitől!"
+ councillor_spouse_martial.1002.b:0 "Kedvesem, gondoskodj róla, hogy a nép megtanul tisztességesen hasmánt kúszni."
+ councillor_spouse_martial.1002.c:0 "Mindenki egyenlő mértékben imádjon és rettegjen tőlem, [councillor.GetFirstNameNoTooltip]!"
+
+ councillor_spouse_martial.1003.t:1 "Házastárs — Egy becsületbeli ügy"
+ councillor_spouse_martial.1003.desc:0 "[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('councillor'))] [ROOT.Char.Custom2('QuirkPresentPosOrNeg', SCOPE.sC('councillor'))]. A háborúról akar velem beszélni, melyet [attacker_vassal.GetTitledFirstName][attacker_vassal.Custom('HU_SHORT_TIER_ENDING')|L] és [defender_vassal.GetTitledFirstName][defender_vassal.Custom('HU_SHORT_TIER_ENDING')|L] vív egymással már egy ideje.\n\n — A harcuk becstelen ostobaság, csak szégyent hoznak az államra. Hadd oldjam meg az ügyet! Biztos vagyok benne, hogy rá tudom őket venni a békekötésre."
+ councillor_spouse_martial.1003.a:0 "Intézd el, bármibe is kerüljön.."
+ councillor_spouse_martial.1003.b:0 "Ne, látni akarom, hogy ki győz!"
+ councillor_spouse_martial.1003.b.tt:0 "[attacker_vassal.GetFirstNameNoTooltip] és [defender_vassal.GetFirstNameNoTooltip] háborúja folytatódik"
+ councillor_spouse_martial.1003.c:0 "Oh, persze! Tudom, hogy képes vagy rá, kedvesem."
+ councillor_spouse_martial.1003.c.unlock_tt:0 "Ez a választás azért lehetséges, mert [councillor.GetFirstNameNoTooltip] rendkívül tehetséges a katonai kérdésekben"
+
+ councillor_spouse_martial.1004.t:1 "Házastárs — A testőrség"
+ councillor_spouse_martial.1004.desc:0 "Először kicsit értetlenül álltam, hogy miért akar [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))] egy "pompás ajándékkal" meglepni a várudvaron. Hamar kiderült, hogy miről van szó, amikor [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] egy csapat fegyverest sorakoztatott fel előttünk. — Egy teljes egység, mind a földjeimen születtek és nőttek fel és készen állnak, hogy téged szolgáljanak.\n\n#EMP Ez#! a pompás ajándékom neked!"
+ councillor_spouse_martial.1004.a:0 "Mégtöbb katona a seregbe!"
+ councillor_spouse_martial.1004.b:0 "Ők lesznek a személyes testőrségem."
+
+ councillor_spouse_martial.1005.t:1 "Házastárs — Lenyűgözni másokat"
+ councillor_spouse_martial.1005.desc:0 "[vassal.GetTitledFirstName][vassal.Custom('HU_SHORT_TIER_ENDING')|L] hamarosan [capital.GetNameNoTier] várába látogat, hogy tiszteletét tegye nálam. [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] szerint, ha erős katonai jelenléttel fogadjuk, akkor gondoskodhatunk róla, hogy még sokáig hűségesen fogja szolgálni a trónt.\n\n — Látva lenyűgöző seregeidet, mindenki kétszer is meg fogja gondolni magát, ha a felségárulás esetleg eszébe jut — állapítja meg [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))]."
+ councillor_spouse_martial.1005.a:0 "Igaz, [vassal.GetFirstNameNoTooltip] mindenütt katonákat fog látni, bármerre is néz majd!"
+ councillor_spouse_martial.1005.a.tt:1 "[vassal.GetFirstNameNoTooltip] karakterére nagyobb hatással lesz a körlötted kialakuló [dread|El]"
+ councillor_spouse_martial.1005.b:0 "Egy átlagos felvonulás elég lesz."
+
+  #Druzsba fordítása 2020-2022

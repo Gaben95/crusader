@@ -1,0 +1,19 @@
+﻿l_english:
+ doctrine_muhammad_succession_name:0 "Mohamed örököse"
+ doctrine_muhammad_succession_desc:0 "Mohamed próféta jogos örökösének és a muzulmán közösség spirituális vezetjőnének személye egy rendkívül fontos, vitatott kérdés."
+ muhammad_succession_sunni_doctrine_name:0 "Szunnita"
+ muhammad_succession_sunni_doctrine_desc:0 "Az umma,a közösség Abu Bakrt választotta politikai és vallási vezetőjének egyaránt."
+ doctrine_parameter_hostility_override_muhammad_succession_sunni_doctrine_1:1 "A többi szunnita [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ doctrine_parameter_hostility_override_muhammad_succession_sunni_doctrine:1 "A többi szunnita [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ muhammad_succession_shia_doctrine_name:0 "Síita"
+ muhammad_succession_shia_doctrine_desc:0 "Mohamed próféta Alit jelölte ki, hogy az umma, a közösség vezetője legyen. A spirituális vezetők vérvonala csak tőle eredeztethető."
+ doctrine_parameter_hostility_override_muhammad_succession_shia_doctrine_1:1 "A többi síita [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ doctrine_parameter_hostility_override_muhammad_succession_shia_doctrine:1 "A többi síita [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ muhammad_succession_muhakkima_doctrine_name:0 "Muhakkima"
+ muhammad_succession_muhakkima_doctrine_desc:0 "Mohamed próféta jogos örököse Ali volt, így beleegyezése a földi bíráskodásba az első fitna idején Allah akaratával szembe ment. Csak Ő, a leghatalmasabb dönthet arról, hogy ki megfelelő vezető számunkra."
+ doctrine_parameter_hostility_override_muhammad_succession_muhakkima_doctrine_1:1 "A többi muhakkima [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ doctrine_parameter_hostility_override_muhammad_succession_muhakkima_doctrine:1 "A többi muhakkima [Concept('faiths','felekezet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]"
+ muhammad_succession_zandaqa_doctrine_name:0 "Zandaqa"
+ muhammad_succession_zandaqa_doctrine_desc:0 "A többi muzulmán akár egyetért azzal, ahogyan mi tekintünk a Próféta vérvonalára, akár nem, a többi nézetünk miatt mindenképpen kitaszítottak vagyunk. Így hát hadd nevezzenek a bűnösök minket Zandaqának, mi tudjuk csak az igazat!"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,25 @@
+﻿l_english:
+
+ HAS_FOCUS_TRIGGER:0 "A következő [Concept('focus','kiemelt témára')|E] koncentrál: [FOCUS.GetName]"
+ NOT_HAS_FOCUS_TRIGGER:0 "#bold Nem#! A következő [Concept('focus','kiemelt témára')|E] koncentrál: [FOCUS.GetName]"
+ I_HAVE_FOCUS_TRIGGER:1 "A következő [Concept('focus','kiemelt témára')|E] koncentrálsz: [FOCUS.GetName]"
+ NOT_I_HAVE_FOCUS_TRIGGER:1 "#bold Nem#! A következő [Concept('focus','kiemelt témára')|E] koncentrálsz: [FOCUS.GetName]"
+ THEY_HAVE_FOCUS_TRIGGER:0 "[CHARACTER.GetShortUIName|V] a következő [Concept('focus','kiemelt témára')|E] koncentrál: [FOCUS.GetName]"
+ NOT_THEY_HAVE_FOCUS_TRIGGER:0 "[CHARACTER.GetShortUIName|V] #bold nem#! A következő [Concept('focus','kiemelt témára')|E] koncentrál: [FOCUS.GetName]"
+
+ HAS_LIFESTYLE_TRIGGER:0 "A következő [Concept('lifestyle','életstílust')|E] választotta: [LIFESTYLE.GetName]"
+ NOT_HAS_LIFESTYLE_TRIGGER:0 "#bold Nem#! a következő [Concept('lifestyle','életstílust')|E] választotta: [LIFESTYLE.GetName]"
+ I_HAVE_LIFESTYLE_TRIGGER:1 "A következő [Concept('lifestyle','életstílust')|E] választottad: [LIFESTYLE.GetName]"
+ NOT_I_HAVE_LIFESTYLE_TRIGGER:1 "#bold Nem#! a következő [Concept('lifestyle','életstílust')|E] választottad: [LIFESTYLE.GetName]"
+ THEY_HAVE_LIFESTYLE_TRIGGER:0 "[CHARACTER.GetShortUIName|V] a következő [Concept('lifestyle','életstílust')|E] választotta: [LIFESTYLE.GetName]"
+ NOT_THEY_HAVE_LIFESTYLE_TRIGGER:0 "[CHARACTER.GetShortUIName|V] #bold nem#! a következő [Concept('lifestyle','életstílust')|E] választotta: [LIFESTYLE.GetName]"
+
+ HAS_PERK_TRIGGER:0 "A következő [Concept('perk','készséggel')|E] rendelkezik: [PERK.GetName(CHARACTER.Self)]"
+ NOT_HAS_PERK_TRIGGER:0 "#bold Nem#! rendelkezik a következő [Concept('perk','készséggel')|E]: [PERK.GetName(CHARACTER.Self)]"
+ I_HAVE_PERK_TRIGGER:1 "A következő [Concept('perk','készséggel')|E] rendelkezel: [PERK.GetName(CHARACTER.Self)]"
+ NOT_I_HAVE_PERK_TRIGGER:1 "#bold Nem#! rendelkezel a következő [Concept('perk','készséggel')|E]: [PERK.GetName(CHARACTER.Self)]"
+ THEY_HAVE_PERK_TRIGGER:0 "[CHARACTER.GetShortUIName|V] a következő [Concept('perk','készséggel')|E] rendelkezik: [PERK.GetName(CHARACTER.Self)]"
+ NOT_THEY_HAVE_PERK_TRIGGER:0 "[CHARACTER.GetShortUIName|V] #bold nem#! rendelkezik a következő [Concept('perk','készséggel')|E]: [PERK.GetName(CHARACTER.Self)]"
+
+
+#Druzsba fordítása 2020-2022

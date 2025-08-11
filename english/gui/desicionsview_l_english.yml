@@ -1,0 +1,23 @@
+﻿l_english:
+ DECISIONS_VIEW_TITLE:0 "Döntések"
+ MY_LIFESTYLE_TITLE:0 "Kiemelet témám"
+ MY_EDUCATION_TITLE:0 "Neveltetési fókuszom"
+ CHOOSE_LIFESTYLE:0 "Válassz egy kiemelt témát."
+ CHOOSE_EDUCATION:0 "Válassz egy neveltetési fókuszt."
+ CHANGE_LIFESTYLE:0 "Kiemelt téma megváltoztatása"
+ CHANGE_EDUCATION:0 "Neveltetési fókusz megváltoztatása"
+ DECISIONS_VIEW_DECISIONS:0 "Döntések"
+ DECISIONS_VIEW_MAJOR_DECISIONS:0 "Kiemelt fontosságú döntések"
+ DECISIONS_VIEW_MAJOR_TOGGLE:0 "Értesíts amikor ez a döntés elérhetővé válik"
+ DECISION_DETAIL_REQUIREMENTS:0 "Feltételek"
+ DECISION_DETAIL_EFFECTS:0 "Következmények"
+ DECISION_NOT_VALID:1 "@warning_icon!#X Nem teljesül minden szükséges feltétel!#!"
+ DECISIONS_VIEW_COUNCILLOR:1 "A [Concept('liege','hűbérurad')|E] [Concept('council','tanácsában')|E]"
+ DECISIONS_VIEW_LEAVE_COUNCIL:0 "Lemondás"
+ DECISIONS_VIEW_LEAVE_COUNCIL_TT:1 "#T Lemondasz a pozíciódról a nemesi tanácsban#!\nA továbbiakban nem leszel [GetPlayer.GetCouncilTitle] a hűbérurad nemesi tanácsában, lemondasz a pozícióról annak minden előnyével együtt"
+ DECISIONS_VIEW_MAJOR_NOT_AVAILABLE:0 "Nincs jelenleg kiemelt fontosságú döntés"
+ LEAVE_COUNCIL_CONFIRMATION_TITLE:0 "Nemesi tanács elhagyása"
+ LEAVE_COUNCIL_CONFIRMATION:0 "A továbbiakban nem leszel [CHARACTER.GetCouncilTitle] [CHARACTER.GetLiege.GetUIName]#high [CHARACTER.GetLiege.Custom('HU_TIER_ENDING')|L]#! [Concept('council','nemesi tanácsában')|E] és lemondasz a pozíció minden előnyéről."
+ LEAVE_COUNCIL_CONFIRMATION_ACCEPT:0 "Lemondás"
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,61 @@
+﻿l_english:
+ bm_867_adventurers:0 "Híres kalandorok"
+ bm_867_adventurers_desc:0 "Minden híres dinasztia szerény kezdetekből indul. A hatalom megszerzése és megszilárdítása általában lassú folyamat, mely során minden generáció csak néhány fokkal lép feljebb a társadalmi ranglétrán jól megfontolt házasságokon és szüntelen hadakozáson keresztül.\n\n#bold De ez egy olyan időszak, amikor nagy változások történnek a világban. Rengeteg bátorsággal, no meg egy kis szerencsével, egy hős most az ismeretlenség homályából a legendák közé emelheti családját. Készen állsz a kihívásra?#!"
+
+
+ #Jarl Haesteinn
+ bookmark_adventurers_jarl_haesteinn:0 "Hæsteinn"
+ bookmark_adventurers_jarl_haesteinn_desc:0 "Ravaszságának és bátorságának hála Hæsteinn ma már vagyonos ember. Miután Vasbordájú Björnnel közösen végigrabolták a Földközi-tenger partvidékét, Hæsteinn Bretagne-ban telepedett le. A helyi frankok kincsei csak arra várnak, hogy valaki erővel elvegyek őket. Arról nem is beszélve, hogy egy félelmetes viking harcost mindenki örömmel tud a maga oldalán ezekben a vészterhes időkben.\n\n#bold Azonban nem lehet úgy meggazdagodni, hogy az ember ne szerezzen elleségeket magának. Vajon Hæsteinn mohósága végül a vesztét fogja okozni, vagy a Te irányítások mellett dinasztiája gazdag és erős marad?#!"
+
+ bookmark_adventurers_jarl_haesteinn_alt_ragnarr:0 "$Ragnarr$"
+ bookmark_adventurers_jarl_haesteinn_alt_ragnarr_desc:0 "alt desc"
+
+ #Rurik Rurikid
+ bookmark_adventurers_rurik_rurikid:0 "I. Rurik"
+ bookmark_adventurers_rurik_rurikid_desc:0 "Kevesen emelkedtek fel az ismeretlenség homályából úgy, mint a bátor Rurik! Fivéreivel békét és rendet teremtettek a keleti vadonban, és azok halála óta Ő a hatalmas fejedelemség egyedüli ura. És ez még csak a kezdet!\n\n#bold Egy napon Rurik leszármazottai az Orosz cárság uralkodói lesznek. Vagy mégsem? Csak rajtad múlik a Rurik-dinasztia sorsa.#!"
+
+ bookmark_adventurers_rurik_rurikid_alt_helgi:0 "$Helgi$ $nick_the_seer$"
+
+ #Eudes Capet
+ bookmark_adventurers_count_eudes:0 "Eudes"
+ bookmark_adventurers_count_eudes_desc:0 "Eudes édesapját, Erős Róbertet i. sz. 866 júliusában a viking fosztogató, Hæsteinn meggyilkolta. Néhány hónappal később édesanyja, Adelias belehalt a szülésbe miközben öccsének, Robertnek adott életet. Bár a világ kegyetlen és a jövő bizonytalannak tűnhet, ez a két fiú arra született, hogy a Nyugati Frank Királyság trónján üljenek. A leszármazottaik, a Capetingek még évszázadokig fognak uralkodni a francia vidékek felett.\n\n#bold Képes vagy sikeresen navigálni a középkori Nyugat-Európa árulásokkal teli politikai életében, hogy betöltsd Róbert árváinak sorsát?#!"
+
+ bookmark_adventurers_count_eudes_alt_robert:0 "$Robert$"
+ bookmark_adventurers_count_eudes_alt_robert_desc:0 "alt desc"
+ bookmark_adventurers_count_eudes_alt_uncle_eudes:0 "$Eudes$"
+ bookmark_adventurers_count_eudes_alt_uncle_eudes_desc:0 "alt desc"
+
+ #Almos Arpad
+ bookmark_adventurers_almos_arpad:0 "Álmos"
+ bookmark_adventurers_almos_arpad_desc:0 "Amikor a hét magyar törzs szövetségre lépett, a bátor Álmost választották vezérüknek. Egy napon fia, Árpád fogja átvenni a szerepét - de csak akkor, ha a magyaroknak sikerül erős, független népnek maradniuk. Mindeközben egyre aggasztóbb hírek érkeznek kelet felől.\n\n#bold Meg tudod védeni és naggyá tudod tenni a magyarságot? Most itt a lehetőség, hogy Te alakítsd az Árpád-dinasztia kalandos sorsát!#!"
+
+ #Daurama Daura
+ bookmark_adventurers_daurama_daura:0 "Daurama"
+ bookmark_adventurers_daurama_daura_desc:0 "Daurama, Daura utolsó magajiyája a régi idők szimbóluma a hausza nép számára. Új, irakból származó férje, Bayajiddah maga is az elkerülhetetlen változásokat testesíti meg, ahogy egyre több és több idegen érkezik a vidékre magukkal hurcolva furcsa szokásaikat és különös vallásaikat...\n\n#bold Daurama úgy került be a történelemkönyvekben, mint az utolsó magajiya - de biztosan így kell ennek lennie?#!"
+
+ bookmark_adventurers_daurama_daura_alt_bawo:0 "$Bawo$"
+
+ bookmark_adventurers_almos_arpad_alt_son_arpad:0 "$A_rpA_d$"
+ bookmark_adventurers_almos_arpad_alt_linutika:0 "$LinU_tika$"
+
+ #EVENTS
+ bookmark.0101.t:0 "Mennyit számít a név?"
+ bookmark.0101.desc_intro:0 "[hausaland.GetNameNoTier] generációkon keresztül a magajiyák, tekintélyes női uralkodók irányíátsa alatt állt, akik közül én vagyok a legutolsó.\n\nRégi szokásaink jól szolgáltak minket idáig, de a világ változóban van. A [ROOT.Char.Custom2('RelationToMeShort', bayajidda)]em, [bayajidda.GetFirstName] hősies tetteivel nagy vagyont és tiszteletet vívot ki magának a hauszák között... de mivel Ő maga is távoli vidékekről származik, sikerei komoly változások előjele lehet a népem számára.\n\n"
+ bookmark.0101.desc_living:1 "A fiam, apró [bewo.GetTitledFirstName], apja minden öröme és boldogsága. Bár még csak csecsemő, gyakran gondolkozom, hogy vajon kalandos életű apjához vagy inkább hozzám, népemhez és szokásainkhoz fog inkább kötődni?"
+ bookmark.0101.desc_dead:1 "A fiam, apró [bewo.GetTitledFirstName], apja minden öröme és boldogsága volt. Bár még csak csecsemő, gyakran gondolkozom, hogy vajon kalandos életű apjának emlékéhez vagy inkább hozzám, népemhez és szokásainkhoz fog inkább kötődni?"
+ bookmark.0101.a:1 "[bewo.GetFirstNameNoTooltip] kötelessége, hogy a [ROOT.Char.GetCulture.GetNameNoTooltip] nép szokásait megőrizze."
+ bookmark.0101.a.tt:1 "[bewo.GetUIName] lesz a [Concept('player_heir','játszható örökösöd')|E]"
+ bookmark.0101.b:1 "A fiam mindig a fiam lesz, nem számít, hogy hívják és mik a szokásai."
+ bookmark.0101.b.tt:1 "#warning @warning_icon! Ha így döntesz, nem lesz [Concept('player_heir','játszható örökösöd')|E]!#!"
+ bookmark.0101.c:0 "A magajiyáknak nincs szükségük férfiakra!"
+ bookmark.0101.c.tt:1 "Hugod, [shawata.GetUIName] marad a [Concept('player_heir','játszható örökösöd')|E]"
+
+ #WARS
+ war_867_Aghlabid_Conquest_of_Sicily:0 "Aghlabid hódítú háború Szicíliáért "
+ war_867_Saffarid_Tahirid_War:0 "Saffarid-Tahirid háború"
+ war_867_Reconquest_of_Bari:0 "Bari visszafoglalása"
+ war_867_Lothbrok_Invasion_of_East_Anglia:1 "Loðbrók fiainak inváziója a Kelet-angliai királyság ellen"
+ war_867_Lothbrok_Invasion_of_Lothian:1 "Loðbrók fiainak inváziója Lothian ellen"
+ war_867_Lothbrok_Invasion_of_Northumberland:1 "Loðbrók fiainak inváziója a Northumberland királyság ellen"
+
+#Druzsba fordítása 2020-2022

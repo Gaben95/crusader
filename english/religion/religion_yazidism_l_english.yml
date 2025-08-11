@@ -1,0 +1,84 @@
+﻿l_english:
+ #Yazidi
+ yazidi_religion:0 "Milet Tawuse Melek"
+ yazidi_religion_adj:0 "Milete"
+ yazidi_religion_adherent:0 "milete"
+ yazidi_religion_adherent_plural:0 "mileték"
+ yazidi_religion_desc:0 "Az örökkönvaló isten teremtette az univerzumot és benne hét angyalát. Az angyalok közt az első Melek Taus, akire isten a világ felügyeletét bízta."
+
+ yazidi:0 "Jezidizmus "
+ yazidi_adj:0 "Jezidi"
+ yazidi_adherent:0 "jezidi"
+ yazidi_adherent_plural:0 "jezidik"
+ yazidi_desc:0 "A jezidi vallás szerint a világot Isten teremtette és hét angyalra bízta, akik közt az első Melek Taus, a Pávaangyal. A Pávaangyal először kiesett Isten kegyeiből, de a megbánás könnyei kioltották tüzes börtönének lángjait, így újra egyesülhetett a teremtővel. Hasonlóan nekünk is az a célunk, hogy egyesüljünk Istennel a sok-sok életen átívelő utazásunk végén."
+ yazidi_high_god_name:0 "Melek Taus"
+ yazidi_high_god_name_2:0 "$yazidi_high_god_name$" # Optional translation alt
+ yazidi_high_god_name_possessive:0 "Melek Taus"
+ yazidi_high_god_name_alternate:0 "Isten Fénye"
+ yazidi_high_god_name_alternate_possessive:0 "Isten Fénye"
+ yazidi_good_god_peacock_angel:0 "a Pávaangyal"
+ yazidi_good_god_tawuse_melek:0 "Melek Taus"
+ yazidi_good_god_seven_mysteries:0 "a Hét misztérium"
+ yazidi_good_god_azazil:0 "Azazil"
+ yazidi_good_god_azazil_possessive:0 "Azazil"
+ yazidi_good_god_jabrail:0 "Jabrail"
+ yazidi_good_god_mikhail:0 "Mikhail"
+ yazidi_good_god_mikhail_possessive:0 "Mikhails"
+ yazidi_good_god_rafail:0 "Rafail"
+ yazidi_good_god_dadrail:0 "Dadrail"
+ yazidi_good_god_dadrail_possessive:0 "Dadrail"
+ yazidi_good_god_azrafil:0 "Azrafil"
+ yazidi_good_god_azrafil_possessive:0 "Azrafil"
+ yazidi_good_god_shemnail:0 "Shemnail"
+ yazidi_good_god_shemnail_possessive:0 "Shemnails"
+ yazidi_creator_god_name:0 "Xwede"
+ yazidi_creator_god_name_possessive:0 "Xwede"
+ yazidi_house_of_worship:0 "templom"
+ yazidi_house_of_worship_2:0 "$yazidi_house_of_worship$" # Optional translation alt
+ yazidi_house_of_worship_3:0 "$yazidi_house_of_worship$" # Optional translation alt
+ yazidi_house_of_worship_plural:0 "templom"
+ yazidi_religious_symbol:0 "sinjaq"
+ yazidi_religious_symbol_2:0 "$yazidi_religious_symbol$" # Optional translation alt
+ yazidi_religious_symbol_3:0 "$yazidi_religious_symbol$" # Optional translation alt
+ yazidi_religious_text:0 "a Qawls"
+ yazidi_religious_text_2:0 "$yazidi_religious_text$" # Optional translation alt
+ yazidi_religious_text_3:0 "$yazidi_religious_text$" # Optional translation alt
+ yazidi_religious_head_title:0 "mir"
+ yazidi_religious_head_title_name:0 "mirátus"
+ yazidi_devotee:0 "kochek"
+ yazidi_devotee_plural:0 "kochekek"
+ yazidi_priest:0 "sejk"
+ yazidi_priest_plural:0 "sejkek"
+ yazidi_priest_alternate_plural:0 "a klérus"
+ yazidi_bishop:0 "baba sejk"
+ yazidi_bishop_plural:0 "baba sejkek"
+ yazidi_positive_afterlife:0 "a következő élet"
+ yazidi_positive_afterlife_2:0 "$yazidi_positive_afterlife$" # Optional translation alt
+ yazidi_positive_afterlife_3:0 "$yazidi_positive_afterlife$" # Optional translation alt
+ yazidi_negative_afterlife:0 "a külvilág"
+ yazidi_negative_afterlife_2:0 "$yazidi_negative_afterlife$" # Optional translation alt
+ yazidi_negative_afterlife_3:0 "$yazidi_negative_afterlife$" # Optional translation alt
+
+ meshefaresism:0 "Meshefaresizmus"
+ meshefares_adj:0 "Meshefarita"
+ meshefaresism_adj:0 "$meshefares_adj$"
+ meshefares_adherent:0 "meshefarita"
+ meshefaresism_adherent:0 "$meshefares_adherent$"
+ meshefares_adherent_plural:0 "a"
+ meshefaresism_adherent_plural:0 "$meshefares_adherent_plural$"
+ meshefares_desc:0 "A meshefariták a Fekete könyv követői, mely részletesen leírja, hogy az Úr hogyan jött le a Fekete hegyről, hogy megteremtse a világot."
+ meshefaresism_desc:0 "$meshefares_desc$"
+ meshefaresism_holy_text:0 "Meshefa res"
+ meshefaresism_holy_text_2:0 "$meshefaresism_holy_text$" # Optional translation alt
+ meshefaresism_holy_text_3:0 "$meshefaresism_holy_text$" # Optional translation alt
+
+ kitebacilweism:0 "Kitebacilweizmus"
+ kitebacilweism_adj:0 "Kitebacilweista"
+ kitebacilweism_adherent:0 "kitebacilweista"
+ kitebacilweism_adherent_plural:0 "a"
+ kitebacilweism_desc:0 "A kitebacilweisták a Jelenések könyvét követik, mely Xwede nagyságáról szól."
+ kitebacilweism_holy_text:0 "Kiteba Cilwe"
+ kitebacilweism_holy_text_2:0 "$kitebacilweism_holy_text$" # Optional translation alt
+ kitebacilweism_holy_text_3:0 "$kitebacilweism_holy_text$" # Optional translation alt
+
+  #Druzsba fordítása 2020-2022

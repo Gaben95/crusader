@@ -1,0 +1,40 @@
+﻿l_english:
+ bm_867_carolingians:0 "Karolingok"
+ bm_867_carolingians_desc:1 "I. (Jámbor) Lajos halála után az egykor hatalmas Karoling birodalom három részre, a Keleti-, a Nyugati- és a Középső Frank királyságra szakadt. Ezek az önálló államok azóta további részekre bomlottak különböző lázadások és háborúk miatt, és az ökösödés kérdése még mindig bizonytalanságot okoz minden generáció után.\n\n#bold Vajon van a Karolingok között egy is, aki elég erős, hogy újraegyesítse a birodalmat? Vagy a folyamatos családi viták csak tovább fogják gyengíteni őket, amit bármilyen jöttment kihasználhat?#!"
+
+ #Charles the Bald
+ bookmark_carolingians_charles_the_bald:0 "II. (Kopasz) Károly"
+ bookmark_carolingians_charles_the_bald_desc:0 "Károly születésének idején felnőtt féltestvérei már saját királyságaikon uralkodtak a Karoling birodalmon belül. Mivel egy ideig úgy tűnt, hogy korona és királyság nélkül marad, így a 'Kopasz' becenevet kapta. Azonban később megörökölte Aquitániát és a Nyugati Frank királyságot, sőt idővel az Olasz királyság, és maga a Német-római birodalom császári címe is az ővé lett. Azonban a családjának nem sikerült megtartani a hatalmat - utolsó unokája gyermek nélkül halt meg alig hét évvel Károly halála után.\n\n#bold Képes vagy megváltoztatni a történelmet és naggyá tenni Károly leszármazottait?#!"
+
+ bookmark_carolingians_charles_the_bald_alt_judith:0 "$Judith$"
+ bookmark_carolingians_charles_the_bald_alt_louis:0 "$Louis$ $nick_the_stammerer$"
+
+ #King Lothaire
+ bookmark_carolingians_king_lothaire:0 "II. Lothár"
+ bookmark_carolingians_king_lothaire_desc:0 "Lothárt apja egy keresű politikai házasságba kényszerítette az Arles-i Teutbergával, úgy hogy Ő mindvégig egy másik nőt, Waldradát szerette. A házasságból nem született gyermek, így Lothár élete nagy részét azzal töltötte, hogy igyekezett elválni feleségétől és megpróbálta törvényesíteni házasságon kívül született fattyait. Bár soha nem adta fel a reményt, végül törvényes utód nélkül halt meg.\n\n#bold Képes vagy felülkerekedni azokon, akik ellened szövetkeztek és biztosítani a házad fennmaradását?#!"
+
+ bookmark_carolingians_king_lothaire_alt_waldrada:0 "$Waldrada$"
+ bookmark_carolingians_king_lothaire_alt_teutberga:0 "$Teutberga$"
+
+ #Ludwig the German
+ bookmark_carolingians_ludwig_the_german:0 "Német Lajos"
+ bookmark_carolingians_ludwig_the_german_desc:0 "Nagyravágyó emberként Lajos régóta igyekezett megszerezni a Karoling birodalom elveszett részeit, amikről úgy tartotta, hogy születésénél fogva Őt illetik. Azonban a nagy tervek soha nem valósulthattak, az összes általa indított katonai hadjárat végül kudarcba fulladt, sőt tulajdon, lázadozó gyermekei még a saját földjeinek nagy részétől is megfosztották.\n\n#bold Meg tudod változtatni Lajos balszerencsés sorsát és vissza tudod foglalni az egész Karoling birodalmat a leszármazottainak, vagy arra kárhozod a fiait, hogy a történelem egyszerű mellékszereplőivé váljanak?#!"
+
+ bookmark_carolingians_ludwig_the_german_alt_youngerludwig:0 "$Ludwig$ $nick_the_younger$"
+ bookmark_carolingians_ludwig_the_german_alt_karl:0 "$Karl$"
+
+ #King Louis of Italy
+ bookmark_carolingians_king_louis:0 "II. (Ifjabb) Lajos"
+ bookmark_carolingians_king_louis_desc:1 "Az birodalmi tekintély annyira elveszett mire Lajost Német-római császárrá koronázták, hogy a cím már semmiféle valódi hatalmat nem jelentett. Bár sikeresen visszaszerezte Provance-t, Lajos nagybátyjai és fivére a birodalmi korona fennhatáságát továbbra is teljesen figyelmen kívül hagyva, függetlenül tevékenykedtek. Haragvó szomszédoktól övezve, és ingatat politikai hatalommal, Lajos végül fiú gyermek nélkül halt meg.\n\n#bold Újra tudod egyesíteni a Karoling birodalmat és vissza tudod állítani a birodalmi korona tekintélyét?#!"
+
+ bookmark_carolingians_king_louis_alt_ermengarde:0 "$Ermengarde$"
+ bookmark_carolingians_king_louis_alt_engelberga:0 "$Engelberga$"
+
+ # King Karlmann of Bavaria
+ bookmark_carolingians_king_karlmann:1 "Karlmann"
+ bookmark_carolingians_king_karlmann_desc:0 "Karlmann, Német Lajos legidősebb fia fellázadt apja ellen és arra kényszerítette, hogy egész Bajorország felett átadja neki az irányítást. Később a szlávokkal folytatott háborúkban sikeresen kiterjesztette hatalmát kelet felé, sőt még Olasz királynak is megválasztották - azonban nem sokkal ezután szélütést kapott és egészsége miatt kénytelen volt lemondani a címeiről fivérei javára. Ezután már csak néhány évig élt.\n\n#bold Kis szerencsével talán elkerülheted Karlmann sorsát és olyan birodalmat építhetsz, mely kiállja az idők próbáját!#!"
+
+ bookmark_carolingians_king_karlmann_alt_arnulf:0 "$Arnulf$"
+ bookmark_carolingians_king_karlmann_alt_hemma:0 "$Hemma$"
+
+ #Druzsba fordítása 2020-2022

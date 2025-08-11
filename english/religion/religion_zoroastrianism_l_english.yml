@@ -1,0 +1,149 @@
+﻿l_english:
+
+ #Common Zoroastrian Localization
+ zoroastrianism_religion:0 "Zoroasztrizmus"
+ zoroastrianism_religion_adj:0 "Zoroasztriánus"
+ zoroastrianism_religion_adherent:0 "zoroasztriánus"
+ zoroastrianism_religion_adherent_plural:0 "zoroasztriánusok"
+ zoroastrianism_religion_desc:0 "A próféta Zarathustra tanításait követő zoroasztriánusok vallásának legfőbb istene a bölcsesség ura, Ahura Mazda, aki minden jónak a forrása és aki a Angra Mainyu által képviselt hamisság ellensége. A zoroasztriánusok célja az Igaz utat járni jó gondolatokon, jó szavakon és jó tetteken keresztül."
+ zoroastrianism_high_god_name:0 "Ahura Mazda"
+ zoroastrianism_high_god_name_2:0 "$zoroastrianism_high_god_name$" # Optional translation alt
+ zoroastrianism_high_god_name_3:0 "$zoroastrianism_high_god_name$" # Optional translation alt
+ zoroastrianism_high_god_name_possessive:0 "Ahura Mazda"
+ zoroastrianism_high_god_name_alternate:0 "a bölcsesség ura"
+ zoroastrianism_high_god_name_alternate_possessive:0 "a bölcsesség ura"
+ zoroastrianism_good_god_zoroaster:0 "Zarathustra"
+ zoroastrianism_good_god_asha:0 "Asha"
+ zoroastrianism_good_god_truth:0 "Igazság"
+ zoroastrianism_good_god_amesha_spenta:0 "Amesha Spenta"
+ zoroastrianism_good_god_divine_spark:0 "isteni szikra"
+ zoroastrianism_good_god_saoshyant:0 "Saoshyant"
+ zoroastrianism_devil_name:0 "Ahriman"
+ zoroastrianism_devil_name_possessive:0 "Ahriman"
+ zoroastrianism_evil_god_angra_mainyu:0 "Angra Mainyu"
+ zoroastrianism_evil_god_daevas:0 "Dévak"
+ zoroastrianism_house_of_worship:0 "tűztemplom"
+ zoroastrianism_house_of_worship_2:0 "$zoroastrianism_house_of_worship$" # Optional translation alt
+ zoroastrianism_house_of_worship_3:0 "$zoroastrianism_house_of_worship$" # Optional translation alt
+ zoroastrianism_house_of_worship_plural:0 "tűztemplomok"
+ zoroastrianism_religious_symbol:0 "faravahar"
+ zoroastrianism_religious_symbol_2:0 "$zoroastrianism_religious_symbol$" # Optional translation alt
+ zoroastrianism_religious_symbol_3:0 "$zoroastrianism_religious_symbol$" # Optional translation alt
+ zoroastrianism_religious_text:0 "az Aveszta"
+ zoroastrianism_religious_text_2:0 "$zoroastrianism_religious_text$" # Optional translation alt
+ zoroastrianism_religious_text_3:0 "$zoroastrianism_religious_text$" # Optional translation alt
+ zoroastrianism_religious_head_title:0 "moabadan-moabad"
+ zoroastrianism_devotee_male:0 "tűzőrző"
+ zoroastrianism_devotee_male_plural:0 "tűzőrző"
+ zoroastrianism_devotee_female:0 "tűzőrző"
+ zoroastrianism_devotee_female_plural:0 "tűzőrző"
+ zoroastrianism_devotee_neuter:0 "tűzőrző"
+ zoroastrianism_devotee_neuter_plural:0 "tűzőrző"
+ zoroastrianism_priest_male:0 "mobed"
+ zoroastrianism_priest_male_plural:0 "mobedek"
+ zoroastrianism_priest_female:0 "mobedyar"
+ zoroastrianism_priest_female_plural:0 "mobedyarok"
+ zoroastrianism_alternate_priest_term_plural:0 "papság"
+ zoroastrianism_bishop_male:0 "dastur"
+ zoroastrianism_bishop_male_plural:0 "dasturok"
+ zoroastrianism_bishop_female:0 "dastuyar"
+ zoroastrianism_bishop_female_plural:0 "dastuyarok"
+ zoroastrianism_divine_realm:0 "mennyország"
+ zoroastrianism_divine_realm_2:0 "$zoroastrianism_divine_realm$" # Optional translation alt
+ zoroastrianism_divine_realm_3:0 "$zoroastrianism_divine_realm$" # Optional translation alt
+ zoroastrianism_positive_afterlife:0 "a paradicsom"
+ zoroastrianism_positive_afterlife_2:0 "$zoroastrianism_positive_afterlife$" # Optional translation alt
+ zoroastrianism_positive_afterlife_3:0 "$zoroastrianism_positive_afterlife$" # Optional translation alt
+ zoroastrianism_negative_afterlife:0 "a pokol"
+ zoroastrianism_negative_afterlife_2:0 "$zoroastrianism_negative_afterlife$" # Optional translation alt
+ zoroastrianism_negative_afterlife_3:0 "$zoroastrianism_negative_afterlife$" # Optional translation alt
+
+ zoroastrianism_creator_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_creator_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_health_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_health_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_fertility_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_fertility_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_wealth_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_wealth_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_household_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_household_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_fate_god_name:0 "$paganism_fate_god_name$"
+ zoroastrianism_fate_god_name_possessive:0 "$paganism_fate_god_name_possessive$"
+ zoroastrianism_knowledge_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_knowledge_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_war_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_war_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_trickster_god_name:0 "$christianity_trickster_god_name$"
+ zoroastrianism_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ zoroastrianism_night_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_night_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+ zoroastrianism_water_god_name:0 "$zoroastrianism_high_god_name$"
+ zoroastrianism_water_god_name_possessive:0 "$zoroastrianism_high_god_name_possessive$"
+
+ #Mazdayasna
+ mazdayasna:0 "Mazdaizmus"
+ mazdayasna_adj:0 "Mazda"
+ mazdayasna_adherent:0 "mazda"
+ mazdayasna_adherent_plural:0 "a"
+ mazdayasna_desc:0 "A bölcs Ahura Mazda és a gonosz szellem, Angra Mainyu közöti harcban az emberek igaz gondolatokkal és igaz tettekkel tudják megvédeni magukat. Ennek formája pedig a rituális tisztaság, a természet megőrzése és a gonosz lények elpusztítása."
+
+ #Behafaridism
+ zurvanism:1 "Behafaridizmus"
+ zurvanism_adj:1 "Behafaridi"
+ zurvanism_adherent:1 "behafaridi"
+ zurvanism_adherent_plural:1 "a"
+ zurvanism_desc:1 "Behafarid tanításainak követői, a behafaridik arra törekszenek, hogy békésen együtt éljenek muzulmán szomszédaikkal. Így számos változtatást eszközöltek a szakrális törvényeiken az iszlám kritikák hatására, melyek eltávolították őket a zoroasztrizmus fősodrától. A reformok között szerepel az alkohol fogyasztásának tilalma és a szigorú szembehelyezkedés a rokonházásságokkal, valamint a jótékonykodás támogatása, mely az enyén vagyonának a köz érdekében történő felhaszálását élteti."
+ #Zurvanism doctrine
+ tenet_zurvanism_name:0 "Zurvanizmus"
+ tenet_zurvanism_desc:0 "A zurvanisták hite szerint Ahura Mazda és Angra Mainyu egymással szembfordult ikrek, Zurvánnak, a világmindenség megteremtőjének gyermekei. A zurvánizmus nagy hangsúlyt fektet a hívők feladatára, hogy Ahura Mazdát támogasság a gonosz és álnok dolgok elpusztításával."
+
+
+ #Gayomarthianism
+ gayomarthianism:0 "Gayomarthianizmus"
+ gayomarthianism_adj:0 "Gayomarthiánus"
+ gayomarthianism_adherent:0 "gayomarthiánus"
+ gayomarthianism_adherent_plural:0 "a"
+ gayomarthianism_desc:0 "A gayomarthiánusok nézetei szerint Ahura Mazda a gondolataival, véletlenül hozott létre gonosz szellemeket, így elutasítják a bölcsesség urának tévedhetetlenségét. Ehelyett arra helyezik a hangsúlyt, hogy a hívők feladata, hogy Ahura Mazdával együtt, közösen keressék az igaz utat."
+
+ #Khurmazta
+ khurmazta:0 "Khurmazdizmus"
+ khurmazta_adj:0 "Khurmazta"
+ khurmazta_adherent:0 "khurmazta"
+ khurmazta_adherent_plural:0 "a"
+ khurmazta_desc:0 "Bizonyos elemeket átemelve a védikus filozófiai iskolák tanításaiból, a khurmazták több istenséget és nagyhatalmú szellemeket is elismernek, így életüket nem csak Ahura Mazda, de annak segítői és szolgái, a yazaták tiszteletének is szentelik."
+ khurmazta_good_god_zravan:0 "Zravan"
+ khurmazta_good_god_weshparkar:0 "Weshparkar"
+ khurmazta_good_god_adbad:0 "Adbad"
+
+ #Mazdakism
+ mazdakism:0 "Mazdakizmus"
+ mazdakism_adj:0 "Mazdakista"
+ mazdakism_adherent:0 "mazdakista"
+ mazdakism_adherent_plural:0 "a"
+ mazdakism_desc:0 "A próféta, Mazdak a bölcs Ahura Mazda szavát követte és közös vagyonról valamint általános együttműködésről prédikált az emberiség minden tagja között, hogy így küzdhessék le Angra Mainyut."
+
+ #Khurramism
+ khurramism:0 "Khurramizmus"
+ khurramism_adj:0 "Khurramista"
+ khurramism_adherent:0 "khurramista"
+ khurramism_adherent_plural:0 "a"
+ khurramism_desc:0 "A Fény és a Sötétség világában az érdemtelen uralkodókat le kell taszítani a trónjukról az igaz ügy érdekében. Mazdak, Mohamed és Abu Muslim prófáték miatt a khurramisták úgy vélik, hogy az istenség időről időre emberi alakot ölt, és egy napon a messiás újra visszatér közéjük, hogy vezesse őket."
+
+ #Urartuism
+ urartuism:1 "Arewordik"
+ urartuism_adj:1 "Arewordi"
+ urartuism_adherent:1 "arewordi"
+ urartuism_adherent_plural:1 "az"
+ urartuism_high_god_name:0 "Aramazd"
+ urartuism_high_god_name_2:0 "$urartuism_high_god_name$" # Optional translation alt
+ urartuism_high_god_name_possessive:0 "Aramazd"
+ urartu_good_god_the_sun:0 "Arew"
+ urartu_good_god_mithra:0 "Mihr"
+ urartu_good_god_zoroaster:0 "Zradasht"
+ urartuism_desc:1 "Számos ősi hit elemei jelennek meg az arewordik vallásában. Ez a titokzatos zoroasztriánus vallás, melybe Ahura Mazda (Aramazd néven) egy egész panteonnyi istenség, köztük maga a nap felett uralkodik és együtt irányítják a világot."
+ urartu_good_god_vanatur:0 "Vanatur"
+ urartuism_priest_male:0 "hazarpet"
+ urartuism_priest_male_plural:0 "hazarpet"
+
+ #Druzsba fordítása 2020-2022

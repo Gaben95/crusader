@@ -1,0 +1,186 @@
+﻿l_english:
+ hinduism_religion:0 "Hinduizmus"
+ hinduism_religion_adj:0 "Hindu"
+ hinduism_religion_adherent:0 "hindu"
+ hinduism_religion_adherent_plural:0 "hinduk"
+ hinduism_religion_desc:0 "A hinduizmus egy dharma, egy viselkedési forma és világlátás, mely számos istent tisztelét és vallásos gyakorlatot foglal magába. Ami ezeket összeköti, az a hit a szanszárában, a lelkek újraszületésének végtelen forgatagában, és a móksában, a végtelen körből való kiszabadulásban."
+ hinduism_high_god_name:0 "Brahman"
+ hinduism_high_god_name_2:0 "$hinduism_high_god_name$" # Optional translation alt
+ hinduism_high_god_name_possessive:0 "Brahman"
+ hinduism_high_god_shehe:0 "It"
+ hinduism_high_god_herselfhimself:0 "Itself"
+ hinduism_high_god_herhis:0 "Its"
+ hinduism_high_god_name_alternate:0 "a Legfelsőbb Létező"
+ hinduism_high_god_name_alternate_possessive:0 "a Legfelsőbb Létező"
+ hinduism_good_god_brahma:0 "Brahma"
+ hinduism_good_god_vishnu:0 "Visnu"
+ hinduism_good_god_shiva:0 "Siva"
+ hinduism_good_god_krishna:0 "Krisna"
+ hinduism_good_god_shakti:0 "Sakti"
+ hinduism_good_god_narayana:0 "Nárájana"
+ hinduism_good_god_ganesh:0 "Ganésa"
+ hinduism_good_god_surya:0 "Szúrja"
+ hinduism_devil_name:0 "a Vinyakák"
+ hinduism_devil_name_possessive:0 "a Vinyaká"
+ hinduism_devil_shehe:0 "they"
+ hinduism_devil_herselfhimself:0 "themselves"
+ hinduism_evil_god_vetalas:0 "a Vetalák"
+ hinduism_evil_god_pishachas:0 "a Pishachakák"
+ hinduism_evil_god_krodha:0 "Krodha"
+ hinduism_house_of_worship:0 "templom"
+ hinduism_house_of_worship_2:0 "$hinduism_house_of_worship$" # Optional translation alt
+ hinduism_house_of_worship_3:0 "$hinduism_house_of_worship$" # Optional translation alt
+ hinduism_house_of_worship_plural:0 "templomok"
+ hinduism_religious_symbol:0 "aum"
+ hinduism_religious_symbol_2:0 "$hinduism_religious_symbol$" # Optional translation alt
+ hinduism_religious_symbol_3:0 "$hinduism_religious_symbol$" # Optional translation alt
+ hinduism_religious_text:0 "a Védák"
+ hinduism_religious_text_2:0 "$hinduism_religious_text$" # Optional translation alt
+ hinduism_religious_text_3:0 "$hinduism_religious_text$" # Optional translation alt
+ hinduism_religious_head_title:1 "szvámi"
+ hinduism_religious_head_title_name:0 "sampradaya"
+ hinduism_devotee_male:0 "szannjásza"
+ hinduism_devotee_male_plural:0 "szannjászák"
+ hinduism_devotee_female:0 "szanjászini"
+ hinduism_devotee_female_plural:0 "szanjászinik"
+ hinduism_devotee_neuter:0 "szannjásza"
+ hinduism_devotee_neuter_plural:0 "szannjászák"
+ hinduism_priest:0 "pudzsari"
+ hinduism_priest_plural:0 "pudzsarik"
+ hinduism_priest_term_plural:0 "brahminok"
+ hinduism_bishop:0 "szvámi"
+ hinduism_bishop_plural:0 "szvámik"
+ hinduism_divine_realm:0 "szumeru"
+ hinduism_divine_realm_2:0 "$hinduism_divine_realm$" # Optional translation alt
+ hinduism_divine_realm_3:0 "$hinduism_divine_realm$" # Optional translation alt
+ hinduism_positive_afterlife:0 "a svarga"
+ hinduism_positive_afterlife_2:0 "$hinduism_positive_afterlife$" # Optional translation alt
+ hinduism_positive_afterlife_3:0 "$hinduism_positive_afterlife$" # Optional translation alt
+ hinduism_negative_afterlife:0 "a naraka"
+ hinduism_negative_afterlife_2:0 "$hinduism_negative_afterlife$" # Optional translation alt
+ hinduism_negative_afterlife_3:0 "$hinduism_negative_afterlife$" # Optional translation alt
+ hinduism_death_name:0 "Jama"
+ hinduism_death_name_possessive:0 "Jama"
+
+ hinduism_creator_god_name:0 "Brahma"
+ hinduism_creator_god_name_possessive:0 "Brahma"
+ hinduism_health_god_name:0 "Ganga"
+ hinduism_health_god_name_possessive:0 "Ganga"
+ hinduism_fertility_god_name:0 "Gayatri"
+ hinduism_fertility_god_name_possessive:0 "Gayatri"
+ hinduism_wealth_god_name:0 "Kubera"
+ hinduism_wealth_god_name_possessive:0 "Kubera"
+ hinduism_household_god_name:0 "Santoshi Maa"
+ hinduism_household_god_name_possessive:0 "Santoshi Maa"
+ hinduism_fate_god_name:0 "karma"
+ hinduism_fate_god_name_possessive:0 "karma"
+ hinduism_knowledge_god_name:0 "Sarasvati"
+ hinduism_knowledge_god_name_possessive:0 "Sarasvati"
+ hinduism_war_god_name:0 "Kali"
+ hinduism_war_god_name_possessive:0 "Kali"
+ hinduism_trickster_god_name:0 "Krisna"
+ hinduism_trickster_god_name_possessive:0 "Krisna"
+ hinduism_night_god_name:0 "Nindra"
+ hinduism_night_god_name_possessive:0 "Nindra"
+ hinduism_water_god_name:0 "Jami"
+ hinduism_water_god_name_possessive:0 "Jami"
+
+ #Vaishnavism
+ vaishnavism:0 "Vaisnavizmus"
+ vaishnavism_adj:1 "Vaisnava"
+ vaishnavism_adherent:0 "vaisnava"
+ vaishnavism_adherent_plural:0 "a"
+ vaishnavism_desc:0 "A vaisnavizmusban Visnu a legfőbb istenség, a legfontosabb dévák pedig az ő inkarnációi, köztük Ráma és Krisna. Ezeknek a különböző inkarnációknak a feladata mindig az, hogy visszahozzák az egyensúlyt az univerzumba."
+ vaishnavism_high_god_name:0 "Visnu"
+ vaishnavism_high_god_name_2:0 "$vaishnavism_high_god_name$" # Optional translation alt
+ vaishnavism_high_god_name_possessive:0 "Visnu"
+
+ vaishnavism_wealth_god_name:0 "Laksmi"
+ vaishnavism_wealth_god_name_possessive:0 "Laksmi"
+ vaishnavism_knowledge_god_name:0 "Hayagriva"
+ vaishnavism_knowledge_god_name_possessive:0 "Hayagriva"
+ vaishnavism_war_god_name:0 "Jagganath"
+ vaishnavism_war_god_name_possessive:0 "Jagganath"
+ vaishnavism_trickster_god_name:0 "Krisna"
+ vaishnavism_trickster_god_name_possessive:0 "Krisna"
+
+ #Shaivism
+ shaivism:0 "Saivizmus"
+ shaivism_adj:1 "Saiva"
+ shaivism_adherent:0 "saiva"
+ shaivism_adherent_plural:0 "a"
+ shaivism_desc:0 "A saivák Sivát, világok teremtőjét és pusztítóját tisztelik és tekintik a Legfelső Létezőnek, aki mindenhol jelen van. Ahogy Siva igyekszik megőrizni az egyensúlyt az univerzumban, a hívőknek úgy kell törekedniük egyensúlyt teremteni az életükben."
+ shaivism_high_god_name:0 "Siva"
+ shaivism_high_god_name_2:0 "$shaivism_high_god_name$" # Optional translation alt
+ shaivism_high_god_name_possessive:0 "Siva"
+
+ shaivism_health_god_name:0 "Vaitheeswaran"
+ shaivism_health_god_name_possessive:0 "Vaitheeswaran"
+ shaivism_fertility_god_name:0 "Párvati"
+ shaivism_fertility_god_name_possessive:0 "Párvati"
+ shaivism_wealth_god_name:0 "Bhairava"
+ shaivism_wealth_god_name_possessive:0 "Bhairava"
+ shaivism_household_god_name:0 "Munishwarar"
+ shaivism_household_god_name_possessive:0 "Munishwarar"
+ shaivism_knowledge_god_name:0 "Dakshinamoorthy"
+ shaivism_knowledge_god_name_possessive:0 "Dakshinamoorthy"
+ shaivism_war_god_name:0 "Virabhadra"
+ shaivism_war_god_name_possessive:0 "Virabhadra"
+
+ #Srikula Shaktism
+ srikula_shaktism:0 "Srikula sáktizmus"
+ srikula_shaktism_adj:0 "Sakta"
+ srikula_shaktism_adherent:0 "sakta"
+ srikula_shaktism_adherent_plural:0 "a"
+ srikula_shaktism_desc:0 "A sáktizmus követői a nagyszerű anyaistennőt, Saktit tekintik a Legfelső Létezőnek, akitől minden más származik a világon. A srikula hívek Tripura Sundarit képében tisztelik az istennő legfontosabb kifejeződését és egyben az univerzumot alkotó energia, a sakti forrásának is."
+ shaktism_good_god_sundari:0 "Tripura Sundari"
+ shaktism_good_god_sundari_2:0 "$shaktism_good_god_sundari$" # Optional translation alt
+ shaktism_good_god_sundari_possessive:0 "Tripura Sundari"
+ shaktism_good_god_devi:0 "Devi"
+ shaktism_good_god_parvati:0 "Párvati"
+ shaktism_good_god_kali:0 "Kali"
+ shaktism_good_god_kali_2:0 "$shaktism_good_god_kali$" # Optional translation alt
+ shaktism_good_god_kali_possessive:0 "Kali"
+ shaktism_good_god_chandi:0 "Chandi"
+
+ #Kalikula Shaktism
+ kalikula_shaktism:0 "Kalikula sáktizmus"
+ kalikula_shaktism_adj:0 "Kalikula"
+ kalikula_shaktism_adherent:0 "kalikula"
+ kalikula_shaktism_adherent_plural:0 "a"
+ kalikula_shaktism_desc:0 "A sáktizmus követői a nagyszerű anyaistennőt, Saktit tekintik a Legfelső Létezőnek, akitől minden más származik a világon. A kalikula hívek Kalit tisztelik, aki szerintük vezeti és támogatja őket, gondoskodik a szerencsés újászületésről és legvégül a móksáról, a szabadulásról is."
+
+ #Smartism
+ smartism:1 "Smartizmus"
+ smartism_adj:1 "Smarta"
+ smartism_adherent:1 "smarta"
+ smartism_adherent_plural:1 "a"
+ smartism_desc:0 "A smarta hagyomány elutasítja az egyes istenségek önálló tiszteletét. Brahman egy és örök, így Visnu, Devi, Ganésa és Szúrja egyenjogú megtestesülései a Legfelső Létezőnek. Ezek bármelyikének tisztelete egy lépés Brahman egységének megértéséhez."
+
+ smartism_health_god_name:0 "Visnu"
+ smartism_health_god_name_possessive:0 "Visnu"
+ smartism_household_god_name:0 "Siva"
+ smartism_household_god_name_possessive:0 "Siva"
+ smartism_knowledge_god_name:0 "Ganésa"
+ smartism_knowledge_god_name_possessive:0 "Ganésa"
+ smartism_war_god_name:0 "Devi"
+ smartism_war_god_name_possessive:0 "Devi"
+
+ #Krishnaism
+ krishnaism:0 "Krisnaizmus"
+ krishnaism_adj:0 "Krisnás"
+ krishnaism_adherent:0 "krisnás"
+ krishnaism_adherent_plural:0 "a"
+ krishnaism_desc:0 "Krisna a Legfelső Létező igazi megtestesülése, és Visnu alakját veszi fel mindenhatóként. Isteni avatárjain keresztül mindenütt és mindenben jelent van."
+ krishnaism_high_god_name:0 "Krisna"
+ krishnaism_high_god_name_2:0 "$krishnaism_high_god_name$" # Optional translation alt
+ krishnaism_high_god_name_possessive:0 "Krisna"
+
+ #Advaitism
+ advaitism:0 "Advaita védánta"
+ advaitism_adj:0 "Advaita"
+ advaitism_adherent:0 "advaita vedantinás"
+ advaitism_adherent_plural:0 "az"
+ advaitism_desc:0 "Szemben több más hindu felekezet hitével, az Advaita védánta az átman, a személyes lélek és a Brahman, az univerzális lélek egységét hangsúlyozza, és úgy véli, hogy a móksát az életben éppúgy el lehet érni, mint a halálban."
+
+ #Druzsba fordítása 2020-2022

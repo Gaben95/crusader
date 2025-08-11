@@ -1,0 +1,40 @@
+﻿l_english:
+ stress_frozen_grief:0 "Jéggé fagyott gyász"
+ stress_frozen_grief_desc:0 "Mivel soha nem volt képes igazán feldolgozni egy szerette korábbi elvesztését, így ez a karakter csak nagyon nehezen képes másokat közel engedni magához."
+ stress_stuffed_corpse:0 "Kitömött hulla"
+ stress_stuffed_corpse_desc:0 "Ez a karakter egy szerettének kitömött holttestét őrzi, sőt gyakran beszédbe is elegyedik vele - egy zavarba ejtő és szentségtörő szokása!"
+ stress_managed_grief:0 "Megküzdött gyász"
+ stress_managed_grief_desc:0 "Ez a karakter lassan, de biztosan feldolgozza egy szerettének elvesztését - minden nap egy kicsit könnyebb."
+
+ #Coping Mechanism Penalties
+ stress_disturbing_confession:0 "Zavarba ejtő vallomás"
+ stress_disturbing_confession_desc:0 "Ez a karakter nyíltan bevallott néhány zavarba ejtő tettet..."
+ stress_drinking_binge:0 "Tivornya"
+ stress_drinking_binge_desc:0 "Ez a karakter a szokásosnál is alaposabban nézett a pohár fenekére."
+ stress_hashish_habit:0 "Hasis fogyasztás"
+ stress_hashish_habit_desc:0 "Manapság ritkán látni ezt a karaktert a tudatánál."
+ stress_hashish_stupor:0 "Hasis kábultság"
+ stress_hashish_stupor_desc:1 "Ez a karakter öntudatlanságig szívta magát."
+ stress_inappetetic_hunger_1:0 "Koplal"
+ stress_inappetetic_hunger_1_desc:0 "Ez a karakter nem eszik eleget ahhoz, hogy egészséges maradjon."
+ stress_inappetetic_hunger_2:0 "Éhezik"
+ stress_inappetetic_hunger_2_desc:0 "Ez a karakter nagyon rossz állapotban van, mert nagyon keveset eszik."
+ stress_inappetetic_hunger_3:0 "Elfogy"
+ stress_inappetetic_hunger_3_desc:0 "Ez a karakter nem evett semmit hetek óta és ez meg is látszik rajta."
+
+ angry_at_everyone_modifier:0 "Fékezetlen düh"
+ angry_at_everyone_modifier_desc:0 "Ez a karakter rettenetesen haragos és senkit nem kímél."
+
+ stress_smelling_of_sweat:0 "Izzadságszag"
+ stress_smelling_of_sweat_desc:0 "Ezt a karaktert az izzadság bűze veszi körül."
+
+ stress_busy_writing:0 "Elfoglalt az írással"
+ stress_busy_writing_desc:0 "Ez a karakter idejének nagyját írással tölti"
+
+ irritating_everyone_modifier:1 "Dühkitörések"
+ irritating_everyone_modifier_desc:1 "Ez a karakter meg sem próbálja megfékezni a benne tomboló haragot."
+
+ irritating_everyone_courtier_modifier:1 "$irritating_everyone_modifier$"
+ irritating_everyone_courtier_modifier_desc:1 "$irritating_everyone_modifier_desc$"
+
+ #Druzsba fordítása 2020-2022

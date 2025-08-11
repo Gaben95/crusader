@@ -1,0 +1,25 @@
+﻿l_english:
+ central_asia.0001.t:0 "A világ előttem"
+ central_asia.0001.desc:0 "A klánok vezetői mind tudják, miért hívtam őket. Az egész éjszakát a legnagyobb jurtában töljük, miközben sámánok és hadvezérek járulnak a színünk elé. Nincs igazi vita. Amikor a felkelő nap első sugarai megérintik a sztyeppet, akkor lépek ki a jurátból, előttem az egész összegyült sereg. Mindenki ébren van, mindenki várakozik.\n\nEgyszerre üdvözölnek, tudják, hogy többé nem csak felettük uralkodom. Mátol az egész univerzum a szolgám — mátol a nevem Dzsingisz kán."
+ central_asia.0001.a:0 "Innen kezdődik a valódi hódító hadjárat."
+ central_asia.0001.mongol_invasion_cb:0 "Mostantól használhatom a [Concept('mongol_invasion_casus_belli','Mongol invázió casus bellit')|E]"
+
+ central_asia.0002.t:0 "Dzsingisz kán"
+ central_asia.0002.desc:0 "A birodalom összes klánjának vezetőjét és minden hűbérest összehívták a Nagy-Kurultájra. Mindnyájan tudtuk, miért voltunk ott; az egész éjszakán át tartó tanácskozás során egyetlen ellenvetés sem hangzott el a füstös jurtában. [genghis_khan.GetDynastyName] [genghis_khan.GetFirstName] maga az univerzum ura — maga Dzsingisz kán.\n\nNem volt koronázás, hiszen ki is ítélkezhetne felette. Ehelyett Dzsingisz kán beszédet tartott az összegyült seregek előtt.\n\n — Ma útra kelünk és elfoglalunk mindent, amit a Magas égbolt alatt találunk!"
+ central_asia.0002.a:0 "Az egész világ fejet fog hajtani előttünk!"
+
+ central_asia.0003.desc:0 "A sztyeppek felől érkező hírnökök egy új uralkodóról beszélnek, valakiről, aki magát "Dzsingisz kánnak", az univerzum urának nevezi. Elmondásuk szerint nománd lovasok és harcosok serege közeleg, hogy leigázzanak mindenkit, aki nem hajlandó fejet hajtani előttük.\n\nTermészetesen ezek csak nevetséges mendemondák, ám mindenközben olyan híreket is kaptunk, melyek nagyszerű, gazdag városok felprédálásáról szólnak, akik egy ismeretlen hódító áldozatai lettek..."
+ central_asia.0003.a.distant:0 "Hamarosan ez az egész történet feledésbe merül."
+ central_asia.0003.a.neighbor:0 "Fel kell készülnünk az elkövetkező nehéz időkre."
+
+ central_asia.0011.t:0 "A sztyeppek bölcsője"
+ central_asia.0011.desc:0 "A régi korok öröksége nem csak egy erős szimbólum, de egyben önmagában útmutatás is. Ahogy korábban is, a vidék szétszóródott népei újra egyesülni fognak Baktria zászlaja alatt. Az én zászlóm alatt.\n\nMennydörgő patájú lovasok és masírozó katonák ezrei fogják minden Kelet és Nyugat között utazónak egyértelműen a tudtára adni, hogy kik uralják a nyílt egek birodalmát."
+ central_asia.0011.a:0 "Számos nép erejét egyesítjük!"
+
+ central_asia.0012.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('bactrian_emperor'))], [bactrian_emperor.GetTitledFirstName][bactrian_emperor.Custom('HU_SHORT_TIER_ENDING')|L], úgy határozott, hogy jogot formál az ősi Baktria összes tartományára és egyben kívánj uralni őket, akárcsak a régi korok királyai tették azt.\n\nA Kelet és Nyugat között utazók számára ez a vidék kietlennek és lakhatatlannak tűnhet, de mi tudjuk, hogy valójában hemzseg az élettől."
+ central_asia.0012.a:0 "Számos nép erejét egyesítjük!"
+
+ central_asia.0013.desc:0 "[bactrian_emperor.GetFullName][bactrian_emperor.Custom('HU_TIER_ENDING')|L] úgy határozott, hogy jogot formál az ősi Baktria összes tartományára és önkényesen kikáltotta magát azok uralkodójának. Az ostoba úgy tűnik megfeledkezett egy apró részletről azonban — ezeknek a földeknek egy része az enyém!"
+ central_asia.0013.a:0 "Csak a holttestemen át!"
+
+ #Druzsba fordítása 2020-2022

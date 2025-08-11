@@ -1,0 +1,22 @@
+﻿l_english:
+ statecraft_well_mannered_modifier:0 "Jómodorú"
+ statecraft_well_mannered_modifier_desc:0 "A legtöbb ballépést és jellemhibát könnyen megbocsátják, ha az elkövető jómodorú."
+ diplomacy_foreign_3001_trade_deal_modifier:0 "Kereskedelmi megállapodás"
+ statecraft_emphasises_unity_modifier:0 "Hangsúlyozott egység"
+ statecraft_emphasises_unity_modifier_desc:1 "Ez a karakter sokat beszél az állam egységéről, az összefogásról és a külső ellenségekkel szembeni közös fellépésről, ahelyett, hogy egymással harcolnának az alattvalók."
+ statecraft_just_judgements_modifier:0 "Igazságos ítélet"
+ statecraft_encouraged_feasting_modifier:0 "Bátorított lakomák"
+ diplomacy_majesty_4030_basic_strategy_modifier:0 "Alapvető társalgási taktikák"
+ diplomacy_majesty_4030_basic_strategy_modifier_desc:0 "Ez a karakter különböző társalgási taktikákat használ, hogy másokat meggyőzzön az igazáról."
+ diplomacy_majesty_4030_advanced_strategy_modifier:0 "Fejlett társalgási taktikák"
+ diplomacy_majesty_4030_advanced_strategy_modifier_desc:0 "Ez a karakter a különböző társalgási taktikák nagymestere, ezeket használja, hogy másokat meggyőzön az igazáról."
+ diplomacy_majesty_4090_resplendent_raiment_modifier:0 "Ragyogó öltözet"
+ diplomacy_majesty_4090_resplendent_raiment_modifier_desc:0 "Ez a karakter egy a legújabb divatnak megfelelő bársony hermelin palástot visel."
+ diplomacy_majesty_4090_traditional_raiment_modifier:0 "Hagyományos öltözet"
+ diplomacy_majesty_4090_traditional_raiment_modifier_desc:0 "Ez a karakter egy lenyűgöző öltözetet visel, melynek stílusa a helyi hagyományokra épít."
+ diplomacy_majesty_4090_no_raiment_modifier:0 "Hiányos öltözet"
+ diplomacy_majesty_4090_no_raiment_modifier_desc:0 "Ez a karakter teljesen meztelen."
+ diplomacy_foreign_1017_internal_affairs_modifier:0 "Hűbéresek békítése"
+ diplomacy_foreign_1017_internal_affairs_modifier_desc:0 "Ez a karakter arra koncentrál, hogy a hűbéreseit megbékítse."
+
+  #Druzsba fordítása 2020-2022

@@ -1,0 +1,45 @@
+﻿l_english:
+ court_chaplain_task.0201.opening:0 "[councillor.Custom2('AppropriateGreeting', ROOT.Char)]"
+
+ court_chaplain_task.0301.desc:0 "Az utóbbi időben számos ősi és... nehezebben meghatározható eredetű dokumentumot átolvastam és végre elég bizonyíték áll rendelkezésre, melyekre hivatkozva kijelenthetjük, hogy méltóságod [county.GetNameNoTier] egyetlen jogos [ROOT.Char.Custom('RandomHisHerLadyLord')]!\n\nMár csak néhány figyelmes ajándék hiányzik a megfelelő embereknek..."
+ court_chaplain_task.0301.a:0 "Legyen így!"
+ court_chaplain_task.0301.b:0 "Nem, nem lehet."
+ court_chaplain_task.0301.b.tt:0 "A cím hamisításáért tett erőfeszítések kárba vesznek"
+
+ court_chaplain_task.0302.desc:1 "Az utóbbi időben számos ősi és... nehezebben meghatározható eredetű dokumentumot átolvastam és végre elég bizonyíték áll rendelkezésre, melyekre hivatkozva kijelenthetjük, hogy méltóságod [county.GetNameNoTier] egyetlen jogos [ROOT.Char.Custom('RandomHisHerLadyLord')]!\n\nHovatovább, még azt is állíthatjuk, hogy [duchy.GetName][duchy.Custom('﻿HU_TITLE_ENDING_ANAK')|L] címe is méltóságod illeti!"
+ court_chaplain_task.0302.desc_heretic_addition:0 "Az utóbbi időben számos ősi és... nehezebben meghatározható eredetű dokumentumot átolvastam és végre elég bizonyíték áll rendelkezésre, melyekre hivatkozva kijelenthetjük, hogy méltóságod [county.GetNameNoTier] egyetlen jogos [ROOT.Char.Custom('RandomHisHerLadyLord')]!\n\nLátva, hogy [duchy_holder.GetFirstName] sajnálatosan ragaszkodik #EMP [duchy_holder.GetFaith.GetAdherentName]#! vallásához, még azt is állíthatjuk, hogy méltóságodat [duchy.GetName][duchy.Custom('﻿HU_TITLE_ENDING_ANAK')] egésze illeti — égi akarat szerint!"
+ court_chaplain_task.0302.a:0 "Tedd nyilvánossá a követelésemet [county.GetNameNoTierNoTooltip] iránt!"
+ court_chaplain_task.0302.b:0 "Igen! Egész [duchy.GetNameNoTierNoTooltip] az enyém lesz!"
+
+ court_chaplain_task.0311.t:0 "Követelés [county.GetNameNoTierNoTooltip] címére!"
+ court_chaplain_task.0311.opening:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')] — az álnok [councillor.GetCouncilTitle|l] [councillor_liege.GetTitledFirstName][councillor_liege.Custom('﻿HU_SHORT_TIER_ENDING')] szolgálatában — hónapokon keresztül hamis szerződések és kitalált történetek után kutatott."
+ court_chaplain_task.0311.end:0 "\n\nMost pedig [councillor_liege.GetFirstName] [councillor_liege.GetTitleTierName] úgy tesz, mintha az elvégzett munkára hivatkozva jogos követelése lenne [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] címére!"
+ court_chaplain_task.0311.a:0 "Színtiszta hazugság!"
+
+ court_chaplain_task.0312.a:0 "Nem szégyenli magát [councillor_liege.GetFirstNameNoTooltip] ezért?!"
+
+ court_chaplain_task.0313.t:0 "Követelés [county.GetNameNoTierNoTooltip] címére!"
+ court_chaplain_task.1001.notification:0 "Szokatlan tanok prédikálása"
+ court_chaplain_task.1002.notification:0 "Gyenge szónoklatok"
+ court_chaplain_task.1101.notification:0 "Lenyűgöző szónoklatok"
+ court_chaplain_task.2001.notification:0 "Ellenállás a hittérítéssel szemben"
+ court_chaplain_task.2002.notification:0 "Népi ellenállás a hittérítéssel szemben"
+ court_chaplain_task.2101.notification:0 "Lelkes áttérés"
+ court_chaplain_task.2102.notification:1 "Új [councillor.GetFaith.HouseOfWorshipPlural] épültek"
+ court_chaplain_task.2103.notification:0 "Újonnan megtért önkéntesek"
+
+ court_chaplain_task.3001.t:0 "Megrendült tekintély"
+ court_chaplain_task.3001.desc:1 "[councillor.GetFirstName], a  szerencsétlen [councillor.GetCouncilTitle|l] a szolgálatomban, gondterhes arccal járul elém.\n\n — Kitudódott, hogy méltóságod nevében... megpróbáltam felkutatni néhány valódi és hiteles forrást, mely azt bizonyítaná, hogy méltóságod jogos követelést támaszt [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] címére. Nem meglepő módon több hűbéres is felháborodott, hogy a jogos [ROOT.Char.GetTitleTierName] így figyelmen kívül hagyná a kölcsönös hűséget és ellenük dolgozna íly módon."
+ court_chaplain_task.3001.a:0 "Hogy hagyhattad, hogy rajtakapjanak?!"
+ court_chaplain_task.3002.notification:0 "Cím-hamisítás vádja"
+
+ court_chaplain_task.3003.opening:0 "[vassal.Custom2('AppropriateGreeting', ROOT.Char)]"
+ court_chaplain_task.3003.desc:0 "Tudomásomra jutott, hogy [councillor.GetFirstName], az alávaló [councillor.GetCouncilTitle|l] méltóságod szolgálatában kétes forrású dokumentumok után kutat, hogy mondvacsinált követelést hamisítson [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] címére. Tisztelettel emlékeztetném méltóságodat, hogy nem törtető kapzsisággal, hanem törvények és hagyományok miatt lehet [ROOT.Char.GetTitleTierName] valaki."
+ court_chaplain_task.3003.a:0 "Tudom, mit csinálok, [vassal.GetFirstNameNoTooltip]."
+ court_chaplain_task.3003.b:0 "Tudd, hogy hol a helyed, [vassal.GetTitledFirstNameNoTooltip][vassal.Custom('﻿HU_SHORT_TIER_ENDING')]!"
+
+ court_chaplain_task.3004.opening:0 "[target.Custom2('AppropriateGreeting', ROOT.Char)]"
+ court_chaplain_task.3004.desc:0 "Tudomásomra jutott, hogy a méltóságod szolgálatában álló alávaló [councillor.GetCouncilTitle|l] azon mesterkedik, hogy alapot teremtsen egy hamis követelésnek [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] címére. Remélem, méltóságodat nem fogja meglepni, ha az effajta becstelen viselkedést megfelelő ellenlépések követik majd."
+ court_chaplain_task.3004.a:0 "Oh, dehát #EMP van#! alapja a követelésnek."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,45 @@
+﻿l_english:
+ peasant_war_lost_county_modifier:0 "Fokozott autonómia"
+ county_increased_opinion_modifier:0 "Lecsendesített helyiek"
+ county_listened_to_locals_modifier:0 "Meghallgatott helyiek"
+ county_mysterious_disappearances_modifier:0 "Titokzatos eltűnések"
+ county_raised_runestone_modifier:0 "Rúnakő"
+ irrigated_oasis_modifier:0 "Öntözött oázis"
+ guarded_irrigated_oasis_modifier:0 "Őrzött öntözött oázis"
+ oasis_modifier:0 "Oázis"
+ county_shuubiyya_modifier:0 "Shu'ubiyya"
+ county_forced_assimilation_modifier:0 "Erőszakos beolvasztás"
+
+ nine_fingered_peasants_modifier:0 "Kilenc ujjú parasztok"
+ nine_fingered_peasants_modifier_desc:0 "Minden munka lassabban halad ebben a grófságban amióta gyakorivá vált az ujjak eltűnése..."
+
+ county_weapons_ban_in_city_modifier:0 "Tiltott városi fegyverviselés"
+ county_weapons_carried_in_city_modifier:0 "Szabad városi fegyverviselés"
+ county_increased_presence_modifier:0 "Fokozott jelenlét"
+ county_increased_presence_modifier_desc:0 "Ebben a grófságban fokozott az erőszakos tisztségviselők jelenléte"
+ county_confident_in_humanity_modifier:0 "Hisz a hűbérúr emberségességében"
+ county_superstitious_of_ruler_modifier:0 "Babonás méltóság"
+ county_superstitious_of_ruler_modifier_desc:0 "A szülők a hely méltóságról szőtt történetekkel ijesztenek rá a gyermekikre"
+ county_chastised_beloved_adventurer_modifier:0 "Megfenyített népszerű kalandor"
+ county_chastised_beloved_adventurer_modifier_desc:0 "A helyi kocsma szeretett törzsvendégét, egy meglehetősen sikertelen kalandort a haragos méltóság eltávolíttatta."
+
+ harassing_merchants_modifier:0 "Zaklatott kereskedők"
+ opulent_pigsty_modifier:0 "Fényűző disznóól"
+
+ hold_court_cropsharing:0 "Terményosztás"
+ hold_court_cropsharing_desc:0 "Egy betegség által okozott várható élelemhiányt akadályoztak meg azzal, hogy a helyi falvak megosztották egymás közt a terményt."
+ hold_court_free_labor:0 "Ingyen munkaerő"
+ hold_court_free_labor_desc:0 "Ennek a grófságnak a lakossága verejtékes munkával hálálja meg ura nagylelkűségét."
+ hold_court_ploughs_to_swords:0 "Ekevas helyett fegyverek"
+ hold_court_ploughs_to_swords_desc:0 "Ennek a grófságnak a termőföldjei parlagon hevernek, a bérlőket besorozták és harcba vonulnak ahelyett, hogy a földet művelnék."
+
+ promote_culture_modifier:0 "Ünnepelt kultúra"
+
+ small_investment_in_revolt_modifier:0 "Zúgolódó parasztok"
+ medium_investment_in_revolt_modifier:0 "Felháborodott parasztok"
+ high_investment_in_revolt_modifier:0 "Lázongó parasztok"
+ divide_and_conquer_modifier:0 "Szakrális propaganda"
+ divide_and_conquer_modifier_desc:0 "Ennek a grófságnak a lakossága a szakrális propaganda hatására felsorakozott hűbéruruk szolgálatára és védelmére."
+
+
+  #Druzsba fordítása 2020-2022

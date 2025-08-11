@@ -1,0 +1,59 @@
+﻿l_english:
+ global_culture.custom.change_culture:1 "Minden [old_culture.GetName|l] grófság lakossága és karakter az államod területén mostantól [new_culture.GetName|l] lesz"
+ global_culture.custom.merge_culture:1 "Minden [old_culture_1.GetName|l] és [old_culture_2.GetName|l] grófság lakossága és karakter az államod területén mostantól [new_culture.GetName|l] lesz"
+ global_culture.custom.keep_culture:1 "Minden [old_culture.GetName|l] grófság lakossága és karakter az államod területén megőrzi hagyományait és szokásait"
+ global_culture.custom.trigger:0 "Nem áll irányításod alatt az összes [CHARACTER.GetCulture.GetName|l] grófság legalább 80%-a"
+
+ # Visigoth Split
+ global_culture.0002.t:0 "A vizigótok sorsa"
+ global_culture.0002.desc:0 "Őseink réges-régen érkeztek az Ibériai-félszigetre és építették meg itt az első településeinket. Sok-sok generáción keresztül éltünk itt, a vidék legalább akkora hatással volt ránk, mint mi magunk a vidékre.\n\nItt az ideje, hogy feltegyük magunknak a kérdést, mi még mindig Vizigótok vagyunk? Vagy talán egy egészen új nép?"
+ global_culture.0002.a:0 "Az idők változnak és nekünk is változnunk kell velük."
+ global_culture.0002.b:0 "Nem fogunk hátat fordítani az őseink hagyományainak!"
+
+ global_culture.0005.t:0 "$global_culture.0002.t$"
+ global_culture.0005.desc:0 "Amikor a vizigótok először megérkeztek az Ibériai-félszigetre, még maguk is idegenek voltak egy idegen tájon.\n\nÁm generációkkal később ez megváltozott, a vidék legalább akkora hatással volt rájuk, mint ők a vidékre. Idővel az egyes vizigót közösségek eltávolodtak egymástól és egyedi szokásokat, hagyományokat alakítottak ki.\n\nA közös eredetük ellenére ezek az új közösségek — [castilian.GetCollectiveNoun|l], [catalan.GetCollectiveNoun|l], [occitan.GetCollectiveNoun|l], és [andalusian.GetCollectiveNoun|l] — már nem tekintik egymást rokonoknak."
+ global_culture.0005.a:0 "Csak idővel fog kiderülni, hogy ennek milyen hatása lesz a régióra."
+
+ # Norse Split
+ global_culture.0012.t:0 "A skandinávok sorsa"
+ global_culture.0012.desc:0 "Skandinávia kietlen vidékei már hosszú ideje megtanították népünket arra, hogy a túlélés útja, ha szomszédaikkal kereskednek (esetleg kirabolják őket) vagy ha zsoldért szolgálatukba állnak.\n\nIdővel hála ennek az életmódnak népünk tehetségesebb tagjai komoly vagyont halmoztak fel, s így egyre gyakrabban telepedtek le és rendezkedtek be állandó lakhelyeken.\n\nMostanra ezek az állandó települések eltávolodtak egymástól; az ott élők szokásai, hagyományai, de még a nyelvük is megváltozott, hogy jobban megfeleljen az új körülményeknek."
+ global_culture.0012.a:0 "A legfontosabb, hogy saját érdekinket szem előtt tartsuk."
+ global_culture.0012.b:0 "Elfogadhatatlan! A skandinávok #EMP egységesek#! fognak maradni."
+
+ global_culture.0015.t:0 "$global_culture.0012.t$"
+ global_culture.0015.desc:0 "Kereskedők, fosztogatók és zsoldosok... a skandinávok már hosszú ideje elhagyva fagyos otthonukat bejárták egész Európa partjait (sőt, azon túl is) és ott hagyták sajátos lenyomatukat minden vidéken, ahova eljutottak.\n\nAzonban most ez a korszak lezárulni látszik, a kulturális ellentétek és az egyes klánok közötti ellenségeskedés miatt kialakult önálló [danish.GetName|l], [swedish.GetName|l], és [norwegian.GetName|l] közösségek, már nem tekintik egymást közvetlen rokonoknak."
+ global_culture.0015.desc_norse:0 "Kereskedők, fosztogatók és zsoldosok... mi skandinávok már hosszú ideje elhagytuk fagyos otthonunkat és bejártuk egész Európa partjait (sőt, azon túl is) és ott hagytuk sajátos lenyomatunkat minden vidéken, ahova eljutottunk.\n\nAzonban most ez a korszak lezárulni látszik, a kulturális ellentétek és az egyes klánok közötti ellenségeskedés miatt kialakult önálló [danish.GetName|l], [swedish.GetName|l], és [norwegian.GetName|l] közösségek, már nem tekintik egymást közvetlen rokonoknak."
+ global_culture.0015.a:0 "Vajon mit jelent ez Európa jövőjére nézve?"
+ global_culture.0015.b:0 "Vajon mit jelent ez népünk jövőjére nézve?"
+
+  # Scottish Split
+ global_culture.0032.t:0 "A skótok felemelkedése"
+ global_culture.0032.desc:1 "Bár származásunk közös a többi angolszász csoporttal, mégis a Britannia északi alföldjein élő törzseink jelentős kulturális és nyelvi változásokon mentek keresztül az idők folyamán, miközben alkalmazkodtak zord otthonuk adottságaihoz.\n\nSokan közülünk így méltán sűrgetik egy saját kulturális öntudat kialakítását — valamit, amit igazán sajátunknak tekinthetünk. Valamit, amire büszkék lehetünk..."
+ global_culture.0032.a:0 "Skótok vagyunk és leszünk is örökké!"
+ global_culture.0032.b:0 "Nem szabad hátat fordítanunk a saját népünknek."
+
+ global_culture.0035.t:0 "$global_culture.0032.t$"
+ global_culture.0035.desc:1 "Bár származásuk közös a többi angolszász csoporttal, mégis a Britannia északi alföldjein élő törzsek jelentős kulturális és nyelvi változásokon mentek keresztül az idők folyamán, miközben alkalmazkodtak a kietlen vidék adottságaihoz.\n\nMivel szokásaik és nyelvük visszafordíthatatlanul eltávolodott egykori rokonaikétől, így ezek a törzsek lelkesen vették tudomásul új, [scottish.GetName|l] öntudatokat."
+ global_culture.0035.a:0 "Képes lesznek vajon egyedül is fennmaradni?"
+
+
+ # Norman Merge
+ global_culture.3002.t:0 "A normanok felemelkedése"
+ global_culture.3002.desc:1 "A frankok királyságának északi tartománya népünk termékeny, bőséges otthona lett.\n\nA helyiek néhány szokását átvéve hamarabb tudunk alkalmazkodni a régió viszonyaihoz."
+ global_culture.3002.a:0 "Tisztelet az új barátságoknak!"
+
+ global_culture.3003.t:0 "$global_culture.3002.t$"
+ global_culture.3003.desc:0 "A föld, amit skandináv őseink az otthonuknak neveztek, már csak egy távoli emlék. Mi a frankok királyságának ezt az északi tartományát tekintjük valódi hazánknak. Mint ennek a népnek a vezetőjének, az én feladatom, hogy biztosítsam a közösség jólétét. Ehhez úgy gondolom, muszáj alkalmazkodni a környezetünk adottságaihoz. Sok mindent tanulhatunk azoktól a népektől, akiknek az ősei ezeket a termékeny földeket először megművelték.\n\nEzzel a rendelettel mindenkit kötelezek, hogy életvitelét a közösség javára megváltoztassa! Mint új nép, közösen fogjuk írni a jövőnk történetét."
+ global_culture.3003.a:0 "Ettől a naptól fogva Normanok vagyunk!"
+
+ global_culture.3005.t:0 "$global_culture.3002.t$"
+ global_culture.3005.desc:0 "Skandináv telepesek egy csoportja a távoli északról a frankok királyságának északi tartományában telepedett le.\n\nVezetőjük, [norman_founder.GetTitledFirstName][norman_founder.Custom('﻿HU_SHORT_TIER_ENDING')|L], a mai napon kötelezővé tette, hogy a közösség felvegyen számos helyi szokást ezzel kívánván biztosítani boldogulásukat ezen az új vidéken."
+ global_culture.3005.a:0 "Vajon mit jelent ez Európa jövőjére nézve?"
+
+ global_culture.3011.t:0 "A [sicilian.GetNameNoTooltip|l] kultúra"
+ global_culture.3011.desc:0 "Itália déli része és Szicília számos népcsoport keveredésének volt helyszíne. Mától egy különleges, egyedi, rengeteg külső hatás nyomán kialakult közösségnek is otthona.\n\nMostmár egyértelmű, hogy [county_to_change.GetNameNoTier] lakossága többé nem kötődik a tágabb [old_culture.GetName|l] közösséghez, helyette [sicilian.GetCollectiveNoun|l]#L nak#! tekintik magukat!"
+ global_culture.3011.a:0 "Érdekes fejlemény..."
+
+ global_culture.3012.a:0 "Csodálatos!"
+
+#Druzsba fordítása 2020-2022

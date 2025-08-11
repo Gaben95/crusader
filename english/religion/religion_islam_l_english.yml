@@ -1,0 +1,236 @@
+﻿l_english:
+
+ #Common Islam Localization
+ islam_religion:0 "Iszlám"
+ islam_religion_adj:0 "Muzulmán"
+ islam_religion_adherent:0 "muzulmán"
+ islam_religion_adherent_plural:0 "muzulmánok"
+ islam_religion_desc:0 "Az iszlám a legfiatalabb ábrahámi vallás, alapja Mohamed próféta tanításai és rajta keresztül Isten szava. A dogmák központjában egy tisztességes, békés, az egyetlen és kegyelmes Isten alázatos szolgálatában élt élet törvényei állnak."
+ islam_high_god_name:0 "Allah"
+ islam_high_god_name_2:0 "$islam_high_god_name$" # Optional translation alt
+ islam_high_god_name_3:0 "$islam_high_god_name$" # Optional translation alt
+ islam_high_god_name_possessive:0 "Allah"
+ islam_high_god_name_alternate:0 "Isten"
+ islam_high_god_name_alternate_possessive:0 "Isten"
+ islam_good_god_rahim:0 "Rahim"
+ islam_good_god_the_most_gracious:0 "A Legkegyelmesebb"
+ islam_good_god_the_giver_of_peace:0 "A Békehozó"
+ islam_good_god_the_one:0 "Az Egy és Bonthatatlan"
+ islam_good_god_the_prophet:0 "a Próféta"
+ islam_good_god_muhammad:0 "Mohamed"
+ islam_devil_name:0 "Sajtán"
+ islam_devil_name_possessive:0 "Sajtán"
+ islam_evil_god_iblis:0 "$islam_trickster_god_name$"
+ islam_death_deity_name:0 "Azrail"
+ islam_death_deity_name_possessive:0 "Azrail"
+ islam_house_of_worship:0 "mecset"
+ islam_house_of_worship_2:0 "$islam_house_of_worship$" # Optional translation alt
+ islam_house_of_worship_3:0 "$islam_house_of_worship$" # Optional translation alt
+ islam_house_of_worship_plural:0 "mecsetek"
+ islam_religious_symbol:0 "shahada"
+ islam_religious_symbol_2:0 "$islam_religious_symbol$" # Optional translation alt
+ islam_religious_symbol_3:0 "$islam_religious_symbol$" # Optional translation alt
+ islam_religious_text:0 "a Korán"
+ islam_religious_text_2:0 "$islam_religious_text$" # Optional translation alt
+ islam_religious_text_3:0 "$islam_religious_text$" # Optional translation alt
+ islam_religious_head_title:0 "kalifa"
+ islam_religious_head_title_name:0 "kalifátus"
+ islam_devotee:0 "murshid"
+ islam_devotee_plural:0 "murshidok"
+ islam_priest:0 "imám"
+ islam_priest_plural:0 "imámok"
+ islam_priest_alternate_plural:0 "a klérus"
+ islam_bishop:0 "ulamá"
+ islam_bishop_plural:0 "ulamák"
+ islam_positive_afterlife:0 "a mennyország"
+ islam_positive_afterlife_2:0 "$islam_positive_afterlife$" # Optional translation alt
+ islam_positive_afterlife_3:0 "$islam_positive_afterlife$" # Optional translation alt
+ islam_negative_afterlife:0 "a pokol"
+ islam_negative_afterlife_2:0 "$islam_negative_afterlife$" # Optional translation alt
+ islam_negative_afterlife_3:0 "$islam_negative_afterlife$" # Optional translation alt
+ christianity_witchgodname_iblis:0 "Iblísz"
+  christianity_witchgodname_iblis_possessive:0 "Iblísz"
+
+ islam_creator_god_name:0 "$islam_high_god_name$"
+ islam_creator_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_health_god_name:0 "$islam_high_god_name$"
+ islam_health_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_fertility_god_name:0 "$islam_high_god_name$"
+ islam_fertility_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_wealth_god_name:0 "$islam_high_god_name$"
+ islam_wealth_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_household_god_name:0 "$islam_high_god_name$"
+ islam_household_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_fate_god_name:0 "$islam_high_god_name$"
+ islam_fate_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_knowledge_god_name:0 "$islam_high_god_name$"
+ islam_knowledge_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_war_god_name:0 "$islam_high_god_name$"
+ islam_war_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_trickster_god_name:0 "Iblísz"
+ islam_trickster_god_name_possessive:0 "Iblísz"
+ islam_night_god_name:0 "$islam_high_god_name$"
+ islam_night_god_name_possessive:0 "$islam_high_god_name_possessive$"
+ islam_water_god_name:0 "$islam_high_god_name$"
+ islam_water_god_name_possessive:0 "$islam_high_god_name_possessive$"
+
+ #Shia
+ islam_shia_priest:0 "mulla"
+ islam_shia_priest_plural:0 "mullahok"
+ islam_shia_religious_head_title:0 "imám"
+ islam_shia_religious_head_title_name:0 "imámság"
+
+ #Ash'ari
+ ashari:0 "Asharita"
+ ashari_adj:0 "Asharita"
+ ashari_adherent:0 "asharita"
+ ashari_adherent_plural:0 "az"
+ ashari_desc:0 "Az asharita egy ortodox teológiai irányzat, mely úgy tartja, hogy Allah előre megteremtette az összes pillanatot az idő folyamában, ám az embereknek szabad akaratot adott, hogy maguk vállaszanak jó - amit Isten elvár - és gonosz - amit Isten tilt - között."
+
+ #Muwalladism
+ muwalladi:0 "Muvallad"
+ muwalladi_adj:0 "Muvallad"
+ muwalladi_adherent:0 "muvallad"
+ muwalladi_adherent_plural:0 "a"
+ muwalladi_desc:1 "Távol az arab világ vallási központjaitól, az Ibériai-félsziget muzulmánjai, a muvalladok kénytelenek voltak alkalmazkodni a tényhez, hogy nagyszámú, különös szokásokkal és hagyományokkal rendelkező keresztény és zsidó lakosság felett uralkodtak."
+
+ #Masmudism
+ masmudi:1 "Almohád"
+ masmudi_adj:1 "Almohád"
+ masmudi_adherent:1 "almohád"
+ masmudi_adherent_plural:1 "az"
+ masmudi_desc:2 "Az észak-afriakai berberektől származó almohád irányzat a szunnita iszlám egyik reformista ága, mely magát unitáriánusnak tekintette és egy letisztultabb egyistenhit dogmáit hírdetett."
+ masmudi_religious_head_title:0 "mahdi"
+ masmudi_religious_head_title_name:0 "kalifátus"
+
+ #Mu'tazila
+ mutazila:0 "Mutazilita"
+ mutazila_adj:0 "mutazilita"
+ mutazila_adherent:0 "mutazilita"
+ mutazila_adherent_plural:0 "a"
+ mutazila_desc:0 "A matuziliták az iszlám egy racionalista iskoláját követik, mely #EMP tagadja#! hogy a Korán Istennel közösen, örökkön létező lenne. Dogmáik szerint Allah maga kellett, hogy teremtse saját megnyilvánulását, a szent iratokat."
+
+ #Maturidi
+ maturidi:0 "Maturidita"
+ maturidi_adj:0 "maturidita"
+ maturidi_adherent:0 "maturidita"
+ maturidi_adherent_plural:0 "a"
+ maturidi_desc:0 "A maturidita teológia állítása szerint az erkölcsnek létezik egy önálló, objektív formája, mely Isten örökkön való minőségéből vezethető le, így logikusan az emberek feladata ezeknek az erkölcsöknek a megismerése és alkalmazása."
+
+ #Quranism
+ quranist:0 "Koranita"
+ quranist_adj:0 "Koranita"
+ quranist_adherent:0 "koranita"
+ quranist_adherent_plural:0 "a"
+ quranist_desc:0 "A Korán szavainak szószerinti értelmezését hangsúlyozó muzulmán irányzat a koranizmus, mely a szent könyvet tekinti a bölcsesség egyetlen forrásának, és szándékosan figyelmen kívül hagyja a Hadíszt és a fetvákat."
+
+ #Ismaili
+ ismaili:0 "Iszmáilita"
+ ismaili_adj:0 "Iszmáilita"
+ ismaili_adherent:0 "iszmáilita"
+ ismaili_adherent_plural:0 "az"
+ ismaili_desc:0 "Az iszmáiliták egy shíita irányzat, akik úgy hiszik, hogy a valódi imámok - égi bölcsességgel és csalhatatlansággal felruházott vezetők - sora Dzsafar al-Szádik fián, Iszmáilon keresztül folytatódott. Szokták őket 'hetes síitáknak' is nevezni, mivel Iszmáil volt a hetedik imám Mohamed óta."
+
+ #Qarmatians
+ qarmatian:0 "Karmatí"
+ qarmatian_adj:0 "Karmatí"
+ qarmatian_adherent:0 "karmatí"
+ qarmatian_adherent_plural:0 "a"
+ qarmatian_desc:0 "A karmatik az iszmáiliták egy csoportja, akik bizonyos elemeket átemeltek a zoroasztriánus vallásból a saját hitükbe. Nézetük szerint Isten előre eldöntötte, hogy csak hét imám lehet, így nem is lehetséges több, míg a hetedik - Iszmáil ibn Mohamed - vissza nem tér, hogy a híveket vezesse."
+
+ #Nizari
+ nizari:0 "Nizárita"
+ nizari_adj:0 "Nizárita"
+ nizari_adherent:0 "nizárita"
+ nizari_adherent_plural:0 "a"
+ nizari_desc:0 "A Korán és a Hádisz értelmezésénél a a logikát helyezik előtérbe a racionalista nizáriták. Nézetük szerint az imám cím örökletes, így eredetüket egészen Aliig vezetik vissza."
+
+ #Zayidi
+ zayidi:0 "Zajdita"
+ zayidi_adj:0 "Zajdita"
+ zayidi_adherent:0 "zajdita"
+ zayidi_adherent_plural:0 "a"
+ zayidi_desc:0 "Egy igazi imám nem tévedhetetlen, ellenkezőleg folyamatosan küzdeni kell romlottsággal és a gonoszsággal. Emiatt a Zajditák Zajd ibn Alit tekintik az imám cím igazi örökösének, hiszen jogosan lázadt fel az Omajjádok ellen. "
+
+ #Imamism (Twelver)
+ imami:0 "Imámita"
+ imami_adj:0 "Imámita"
+ imami_adherent:0 "imámita"
+ imami_adherent_plural:0 "az"
+ imami_desc:0 "Az imámiták úgy vélik, hogy összesen tizenkét imám lett megjövendölve, hogy az ummahot vezessék. Szerintük a tizenkettedik imám, Zaman csak arra vár, hogy visszatérjen és a Végítélet napján vezesse a muzulmánokat."
+ islam_ayatollah:0 "ajatollah"
+ islam_ayatollah_plural:0 "ajatollák"
+
+ #
+ ghulat:1 "Ikhtilaf"
+ ghulat_adj:1 "Ikhtilaf"
+ ghulat_adherent:1 "ikhtilaf"
+ ghulat_adherent_plural:1 "az"
+ ghulat_desc:1 "Az ikhtilaf irányzat központi eleme az imámok - köztük a legelső, Ali - csalhatatlan, isteni természete.  Isten nem csak kijelölte őket a feladatukra, de részben lényük része lett, hogy tetteiket vezesse és rajtuk keresztül az egész ummahot is."
+
+ alawite:0 "Alavita"
+ alawite_adj:0 "Alavita"
+ alawite_adherent:0 "alavita"
+ alawite_adherent_plural:0 "az"
+ alawite_desc:0 "Az alavita tanítások titokzatosak, és a Korán csak egy az általuk tisztelt szent szövegek közül. Azon túl, hogy Alitól származtatott imámokban hisznek, az alaviták hitének része a reinkarnáicó is, valamint az, hogy minden lény eredetileg egy a mennyekből száműzött "isteni lény" volt, akinek most jámbor és tisztességes életek sorozatával kell újra elnyernie régi helyét."
+
+ #Alevis
+ alevi:0 "Alevita"
+ alevi_adj:0 "Alevita"
+ alevi_adherent:0 "alevita"
+ alevi_adherent_plural:0 "az"
+ alevi_desc:0 "Az aleviták elismerik a tizenkét imámot, de emellett más hagyományokat is követnek, melyeket a szent szövegeik gyűjteménye, a Buyruk ír elő. Az aleviták nézetei szerint Isten maga az Igazság, Mohammed és Ali pedig az Ő manifesztációi ezen a világon."
+ alevi_house_of_worship:0 "cemvi"
+ alevi_house_of_worship_2:0 "$alevi_house_of_worship$" # Optional translation alt
+ alevi_house_of_worship_3:0 "$alevi_house_of_worship$" # Optional translation alt
+ alevi_house_of_worship_plural:0 "cemvik"
+ alevi_religious_text:0 "a Buyruk"
+ alevi_religious_text_2:0 "$alevi_religious_text$" # Optional translation alt
+ alevi_religious_text_3:0 "$alevi_religious_text$" # Optional translation alt
+
+ #Druze
+ druze:0 "Drúz"
+ druze_adj:0 "Drúz"
+ druze_adherent:0 "drúz"
+ druze_adherent_plural:1 "a"
+ druze_desc:0 "A Drúz-hegység közeléből származó drúzok az iszmáilita irányzat több alapelvét elismerik, de emellett olyan gnosztikus elemeket is tartalmaz a hittrendszerük, mint a létezés igazságára koncentráló ezoterikus teológia."
+ druze_religious_text:0 "a Bölcsesség levelei"
+ druze_religious_text_2:0 "$druze_religious_text$" # Optional translation alt
+ druze_religious_text_3:0 "$druze_religious_text$" # Optional translation alt
+
+ #Ibadi
+ ibadi:1 "Ibádi"
+ ibadi_adj:0 "Ibádi"
+ ibadi_adherent:0 "ibádi"
+ ibadi_adherent_plural:0 "az"
+ ibadi_desc:0 "Az ibaditák azt vallják, hogy nem feltétlenül szükséges, hogy az összes muzulmánt egy kalifa vagy imám irányítsa, ha éppen nincs megfelelő jelölt. Emiatt a tágabb értelembe vett közösség muhakkimának - akik sem Ali sem Abu Bakr leszármazottait nem ismerik el - tekinti őket."
+
+ #Azariqa
+ azariqa:1 "Azarika"
+ azariqa_adj:0 "Azarika"
+ azariqa_adherent:0 "azarika"
+ azariqa_adherent_plural:0 "azarikák"
+ azariqa_desc:0 "Az azarikák nem ismerik el Mohamed egyik utódját sem méltó vezetőnek, így kötelességüknek tartják, hogy minden olyan méltósággal szembeszegüljenek, aki nem felel meg hitük értékrendszerének. Valójában a legkisebb hitbéli különbség is elég ahhoz, hogy valaki hitetlen pogánynak tekintsenek."
+
+ #Najdat
+ najdat:0 "Nadzsd"
+ najdat_adj:0 "Nadzsd"
+ najdat_adherent:0 "nadzsd"
+ najdat_adherent_plural:0 "a"
+ najdat_desc:0 "A káradzsita iszlámhoz tartozó nadzsditák szilárdan hisznek vezetőikben, akik legitimitásukat a hívőktől nyerik. A vezetők nem tévedhetetlenek, ám a közösségen keresztül Isten akaratából kerülnek a pozíciójukba."
+
+ #Sufri
+ sufri:0 "Sufri"
+ sufri_adj:0 "Sufri"
+ sufri_adherent:0 "sufri"
+ sufri_adherent_plural:0 "a"
+ sufri_desc:0 "A sufrik abban hisznek, hogy az isteni gondviselés és útmutatás forrása nem köthető össze a leszármazással, csakis magával Allah szavával. Isten akarata az ummah, a közösség akaratán keresztül érvényesül, feltéve, hogy annak tagjai jól ismerik a Koránt."
+
+ #Hafizi
+ hafizi:0 "Hafizi"
+ hafizi_adj:0 "Hafizi"
+ hafizi_adherent:0 "hafizi"
+ hafizi_adherent_plural:0 "a"
+ hafizi_desc:0 "A hafizik számára a legfontosabb az, akit ők az igazi kalifának tartanak és ellenállnak minden olyan kísérletnek, amely arra irányulna, hogy eltávolítsák vagy leváltsák. Vereség esetén a méltó ügyért való lázadás, győzelem esetén pedig a vezetőjük útmutatásához való büszke ragaszkodás határozza meg őket."
+
+ #Druzsba fordítása 2020-2022

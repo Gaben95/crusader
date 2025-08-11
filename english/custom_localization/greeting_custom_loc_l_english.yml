@@ -1,0 +1,70 @@
+﻿l_english:
+ greeting_lover_object:0 "Drága [ROOT.Char.Custom2('LoverSeductionObjectIndefinite', SCOPE.sC('second'))], [second.GetFirstNameNoTooltip|U]"
+ greeting_lover_fallback:0 "Egyetlen [second.Custom('LoverPetName')], [second.GetFirstNameNoTooltip|U]"
+
+ greeting_liege_positive:1 "[ROOT.Char.Custom2('GreetingToLiegePositive', second)]"
+ greeting_liege_negative:1 "[ROOT.Char.Custom2('GreetingToLiegeNegative', second)]"
+ greeting_liege_liked:0 "Köszöntelek [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [second.Custom('ComplimentAdjective')] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_liege_dislike:0 "Köszöntelek [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_liege_fallback:0 "Köszöntelek [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+
+ greeting_vassal_positive:1 "[ROOT.Char.Custom2('GreetingToVassalPositive', second)]"
+ greeting_vassal_negative:1 "[ROOT.Char.Custom2('GreetingToVassalNegative', second)]"
+ greeting_vassal_relative_liked:1 "[ROOT.Char.Custom2('GreetingToFamily', second)|U]"
+ greeting_vassal_liked:0 "Köszöntelek [second.Custom('ComplimentAdjective')] hűbéresem, [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')]"
+ greeting_vassal_dislike:1 "[second.Custom('InsultAdjective')|U] hűbéresem, [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_vassal_fallback:0 "Köszöntelek hűbéresem,"
+
+ greeting_family_positive:1 "[ROOT.Char.Custom2('GreetingToFamilyPositive', second)]"
+ greeting_family_negative:1 "[ROOT.Char.Custom2('GreetingToFamilyNegative', second)]"
+ greeting_family_liked:1 "Kedves [ROOT.Char.Custom2('RelationToMe', second)|U],"
+ greeting_family_fallback:1 "Köszöntelek [ROOT.Char.Custom2('RelationToMe', second)|U], [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')]"
+
+ greeting_foreign_ruler:1 "Köszöntelek [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_foreign_ruler_negative:1 "[second.Custom('InsultAdjective')|U] [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_foreign_ruler_positive:1 "Köszöntelek [second.Custom('ComplimentAdjective')] [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+
+ greeting_generic:1 "Köszöntelek [second.GetFirstNameNoTooltip], [second.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(second.IsFemale, 'úrnője','ura')],"
+ greeting_generic_negative:0 "Köszöntelek [second.Custom('InsultAdjective')|U] [second.GetFirstNameNoTooltip],"
+ greeting_generic_positive:0 "Köszöntelek [second.Custom('ComplimentAdjective')] [second.GetFirstNameNoTooltip],"
+
+ greeting_appropriate_positive_liege:1 "[ROOT.Char.Custom2('GreetingToLiegePositive', second)]"
+ greeting_appropriate_positive_vassal:1 "[ROOT.Char.Custom2('GreetingToVassalPositive', second)]"
+ greeting_appropriate_positive_family:1 "[ROOT.Char.Custom2('GreetingToFamilyPositive', second)]"
+ greeting_appropriate_positive_foreign_ruler:1 "[ROOT.Char.Custom2('GreetingToForeignRulerPositive', second)]"
+
+ greeting_appropriate_lover:1 "[ROOT.Char.Custom2('GreetingToLover', second)]"
+ greeting_appropriate_liege:1 "[ROOT.Char.Custom2('GreetingToLiege', second)]"
+ greeting_appropriate_vassal:1 "[ROOT.Char.Custom2('GreetingToVassal', second)]"
+ greeting_appropriate_family:1 "[ROOT.Char.Custom2('GreetingToFamily', second)]"
+ greeting_appropriate_foreign_ruler:1 "[ROOT.Char.Custom2('GreetingToForeignRuler', second)]"
+ greeting_appropriate_fallback:1 "[ROOT.Char.Custom2('GreetingToGeneric', second)]"
+ greeting_appropriate_positive_fallback:0 "[ROOT.Char.Custom2('GreetingToGenericPositive', second)]"
+ greeting_appropriate_negative_fallback:0 "[ROOT.Char.Custom2('GreetingToGenericNegative', second)]"
+
+ greeting_appropriate_negative_liege:1 "[ROOT.Char.Custom2('GreetingToLiegeNegative', second)]"
+ greeting_appropriate_negative_vassal:1 "[ROOT.Char.Custom2('GreetingToVassalNegative', second)]"
+ greeting_appropriate_negative_family:1 "[ROOT.Char.Custom2('GreetingToFamilyNegative', second)]"
+ greeting_appropriate_negative_foreign_ruler:1 "[ROOT.Char.Custom2('GreetingToForeignRulerNegative', second)]"
+
+
+ greeting_supplimentary.negative:0 "[ROOT.Char.Custom2('NegativeSupplimentaryGreeting', second)]"
+ greeting_supplimentary.negative.tales:0 "Ocsmány tetteidet jól ismerik mindenütt Írországtól Kínáig!"
+ greeting_supplimentary.negative.greek:0 "Fertelmes személyed görög előadások témája!"
+ greeting_supplimentary.negative.insult.1:0 "A nedveid rohadjanak a testedben!"
+ greeting_supplimentary.negative.insult.2:0 "Nyomorult éveid legyenek fogytán!"
+ greeting_supplimentary.negative.insult.3:0 "A bölcsesség sose találjon reád!"
+ greeting_supplimentary.negative.insult_muslim.1:0 "Légy átkozott hetedíziglen!"
+ greeting_supplimentary.negative.insult_muslim.2:0 "Varjanak élve egy döglött teve gyomrába!"
+ greeting_supplimentary.negative.insult_muslim.3:0 "A Magasságos pusztítsa el egész családod!"
+ greeting_supplimentary.negative.insult_muslim.4:0 "Te rühes kutya fattya!"
+
+ greeting_supplimentary.positive:0 "[ROOT.Char.Custom2('PositiveSupplimentaryGreeting', second)]"
+ greeting_supplimentary.positive.flattery.1:0 "Áldassék a neved és házad!"
+ greeting_supplimentary.positive.flattery.2:0 "Bölcsességed és kegyelmed legendás!"
+ greeting_supplimentary.positive.flattery.3:0 "Béke legyen veled!"
+ greeting_supplimentary.positive.flattery.4:0 "Élj békében és elégedettségben!"
+ greeting_supplimentary.positive.flattery.5:0 "Kegyetlenséged ámulatra méltó!"
+ greeting_supplimentary.positive.flattery.6:0 "Hatalmas étvágyadat az egész világ elismeri!"
+
+ #Druzsba fordítása 2020-2022

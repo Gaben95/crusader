@@ -1,0 +1,23 @@
+﻿l_english:
+ playdate_minor_trinket_modifier:1 "Gyönyörű [SCOPE.Custom('child_object_of_interest_indefinite_random')]"
+ playdate_minor_trinket_modifier_desc:1 "Egy csodálatos kis játék csecsebecse, ami minden gyermek arcára mosolyt csal."
+
+ playdate_showing_weakness_modifier:0 "Gyámoltalan"
+ playdate_showing_weakness_modifier_desc:0 "Ez a karakter arról adott tanúbizonyságot, hogy valójában meglehetősen gyámoltalan."
+
+ playdate_shown_bravery_modifier:0 "Bátran viselkedett"
+ playdate_shown_bravery_modifier_desc:0 "Bátor és vad, ez a karakter arról tett tanúbizonyságot, hogy kemény fából faragták."
+
+ playdate_fumbling_merchant_modifier:0 "Ügyetlen vevő"
+ playdate_fumbling_merchant_modifier_desc:0 "Ennek a karakternek van még mit tanulni a kereskedés művészetéről."
+
+ playdate_practicing_trade_modifier:0 "Gyakorolja a kereskedést"
+ playdate_practicing_trade_modifier_desc:0 "Ez a karakter nagy lelkesedéssel tanulja a kereskedés művészetét."
+
+ playdate_boring_playmate_modifier:0 "Osztatlan figyelem"
+ playdate_boring_playmate_modifier_desc:0 "Ez a karakter a tanulmányaira koncentrál csak, miközben minden mást figyelmen kívül hagy."
+
+ playdate_struggling_with_writing_modifier:0 "Küzd az írással"
+ playdate_struggling_with_writing_modifier_desc:0 "A betűk és a mondantok nem mennek könnyen ennek a karakternek."
+
+ #Druzsba fordítása 2020-2022

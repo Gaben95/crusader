@@ -1,0 +1,31 @@
+﻿l_english:
+
+ CAN_CREATE_FACTION_TRIGGER:0 "Megszervezheti a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+ NOT_CAN_CREATE_FACTION_TRIGGER:0 "#bold Nem#! szervezheti meg a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+ I_CAN_CREATE_FACTION_TRIGGER:1 "Megszervezheted a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+ NOT_I_CAN_CREATE_FACTION_TRIGGER:1 "#bold Nem#! szervezheted meg a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+ THEY_CAN_CREATE_FACTION_TRIGGER:0 "[CHARACTER.GetShortUIName|U] megszervezheti a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+ NOT_THEY_CAN_CREATE_FACTION_TRIGGER:0 "[CHARACTER.GetShortUIName|U] #bold nem#! szervezheti meg a következő [Concept('faction','pártot')|E] [TARGET_CHARACTER.GetShortUIName] ellen: $TYPE|V$"
+
+ CAN_JOIN_FACTION_TRIGGER:0 "Csatlakozhat a következőhöz: [FACTION.GetNameNoTooltip]"
+ NOT_CAN_JOIN_FACTION_TRIGGER:0 "#bold Nem#! csatlakozhat a következőhöz: [FACTION.GetNameNoTooltip]"
+ I_CAN_JOIN_FACTION_TRIGGER:1 "Csatlakozhatsz a következőhőz: [FACTION.GetNameNoTooltip]"
+ NOT_I_CAN_JOIN_FACTION_TRIGGER:0 "#bold Nem#! csatlakozhatsz a következőhöz: [FACTION.GetNameNoTooltip]"
+ THEY_CAN_JOIN_FACTION_TRIGGER:0 "[CHARACTER.GetShortUIName|U] csatlakozhat a következőhöz: [FACTION.GetNameNoTooltip]"
+ NOT_THEY_CAN_JOIN_FACTION_TRIGGER:0 "[CHARACTER.GetShortUIName|U] #bold nem#! csatlakozhat a következőhöz: [FACTION.GetNameNoTooltip]"
+
+ WAS_BLOCKED_FROM_JOINING_TRIGGER:1 "A következő dátumig nem csatlakozhat egyetlen párthoz sem: [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'joining_faction_block') )]"
+ I_WAS_BLOCKED_FROM_JOINING_TRIGGER:2 "A következő dátumig nem csatlakozhatsz egyetlen párthoz sem: [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'joining_faction_block') )]"
+ THEY_WAS_BLOCKED_FROM_JOINING_TRIGGER:1 "[CHARACTER.GetShortUIName|U] a következő dátumig nem csatlakozhat egyetlen párthoz sem: [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'joining_faction_block') )]"
+
+ BARONS_CANNOT_JOIN_INDEPENDENCE_FACTIONS:0 "[barons|E] nem csatlakozhatnak [Concept('independence_factions','függetlenségi-pártokhoz')|E]"
+
+ CANNOT_START_FACTION_AGAINST_CHARACTER:0 "[CHARACTER.GetShortUIName] ellen nem lehet [Concept('faction','pártot')|E] szervezni"
+
+ CHARACTER_CANNOT_LOWER_CROWN_AUTHORITY:0 "[CHARACTER.GetShortUIName|U] [Concept('crown_authority','uralkodói')|E] felhatalmazása ennél már nem lehet alacsonyabb"
+
+ CHARACTER_CANNOT_BE_IN_FACTION_DUE_TO_MODIFIER:0 "Egy olyan [Concept('modifier','változóval')|E] rendelkezel, mely miatt nem lehetsz egyetlen [Concept('faction','pártnak')|E] sem tagja"
+ IS_A_FACTION_MEMBER_TRIGGER:0 "Egy párt tagja"
+ FACTION_CAN_PRESS_DEMANDS_TRIGGER:0 "A párt elküldheti az ultimátumot a követeléseivel"
+
+ #Druzsba fordítása 2020-2022

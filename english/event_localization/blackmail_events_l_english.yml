@@ -1,0 +1,17 @@
+﻿l_english:
+ blackmail.0001.t:0 "Visszautasított zsarolás"
+ blackmail.0001.desc:0 "Talán ostoba, meggondolatlan büszkeség az oka, vagy talán valami még ennél is nagyobb megaláztatástól való félelem miatt, de [recipient.GetTitledFirstName][recipient.Custom('HU_SHORT_TIER_ENDING')|L] kijelentette, hogy nem enged a zsarolásnak."
+ blackmail.0001.a:0 "Meglehetősen egyértelművé tettem, hogy mi fog történni..."
+ blackmail.0001.b:0 "Rossz beismerni, de valóban nem fedhetem fel ezt a titkot."
+
+ blackmail.1001.t:0 "Meghatározhatatlan rettegés"
+ blackmail.1001.desc:0 "Bár a hűbéreseim semmit sem tudnak a zsarolásról, mégis észrevették, hogy az áldozatom, [blackmail_target.GetTitledFirstName][blackmail_target.Custom('HU_SHORT_TIER_ENDING')|L], másként viselkedik a jelenlétemben. Mind észrevették már a félelem jeleit a szemében..."
+ blackmail.1001.a:0 "Jobban tennék, #EMP mind#! rettegnének tőlem..."
+ blackmail.1001.b:0 " — Biztosíthatom mindnyájatok, hogy semmi kellemetlen nincs a háttérben."
+
+ blackmail.1002.t:0 "A fenyegető árnyék"
+ blackmail.1002.desc:0 "Nem bírok megszabadulni a lebukás gondolatától, folyamatosan ezen jár az eszem. [blackmailer.GetTitledFirstName][blackmail_target.Custom('HU_SHORT_TIER_ENDING')|L] túl sokat tud rólam. Még belegondolni is rossz, hogy mi történne, ha nemet mondanék valamelyik követelésére.\n\nNem fogok. De vajon akkor biztonságban leszek?"
+ blackmail.1002.a:0 "Álmatlanul, aggódva töltöm az éjszakát."
+ blackmail.1002.b:0 "Minden rendben lesz, hiszen [blackmailer.GetFirstNameNoTooltip][blackmail_target.Custom('HU_SHORT_TIER_ENDING')|L] azt mondta!"
+
+ #Druzsba fordítása 2020-2022

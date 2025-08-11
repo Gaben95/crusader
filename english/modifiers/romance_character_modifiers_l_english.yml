@@ -1,0 +1,12 @@
+﻿l_english:
+ romance_great_painting_gift_modifier:0 "Fönséges festmény"
+ romance_great_painting_gift_modifier_desc:0 "Egy tehetségesen megalkotott festmény, ami bizonyára fel fogja kelteni mindenki érdeklődését a helységben."
+ romance_talented_troubadour_modifier:0 "Tehetséges trubadúrt alkalmaz"
+ romance_talented_troubadour_modifier_desc:0 "Egy rendkívül tehetséges trubadúr áll ennek a karakternek az alkalmazásában."
+ romance_less_talented_troubadour_modifier:0 "Trubadúrt alkalmaz"
+ romance_less_talented_troubadour_modifier_desc:0 "Egy trubadúr áll ennek a karakternek az alkalmazásában."
+ had_sex_with_effect.first_person.tt:1 "[had_sex_with_effect_partner.GetShortUIName] hál veled"
+ had_sex_with_effect.third_person.tt:0 "[root_character.GetShortUIName|U] és [had_sex_with_effect_partner.GetShortUIName] lefekszenek egymásssal"
+ had_sex_with_effect.other_person.tt:0 "[had_sex_with_effect_partner.GetShortUIName] hál vele"
+
+#Druzsba fordítása 2020-2022

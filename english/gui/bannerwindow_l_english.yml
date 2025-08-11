@@ -1,0 +1,14 @@
+﻿l_english:
+ EDIT_BANNERS_LABEL:0 "Szerkesztés"
+ EDIT_BANNERS_TOOLTIP:0 "#T Gyülekezőpontok szerkesztése#!"
+ RAISE_BANNER:0 "Seregek összehívása"
+ BANNER_RAISES_TIME:0 "$TIME_TO_RAISE$ $VALUE|0$ nap"
+ BANNER_NUMBER_OF_MEN:0 "[soldiers|E]: $VALUE|0$"
+ BANNER_ALREADY_RAISED:1 "#N Minden katona, aki ehhez a gyülekezőponthoz tartozik, már hadba lett szólítva#!"
+ BANNER_NOT_BEING_RAISED:0 "#N Nem gyülekezik sereg ezen a ponton#!"
+ BANNER_RAISE_PROMPT:1 "#T Hadba szólítasz minden katonát, aki ehhez a gyülekezőponthoz tartozik#!"
+ BANNER_CANCEL_RAISING:0 "Gyülekezés megszakítása"
+ BANNER_CANCEL_RAISING_PROMPT:0 "#T Megszakítod a gyülekezést ezen a ponton és feloszlatod a már összegyült sereget#!"
+ BANNER_LIST_DOMAIN_LIMIT_PENALTY_TOOLTIP:0 "@warning_icon!#X Túllépted az [Concept('domain_limit','uradalom felső határát')|E]. Az [Concept('domain','uradalmadról')] származó besorozott katonák létszáma $PENALTY|%0$-kal kevesebb!#!"
+
+ #Druzsba fordítása 2020-2022

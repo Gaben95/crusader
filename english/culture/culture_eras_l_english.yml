@@ -1,0 +1,17 @@
+﻿l_english:
+ #GROUPS
+ culture_group_military:0 "Hadviselés"
+ culture_group_civic:0 "Államigazgatás"
+ culture_group_regional:1 "Regionális sajátosságok"
+ culture_group_any:0 "bármelyik"
+ #ERAS
+ culture_era_tribal:0 "Törzsi"
+ culture_era_tribal_desc:0 "A törzsi korszak minden [culture|El] esetében az az időszak, ami az egységesített jogrendszert és az intézményesített államigazgatást megelőzi. A [tribal_government|El] törvényei szerint uralkodó méltóságok számára csak ennek az időszaknak [Concept('innovations','újításai')|E] elérhetők."
+ culture_era_early_medieval:0 "Korai középkor"
+ culture_era_early_medieval_desc:0 "Az államigazgatás központosítása és a korai középkor több más fontos [Concept('innovations','újítása')|E] minden [culture|El] számára lehetővé teszi, hogy maga mögött hagyja a sötét századokat."
+ culture_era_high_medieval:0 "Virágzó középkor"
+ culture_era_high_medieval_desc:0 "A virágzó középkor a nagy technológiai és államigazgatási újítások korszaka amellett, hogy az urbánus települések folyamatos terjeszkedésével párhuzamosan megnő a városi polgárság társadalmi szerepe is, bár az irányítás továbbra is megkérdőjelezhetetlenül a nemesség kezében van."
+ culture_era_late_medieval:0 "Késő középkor"
+ culture_era_late_medieval_desc:0 "A késő középkor a feudális világrend tetőpontját jelképezi. Azonban a bürokraták, kézművesek, kereskedők és bankárok hamarosan olyan hatalomra tesznek szert, mely az uralkodót kivéve az összes korábbi privilégizált társadalmi osztályra veszélyt fog jelenteni."
+
+#Druzsba fordítása 2020-2022

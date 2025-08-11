@@ -1,0 +1,90 @@
+﻿l_english:
+
+ stewardship_lifestyle_rank_up_indication:1 "Lehetséges, hogy szerzek egy [Concept('stewardship_lifestyle','államigazgatás')|E]-[Concept('perk','készséget')|E]"
+
+ ###################
+ # Standard Events #
+ ###################
+
+ # Peasant mob brings someone before you, accusing them of witchcraft. By Sean Hughes
+ stewardship_general.1054.t:0 "[witch.Custom('MagicPracticeTerm')|U] vádja"
+ stewardship_general.1054.desc:0 "Vérfoltos rongyok... hollótollak... furcsa szagú főzetek. Ezekkel a bizonyítékokkal járultak elém a parasztok [target_county.GetNameNoTier] közeléből, állítva, hogy [witch.GetFirstName] a [witch.Custom('MagicPracticeTerm')] bűnös tudományát űzi a falu szélén álló kunyhójában.\n\nA falusiak őt hibáztatják az őket sújtó [witch.Custom('MagicSuperstitionTerm')] miatt és követelik az azonnal kivégzését."
+ stewardship_general.1054.a:0 "A 'bizonyítékok' csak áttételesek. Engedjétek el."
+ stewardship_general.1054.b:0 "[ROOT.Char.GetFaith.HighGodName] elleni bűnei miatt máglyára vele!"
+ stewardship_general.1054.c:0 "Azt mondjátok, egy [witch.Custom('MagicUserTerm')]? Pont új tanácsost kerestem."
+ stewardship_general.1054.d:0 "Rendezzetek egy színpadias kivégzést számára..."
+ stewardship_general.1054.d.flavor:0 "...de valójában csempésszétek vissza az udvarodban!"
+
+# Visited by a Trinket Peddler, by Filippa Gannholm
+ stewardship_general.2001.t:0 "A profit illata"
+ stewardship_general.2001.desc_intro:0 "A közeli város utcáit járom, amikor egy különös kereskedő hangja üti meg a fülemet, egy pillanatra elnyomva az utca szokásos zaját.\n — Üdv néked, [ROOT.Char.Custom('RandomMyLadyLord')|U]! Válogatott portékáim vannak méltóságod számára, csak legyen elég arany az erszényében..."
+ stewardship_general.2001.desc:0 "\n\nA kereskedő bódéja valósággal roskadozik a csecsebecséktől és a rövidárutól."
+ stewardship_general.2001.desc_high_skill:0 "$stewardship_general.2001.desc$ Mivel gyakran fordulnak meg ilyen remek dolgok a kezeim között, így azonnal megakad a szemem néhány érdekességen a sok kacat között."
+ stewardship_general.2001.desc_steward:0 "\n\nAhogy végigtekintek a rengeteg kacaton, [helpful_councillor.GetShortUIName] halk duruzsolását hallom közvetlenül magam mellett. — Az a rézkarc ott valódinak tűnik... és nagyon drágának is! — mondja és közben arcán elégedet mosollyal néz rám."
+ stewardship_general.2001.desc_chaplain:0 "\n\nÚtitársam, [helpful_councillor.GetShortUIName] lábai szinte a földbe gyökereznek, fejét enyhén oldalra billentve feszülten figyel valamit a kereskedő portékái között. Közelebb hajol hozzám, majd halkan a következőt mondja: — Az a 'csecsebecse' ott pont úgy néz ki, mint egy ünnepi ereklyetartó egy darabja. Bölcs döntés lenne azonnal lecsapni rá."
+ stewardship_general_2001_success_msg.t:0 "Sikeres alkudozás"
+ stewardship_general_2001_failure_msg.t:0 "Sikertelen alkudozás"
+ stewardship_general_2001_free_msg.desc:0 "Kiválóan alkudoztál"
+ stewardship_general_2001_tiny_msg.desc:0 "Megfelelően alkudoztál"
+ stewardship_general_2001_minor_msg.desc:0 "Nem sikerült ügyesen alkudoznod"
+ stewardship_general_2001_expensive_msg.desc:0 "A kereskedő túljárt az eszeden"
+ stewardship_general.2001.free:0 "Nagyszerű kedvezményt kaptál"
+ stewardship_general.2001.tiny_cost:0 "Nem alkudoztál ügyetlenül"
+ stewardship_general.2001.minor_cost:0 "Nem volt túl jó üzlet"
+ stewardship_general.2001.expensive_cost:0 "A kereskedő túljárt az eszeden"
+ stewardship_haggle_cheap_trinket_tt:0 "Az olcsóbb csecsebecsét választod"
+ stewardship_haggle_expensive_trinket_tt:0 "A drágább csecsebecsét választod"
+ stewardship_haggle_helpful_trinket_tt:0 "A neked javasolt csecsebecsét választod"
+ stewardship_general.2001.a:0 "Jó érzésem van ezzel kapcsolatban."
+ stewardship_general.2001.a.ignore_help:0 "Ez egy nagyon jó ár ezért."
+ stewardship_general.2001.b:0 "Ez a csecsebecse kifejezetten érdekes."
+ stewardship_general.2001.b.ignore_help:0 "Azt hiszem ez lesz a jövedelmezőbb választás."
+ stewardship_general.2001.c.steward:0 "Bizom a hozzáértésedben, [ROOT.GetCharacter.Custom2('RelationToMe' , SCOPE.sC('helpful_councillor')) ]."
+ stewardship_general.2001.c.chaplain:0 "Értem szavadban a bölcsességet, [helpful_councillor.GetFirstNameNoTooltip]."
+ stewardship_general.2001.d:0 "Menjünk tovább."
+ stewardship_general.2001.d.irritable:0 "Azt mondtam, #EMP nem#!. Most pedig távozz, még mielőtt #EMP menekülnöd kell!#!"
+ stewardship_general.2001.tt:0 "Új csecsebecse"
+
+ stewardship_general.2002.t:1 "Lenyűgöző eredmény"
+ stewardship_general.2002.t_insulting:1 "Sértő eredmény"
+ stewardship_general.2002.desc.intro:0 "Mikor magunk mögött hagyunk pár bódét, "
+ stewardship_general.2002.desc_impressed:0 "[helpful_councillor.GetTitledFirstNameNoTooltip] elégedetten tekint rám.\n\n — Igen, remek munka! Magam sem csinálhattam volna sokkal ügyesebben.\n\nFeltűnés nélkül a mellettünk lévő asztalon kiállított csecsebecsék felé fordul, de a szeme sarkából várakozva rám tekint."
+ stewardship_general.2002.desc_very_impressed:0 "[helpful_councillor.GetTitledFirstNameNoTooltip] izgatottan a ruhám ujja útán nyúl.\n\n — [ROOT.Char.GetFaith.HighGodName] fényességére! Micsoda nagyszerű eredmény! Micsoda ékesszólás! Az ember alig tudta követni a végtelen mézes-mázos mondatok sorát abban az alkudozó #EMP táncban#!.' \n\n[helpful_councillor.GetFirstNameNoTooltip|U] kicsit zavartan, de nagy tisztelettel tekint rám."
+ stewardship_general.2002.desc_insulted:0 "[helpful_councillor.GetTitledFirstNameNoTooltip] elégedetlenül tekint rám.\n\n — Kétség kívül valamit... elértünk. Nem tudom, hogy nekünk mi volt a célunk ezzel, [ROOT.Char.Custom('RandomMyLadyLord')|U], de azt tudom, hogy a kereskedő megkapta, amit akart...\n\n[helpful_councillor.GetFirstNameNoTooltip|U] további magyarázkodás nélkül elindul előre, ezzel jelezve, hogy számára véget ért a beszélgetés."
+ stewardship_general.2002.desc_very_insulted:0 "[helpful_councillor.GetTitledFirstNameNoTooltip] ellenségesen horkant egyet.\n\n — Egy ostoba tán azt gondolná, hogy [bought_trinket.GetName] meg sem érdemli a nevét. De #EMP egészen biztos vagyok benne#!, mi jól döntöttünk...\n\n[helpful_councillor.GetFirstNameNoTooltip|U] egyértelműen elégedetlen az eredménnyel."
+ stewardship_general.2002.a.high_stewardship:0 "Talán taníthatok neked pár fogást."
+ stewardship_general.2002.mentor_success:0 "Egész este az alkudozás apró részleteiről beszélgettek"
+ stewardship_general.2002.mentor_failure:0 "[helpful_councillor.GetTitledFirstNameNoTooltip] nincs meggyőzve"
+ stewardship_general.2002.impressed:0 "Remek alkudozás volt, nem igaz?"
+ stewardship_general.2002.b.high_stewardship:0 "Csak próbára tettem. #EMP Megkaptam#!, amit akartam."
+ stewardship_general.2002.convince_success:0 "Ah, igen, [bought_trinket.GetName] sokkal jövedelmezőbb döntés volt, mert... "
+ stewardship_general.2002.convince_failure:0 "$stewardship_general.2002.mentor_failure$"
+ stewardship_general.2002.t_success:0 "Sikeresek meggyőzés"
+ stewardship_general.2002.t_failure:0 "Sikertelen meggyőzés"
+ stewardship_general.2002.insulted:0 "Ami megtörtént, az megtörtént."
+
+# Build a fish pond, by Linnéa Thimrén
+stewardship_general.5011.t:0 "A pontyok"
+stewardship_general.5011.desc:0 " — Ha méltóságod egy tavat szeretne pontyokkal, én szavamra mondom, építek egy fantasztikusat, [ROOT.Char.Custom('RandomMyLadyLord')]!\n\nAz előttem álló építész híres a korábbi munkáiról, ráadásul az udvaroncaimat is lázba hozta az ötlet..."
+stewardship_general.5011.a:0 "Megkapsz minden támogatást, amit csak kérsz!"
+stewardship_general.5011.b:0 "Tényleg ez a #EMP legjobb#! ajánlatod számomra?"
+stewardship_general.5011.b.message_1:0 "Nagyszerű alkut köttök"
+stewardship_general.5011.b.message_2:1 "Az építész túljár az eszeden"
+stewardship_general.5011.c:0 "Ne vesztegesd az időmet!"
+stewardship_general.5011.every_courtier:1 "Minden [courtier|El]"
+
+stewardship_general.5013.t:0 "A mélyben lakó fenevadak"
+stewardship_general.5013.desc:1 "Miközben a kertben sétálok, megakad a tekintetem [ROOT.GetCharacter.Custom2('RelationToMePossessive' , SCOPE.sC('carp_food')) ], [carp_food.GetTitledFirstName][carp_food.Custom('﻿HU_SHORT_TIER_ENDING')|L] alakján ahogy egy nagy sziklán ül a tó partján. Miközben a víz fölé hajol, ujjaival a víz felszínét piszkálja. Egyszer csak egy sötét árnyék suhan el a felszín alatt..."
+stewardship_general.5013.a:0 "[carp_food.GetFirstNameNoTooltip], vissza! Vissza... NEEEEE!"
+
+# Catch a servant stealing from me, by Linnéa Thimrén
+stewardship_general.5041.t:0 "Egy szélhámos szolga"
+stewardship_general.5041.desc:0 "Az az alantas cseléd, [ROOT.GetCharacter.Custom('lowly_servant_type')] rendszeresen lopott a háztartásomból!"
+stewardship_general.5041.desc_highgod:0 "A nyomorult [servant_character.GetWomanMan|l] rettegve esdekel előttem, könyörgő hangon éhező gyermekeiről és [ROOT.Char.GetFaith.HouseholdGodName|l] kegyelméről beszél."
+stewardship_general.5041.desc_other:0 "A nyomorult [servant_character.GetWomanMan|l] rettegve esdekel előtte, könyörgő hangon éhező gyermekeiről beszél és kegyelemért könyörög."
+stewardship_general.5041.desc_ending:0 "\n\n — Könyörgöm, [ROOT.Char.Custom('RandomMyLadyLord')|U], bármit megteszek!"
+stewardship_general.5041.a:0 "Megmutatod neki, hogy milyen az igazi éhezés."
+stewardship_general.5041.b:0 "Börtönbe veted."
+stewardship_general.5041.c:0 "Megkegyelmezel és elnyered hűségét."
+
+ #Druzsba fordítása 2020-2022

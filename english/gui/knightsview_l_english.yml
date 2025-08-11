@@ -1,0 +1,17 @@
+﻿l_english:
+
+ KNIGHTS_VIEW_FORCE:0 "Kényszerít"
+ KNIGHTS_VIEW_ALLOW:0 "Engedélyez"
+ KNIGHTS_VIEW_FORBID:0 "Megtilt"
+ KNIGHTS_VIEW_TITLE:1 "$knight_culture_player_plural_no_tooltip$"
+ MAX_KNIGHT_COUNT:2 "$knight_culture_player_plural_no_tooltip$: #high [GetKnightCount( GetPlayer.Self )]/[GetKnightLimit( GetPlayer.Self )]#!"
+ MAX_KNIGHT_TOOLTIP:1 "#T Összesen ennyi $knight_culture_player_no_tooltip$ szolgálhat neked: [knight_i][GetKnightLimit( GetPlayer.Self )|V]#!\n[GetKnightLimitBreakdown( GetPlayer.Self )]"
+ KNIGHT_EFFECTIVENESS:1 "$knight_culture_player_plural_no_tooltip$ hatékonysága: #high [GetPlayer.GetKnightEffectiveness|%0]#!"
+ KNIGHT_EFFECTIVENESS_TOOLTIP:2 "#T [knight_effectiveness|E]: [GetPlayer.GetKnightEffectiveness|V%0]#!\nAlap: #V 100%#!\n[GetPlayer.GetKnightEffectivenessBreakdown]"
+ KNIGHTS_VIEW_TITLE_FORBID_TT:2 "#T Megtiltod, hogy [Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! $knight_culture_player$ legyen\n\n[Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! #emphasis soha#! nem fog $knight_culture_player_no_tooltip$ként csatlakozni a [Concept('armies','seregeidhez')|E], így elkerülhető, hogy egy [Concept('battle','ütközetben')|E] megsebesüljön vagy az életét veszítse."
+ KNIGHTS_VIEW_TITLE_BY_PROWESS_TT:2 "#T Engedélyezed, hogy [Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! $knight_culture_player$ legyen\n\nHa a [Concept('prowess','vitézsége')|E] elég magas az [realm|El] többi harcosához képest, akkor [Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! csatlakozni fog a [Concept('armies','seregeidhez')|E] $knight_culture_player_no_tooltip$ként."
+ KNIGHTS_VIEW_TITLE_FORCE_TT:2 "#T Kényszeríted, hogy [Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! $knight_culture_player$ legyen#!\n\nFüggetlenül a [Concept('prowess','vitézségétől')|E] [Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! #emphasis minden esetben#! csatlakozni fog a [Concept('armies','seregeidhez')|E] $knight_culture_player_no_tooltip$ként, így előfordulhat, hogy elveszi egy rátermettebb karakter helyét a harcokban."
+ KNIGHTS_CURRENT_MAX:0 "[GetKnightCount( GetPlayer.Self )|V]/[GetKnightLimit( GetPlayer.Self )|V]"
+ KNIGHTS_SUBHEADER:0 "Alkalmas [courtiers|El] és [vassals|El]:"
+
+ #Druzsba fordítása 2020-2022

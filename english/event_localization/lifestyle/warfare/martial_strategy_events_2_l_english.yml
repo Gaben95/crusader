@@ -1,0 +1,51 @@
+﻿l_english:
+ #You deal with a bumper harvest, reinvesting it in your gut or your defences, by Ewan Cowhig Croft
+ martial_strategy.4000.t:0 "Feltölteni a készleteket"
+ martial_strategy.4000.desc:0 "Egy hangos böfögéssel ellököm magam elől a tányért, rajta az étel maradévával és visszahanyatlok a székembe. Az utóbbi időben a konyhán soha nem volt hiány aranyló gabonából vagy frissen elejtett vadakból, így lassan az udvar minden tagját a jól táplált, egészséges emberre jellemző ragyogás veszi körül.\n\nElfintorodok. Bár az idei termés kiváló, nem fog örökké tartani. Döntem kell, hogy mihez kezdjünk a felesleges étellel."
+ martial_strategy.4000.a:0 "Sózzátok be, tegyétek füstölőre, lényeg, hogy tudjuk tárolni."
+ martial_strategy.4000.b:0 "A vendégeim és én gazdagon fogunk étkezni!"
+ martial_strategy.4000.c:0 "Egyenek a szolgál is úgy, mint egy [ROOT.Char.GetTitleAsNameNoTooltip]!"
+ martial_strategy.4000.d:0 "#EMP Valóban#! meglehetősen kerek az alakjuk..."
+ strategy_stocked_larders_modifier:0 "Teli éléstárak"
+ strategy_emptied_larders_modifier:0 "Szinte üres éléstárak"
+ strategy_fed_peasants_larders_modifier:0 "Kenyér a parasztoknak"
+ strategy_human_meat_larders_modifier:0 "Teljesen hétköznapi hússal töltött éléstárak"
+ strategy_entirely_unrelated_disappearances_modifier:0 "Mindentől független eltűnések"
+ #You rebuild the walls of a lesser domain county, or let them crumble.
+ martial_strategy.4010.t:0 "[crumbling_holding.GetNameNoTierNoTooltip|U] falai"
+ martial_strategy.4010.desc:0 "A távoli [crumbling_holding.GetNameNoTierNoTooltip] környékéről érkezett küldöttek lassan távoznak, a hosszú megbeszélésünknek vége. Azért voltak itt, hogy pénz kérjenek, amelyből meg tudnák javítani a település falait. Arra hivatkoznak, hogy nekem, uruknak kötelességem, hogy támogassam őket. Ujjaimmal az asztalon dobolok és azon tűnődök, hogy elküldjem -e nekik a kért támogatást. Egy megbízható erődítmény rettenetesen drága.\n\nPersze, ha a falaik már egyébként is majd összedőlnek, akár azt is megtehetem, hogy az adóikat más, személyes célokra fordítom..."
+ martial_strategy.4010.a:0 "Kötelességem az alattvalóimról gondoskodni."
+ martial_strategy.4010.b:0 "Személyesen fogom felügyelni az újjáépítést."
+ martial_strategy.4010.c:0 "Az én pénzem az enyém!"
+ martial_strategy.4010.b.tt_crit_success:1 "Hála neked, [crumbling_holding.GetNameNoTierNoTooltip] falai nagyszerűen újjáépülnek"
+ martial_strategy.4010.b.tt_success:1 "Hála neked, [crumbling_holding.GetNameNoTierNoTooltip] falai újjáépülnek"
+ martial_strategy.4010.b.tt_botch:1 "Teljesen elrontod az újjáépítést"
+ strategy_paid_for_walls_modifier:0 "Szakszerűen újjáépített falak"
+ strategy_let_walls_crumble_modifier:0 "Omladozó falak"
+ strategy_botched_supervised_walls_modifier:0 "Katasztrofálisan újjáépített falak"
+ strategy_successfully_supervised_walls_modifier:0 "Kiválóan újjáépített falak"
+ martial_strategy.4010.d:0 "A király építész fogja felügyelni a munkát."
+ martial_strategy.4010.d.tt_crit_success:0 "Hála a királyi építésznek, [crumbling_holding.GetNameNoTierNoTooltip] falai nagyszerűen újjáépülnek"
+ martial_strategy.4010.d.tt_success:0 "Hála a király építésznek, [crumbling_holding.GetNameNoTierNoTooltip] falai újjáépülnek"
+ martial_strategy.4010.d.tt_botch:0 "A király építész teljesen elrontja az újjáépítést"
+
+
+# Tactics?
+# By Isabella Welch
+
+ martial_strategy.7000.t:0 "Taktika?"
+ martial_strategy.7000.desc_opening:0 "Éppen a"
+ martial_strategy.7000.desc_elephantry:0 "harci elefántjaimmal gyakorlatozok, amikor"
+ martial_strategy.7000.desc_cavalry:0 "nehézlovaságommal gyakorlatozok, amikor"
+ martial_strategy.7000.desc_middle:0 " [worried_knight.GetTitledFirstName][worried_knight.Custom('HU_SHORT_TIER_ENDING')|L] jön oda hozzám miközben még a hátasomon ülök. Egy ideig nem szól semmit, kerüli a tekintetemet és a földet bámulja. Végül erőt vesz magán, és így kezdi:\n\n — [ROOT.Char.Custom('RandomMyLadyLord')|U], látszólag semmi mást nem csinálunk a "
+ martial_strategy.7000.desc_war_elephant:0 "harci elefántokkal"
+ martial_strategy.7000.desc_armored_horse:0 "nehézlovasággal"
+ martial_strategy.7000.desc_cont:0 "mint, hogy egyenesen megrohamozzuk velük az ellenség vonalát. Nem lenne érdemes kipróbálni más taktikákat is?"
+ martial_strategy.7000.a:0 "Ha! Vicces vagy, [worried_knight.GetTitledFirstNameNoTooltip][worried_knight.Custom('HU_SHORT_TIER_ENDING')]!"
+ martial_strategy.7000.b:0 "Ostoba! Minden [ROOT.Char.GetCulture.GetNameNoTooltip] így harcol, nyíltan, egyenesen!"
+ martial_strategy.7000.c:0 "Ostoba! Próbáltál már valaha irányítani egy harci elefántot?"
+ martial_strategy.7000.d:0 "Ostoba! Ennél kidolgozottabb stratégiát élő ember nem ismerhet."
+ martial_strategy.7000.e:0 "Talán igazad van..."
+ martial_strategy.7000.f:0 "Ha összetaposunk, talán megérted, mennyire hatékony."
+
+ #Druzsba fordítása 2020-2022 — frissítve 08-Jun

@@ -1,0 +1,7 @@
+﻿l_english:
+ CHARACTER_FINDER_COUNT:1 "[Select_CString( LessThan_int32( CharacterSelectionList.NumberOfShownCharacters, CharacterSelectionList.GetTotalNumber ), '#high', '#low' )] [CharacterSelectionList.NumberOfShownCharacters] #!az összesen [CharacterSelectionList.GetTotalNumber] karakter közül"
+ CHARACTER_FINDER_TITLE:0 "Karakter kereső"
+ SORT_MILITARY_STRENGTH:0 "Katonai erő"
+ CHARACTER_FINDER_FILTER_SET:0 "#T Néhány szűrő nincs az eredeti értékre állítva#!"
+
+ #Druzsba fordítása 2020-2022

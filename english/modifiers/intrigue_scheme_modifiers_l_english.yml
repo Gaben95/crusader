@@ -1,0 +1,44 @@
+﻿l_english:
+ lifestyle_soldier_source_modifier:0 "Katonai forrás"
+ lifestyle_soldier_source_modifier_desc:0 "A célpont főszékhelyén az egyik katona hajlandó lenne információkat megosztani."
+
+ lifestyle_studied_habits_modifier:0 "Tanulmányozott szokások"
+ lifestyle_studied_habits_modifier_desc:0 "A célpont szokásait alaposan megfigyelték."
+
+ lifestyle_converted_informants_modifier:0 "Besúgók"
+ lifestyle_converted_informants_modifier_desc:0 "A célpont udvarában több besúgó is hajlandó információkat megosztani."
+
+ lifestyle_intercepting_communication_modifier:0 "Elkapott üzenetek"
+ lifestyle_intercepting_communication_modifier_desc:0 "A célpont üzeneteit nem csak a címzettek olvassák."
+
+ lifestyle_intercepted_communication_modifier:0 "Elkapott üzenetek"
+ lifestyle_intercepted_communication_modifier_desc:0 "A célpont üzeneteit nem csak a címzettek olvasták."
+
+ lifestyle_close_to_courtier_modifier:0 "Közel az egyik udvaronchoz"
+ lifestyle_close_to_courtier_modifier_desc:1 "Ha sikerül a célpont egyik udvaroncának a bizalmába férkőzni, akkor könnyebb lesz elérni magát  célpontot is."
+
+ intrigue_scheme_mapped_surroundings_modifier:0 "Feltérképezett vidék"
+ intrigue_scheme_mapped_surroundings_modifier_desc:0 "Az összes bejárat és menekülési útvonal fel lett térképezve."
+
+ intrigue_scheme_tattletale_modifier:0 "Pletykafészek"
+ intrigue_scheme_tattletale_modifier_desc:0 "Valaki nem tartotta a száját."
+
+ intrigue_scheme_in_a_hurry_modifier:0 "Sietve"
+ intrigue_scheme_in_a_hurry_modifier_desc:0 "Nincs több idő, #EMP most#! kell cselekednünk."
+
+ intrigue_scheme_no_contact_modifier:0 "Minimális kapcsolat"
+ intrigue_scheme_no_contact_modifier_desc:0 "A kapcsolat a lehető legkevesebbre lett csökkentve, hogy nehezebb legyen felfedezni a cselszövést."
+
+ intrigue_scheme_involved_modifier:0 "Elszánt"
+ intrigue_scheme_involved_modifier_desc:0 "A cselszövőről mindenki tudja, hogy sokat foglalkozott már a célponttal."
+
+ intrigue_scheme_messenger_pigeon_modifier:0 "Postagalamb"
+ intrigue_scheme_messenger_pigeon_modifier_desc:0 "Egy betanított galamb áll a cselszövők rendelkezésére, hogy továbbítsa titkos üzeneteiket."
+
+ intrigue_scheme_secret_code_modifier:0 "Titkos, többnyelvű kód"
+ intrigue_scheme_secret_code_modifier_desc:0 "Külön ehhez a cselszövéshez létrehoztak egy összetett, több nyelv elemeit tartalmazó különleges kódot."
+
+ intrigue_scheme_personally_translating_letters_modifier:0 "Személyesen lefordított levelek"
+ intrigue_scheme_personally_translating_letters_modifier_desc:0 "Az ehhez a cselszövéshez tartozó leveleket a felbújtó személyesen fordítja le."
+
+ #Druzsba fordítása 2020-2022

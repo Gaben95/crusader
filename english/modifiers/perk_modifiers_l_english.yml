@@ -1,0 +1,66 @@
+﻿l_english:
+ embassies_perk_modifier:0 "Követségek"
+ embassies_perk_modifier_desc:0 "Ez a karakter az idegen udvarokban létesített követségek jótékony hatását élvezi."
+
+ confidants_perk_modifier:0 "Bizalmasok"
+ confidants_perk_modifier_desc:0 "Mikor a dolgok rosszul állnak, ennek a karakternek mindig van kivel megbeszélni ezt."
+
+ sound_foundations_martial_gain:0 "Biztos alapok"
+ sound_foundations_martial_gain_desc:0 "Semmi nem tanít annyit az életről, mint felnevelni egy gyereket."
+ sound_foundations_diplomacy_gain:0 "Biztos alapok"
+ sound_foundations_diplomacy_gain_desc:0 "Semmi nem tanít annyit az életről, mint felnevelni egy gyereket."
+ sound_foundations_intrigue_gain:0 "Biztos alapok"
+ sound_foundations_intrigue_gain_desc:0 "Semmi nem tanít annyit az életről, mint felnevelni egy gyereket."
+ sound_foundations_stewardship_gain:0 "Biztos alapok"
+ sound_foundations_stewardship_gain_desc:0 "Semmi nem tanít annyit az életről, mint felnevelni egy gyereket."
+ sound_foundations_learning_gain:0 "Biztos alapok"
+ sound_foundations_learning_gain_desc:0 "Semmi nem tanít annyit az életről, mint felnevelni egy gyereket."
+
+ commission_epic_modifier:0 "Lejegyeztetett egy családi legendát"
+ commission_epic_modifier_desc:0 "Ez a karakter a régvolt korok dicsőségének fényében tündököl, nagyszerű eseményekében, melyet a felmenői hajtottak végre."
+
+ commission_exceptional_epic_modifier:0 "Nagyszerű családi legendát jegyeztetett le"
+ commission_exceptional_epic_modifier_desc:0 "Ez a karakter a régvolt korok dicsőségének fényében tündököl, nagyszerű eseményekében, melyet a felmenői hajtottak végre."
+
+ commission_epic_emphasized_intrigue_modifier:0 "Fondorlatos történetek"
+ commission_epic_emphasized_intrigue_modifier_desc:0 "Ez a karakter egy sor gonosz cselszövő leszármazottja. Állítólag"
+
+ commission_epic_military_innovation_modifier:0 "Legendás újítások"
+ commission_epic_military_innovation_modifier_desc:0 "A kitalált történetek hatására ez a karakter számos újító katonai taktikát dolgozott ki."
+
+ commission_epic_shared_with_vassals_modifier:0 "Megosztott történetek"
+ commission_epic_shared_with_vassals_modifier_desc:0 "Ez a karakter a hagyományos hűségről és dicsőségről szóló történeteket terjeszt."
+
+ commission_epic_honesty_modifier:0 "Becsületesség"
+ commission_epic_honesty_modifier_desc:0 "Ez a karakter bebizonyította, hogy többre tartja a becsületességet a dicsőségnél."
+
+ commission_epic_clerical_guidance_modifier:0 "Szakrális útmutatás"
+ commission_epic_clerical_guidance_modifier_desc:0 "Akárcsak dinasztiájának aranykorában tették ősei, ez a karakter is hallgat a klérus útmutatására."
+
+ sell_titles_related_to_wisdom_modifier:0 "A bölcsesség rokona"
+ sell_titles_related_to_wisdom_modifier_desc:0 "Ez a karakter sikeresen visszavezetett a családjához egy bölcs és alázatos embert."
+
+ sell_titles_clever_servant_modifier:0 "Okos unokatestvér"
+ sell_titles_clever_servant_modifier_desc:0 "Ennek a karakternek van egy olyan hűséges rokona, aki különösen tehetséges a fondorlat tudományában."
+
+ sell_titles_respected_by_peers_modifier:0 "Elismerik a kortársai"
+ sell_titles_respected_by_peers_modifier_desc:0 "Ezt a karaktert nagy tisztelet övezi az állam minden szegletében."
+
+ sell_titles_shameful_behavior_modifier:0 "Szégyenletes viselkedés"
+ sell_titles_shameful_behavior_modifier_desc:0 "Erről a karakterről mindenki tudja, hogy becstelenül áruba bocsátotta címeit."
+
+ friendly_counsel_martial_gain:0 "$friendly_counsel_perk_name$"
+ friendly_counsel_martial_gain_desc:0 "Ez barátra mindig számíthatsz, ha jó tanácsra van szükséged."
+ friendly_counsel_diplomacy_gain:0 "$friendly_counsel_perk_name$"
+ friendly_counsel_diplomacy_gain_desc:0 "$friendly_counsel_martial_gain_desc$"
+ friendly_counsel_intrigue_gain:0 "$friendly_counsel_perk_name$"
+ friendly_counsel_intrigue_gain_desc:0 "$friendly_counsel_martial_gain_desc$"
+ friendly_counsel_stewardship_gain:0 "$friendly_counsel_perk_name$"
+ friendly_counsel_stewardship_gain_desc:0 "$friendly_counsel_martial_gain_desc$"
+ friendly_counsel_learning_gain:0 "$friendly_counsel_perk_name$"
+ friendly_counsel_learning_gain_desc:0 "$friendly_counsel_martial_gain_desc$"
+
+ decentralized_rule_perk_modifier:0 "Megosztott uralkodás"
+ decentralized_rule_perk_modifier_desc:0 "A hűságes barátok miatt lesz hűséges az egész állam!"
+
+ #Druzsba fordítása 2020-2022

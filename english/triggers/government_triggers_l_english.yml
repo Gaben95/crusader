@@ -1,0 +1,23 @@
+﻿l_english:
+
+ GOVERNMENT_HAS_FLAG_TRIGGER:0 "Ez az [government|El] képes a következőre: $FLAG|V$"
+
+ GOVERNMENT_ALLOWS_TRIGGER:0 "Ez az [government|El] lehetővé teszi a következőt: $RULE|V$"
+ THEIR_GOVERNMENT_ALLOWS_TRIGGER:0 "[CHARACTER.GetShortUIName|V] [Concept('government','államformája')|E] lehetővé teszi a következőt: $RULE|V$"
+
+ GOVERNMENT_DISALLOWS_TRIGGER:0 "Ez az [government|El] nem teszi lehetővé a következőt: $RULE|V$"
+
+ HAS_GOVERNMENT_TRIGGER_GLOBAL:0 "$GOVERNMENT|V$ államformát követ"
+ NOT_HAS_GOVERNMENT_TRIGGER_GLOBAL:0 "#bold Nem#! $GOVERNMENT|V$ államformát követ"
+ HAS_GOVERNMENT_TRIGGER_FIRST:0 "$GOVERNMENT|V$ államformát követsz"
+ NOT_HAS_GOVERNMENT_TRIGGER_FIRST:0 "#bold Nem#! $GOVERNMENT|V$ államformát követszt"
+ HAS_GOVERNMENT_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|V] $GOVERNMENT|V$ államformát követ"
+ NOT_HAS_GOVERNMENT_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|V] #bold nem#! $GOVERNMENT|V$ államformát követ"
+
+ HAS_SAME_GOVERNMENT_TRIGGER:0 "Ugyanolyan államformát követ, mint [TARGET_CHARACTER.GetShortUIName]"
+
+ MUST_HAVE_MALE_DOMINATED_OR_EQUAL:0 "[CHARACTER.Custom(﻿HU_Faith_Character_A_AZ)|U] [CHARACTER.GetFaith.GetName] nem rendelkezik a következő tanok egyikével sem: [GetFaithDoctrine('doctrine_gender_equal').GetBaseName|l], [GetFaithDoctrine('doctrine_gender_male_dominated').GetBaseName|l]"
+ MUST_HAVE_FEMALE_DOMINATED_OR_EQUAL:0 "[CHARACTER.Custom(﻿HU_Faith_Character_A_AZ)|U] [CHARACTER.GetFaith.GetName] nem rendelkezik a következő tanok egyikével sem: [GetFaithDoctrine('doctrine_gender_equal').GetBaseName|l], [GetFaithDoctrine('doctrine_gender_female_dominated').GetBaseName|l]"
+ has_law_allowing_succession_law_change:0 "Legalább [high|El] [Concept('crown_authority','uralkodói felhatalmazással')|E] vagy [limited_tribal|El] [Concept('tribal_authority','törzsi felhatalmazással')|E] rendelkezik"
+
+ #Druzsba fordítása 2020-2022

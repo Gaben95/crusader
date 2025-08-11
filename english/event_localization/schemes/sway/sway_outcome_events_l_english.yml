@@ -1,0 +1,38 @@
+﻿l_english:
+ sway_outcome.1001.t:0 "Befolyásolási kísérlet - Egy lehetőség"
+ sway_outcome.1001.desc:0 "Ahogy próbálom [target.GetTitledFirstName] nézeteit és gondolkodásmódját alakítani, hogy az érdekeimet szolgálják, váratlanul egy jó lehetőségre akadok. Azt hiszem, meg tudnám győzni arról, hogy a céljaink valójában közösek. Úgy diktálom a következő levelemet neki, hogy..."
+ sway_outcome.1001.a:0 "...hangsúlyozom a közös érdekeinket."
+ sway_outcome.1001.a.success:0 "[target.GetFirstNameNoTooltip] elfogadja az álláspontomat."
+ sway_outcome.1001.a.failure:0 "[target.GetFirstNameNoTooltip] rájön, hogy próbálom befolyásolni."
+ sway_outcome.1001.b:0 "...igyekszem visszafogottan fogalmazni."
+
+ sway_outcome.1002.t:0 "Befolyásolási kísérlet - Vallásos meggyőződés"
+ sway_outcome.1002.same_faith:0 "Ahogy próbálom [target.GetTitledFirstName] nézeteit és gondolkodásmódját alakítani, hogy az érdekeimet szolgálják, váratlanul egy új ötletem támad.\n\nMegfelelő érvekkel alátámasztva, talán meg tudnám győzni arról, hogy amit teszek, azt nem csak magam miatt teszem, hanem valójában csakis [ROOT.Char.GetFaith.HighGodNameAlternate] ügyét tartom szem előtt!"
+ sway_outcome.1002.other_faith:0 "Ahogy próbálom [target.GetTitledFirstName] nézeteit és gondolkodásmódját alakítani, hogy a céljaimat szolgálják, váratlanul egy új ötletem támad.\n\nTalán meg tudnám győzni arról, hogy minden igaz [target.GetFaith.GetAdherentName|l] érdeke, hogy engem támogasson és ne egy másik [ROOT.Char.GetFaith.GetAdjective] méltóságot."
+ sway_outcome.1002.a:0 "Úgy vélem, nagyon meggyőző érveim vannak magam mellett."
+ sway_outcome.1002.b:0 "Talán jobb, ha a szokásos formuláknál maradok."
+
+ sway_outcome.1003.t:0 "Befolyásolási kísérlet - Addig ütni a vasat..."
+ sway_outcome.1003.desc:0 "Miközben [target.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] legutóbbi levelét olvasom, elmosolyodom magamban — olybá tűnik, végre kezd megkedvelni.\n\nBár ez is remek eredmény, de úgy vélem, most el tudnék még akár ennél is többet érni..."
+ sway_outcome.1003.a:0 "Ideje, hogy próbára tegyem a diplomáciai érzékemet!"
+ sway_outcome.1003.a.success:0 "[target.GetFirstNameNoTooltip|U] értékeli a kezdeményezést."
+ sway_outcome.1003.a.failure:0 "[target.GetFirstNameNoTooltip|U] sértve érzi magát."
+ sway_outcome.1003.a_friend:0 "Hagyom, hogy [friend.GetFirstNameNoTooltip] oldja meg ezt a helyzetet."
+ sway_outcome.1003.b:0 "Ez a győzelem elég mára."
+
+ sway_outcome.2001.t:0 "Befolyásolási kísérlet - Egy félreértés"
+ sway_outcome.2001.opening:0 "Úgy tűnik, [target.GetTitledFirstName] teljesen félreértette az igyekezetemet, amivel megpróbáltam a magam oldalára állítani! Nemrégiben kaptam kézhez egy üzenetet tőle, melyből világosan kiderül, hogy azt hitte, egészen más céllal közeledtem hozzá..."
+ sway_outcome.2001.not_interested_relation:0 "\n\n — A magasságos [target.GetFaith.HighGodName] szerelmére! A saját [ROOT.Char.Custom2('RelationToYou', SCOPE.sC('target'))] vagyok!"
+ sway_outcome.2001.not_interested_romantically:0 "\n\n — Bár méltóságod érdeklődése hízelgő, mégis úgy vélem, hogy az ilyesmi nem méltó egy maga fajta [ROOT.Char.GetWomanMan|l] számára."
+ sway_outcome.2001.not_interested_horses:0 "\n\n — Nem vagyok hajlandó egyetlen telivér lovamat sem eladni, nem számít, méltóságod hány hízelgő levelet küld még!"
+ sway_outcome.2001.not_interested_toll_exemptions:0 "\n\n — Egyszerűen nem adhatok vámmentességet méltóságodnak, nem számít, milyen nyereséges üzleti ajánlatokkal áll még elő!"
+ sway_outcome.2001.not_interested_friend:0 "\n\n — Úgy érzem, amire méltóságodnak igazán szüksége van, az egy barát, ami sajnos én nem lehetek. Ám azt javaslom, hogy—"
+ sway_outcome.2001.not_interested_relics:0 "\n\n — Méltóságod egyetlen ereklyét sem kaphat, nem számít, még hány alkalommal könyörög értük!"
+ sway_outcome.2001.end:0 "\n\nNem is kell tovább olvasom, hogy értsem, hogy állunk."
+ sway_outcome.2001.a:0 "Ez az egész csak egy nagy félreértés!"
+
+ sway_outcome.2002.t:0 "Befolyásolási kísérlet - Aljas cselszövés"
+ sway_outcome.2002.desc:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U]! [ROOT.Char.Custom2('RelationToHimHer', SCOPE.sC('target'))|U], [target.GetTitledFirstName] úgy döntött, minden kapcsolatot megszakít méltóságoddal.\n\n[target.GetFirstNameNoTooltip|U] a váratlan közeledésemet és a gyakori üzeneteket egy aljas cselszövés részének sejtette és azt hitte, hogy valamit tervezek ellen!"
+ sway_outcome.2002.a:0 "Pedig csak próbáltam jó benyomást tenni rá..."
+
+ #Druzsba fordítása 2020-2022

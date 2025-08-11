@@ -1,0 +1,19 @@
+﻿l_english:
+ sibling_aids_in_diplomacy:0 "Diplomata testvér"
+ sibling_aids_in_diplomacy_desc:0 "Ezt a karaktert a testvére támogatja a diplomáciai kérdésekben."
+ sibling_aids_in_martial:0 "Parancsnok testvér"
+ sibling_aids_in_martial_desc:0 "Ezt a karaktert a testvére támogatja hadászati kérdésekben."
+ sibling_aids_in_intrigue:0 "Fondorlatos testvér"
+ sibling_aids_in_intrigue_desc:0 "Ezt a karaktert a testvére támogatja a cselszövésekben."
+ sibling_aids_in_stewardship:0 "Jószágmester testvér"
+ sibling_aids_in_stewardship_desc:0 "Ezt a karaktert a testvére támogatja az állam igazgatásában."
+ sibling_aids_in_learning:0 "Művelt testvér"
+ sibling_aids_in_learning_desc:0 "Ezt a karaktert a testvére támogatja a klasszikus műveltség kérdéseiben."
+
+ popular_sibling_modifier:0 "Nagyvonalú család"
+ popular_sibling_modifier_desc:0 "Ennek a grófságnak a lakossága rajongó szeretettel érez az uralkodó család néhány tagja iránt."
+
+ hated_sibling_county_modifier:0 "Gyűlölt család"
+ hated_sibling_county_modifier_desc:0 "Ennek a grófságnak a lakossága gyűlöli az uralkodó család néhány tagját."
+
+   #Druzsba fordítása 2020-2022

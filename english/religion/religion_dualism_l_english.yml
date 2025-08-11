@@ -1,0 +1,267 @@
+﻿l_english:
+
+ #Common Dualism Localization
+ dualism_religion:0 "Dualizmus"
+ dualism_religion_adj:0 "Dualista"
+ dualism_religion_adherent:0 "dualista"
+ dualism_religion_adherent_plural:0 "dualisták"
+ dualism_religion_desc:0 "A dualizmus egy olyan összetett vallási-filozófia rendszer, mely szerint két, egymással ellentétes erő létezik a világon - egy jótékony, spirituális erő, mely megteremtette az emberi lelket, és egy ártó, materiális erő, mely megteremtette az emberi testet."
+
+ dualism_high_god_name:0 "Isten"
+ dualism_high_god_name_2:0 "$dualism_high_god_name$" # Optional translation alt
+ dualism_high_god_name_possessive:0 "Isten"
+ dualism_high_god_alternate:0 "az Egy"
+ dualism_high_god_alternate_possessive:0 "az Egy"
+ dualism_good_god_monad:0 "a monász"
+ dualism_good_god_knowledge:0 "Valódi Tudás"
+ dualism_good_god_knowledge_2:0 "$dualism_good_god_knowledge$" # Optional translation alt
+ dualism_good_god_knowledge_3:0 "$dualism_good_god_knowledge$" # Optional translation alt
+ dualism_devil_name:0 "Démiurgosz"
+ dualism_devil_name_possessive:0 "Démiurgosz"
+ dualism_evil_god_matter:0 "Anyag"
+ dualism_evil_god_ignorance:0 "Ostobaság"
+ dualism_evil_god_archons:0 "Az Archónok"
+ dualism_house_of_worship:0 "templom"
+ dualism_house_of_worship_2:0 "$dualism_house_of_worship$" # Optional translation alt
+ dualism_house_of_worship_3:0 "$dualism_house_of_worship$" # Optional translation alt
+ dualism_house_of_worship_plural:1 "templomok"
+ dualism_religious_symbol:0 "fénykereszt"
+ dualism_religious_symbol_2:0 "$dualism_religious_symbol$" # Optional translation alt
+ dualism_religious_symbol_3:0 "$dualism_religious_symbol$" # Optional translation alt
+ dualism_religious_text:0 "a Szentírás"
+ dualism_religious_text_2:0 "$dualism_religious_text$" # Optional translation alt
+ dualism_religious_text_3:0 "$dualism_religious_text$" # Optional translation alt
+ dualism_religious_head_title:0 "főpap"
+ dualism_religious_head_title_name:0 "főpapság"
+ dualism_devotee_male:0 "szerzetes"
+ dualism_devotee_male_plural:0 "szerzetesek"
+ dualism_devotee_female:0 "apáca"
+ dualism_devotee_female_plural:0 "apácák"
+ dualism_devotee_neuter:0 "szerzetes"
+ dualism_devotee_neuter_plural:0 "szerzetesek"
+ dualism_priest:0 "pap"
+ dualism_priest_plural:0 "papok"
+ dualism_alternate_priest_term_plural:0 "papság"
+ dualism_bishop:0 "püspök"
+ dualism_bishop_plural:0 "püspökök"
+ dualism_divine_realm:0 "a szellemvilág"
+ dualism_divine_realm_2:0 "$dualism_divine_realm$" # Optional translation alt
+ dualism_divine_realm_3:0 "$dualism_divine_realm$" # Optional translation alt
+ dualism_positive_afterlife:0 "a mennyország"
+ dualism_positive_afterlife_2:0 "$dualism_positive_afterlife$" # Optional translation alt
+ dualism_positive_afterlife_3:0 "$dualism_positive_afterlife$" # Optional translation alt
+ dualism_negative_afterlife:0 "az alvilág"
+ dualism_negative_afterlife_2:0 "$dualism_negative_afterlife$" # Optional translation alt
+ dualism_negative_afterlife_3:0 "$dualism_negative_afterlife$" # Optional translation alt
+ dualism_death_deity_name:0 "a Halál"
+ dualist_death_deity_name_possessive:0 "a Halál"
+ dualism_death_shehe:0 "it"
+ dualism_death_diety_herhis:0 "its"
+
+ dualism_creator_god_name:0 "$dualism_devil_name$"
+ dualism_creator_god_name_possessive:0 "$dualism_devil_name_possessive$"
+ dualism_health_god_name:0 "$dualism_high_god_name$"
+ dualism_health_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_fertility_god_name:0 "$dualism_high_god_name$"
+ dualism_fertility_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_wealth_god_name:0 "$dualism_high_god_name$"
+ dualism_wealth_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_household_god_name:0 "$dualism_high_god_name$"
+ dualism_household_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_fate_god_name:0 "Sors"
+ dualism_fate_god_name_possessive:0 "Sors"
+ dualism_knowledge_god_name:0 "$dualism_high_god_name$"
+ dualism_knowledge_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_war_god_name:0 "$dualism_high_god_name$"
+ dualism_war_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_trickster_god_name:0 "$christianity_trickster_god_name$"
+ dualism_trickster_god_name_possessive:0 "$christianity_trickster_god_name_possessive$"
+ dualism_night_god_name:0 "$dualism_high_god_name$"
+ dualism_night_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+ dualism_water_god_name:0 "$dualism_high_god_name$"
+ dualism_water_god_name_possessive:0 "$dualism_high_god_name_possessive$"
+
+ #Manicheanism
+ manichean:0 "Manicheizmus"
+ manichean_adj:0 "Manicheus"
+ manichean_adherent:0 "manicheus"
+ manichean_adherent_plural:0 "a"
+ manichean_desc:0 "Azok az égi kinyilatkozások, melyekre Buddha, Zarathusztra és Jézus tanításai épülnek mind csak egy hiányos képet festenek a világ törvényeiről. A próféta Mani számára adatott meg az utolsó, legfontosabb felfedezés a fény szellemi és a sötétség anyagi világáról, valamint arról ahogy minden ember lelke - akár a fény - idővel visszatér a teremtőjéhez."
+ manicheanism_good_god_father_of_greatness:0 "$manicheanism_high_god_name$"
+ manicheanism_good_god_mother_of_life:0 "$manicheanism_creator_god_name$"
+ manicheanism_good_god_first_man:0 "Az Első Ember"
+ manicheanism_devil_name:0 "A Sötétség Hercege"
+ manicheanism_devil_name_possessive:0 "A Sötétség Hercege"
+
+ manicheanism_high_god_name:0 "a Nagyszerű Atya"
+ manicheanism_high_god_name_2:0 "$manicheanism_high_god_name$" # Optional translation alt
+ manicheanism_high_god_name_possessive:0 "a Nagyszerű Atya"
+ manicheanism_creator_god_name:0 "az Éltető Anya"
+ manicheanism_creator_god_name_possessive:0 "az Éltető Anya"
+ manicheanism_health_god_name:0 "az Élet Szelleme"
+ manicheanism_health_god_name_possessive:0 "az Élet Szelleme"
+ manicheanism_fertility_god_name:0 "$manicheanism_creator_god_name$"
+ manicheanism_fertility_god_name_possessive:0 "$manicheanism_creator_god_name_possessive$"
+ manicheanism_wealth_god_name:0 "a Nagy Építő"
+ manicheanism_wealth_god_name_possessive:0 "a Nagy Építő"
+ manicheanism_household_god_name:0 "a Dicsőség Királya"
+ manicheanism_household_god_name_possessive:0 "a Dicsőség Királya"
+ manicheanism_knowledge_god_name:0 "a Hatalmas Elme"
+ manicheanism_knowledge_god_name_possessive:0 "a Hatalmas Elme"
+ manicheanism_war_god_name:0 "az Acélos Fény"
+ manicheanism_war_god_name_possessive:0 "az Acélos Fény"
+ manicheanism_night_god_name:0 "$manicheanism_high_god_name$"
+ manicheanism_night_god_name_possessive:0 "$manicheanism_high_god_name_possessive$"
+ manicheanism_water_god_name:0 "Ab"
+ manicheanism_water_god_name_possessive:0 "Ab"
+ manichean_religious_head_title:0 "jamag"
+ manichean_religious_head_title_name:0 "jamagéta"
+
+ #Mandeanism
+ mandeaism:0 "Mandeizmus"
+ mandeaism_adj:0 "Mandeus"
+ mandeaism_adherent:0 "mandeus"
+ mandeaism_adherent_plural:0 "a"
+ mandeaism_desc:0 "A mandeizmus felekezet Ádámig vezeti vissza eredetét és legfontosabb prófátájának Keresztelő Jánost tekinti. Nézeteik szerint a világ sötétség és világosság örök harca, és idővel minden halandó lélek végső bírálat elé kerül, hogy érdemes-e arra, hogy vissztérjen az örök fényhez."
+ mandeaism_high_god_name:0 "Az Első Fény"
+ mandeaism_high_god_name_2:0 "$mandeaism_high_god_name$" # Optional translation alt
+ mandeaism_high_god_name_possessive:0 "Az Első Fény"
+ mandeaism_high_god_alternate:0 "A Megtisztult"
+ mandeaism_high_god_alternate_possessive:0 ""A Megtisztult"
+ mandeaism_devil_name:0 "Ptahil"
+ mandeaism_devil_name_possessive:0 "Ptahil"
+ mandeaism_good_god_king_of_light:0 "A Fény Királya"
+
+ mandeaism_creator_god_name:0 "$mandeaism_devil_name$"
+ mandeaism_creator_god_name_possessive:0 "$mandeaism_devil_name_possessive$"
+ mandeaism_health_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_health_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_fertility_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_fertility_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_wealth_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_wealth_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_household_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_household_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_knowledge_god_name:0 "Keresztelő János"
+ mandeaism_knowledge_god_name_possessive:0 "Keresztelő János"
+ mandeaism_war_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_war_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_night_god_name:0 "$mandeaism_high_god_name$"
+ mandeaism_night_god_name_possessive:0 "$mandeaism_high_god_name_possessive$"
+ mandeaism_water_god_name:0 "Jardana"
+ mandeaism_water_god_name_possessive:0 "Jardana"
+
+ #Sabianism
+ sabianism:0 "Sabianizmus"
+ sabianism_adj:0 "Sabian"
+ sabianism_adherent:0 "sabian"
+ sabianism_adherent_plural:0 "a"
+ sabianism_desc:0 "A sabionok az örökkön létező Istenben hisznek, valamint abban, hogy az anyagi világot a sátán teremtette. A világ anyagali gondozóit imádják, akik - a Prófétával közösen - vezetik az emberiséget a mennyek országa felé, hogy ott újra egyesülhessen Istennel."
+ sabianism_religious_text:0 "a Zabur"
+ sabianism_religious_text_2:0 "$sabianism_religious_text$" # Optional translation alt
+ sabianism_religious_text_3:0 "$sabianism_religious_text$" # Optional translation alt
+ sabianism_high_god_name_alternate:0 "$christianity_high_god_name_alternate$"
+ sabianism_high_god_name_alternate_possessive:0 "$christianity_high_god_name_alternate_possessive$"
+ sabianism_good_god_the_angels:0 "Az angyalok"
+ sabianism_devil_name:0 "$christianity_devil_name$"
+ sabianism_devil_name_possessive:0 "$christianity_devil_name_possessive$"
+ sabianism_creator_god_name:0 "$christianity_devil_name$"
+ sabianism_creator_god_name_possessive:0 "$christianity_devil_name_possessive$"
+
+ #Valentinianism
+ valentinianism:0 "Valentianizmus"
+ valentinianism_adj:0 "Valentiniánus"
+ valentinianism_adherent:0 "valentiniánus"
+ valentinianism_adherent_plural:0 "a"
+ valentinianism_desc:0 "Az Atya, az österemtő, aki minden tudás és a végső felismerés - a gnózis - forrása. A bölcsesség megismerése javít a világon, így mikor az egységesen kiemelkedik a materialista tudatlanságából, akkor vissza is fog térni eredeti, spirituális formájához."
+ valentinianism_high_god_name:0 "Bythos"
+ valentinianism_high_god_name_2:0 "$valentinianism_high_god_name$" # Optional translation alt
+ valentinianism_high_god_name_possessive:0 "Bythos"
+ valentinianism_high_god_name_alternate:0 "Az Atya"
+ valentinianism_high_god_name_alternate_possessive:0 "Az Atya"
+ valentinianism_devil_name:0 "Sophia"
+ valentinianism_devil_name_possessive:0 "Sophia"
+
+ valentinianism_creator_god_name:0 "Sophia"
+ valentinianism_creator_god_name_possessive:0 "Sophia"
+ valentinianism_health_god_name:0 "Zoe"
+ valentinianism_health_god_name_possessive:0 "Zoe"
+ valentinianism_fertility_god_name:0 "Agapé"
+ valentinianism_fertility_god_name_possessive:0 "Agapé"
+ valentinianism_wealth_god_name:0 "Theletos"
+ valentinianism_wealth_god_name_possessive:0 "Theletos"
+ valentinianism_household_god_name:0 "Patrikos"
+ valentinianism_household_god_name_possessive:0 "Patrikos"
+ valentinianism_knowledge_god_name:0 "Synesis"
+ valentinianism_knowledge_god_name_possessive:0 "Synesis"
+ valentinianism_war_god_name:0 "Akinetos"
+ valentinianism_war_god_name_possessive:0 "Akinetos"
+ valentinianism_trickster_god_name:0 "$valentinianism_creator_god_name$"
+ valentinianism_trickster_god_name_possessive:0 "$valentinianism_creator_god_name_possessive$"
+ valentinianism_night_god_name:0 "Ennoia"
+ valentinianism_night_god_name_possessive:0 "Ennoia"
+ valentinianism_water_god_name:0 "$valentinianism_creator_god_name$"
+ valentinianism_water_god_name_possessive:0 "$valentinianism_creator_god_name_possessive$"
+
+ #Sethianism
+ sethianism:0 "Sethianizmus"
+ sethianism_adj:0 "Sethiánus "
+ sethianism_adherent:0 "sethiánus "
+ sethianism_adherent_plural:0 "a"
+ sethianism_desc:0 "Az Ismeretlen Istenből áradt ki az egész létezés a világosság tökéletes szférájába, a plérómába, mely a kegyes eónok otthona, akik közül az első Barbelo, az Anya-Apa.\nA földi világot a romlásból született Jaldabaoth teremtette miután ellopta az isteni létezés egy szilánkját. Azonban, mikor Jaldabaoth megteremtette az embert, a lopott szilánkot véletlenül neki adta. Jaldabaoth az idők végezetéig fog küzdeni, hogy visszaszerezze elveszett hatalmát, míg az emberiség feladata az kell hogy legyen, hogy visszatérjen Barbelohóz és az Ismeretlen Istenhez."
+ sethianism_high_god_name:0 "Barbelo"
+ sethianism_high_god_name_2:0 "$sethianism_high_god_name$" # Optional translation alt
+ sethianism_high_god_name_possessive:0 "Barbelo"
+ sethianism_high_god_alternate:0 "Anya-Apa"
+ sethianism_high_god_alternate_possessive:0 "Anya-Apa"
+ sethianism_devil_name:0 "Jaldabaoth"
+ sethianism_devil_name_possessive:0 "Jaldabaoth"
+ sethian_divine_realm:0 "plérómába"
+ ssethian_divine_realm_2:0 "$sethian_divine_realm$" # Optional translation alt
+ sethian_divine_realm_3:0 "$sethian_divine_realm$" # Optional translation alt
+
+ sethianism_creator_god_name:0 "$sethianism_high_god_name$"
+ sethianism_creator_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_health_god_name:0 "$sethianism_high_god_name$"
+ sethianism_health_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_fertility_god_name:0 "$sethianism_high_god_name$"
+ sethianism_fertility_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_wealth_god_name:0 "$sethianism_high_god_name$"
+ sethianism_wealth_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_household_god_name:0 "$sethianism_high_god_name$"
+ sethianism_household_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_knowledge_god_name:0 "$valentinianism_creator_god_name$"
+ sethianism_knowledge_god_name_possessive:0 "$valentinianism_creator_god_name_possessive$"
+ sethianism_war_god_name:0 "$sethianism_high_god_name$"
+ sethianism_war_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_night_god_name:0 "$sethianism_high_god_name$"
+ sethianism_night_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+ sethianism_water_god_name:0 "$sethianism_high_god_name$"
+ sethianism_water_god_name_possessive:0 "$sethianism_high_god_name_possessive$"
+
+ #Priscillianism
+ priscillianism:0 "Priszcillianizmus"
+ priscillianism_adj:0 "Priszcilliánus"
+ priscillianism_adherent:0 "priszcilliánus"
+ priscillianism_adherent_plural:0 "a"
+ priscillianism_desc:0 "Két királyság létezik, egy a Fényé és egy a Sötétségé. Az emberi lelkek feladata az lett volna, hogy legyőzzék a Sötétség királyságát, de elbuktak és fogságba estek az anyagi világban. Az emberek közt volt a Tizenkét ősatya, akik nem tudtak szembeszálnni a Sötétséggel, mert testre és lelekre voltak szakadva. Isten a földre küldte a Megváltót, így az halálával újra felszabadította az emberek lelkét."
+ priscillianism_high_god_name:0 "Az Istenség"
+ priscillianism_high_god_name_2:0 "$priscillianism_high_god_name$" # Optional translation alt
+ priscillianism_high_god_name_possessive:0 "Az Istenség"
+ priscillianism_good_god_saviour:0 "A Megváltó"
+ priscillianism_good_god_the_light:0 "A Fény"
+
+ #Borborism
+ cainitism:0 "Káinizmus"
+ cainitism_adj:0 "Káinista"
+ cainitism_adherent:0 "káinista"
+ cainitism_adherent_plural:0 "a"
+ cainitism_desc:0 "Káin volt a Démiurgosz, az anyagi világ teremtőjének, első áldozata. Mivel az anyagi világon minden, beleértve az emberi testeket is, gonosz, így azokat bűnökkel kell beszennyezni és elpusztítani, hogy a bent lakozó emberi szellem kiszabadulhasson."
+ cainite_religious_text:0 "Júdás evangéliuma"
+ cainite_religious_text_2:0 "$cainite_religious_text$" # Optional translation alt
+ cainite_religious_text_3:0 "$cainite_religious_text$" # Optional translation alt
+ 
+ cainitism_knowledge_god_name:0 "Júdás"
+ cainitism_knowledge_god_name_possessive:0 "Júdás"
+
+#Druzsba fordítása 2020-2022

@@ -1,0 +1,30 @@
+﻿l_english:
+ courtier_guest_management.0001.t:4 "[SCOPE.sC('liege').Custom2('RelationToYouPossessive', SCOPE.sC('child'))|U], [child.GetShortUINameNoTooltip][child.Custom('HU_SHORT_TIER_ENDING')|V] hamarosan elhagyja az udvarod."
+ courtier_guest_management.desc:0 "[child.GetTitledFirstName][child.Custom('﻿HU_SHORT_TIER_ENDING')|L] hamarosan elhagyja az udvarod, mivel semmi oka nincs a maradásra."
+
+ courtier_guest_management.0500.t:0 "[SCOPE.sC('host').Custom2('RelationToYouPossessive', SCOPE.sC('guest'))|U] [guest.GetShortUINameNoTooltip][guest.Custom('HU_SHORT_TIER_ENDING')|V] hamarosan elhagyja az udvarod."
+ courtier_guest_management.0500.desc:0 "[guest.GetTitledFirstName][guest.Custom('﻿HU_SHORT_TIER_ENDING')|L] hamarosan elhagyja az udvarod a családjával együtt, mivel semmi oka nincs a maradásra."
+
+ courtier_guest_management.0102.t:0 "Az utolsó esély"
+ courtier_guest_management.0102.desc:0 "[courtier.GetTitledFirstName][courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L] úgy határozott, hogy nem marad tovább [capital.GetNameNoTooltip] várában. Már elbúcsúzott mindenkitől és a szolgálói összecsomagolták az utazóládáit.\n\nMikor [courtier.GetTitledFirstNameNoTooltip][courtier.Custom('﻿HU_SHORT_TIER_ENDING')] távozik az udvaromból, vele együtt megy a követelés [courtier_claim.GetName][courtier_claim.Custom('﻿HU_TITLE_ENDING_ANAK')|L] címéért. Ha mégis szeretném a hűbéresemmé tenni és érvényesíteni a követelését, akkor ez az utolsó lehetőségem, hogy maradásra bírjam."
+
+ courtier_guest_management.0102.a:0 "Várj még egy évet, és hadat indítok a címedért!"
+ courtier_guest_management.0102.a.rl.desc:0 "Egy év múlva"
+ courtier_guest_management.0102.a.stay:0 "Ha megpróbáltad érvényesíteni [courtier.GetTitledFirstNameNoTooltip][courtier.Custom('﻿HU_SHORT_TIER_ENDING')] követelését"
+ courtier_guest_management.0102.a.stay.tt:0 "[courtier.GetShortUIName|U]#high [courtier.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! az udvartartásod tagja marad"
+ courtier_guest_management.0102.a.leave:0 "Ha #bold nem#! próbáltad meg érvényesíteni [courtier.GetTitledFirstNameNoTooltip][courtier.Custom('﻿HU_SHORT_TIER_ENDING')] követelését"
+ courtier_guest_management.0102.b:0 "Utad legyen könnyű és biztonságos!"
+ courtier_guest_management.1001.t:0 "Egy figyelemre méltó vendég érkezett"
+ courtier_guest_management.1001.claimant.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! követelést formál [guest_claim.GetNameNoTier][guest_claim.Custom('﻿HU_TITLE_ENDING_ANAK')] címére."
+ courtier_guest_management.1001.marriage_start.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! nagyszerű házastárs lenne"
+ courtier_guest_management.1001.marriage_me.desc:1 "számomra."
+ courtier_guest_management.1001.marriage_my_children.desc:0 "az egyik gyermekem számára."
+ courtier_guest_management.1001.marriage_my_sons.desc:1 "az egyik fiam számára."
+ courtier_guest_management.1001.marriage_my_daughters.desc:1 "az egyik lányom számára."
+ courtier_guest_management.1001.marriage_my_child.desc:0 "[marriage_child.Custom('GetDaughterSon')], [marriage_child.GetShortUIName]#high [marriage_child.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! számára."
+ courtier_guest_management.1001.vassal.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! megbízható és rátermett hűbéresem lehetne."
+ courtier_guest_management.1001.commander.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! rátermett hadvezért lehetne."
+ courtier_guest_management.1001.knight.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! egy tapasztalt harcos."
+ courtier_guest_management.1001.physician.desc:0 "[exceptional_guest.GetShortUIName|U]#high [exceptional_guest.Custom('﻿HU_SHORT_TIER_ENDING')|L]#! tapasztalt gyógyító."
+
+ #Druzsba fordítása 2020-2022

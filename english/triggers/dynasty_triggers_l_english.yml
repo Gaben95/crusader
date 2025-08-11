@@ -1,0 +1,19 @@
+﻿l_english:
+
+ HAS_DYNASTY_PRESTIGE_TRIGGER:1 "A neves [DYNASTY.GetBaseName]-[dynasty|El] [dynasty_prestige_i]$NUM|V0$ egység [Concept('dynasty_prestige','hírnévvel')|E] rendelkezik"
+ NOT_HAS_DYNASTY_PRESTIGE_TRIGGER:1 "A neves [DYNASTY.GetBaseName]-[dynasty|El] nem rendelkezik [dynasty_prestige_i]$NUM|V0$ egység [Concept('dynasty_prestige','hírnévvel')|E]"
+
+ HAS_DYNASTY_PRESTIGE_LEVEL_TRIGGER:1 "A neves [DYNASTY.GetBaseName]-[dynasty|El] $COMPARATOR$, mint [GetDynastyPrestigeLevelName( '(int32)$NUM$' )] ($NUM|V0$) egység [Concept('dynasty_prestige','hírnévvel')|E] rendelkezik"
+ NOT_HAS_DYNASTY_PRESTIGE_LEVEL_TRIGGER:1 "A neves [DYNASTY.GetBaseName]-[dynasty|El] #bold nem#! rendelkezik $COMPARATOR$, mint [GetDynastyPrestigeLevelName( '(int32)$NUM$' )] ($NUM|V0$) egység [Concept('dynasty_prestige','hírnévvel')|E]"
+
+ HAS_DYNASTY_MODIFIER:1 "A neves [DYNASTY.GetBaseName]-[dynasty|El] a következő változóval rendelkezik: $MODIFIER|V$"
+
+ HAS_HOUSE_MODIFIER:0 "A neves [DYNASTY_HOUSE.GetName]-[house|El] a következő változóval rendelkezik: $MODIFIER|V$"
+ ADULT_HOUSE_MEMBERS_AT_LEAST:0 "A [house|El] felnőtt tagjainak legalább $PERCENT|%$-a:"
+ ADULT_HOUSE_MEMBERS_COUNT_AT_LEAST:0 "Legalább $COUNT$ felnőtt tagjai a [Concept('house','háznak')|E]:"
+
+ DYNASTY_PRESTIGE_LEVEL_TRIGGER:0 "[dynasty_prestige_level|E]: $NUM|V0$"
+ HAS_DYNASTY_TRIGGER:0 "Egy [dynasty|El] tagja"
+ DYNASTY_NUM_UNLOCKED_PERKS:0 "Megszerzett hagyományok: $NUM|V0$"
+
+ #Druzsba fordítása 2020-2022

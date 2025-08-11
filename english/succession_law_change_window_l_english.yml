@@ -1,0 +1,17 @@
+﻿l_english:
+ SUCCESSION_LAW_CHANGE_WINDOW_TITLE:0 "Örökösödési törvények megváltoztatása"
+ SUCCESSION_LAW_CHANGE_WINDOW_TITLES_INHERITANCE:0 "Címei"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_VASSALS:0 "[Concept('powerful_vassal','Nagyhűbéresek')|E] beleegyezése"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_VASSALS_DESC:0 "Az összes nagyhűbéres beleegyezése szükséges ahhoz, hogy az örökösödési törvényeken #bold bármit#! változtass"
+ SUCCESSION_LAW_CHANGE_WINDOW_CHANGE:0 "Törvény megváltoztatása"
+ SUCCESSION_LAW_CHANGE_WINDOW_CHOOSE_NEW:0 "Elérhető [SuccessionLawChangeWindow.GetLaws.GetLawGroup.GetName]"
+ SUCCESSION_LAW_CHANGE_WINDOW_PARTITION_LAWS:1 "Több [Concept('realm_heirs','állam-örökös')|E]"
+ SUCCESSION_LAW_CHANGE_WINDOW_SINGLE_HEIR_LAWS:1 "Egyetlen [Concept('realm_heir','állam-örökös')|E]"
+ SUCCESSION_LAW_CHANGE_WINDOW_ENACT_COST:0 "Költség: [SuccessionLawChangeWindow.GetSelectedLaw.GetShortCostString]"
+ SUCCESSION_LAW_CHANGE_WINDOW_ENACT_COST_TOOLTIP:0 "#T Költség#!\n [SuccessionLawChangeWindow.GetSelectedLaw.GetCostDescription]"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_APPROVE:0 "#weak Jóváhagyja#!"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_OPPOSE:0 "#X Ellenzi#!"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_APPROVE_TT:1 "#T Jóváhagyja az örökösödési törvények megváltoztatását#!\n[Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! támogatja, vagy legalábbis nincs abban a helyzetben, hogy ellenezze az [Concept('succession_law','örökösödési törvények')|E] megváltoztatását.\n\nA következő okok miatt támogatja:\n$BULLET_WITH_TAB$Jó [Concept('opinion','véleménye')|E] van rólad\n$BULLET_WITH_TAB$[Concept('cowed','Retteg')|E] tőled\n$BULLET_WITH_TAB$[Concept('imprisoned','Börtönben')|E] ül (nem feltétlenül a Tiedben)"
+ SUCCESSION_LAW_CHANGE_WINDOW_POWERFUL_OPPOSE_TT:2 "#T Ellenzi az örökösödési törvények meg változtatását#!\n[Character.GetShortUIName]#high [Character.Custom('HU_SHORT_TIER_ENDING')|L]#! lehetetlenné fog tenni bármilyen változtatást az [Concept('succession_law','örökösödési törvényeken')|E].\n\nA következő dolgok egyike szükséges, hogy ne ellenkezzen tovább:\n$BULLET_WITH_TAB$Jó [Concept('opinion','véleménye')|E] van rólad\n$BULLET_WITH_TAB$[Concept('cowed','Retteg')|E] tőled\n$BULLET_WITH_TAB$[Concept('imprisoned','Börtönben')|E] ül (nem feltétlenül a Tiedben)"
+
+ #Druzsba fordítása 2020-2022

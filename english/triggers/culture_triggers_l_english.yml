@@ -1,0 +1,62 @@
+﻿l_english:
+
+ HAS_INNOVATION_THIRD:0 "A büszke [CULTURE.GetName|l] nép már ismeri a következő újítást: [INNOVATION.GetName]"
+ NOT_HAS_INNOVATION_THIRD:0 "A büszke [CULTURE.GetName|l] nép még #bold nem#! ismeri a következő újítást: [INNOVATION.GetName]"
+
+ MUST_BE_UNLOCKED_BY_DECISION:0 "Egy döntésen keresztül válhat elérhetővé"
+
+ HAS_CULTURAL_ERA_OR_LATER:0 "A büszke [CULTURE.GetName|l] nép már belépett a következő korszakba: $ERA$"
+ NOT_HAS_CULTURAL_ERA_OR_LATER:0 "A büszke [CULTURE.GetName|l] nép még #bold nem#! lépett be a következő korszakba: $ERA$"
+
+ DE_JURE_DRIFTING_TOWARDS_TRIGGER:0 "[TITLE.GetName][TITLE.Custom('HU_TITLE_ENDING')] a de jure átrendeződés hatására idővel [TARGET_TITLE.GetName][TARGET_TITLE.Custom('HU_TITLE_ENDING')] alá fog tartozni"
+ NOT_DE_JURE_DRIFTING_TOWARDS_TRIGGER:0 "[TITLE.GetName][TITLE.Custom('HU_TITLE_ENDING')] a de jure átrendeződés hatására #bold nem#! fog idővel [TARGET_TITLE.GetName][TARGET_TITLE.Custom('HU_TITLE_ENDING')] alá tartozni"
+ DE_JURE_DRIFTING_TOWARDS_THIRD_TRIGGER:0 "A de jure átrendeződés hatására idővel [TARGET_TITLE.GetName][TARGET_TITLE.Custom('HU_TITLE_ENDING')] alá fog tartozni"
+ NOT_DE_JURE_DRIFTING_TOWARDS_THIRD_TRIGGER:0 "A de jure átrendeződés hatására #bold nem#! fog idővel [TARGET_TITLE.GetName][TARGET_TITLE.Custom('HU_TITLE_ENDING')] alá tartozni"
+
+
+ DE_JURE_DRIFT_PROGRESS_TRIGGER:0 "[TITLE.GetName][TITLE.Custom('HU_TITLE_ENDING')] a de jure átrendeződés hatására idővel [TARGET_TITLE.GetName][TARGET_TITLE.Custom('HU_TITLE_ENDING')] alá fog tartozni - itt tart most: $OPERATOR$ $VALUE|V0$"
+
+ YOU_CAN_ONLY_CHANGE_CULTURE_ONCE:0 "Tudatosan nem változtathatod meg egynél többször a kultúrádat egy karakter élete során"
+ KNOWS_LANGUAGE_FIRST:1 "Beszélem az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_FIRST_NOT:1 "#bold Nem#! beszélem az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_THIRD:1 "[CHARACTER.GetShortUIName|U] beszéli az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_THIRD_NOT:1 "[CHARACTER.GetShortUIName|U] #bold nem#! beszéli az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_GLOBAL:1 "Beszéli az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_GLOBAL_NOT:1 "#bold Nem#! beszéli az ékes [CULTURE_PILLAR.GetName|l] nyelvet"
+
+ KNOWS_LANGUAGE_OF_CULTURE_FIRST:1 "Beszélem az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_OF_CULTURE_FIRST_NOT:1 "#bold Nem#! beszélem az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_OF_CULTURE_THIRD:1 "[CHARACTER.GetShortUIName|U] beszéli az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_OF_CULTURE_THIRD_NOT:1 "[CHARACTER.GetShortUIName|U] #bold nem#! beszéli az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_OF_CULTURE_GLOBAL:1 "Beszéli az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+ KNOWS_LANGUAGE_OF_CULTURE_GLOBAL_NOT:1 "#bold Nem#! beszéli az ékes [TARGET_CULTURE.GetLanguage.GetName|l] nyelvet"
+
+ HAS_CULTURAL_TRADITION_FIRST:2 "Az ősi [CULTURE.GetName|l] [culture|El] része az adott [CULTURE_TRADITION.GetName] [tradition|El]"
+ HAS_CULTURAL_TRADITION_FIRST_NOT:2 "Az ősi [CULTURE.GetName|U] [Concept('culture','kultúrának')|E] nem része az adott [CULTURE_TRADITION.GetName] [tradition|El]"
+ HAS_CULTURAL_TRADITION_THIRD:0 "$HAS_CULTURAL_TRADITION_FIRST$"
+ HAS_CULTURAL_TRADITION_THIRD_NOT:0 "$HAS_CULTURAL_TRADITION_FIRST_NOT$"
+
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_FP1_COASTAL_WARRIORS_NOT:0 "Nem összeegyeztethető az adott $tradition_fp1_coastal_warriors_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_FP1_NORTHERN_STORIES_NOT:0 "Nem összeegyeztethető az adott $tradition_fp1_northern_stories_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_FP1_TRIALS_BY_COMBAT_NOT:0 "Nem összeegyeztethető az adott $tradition_fp1_trials_by_combat_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_FP1_THE_RIGHT_TO_PROVE_NOT:0 "Nem összeegyeztethető az adott $tradition_fp1_the_right_to_prove_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_RUNESTONES_NOT:0 "Nem összeegyeztethető az adott $tradition_runestones_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_FP1_PERFORMATIVE_HONOUR_NOT:0 "Nem összeegyeztethető az adott $tradition_fp1_performative_honour_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_WARRIOR_CULTURE_NOT:0 "Nem összeegyeztethető az adott $tradition_warrior_culture_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_SEAFARING_NOT:0 "Nem összeegyeztethető az adott $tradition_seafaring_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_POETRY_NOT:0 "Nem összeegyeztethető az adott $tradition_poetry_name$ [Concept('tradition','hagyománnyal')|E]"
+ LACKS_OVERLAPPING_CULTRAD_TRADITION_STORYTELLERS_NOT:0 "Nem összeegyeztethető az adott $tradition_storytellers_name$ [Concept('tradition','hagyománnyal')|E]"
+ any_ancestor_culture_was_mystical:1 "Legalább az egyik felmenő kultúrának rendelkeznie kell az adott $tradition_mystical_ancestors_name$ [Concept('tradition','hagyománnyal')|E]."
+ mystical_ancestors_disinherit:0 "Ez a kultúra nem rendelkezik az adott $tradition_mystical_ancestors_name$ [Concept('tradition','hagyománnyal')|E]."
+
+ HAS_CULTURAL_PILLAR_FIRST:1 "Az ősi [CULTURE.GetName|l] [culture|El] része az adott [CULTURE_PILLAR.GetName|l] [culture_pillar|El]"
+ HAS_CULTURAL_PILLAR_FIRST_NOT:1 "Az ősi [CULTURE.GetName|l] [Concept('culture','kultúrának')|E] nem része az adott [CULTURE_PILLAR.GetName] [culture_pillar|El]"
+ HAS_CULTURAL_PILLAR_THIRD:0 "$HAS_CULTURAL_PILLAR_FIRST$"
+ HAS_CULTURAL_PILLAR_THIRD_NOT:0 "$HAS_CULTURAL_PILLAR_FIRST_NOT$"
+
+ HAS_CULTURAL_PARAMETER_FIRST:0 "Az ősi [CULTURE.GetName|l] kultúra rendelkezik a szükséges [Concept('tradition','hagyománnyal')|E] (#TODO_CD_EP1)"
+ HAS_CULTURAL_PARAMETER_FIRST_NOT:0 "Az ősi [CULTURE.GetName|l] kultúra nem rendelkezik a szüksgées [Concept('tradition','hagyománnyal')|E]  (#TODO_CD_EP1)"
+ HAS_CULTURAL_PARAMETER_THIRD:0 "$HAS_CULTURAL_PARAMETER_FIRST$"
+ HAS_CULTURAL_PARAMETER_THIRD_NOT:0 "$HAS_CULTURAL_PARAMETER_FIRST_NOT$"
+
+ #Druzsba fordítása 2020-2022

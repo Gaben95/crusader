@@ -1,0 +1,7 @@
+﻿l_english:
+ TEMP_GUI_INTERACTION:0 "$EFFECT_LIST_BULLET$ #high Gyrth herceg#! bebörtönzése \n$EFFECT_LIST_BULLET$ #N Ez a tett #E zsarnokságnak#! minősül, így az alattvalóid #E véleménye#! egységesen #Z 40#! ponttal csökken rólad#!"
+ TEMP_GUI_INTERACTION_2:1 "$EFFECT_LIST_BULLET$ #high Gyrth herceg#! egész családjának a #E véleménye#! #Z 15#! ponttal csökken rólad.\n$EFFECT_LIST_BULLET$ #E Véleménye#! #Z 30#! ponttal csökken rólad #low (börtönben)#!"
+ TEMP_GUI_INTERACTION_TITLE:0 "Hatásai #high Gyrth Godwineson#! Kelet-anglia hercegére"
+ TEMP_GUI_HOOK:0 "#E Hurok#!"
+
+ #Druzsba fordítása 2020-2022

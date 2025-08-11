@@ -1,0 +1,19 @@
+﻿l_english:
+ hajj.0001.t:0 "A haddzs"
+ hajj.0001.desc:0 "Itt az idő, hogy elvégezzem a zarándoklatot Mekkába. Ahogy minden igaz muzulmánnak, nekem is megparancsoltatott, hogy mutassak engedelmességet [ROOT.Char.GetFaith.HighGodName] felé."
+ hajj.0001.a:0 "Egész életemben vártam erre."
+
+ hajj.3001.t:0 "$pilgrimage_header$ Mekka"
+ hajj.3001.desc:1 "Hosszú utazásom végén végre eljutottam Mekkába, készen állok, hogy befejezzem a zarándoklatott.\n\nHét alkalommal jártam körbe a Kábát, minden alkalommal megérintve fekete kő felszínét. Imádkoztam Ábrahám kövénél is, ittam a Zamzam-forrás vizéből, megtettem hétszer az utat Szafa és Marva között, majd áldoztam [ROOT.Char.GetFaith.HighGodName] tiszteletére.\n\nA szertartás következő része, hogy levágom a hajam."
+ hajj.3001.desc.male_dominated:0 "A hagyományoknak megfelelően a férfiaknak az egész fejüket le kell borotválniuk, de alkalmanként felmentést lehet kapni, hogy az ember a hajának csak egy résztől szabaduljon meg. A nők csak egy tincset vághatnak le."
+ hajj.3001.desc.female_dominated:0 "A hagyományoknak megfelelően a nőknek az egész fejüket le kell borotválniuk, de alkalmanként felmentést lehet kapni, hogy az ember a hajának csak egy résztől szabaduljon meg. A férfiak csak egy tincset vághatnak le."
+ hajj.3001.desc.equal:0 "A hagyományoknak megfelelően a hívőknek az egész fejüket le kell borotválniuk, de alkalmanként felmentést lehet kapni, hogy az ember a hajának csak egy résztől szabaduljon meg."
+ hajj.3001.a:0 "Legyen leborotválva az egész!"
+ hajj.3001.b:0 "Csak egy tincs legyen levágva."
+
+ hajj.3011.t:0 "$pilgrimage_header$ Tawaf al-Wadaa"
+ hajj.3011.desc:0 "Az idei haddzs a végéhez közeleg. A két napig tartó rituálé, a Ramy al-Jamarat (az ördög megkövezése) után, készen állok az utolsó szakaszra, a Tawaf al-Wadaa-ra, hogy ezzel búcsút intsek Mekkának.\n\n"
+ hajj.3011.a:0 "Remélem, nem utószor látom ezeket a falakat!"
+ hajj.3011.b:0 "Ennyi volt?"
+
+ #Druzsba fordítása 2020-2022

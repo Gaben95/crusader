@@ -1,0 +1,21 @@
+﻿l_english:
+ cat_story_modifier:0 "Macska"
+ cat_story_modifier_desc:0 "Ez a karakter egy macska társaságát élvezi."
+ dog_story_modifier:0 "Kutya"
+ dog_story_modifier_desc:0 "Egy hűséges kutya követi ezt a karaktert mindenfelé."
+ dog_story_walking_modifier:0 "Kutyasétáltatás"
+ dog_story_walking_modifier_desc:0 "Ez a karakter gyakran jár sétálni a kutyájával."
+ dog_story_fur_carpet_modifier:0 "Szörme szőnyeg"
+ dog_story_fur_carpet_modifier_desc:0 "Ennek a karakternek egy gyöngyörű szörme szőnyeg van a birtokában."
+ cat_story_allergy_modifier:0 "Macskaallergia"
+ cat_story_allergy_modifier_desc:0 "Ennek a karakternek zavaró allergiás tünetei vannak, ha egy macska közelében tartózkodik."
+ cat_killing_rodents_modifier:0 "Nincs több patkány"
+ cat_killing_rodents_modifier_desc:0 "Ennek a karakternek a lakóhelyén szinte egyetlen patkányt sem találni."
+ cat_story_fur_mittens_modifier:0 "Szőrme kesztyűk"
+ cat_story_fur_mittens_modifier_desc:0 "Ennek a karakternek van egy pár meleg szőrme kesztyűje, melyek melegen tartják a kezeit a hideg téli napokon is."
+ rat_hunting_dog_modifier:0 "Patkányvadász kutya"
+ rat_hunting_dog_modifier_desc:0 "Ennek a karakternek a kutyája kifejezetten sikeres rágcsálóvadász."
+ rat_hunting_cat_modifier:0 "Patkányvadász macska"
+ rat_hunting_cat_modifier_desc:0 "Ennek a karakternek a macskája kifejezetten sikeres rágcsálóvadász."
+
+#Druzsba fordítása 2020-2022

@@ -1,0 +1,2 @@
+﻿l_english:
+ letter_opening:0 "[activity.GetOwner.Custom2('RelationDescriptor', ROOT.Char)|U] [activity.GetOwner.Custom2('RelationToMe', ROOT.Char)], [ROOT.Char.GetTitledFirstName][ROOT.Char.Custom('HU_TIER_SHORT_ENDING')|L] részére\n\n"

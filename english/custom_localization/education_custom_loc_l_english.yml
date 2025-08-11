@@ -1,0 +1,77 @@
+﻿l_english:
+ martial_good_trait_match_good_outcome:0 "[ROOT.Char.GetFirstName] mindig is élénk, mozgékony gyermek volt, így senki számára nem jelenthet meglepetést, hogy tanulmányai során jó eredményeket ért el a hadviselés művészetében."
+ martial_bad_trait_match_good_outcome:0 "Azt mondani, hogy [ROOT.Char.GetFirstName] eleinte úgy tűnt, hogy a fegyelmezetlen természete miatt alkalmatlan a hadviselés tanulmányozására, valójában a tények szépítése. Azonban eredményei minden korábbi várakozást felülmúltak."
+ martial_neutral_trait_match_good_outcome:0 "A megfelelő kezekben még egy olyan gyermek is, mint [ROOT.Char.GetFirstName], aki eleinte kevés ösztönös tehetséget mutatott a hadviselés művészete iránt, végül mégis kiváló eredményeket érhet el."
+ education_martial_3_outcome_description:0 "Az évek során többször bebizonyította rátermettségét a különböző katonai taktikák valamint fegyveres seregek irányításának és szervezésének tudományában. Biztos vagyok benne, hogy egy napon nagyszerű hadvezért lesz belőle."
+ education_martial_3_outcome_description_not_commander:0 "Az évek során többször bebizonyította rátermettségét a különböző katonai taktikák valamint fegyveres csapatok irányításának és szervezésének tudományában. Szégyen, hogy soha nem fog igazi seregeket irányítani."
+ education_martial_4_outcome_description:0 "Lenyűgöző ennyi rátermettséget látni egy ilyen fiatal emberben. Az ilyen szintű hozzáértés még a veterán hadvezérek között is ritka!"
+
+ martial_good_trait_match_bad_outcome:0 "[ROOT.Char.GetFirstName] élénk, mozgékony természetéről mindenki azt hitte, hogy jó alapot jelent a hadviselés tudományában folytatott tanulmányaira. Ám úgy tűnik, hogy az egész inkább csak fegyelmezetlenség volt."
+ martial_bad_trait_match_bad_outcome:1 "[ROOT.Char.GetFirstName] soha nem mutatott különösebb érdeklődést a hadviselés tudománya iránt, de mindig is reménykedtem benne, hogy idővel ez megváltozik. Belátom, naív voltam."
+ martial_neutral_trait_match_bad_outcome:1 "Nagyon sokáig reménykedtem benne, hogy a megfelelő bátorítás és ösztönzés mellett [ROOT.Char.GetFirstName] képes lesz beletanulni a hadviselés tudományába. Belátom, naív voltam."
+ education_martial_1_outcome_description:2 "Bár a fontosabb összefüggéseket csak nagyon ritkán értette meg, legalább tudja, hogy egy kard melyik végét ragadja meg és talán már ránézésre tudja, hogy mi a különbség egy $knight_culture_player_no_tooltip_lowercase$ és egy felfegyverzett paraszt között."
+ education_martial_2_outcome_description:1 "Bár a témának csak az alapjait tanulta meg, de legalább megértette a legfontosabb összefüggéseket, melyek egy hadsereg vezetéséhez szükségesek. Remélem, a többit majd személyes tapasztalatok útján megtanulja később."
+
+ education_martial_prowess_1_outcome_description:1 "\n\nAmi a vitézséget és a személyes edzettségét illeti, keveset tanult a hosszas $knight_culture_player_adjective_no_tooltip_lowercase$ kiképzése során, így kifejezetten ügyetlenül szerepel minden párbajon."
+ education_martial_prowess_2_outcome_description:1 "\n\nAmi a vitézséget és a személyes edzettséget illeti, tanulmányai során néhány alkalommal kénytelen volt lázongó parasztok kisebb csoportjaival összemérnie erejét és úgy tűnt, rátermett $knight_culture_player_no_tooltip_lowercase$ vált belőle."
+ education_martial_prowess_3_outcome_description:0 "\n\nAmi a vitézséget és a személyes edzettséget illeti, többször bizonyította, hogy rátermett harcos, egyszerre képes hatékonyan irányítani saját fegyverét és testőrségét."
+ education_martial_prowess_4_outcome_description:0 "\n\nAmi a vitézséget és a személyes edzettségét illeti, rendkívül rátermett harcosnak bizonyult, még a hagyományos [ROOT.Char.GetCulture.GetNameNoTooltip|l] harcművészetek legnehezebb fogásait is könnyedén elsajátította tanulmányai során."
+
+ diplomacy_good_trait_match_good_outcome:0 "[ROOT.Char.GetFirstName] már kicsi gyerekként is ügyesen válogatta meg a szavait. Így egyáltalán nem meglepő, hogy jól teljesített diplomáciai tanulmányai során."
+ diplomacy_good_trait_match_bad_outcome:0 "Bár meglehetősen beszédes gyermek volt, [ROOT.Char.GetFirstName] mégis gyakran nehezen találja meg a közös hangot másokkal."
+ diplomacy_bad_trait_match_good_outcome:0 "Annak ellenére, hogy [ROOT.Char.GetFirstName] nehezen jött ki más gyerekekkel, mégis meglepően ügyesnek bizonyult a különböző diplomáciai manőverekben."
+ diplomacy_bad_trait_match_bad_outcome:0 "[ROOT.Char.GetFirstName] mindig nagy figyelmet fordított arra, amit #EMP ő magam#! akart, így talán senki számára nem meglepő, hogy kifejezetten nehezére esett arról tanulni, hogy másoknak mi az, ami fontos és hogyan befolyásolja őket ezáltal."
+ diplomacy_neutral_trait_match_good_outcome:0 "A megfelelő kezekben még egy olyan gyermek is, mint [ROOT.Char.GetFirstName], aki eleinte kevés ösztönös tehetséget mutatott a diplomácia művészete iránt, végül mégis kiváló eredményeket érhet el."
+ diplomacy_neutral_trait_match_bad_outcome:0 "Nagyon sokáig reménykedtem benne, hogy a megfelelő bátorítás és ösztönzés mellett [ROOT.Char.GetFirstName] képes lesz beletanulni a diplomácia tudományába. Azonban minden erőfeszítés feleslegesnek bizonyult."
+
+ stewardship_good_trait_match_good_outcome:0 "[ROOT.Char.GetFirstName] születésétől kezdve a rend és a kiszámíthatóság híve volt, így egyáltalán nem meglepő, hogy kiváló eredményeket ért el az államigazgatás területén tanulmányai során."
+ stewardship_good_trait_match_bad_outcome:0 "Bár egész életében a kiszámíthatóságra és a rendre törekedett, [ROOT.Char.GetFirstName] mégsem tudott megfelelelni a vele szemben támasztott elvárásoknak az államigazgatás tudományában."
+ stewardship_bad_trait_match_good_outcome:0 "Bár mindig is jobban érdekelték az uradalom lakóiról szóló pletykák, mint az adóztatás és a népszámlálás kérdése, [ROOT.Char.GetFirstName] idővel mégis tehetségesnek bizonyult az államigazgatás tudományában."
+ stewardship_bad_trait_match_bad_outcome:0 "Talán nem meglepő, hogy [ROOT.Char.GetFirstName] már-már megszállott érdeklődése az emberek életének legjelentéktelenebb, személyes részletei iránt nem segítette elő tanulmányait az államigazgatás területén."
+ stewardship_neutral_trait_match_good_outcome:0 "A megfelelő kezekben még egy olyan gyermek is, mint [ROOT.Char.GetFirstName], aki eleinte kevés ösztönös tehetséget mutatott az államigazgatás tudománya iránt, végül mégis kiváló eredményeket érhet el."
+ stewardship_neutral_trait_match_bad_outcome:0 "Nagyon sokáig reménykedtem benne, hogy a megfelelő bátorítás és ösztönzés mellett [ROOT.Char.GetFirstName] képes lesz beletanulni az államigazgatás tudományába. Azonban minden erőfeszítés feleslegesnek bizonyult."
+
+ intrigue_good_trait_match_good_outcome:0 "[ROOT.Char.GetFirstName] mindig is okos gyerek volt. Tanulmányai során számtalanszor bizonyította, hogy természetes tehetsége van a gondos tervezéshez és mások időnként rosszakaratú félrevezetéséhez."
+ intrigue_good_trait_match_bad_outcome:0 "Bár fiatal évei során számtalanszor lehetősége volt kisebb-nagyobb hazugságokkal megkönnyíteni tanulmányait, ezt a tehetségét szinte soha nem tudta strukturált módon kamatoztatni."
+ intrigue_bad_trait_match_good_outcome:0 "Annak ellenére, hogy [ROOT.Char.GetFirstName] kifejezetten zárkózott, gyakran álmodozó gyermek volt, idővel mégis meglepően tehetségesnek bizonyult mások manipulálásában."
+ intrigue_bad_trait_match_bad_outcome:0 "Csendes, visszahúzódó gyerekként [ROOT.Char.GetFirstName] soha nem tett sokat azért, hogy másokat rávegyen, hogy az akaratának megfelelően cselekedjenek."
+ intrigue_neutral_trait_match_good_outcome:0 "A megfelelő kezekben még egy olyan gyermek is, mint [ROOT.Char.GetFirstName], aki eleinte kevés ösztönös tehetséget mutatott a gondos tervezés és a cselszövések tudománya iránt, végül mégis kiváló eredményeket érhet el."
+ intrigue_neutral_trait_match_bad_outcome:0 "Nagyon sokáig reménykedtem benne, hogy a megfelelő bátorítás és ösztönzés mellett [ROOT.Char.GetFirstName] képes lesz beletanulni a gondos tervezés és a cselszövések tudományába. Azonban minden erőfeszítés feleslegesnek bizonyult."
+
+ learning_good_trait_match_good_outcome:0 "[ROOT.Char.GetFirstName]  mindig is nyitott, kíváncsi gyerek volt, így már egészen fiatal korától kezdve komoly érdeklődést mutatott a klasszikus tudományok iránt."
+ learning_good_trait_match_bad_outcome:0 "Bár nyitott, érdeklődő gyerek volt, aki szívesen tanult új dolgokat, idővel [ROOT.Char.GetFirstName] érdeklődése és figyelme más témák felé kalandozott."
+ learning_bad_trait_match_good_outcome:0 "Annak ellenére, hogy [ROOT.Char.GetFirstName] mindig figyelmetlen, hanyag gyereknek látszott, mégis sikerült neki bebizonyítania, hogy a klasszikus műveltség megszerzése nem csak a hagyományos szorgalommal lehetséges."
+ learning_bad_trait_match_bad_outcome:0 "Mivel [ROOT.Char.GetFirstName] eleve hanyag és figyelmetlen gyerek volt, így nem nehéz megérteni, miért esett ennyire nehezére a klasszikus műveltség alapjainak elsajátítása."
+ learning_neutral_trait_match_good_outcome:0 "A megfelelő kezekben még egy olyan gyermek is, mint [ROOT.Char.GetFirstName], aki eleinte kevés ösztönös tehetséget mutatott a klasszikus tudományok iránt, végül mégis kiváló eredményeket érhet el."
+ learning_neutral_trait_match_bad_outcome:0 "Nagyon sokáig reménykedtem benne, hogy a megfelelő bátorítás és ösztönzés mellett [ROOT.Char.GetFirstName] képes lesz elsajátítani a klasszikus tudományok alapjait. Azonban minden erőfeszítés feleslegesnek bizonyult."
+
+
+
+ education_diplomacy_1_outcome_description:1 "Az udvarias és becsületes viselkedés meglehetősen nehezére esik, de legalább a hétköznapi etikett alapjait ismeri."
+ education_diplomacy_2_outcome_description:1 "A legtöbb méltóság udvarában csak kevesen lennének elégedettek az illemszabályokban való jártasságával, de legalább képes megfelelően viselkedni fontos emberek társaságában."
+ education_diplomacy_3_outcome_description:0 "Remekül érti a társasági viselkedés szabályait és ráadásul kifejezetten szórakoztató, barátságos természetű, így biztosak lehetünk benne, hogy biztonságosan képes lesz lavírozni az udvari élet zavaros vizein."
+ education_diplomacy_4_outcome_description:0 "Egy igazi szónok! Képes grófokat és királyokat egyaránt meggyőzni az igazáról. Amikor ő beszél, akkor az udvar minden tagja megigézve, hang nélkül hallgatja."
+
+ education_stewardship_1_outcome_description:0 "Talán szerencsésnek mondhatjuk, hogy végül megtanult számolni, mert sajnos az államigazgatás tudományának minden más vonatkozása túl bonyolultnak bizonyult számára."
+ education_stewardship_2_outcome_description:1 "Bár csak kevesen lennének lenyűgözve az ismereteivel a témában, de legalább jó alapokat szerzett arról, hogy hogyan kell az államot igazgatni és kialakult benne egy józan takarékosság."
+ education_stewardship_3_outcome_description:0 "Látszólag nagyon is jól érti az arany mozgásának csatornáit, és az emberek esendőségeit, így kifejezetten tehetségesen képes megoldásokat találni az ezekből származó problémákra."
+ education_stewardship_4_outcome_description:0 "Azzal nem éri be, hogy átlátja és megérti az arany mozgásának csatornáit valamint az emberek esendőségeit, de úgy tűnik, képes előre megjósolni, hogy mi fog következni. Ráadásuk a végén mindig neki van haszna az egészből."
+
+ education_intrigue_1_outcome_description:0 "A türelem és a meggondoltság hiányában kifejezetten nehezére esik a hosszú távú tervek kivitelezése. De legalább megpróbál előre gondolkozni."
+ education_intrigue_2_outcome_description:1 "Bár azt a néhány kisebb cselszövést, amit korábban végrehajtott, csak kevesen neveznék elegánsan összetettnek, ám bizonyos esetekben ez akár hasznos is lehet."
+ education_intrigue_3_outcome_description:0 "Pontosan tudja, hogyan érheti el azt, amit vágyik. Sőt, ami még fontosabb, azt is érti, hogy milyen politikai vonatkozásai lehetnek ezeknek a vágyaknak."
+ education_intrigue_4_outcome_description:0 "Az utóbbi időben azonban némi bizonytalanságra adott okot a teljesítménye. Bármilyen feladatot kapott, mindig valaki más végezte el helyette még azelőtt, hogy ő nekifogott volna, és a korábban annyira jellemző ártalmatlan kis hazudozásokat is befejezte. Talán mégsem annyira értelmes, mint az eredetileg gondolták sokan róla."
+
+ education_learning_1_outcome_description:0 "A klasszikus tudás megszerzésének vágya soha nem vert igazán gyökeret az elméjében, így mostanra a könyvek és tekercsek között eltöltött idő inkább jelent neki unalmas kötelezettséget, mint az öröm forrását."
+ education_learning_2_outcome_description:0 "Bár nem kifejezetten szorgalmas, legalább sikerült neki megjegyezni néhány jelentősebb klasszikus idézetet. Valószínűleg soha nem fog egyetlen jelentős tudományos munkát sem írni, de talán rá fogja venni magát, hogy néhányat elolvasson."
+ education_learning_3_outcome_description:0 "A klasszikus tudás lelkes rajongójaként már többször bizonyította, hogy gond nélkül képes akár összetett tudományos és spirituális kérdésekben is állást foglalni."
+ education_learning_4_outcome_description:0 "Filozófiai és teológiai ismeretei bámulatosak, így gyakran bocsátkozik komoly elméleti vitákba egykori tanáraival is. Fiatal kora ellenére gyakran hallani, hogy egészen elvont mégis hatásos idézetekkel igyekszik új ötleteit és téziseit alátámasztani."
+
+
+ ChildhoodPersonalityTrait_charming:0 "[GetTrait('charming').GetName( ROOT.Char )]"
+ ChildhoodPersonalityTrait_rowdy:0 "[GetTrait('rowdy').GetName( ROOT.Char )]"
+ ChildhoodPersonalityTrait_bossy:0 "[GetTrait('bossy').GetName( ROOT.Char )]"
+ ChildhoodPersonalityTrait_curious:0 "[GetTrait('curious').GetName( ROOT.Char )]"
+ ChildhoodPersonalityTrait_pensive:0 "[GetTrait('pensive').GetName( ROOT.Char )]"
+
+ #Druzsba fordítása 2020-2022

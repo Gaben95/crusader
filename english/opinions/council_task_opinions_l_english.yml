@@ -1,0 +1,26 @@
+﻿l_english:
+ chancellor_task_foreign_affairs_opinion:0 "Külügyek igazgatása"
+ chancellor_task_domestic_affairs_opinion:0 "Belügyek igazgatása"
+ chancellor_task_neighbor_decreased_opinion:0 "Diplomáciai ballépés"
+ chancellor_task_neighbor_increased_opinion:0 "Okos diplomácia"
+ chancellor_task_powerful_vassal_decreased_opinion:0 "Alkalmatlan kancellár"
+ chancellor_task_powerful_vassal_increased_opinion:0 "Okos diplomácia"
+ chancellor_bestow_royal_favor_opinion:0 "Uralkodói jóakarat"
+ marshal_task_increase_control_baron_decrease_opinion:0 "Tiszteletlen marsal"
+ marshal_task_increase_control_baron_increase_opinion:0 "Tiszteletteljes viselkedés"
+ court_chaplain_fabricated_claim_opinion:0 "Hamisított címkövetelés"
+ court_chaplain_fabricated_claim_on_vassal_opinion:0 "Hamisított címkövetelés egy hűbéressel szemben"
+ task_religious_relations_opinion:0 "Szakrális kapcsolatok"
+ bad_religious_relations_opinion:0 "Teológiai vita"
+ bonus_religious_relations_opinion:0 "Tiszteli a tanácsosomat"
+ court_chaplain_upsetting_claim_fabrication_opinion:0 "Aláásott hűbéresi kapcsolatok"
+ court_chaplain_vassal_claim_target_upset_modifier:0 "Felfedezett cím-hamisítás"
+
+ spouse_held_local_tourney_opinion:0 "Házastársi helyi tornár szervezett"
+ spouse_martial_display_of_force_opinion:0 "Erődemonstráció"
+
+ spouse_coerced_gift_opinion:0 "Kierőszakolt ajándék"
+
+ steward_convince_dejure_upset_modifier:0 "Súlyos diplomáciai hiba"
+
+  #Druzsba fordítása 2020-2022

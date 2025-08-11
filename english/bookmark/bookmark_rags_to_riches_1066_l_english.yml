@@ -1,0 +1,38 @@
+﻿l_english:
+ bm_1066_rags_to_riches:0 "Kuldosból királyfi"
+ bm_1066_rags_to_riches_desc:1 "Szerte Európában nemes családok viaskodnak a hatalom megszerzéséért. Rengeteg terület hovatartozása válik bizonytalaná, ahogy változik a hadiszerencse, miközben dinasztiák emelkednek fel vagy süllyednek a feledés homályába, ahogy tagjaik a politika zavaros vizein navigálnak.\n\n#bold A régi királyok ideje lejárt, miközben az újonnan érkezők mindent maguknak akarnak. Melyikük szeretnél lenni?#!"
+
+ # Murchad Briain, Duke of Munster, Ireland
+ bookmark_rags_to_riches_petty_king_murchad:0 "Murchad"
+ bookmark_rags_to_riches_petty_king_murchad_desc:0 "A XI. század elején Írország főkirályi címét többször is a Briain-ház valamelyik tagja viselte, ahogy az ír nemesség folyamatos harcban állt egymással és a skandináv telepesekkel a vitatott területek felett. Bár olyan férfiak leszármazottja, akiknek a sorsa volt a főkirályi cím, mégis keveset tudni Murchadról és rövid uralkodásáról Munster tartományai felett.\n\n#bold A segítségeddel talán újra a Briain-ház egy tagja ülhet egész Írország trónján!#!"
+
+ bookmark_rags_to_riches_petty_king_murchad_alt_brian:0 "$Brian$"
+ bookmark_rags_to_riches_petty_king_murchad_alt_bebinn:0 "$BE_binn$"
+
+ # Matilda di Canossa, Duchess of Tuscany, Italy
+ bookmark_rags_to_riches_duchess_matilda:0 "Matilda"
+ bookmark_rags_to_riches_duchess_matilda_desc:0 "Talán rátermettsége, talán szerencséje miatt, de a canossai Matilda sorsa volt, hogy egy napon óriási földeket örököljön Itália északi részén. Idővel erős és befolyásos uralkodó vált belőle, akit a császár az itáliai al-királynői cím mellett még helyettesének is megtett. Halála után még korokon keresztül emlékeztek rá áhitatosságáért és a gyakran emlegetett boszorkányság gyanúja miatt.\n\n#bold Képes vagy gondoskodni róla, hogy Matilda öröksége fennmaradjon és a Canossa-ház még sok generáción keresztül meghatározó tényező legyen Európában?#!"
+
+ # Yahya Dhunnunid, Emir (Duke) of Toldeo, Iberia
+ bookmark_rags_to_riches_emir_yahya:0 "Yahya"
+ bookmark_rags_to_riches_emir_yahya_desc:1 "Toledó királysága a XI. század végén jött létre, amikor VI. (Bátor) Alfonz elfoglalta a névadó várost. Yahya emír ekkor vesztette el hatalmát, és egyben a Dhunnuid család befolyása is ekkor szűnt meg a régióban, melyen generációkon keresztül uralkodtak.\n\n#bold Több megbízható szövetségest keresve és túljárva ellenségeid eszén, képes vagy szembeszállni az Ibériai-félsziget keresztény királyaival és megváltoztatni a Dhunnuid-ház történetét?#!"
+
+ bookmark_rags_to_riches_emir_yahya_alt_zahida:0 "$Zahida$"
+ bookmark_rags_to_riches_emir_yahya_alt_yahya2:0 "$Yahya$"
+
+ # Vratislav Premyslid, Duke of Bohemia, Czechia
+ bookmark_rags_to_riches_duke_vratislav:0 "Vratislav"
+ bookmark_rags_to_riches_duke_vratislav_desc:0 "A Přemysl-ház évszázadokon keresztül uralkodott Bohémia felett. Hatalmuk megtartásának alapja volt a szeniorátus trónöröklési rend, mely Vratislav herceget komoly konfliktusba fogja sodorni a fivéreivel.\n\n#bold Ahhoz hogy Bohémia királya lehessen, Vratislavnak okosan kell beosztani az erőforrásait és alaposan mérlegelnie kell, kik a barátai és kik az ellenségei. Készen állsz a feladatra?#!"
+
+ bookmark_rags_to_riches_duke_vratislav_alt_judita:0 "$Judita$"
+ bookmark_rags_to_riches_duke_vratislav_alt_ota:0 "$Ota$ $nick_the_handsome$"
+
+
+ # Robert 'The Fox' de Hauteville, Duke of Apulia, Sicily
+ bookmark_rags_to_riches_duke_robert:0 "Robert"
+ bookmark_rags_to_riches_duke_robert_desc:0 "Robert pályafutását tolvajként és egy útonálló banda vezéreként kezdte. A népes családból származó, kalandos életű fiúról senki sem gondolta, hogy egy napon kiváló hadvezér és államférfi lesz, aki hatalmas területeken fog uralkodni - most mégis itt van, és Itália déli részének befolyásos hercege, aki készen áll, hogy történelmet írjon és hála neki a Hauteville-ek még több mint száz évig fogják irányítani Szicíliát.\n\n#bold Ha képes vagy megszilárdítani hatalmadat, akkor akár Szicília királyi koronája is a Tiéd lehet!#!"
+
+ bookmark_rags_to_riches_duke_robert_alt_bohemond:0 "$Bohemond$"
+ bookmark_rags_to_riches_duke_robert_alt_roger:0 "$Roger$"
+
+ #Druzsba fordítása 2020-2022

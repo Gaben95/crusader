@@ -1,0 +1,296 @@
+﻿l_english:
+
+ COUNCIL_SAME_CHARACTER:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem vezetheti a saját tanácsát és lehet tanácsos is egyszerre."
+ COUNCIL_NOT_LIEGE:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! tanácsának csak akkor lehet [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! a tagja, ha közvetlen hűbérese neki."
+ COUNCIL_NOT_VALID_POSITION:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! tanácsában nem lehet $NAME$ tanácsos."
+ COUNCIL_NOT_VALID_CHARACTER:1 "[CHARACTER.GetShortUIName]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem lehet $NAME$."
+ COUNCIL_NOT_VALID_TASK:0 "Érvénytelen feladatot próbálsz kiosztani"
+ COUNCIL_POSITION_FILLED:1 "[CHARACTER.GetShortUIName]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! tanácsában már van egy $NAME$"
+ COUNCIL_CANT_TAKE_NO_POSITION:1 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem veheti át [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! feladatait a tanácsban, hiszen ő eleve nem egy tanácsos."
+ COUNCIL_CANT_SWAP_NO_POSITION:1 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem cserélhet helyet [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! karakterével a tanácsban, hiszen ő eleve nem is tanácsos."
+ COUNCIL_CANT_SWAP_EQUAL:0 "[TARGET_CHARACTER.GetShortUIName|U]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! és  [TARGET_CHARACTER_2.GetShortUIName]#high [TARGET_CHARACTER_2.Custom('HU_SHORT_TIER_ENDING')|L]#! nem cserélhetnek helyet a tanácsban, hiszen már ugyanaz a pozíciójuk."
+ COUNCIL_CANT_FIRE_NO_COUNCILLOR:1 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem tudja [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING_T')|L]#! eltávolítani a tanácsból, hiszen ő eleve nem is rendelkezik ezzel a pozícióval."
+ COUNCIL_NOT_LIEGE_TASK:1 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! csak akkor adhat ki feladatokat [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! számára, ha a hűbérura."
+ COUNCIL_CANT_TASK_COUNCILLOR:1 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem adhat ki feladatokat [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! számára, hiszen ő eleve nincs is benne a tanácsban."
+ COUNCIL_CANT_TAKE_TASK_COUNCIL_TYPE:0 "[CHARACTER.GetShortUIName]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! jelenlegi $ACTUAL_POS$ pozíciója a tanácsban, nem azonos a kívánt $TASK_NAME$ feladat elvégzéséhez szükséges $REQUIRED_POS$ pozícióval."
+ COUNCIL_CANT_TAKE_TASK_CHARACTER:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem felel meg a kívánt $TASK_NAME$ feladat elvégzéséhez szükséges elvárásoknak."
+ COUNCIL_CANT_CANCEL_TASK_COUNCILLOR:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem tudja visszavonni [TARGET_CHARACTER.GetShortUIName]#high [TARGET_CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! feladatát, mert nincs neki pozíciója a tanácsban."
+ COUNCIL_CANT_CANCEL_NO_RUNING:0 "[CHARACTER.GetShortUIName|U]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! nem dolgozik semmilyen feladaton."
+ START_COUNCIL_TASK_TITLE:0 "#T $TASK$#!"
+ COUNCILLOR_NO_CHARACTER_IN_POSITION:0 "Nincs $POSITION$"
+ START_COUNCIL_TASK_SEND_COUNTY:1 "Küldd [COUNCIL_TASK.GetPositionNamePossesive|l] karakterét [COUNTY.GetTitle.GetName][COUNTY.GetTitle.Custom('HU_TITLE_ENDING_ANAK')] területére, hogy ott a következő feladatot végezze: [COUNCIL_TASK_TYPE.GetName]"
+ START_COUNCIL_TASK_SEND_COURT:1 "Küldd [COUNCIL_TASK.GetPositionNamePossesive|l] karakterét [TARGET.GetShortUIName] udvarába, hogy ott a következő feladatot végezze: [COUNCIL_TASK_TYPE.GetName]"
+ START_COUNCIL_TASK_ABORTED:1 "\n@warning_icon!#X [COUNCIL_TASK.GetPositionNamePossesive|U] jelenlegi feladata ('[COUNCIL_TASK.GetTaskType.GetName]') félbe lesz hagyva.#!"
+ COUNCILLOR_TASK_ALREADY_IN_PROCESS:0 "A feladat elvégzése már folyamatban van"
+ COUNCILLOR_TIMEOUT_FIRE:1 "@warning_icon!#X Ezt a [Concept('councillor','tanácsost')|E] nem lehet eltávolítani [DATE.GetString]. előtt#!"
+ COUNCILLOR_TIMEOUT_REASSIGN:0 "@warning_icon!#X Ezt a [Concept('councillor','tanácsost')|E] nem lehet áthelyezni [DATE.GetString] előtt#!"
+ COUNCILLOR_ALREADY_CHANGED:1 "@warning_icon!#X Ezt a [Concept('councillor','tanácsost')|E] már eltávolítottad vagy kijelölted korábban#!"
+ COUNCILLOR_CAN_CHANGE_ONCE:0 "@warning_icon!#X Ha [CHARACTER.GetShortUIName]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING')|L]#! egyszer ki lett nevezve mint [COUNCIL_POSITION_TYPE.GetName|V], utána már nem lehet eltávolítani, hogy áthelyezni egy másik pozícióba#!"
+ COUNCILLOR_CLICK_TO_HIRE:1 "Egy megfelelő [ActiveCouncilTask.GetPositionName|El]\nkinevezéséhez kattint ide"
+ COUNCILLOR_BLANK_LIEGE:0 "A [Concept('liege','hűbérurad')|E] tanácsában\nnincs [ActiveCouncilTask.GetPositionName|E] jelenleg"
+ COUNCILLOR_MISSING_SPOUSE:0 "Nincs a feladatra alkalmas\n[Concept('available_spouse','elérhető házastársad')|E]"
+ COUNCILLOR_LIEGE_MISSING_SPOUSE:1 "[CouncilWindow.GetCharacter.GetShortUIName] udvarában nincs\na feladatra alkalmas\n[available_spouse|El]"
+ COUNCILLOR_WILL_BE_ASSIGNED:0 "Ez a [councillor|El] lesz kijelölve a pozícióra"
+
+ learn_on_the_job_modifier:0 "$learn_on_the_job_perk_name$"
+
+ councillor_coregent:0 "Társrégens"
+ councillor_coregent_possessive:0 "a társrégens"
+ councillor_chancellor:0 "Kancellár"
+ councillor_chancellor_possessive:0 "a kancellár"
+ councillor_steward:0 "Kincstárnok"
+ councillor_steward_possessive:0 "a kincstárnok"
+ councillor_marshal:0 "Marsal"
+ councillor_marshal_possessive:0 "a marsal"
+ councillor_spymaster:0 "Főpohárnok"
+ councillor_spymaster_possessive:0 "a főpohárnok"
+ councillor_court_chaplain:0 "Udvari pap"
+ councillor_court_chaplain_possessive:0 "az udvari pap"
+
+#Flavor localization for Court Chaplains, sorted by Religion.
+
+#Fallback
+ councillor_court_chaplain_theocrat_county:1 "Szufragán püspök"
+ councillor_court_chaplain_theocrat_county_possessive:1 "a szufragán püspök"
+ councillor_court_chaplain_theocrat_duchy:1 "Püspök"
+ councillor_court_chaplain_theocrat_duchy_possessive:1 "a püspök"
+ councillor_court_chaplain_theocrat_kingdom:1 "Érsek"
+ councillor_court_chaplain_theocrat_kingdom_possessive:1 "az érsek"
+ councillor_court_chaplain_theocrat_empire:0 "Pátriárka"
+ councillor_court_chaplain_theocrat_empire_female:0 "Matriarka"
+ councillor_court_chaplain_theocrat_empire_possessive:0 "a pátriárka"
+ councillor_court_chaplain_theocrat_empire_female_possessive:0 "a matriarka"
+
+#Christian
+ councillor_court_chaplain_christian_county:1 "Szufragán püspök"
+ councillor_court_chaplain_christian_county_possessive:1 "a szufragán püspök"
+ councillor_court_chaplain_christian_duchy:1 "Püspök"
+ councillor_court_chaplain_christian_duchy_possessive:1 "a püspök"
+ councillor_court_chaplain_christian_kingdom:1 "Érsek"
+ councillor_court_chaplain_christian_kingdom_possessive:1 "az érsek"
+ councillor_court_chaplain_christian_empire:0 "Pátriárka"
+ councillor_court_chaplain_christian_empire_female:0 "Matriarka"
+ councillor_court_chaplain_christian_empire_possessive:0 "a pátriárka"
+ councillor_court_chaplain_christian_empire_female_possessive:0 "a matriarka"
+
+ #Orthodox
+ councillor_court_chaplain_orthodox_county:1 "Szufragán püspök"
+ councillor_court_chaplain_orthodox_county_possessive:1 "a szufragán püspök"
+ councillor_court_chaplain_orthodox_duchy:1 "Püspök"
+ councillor_court_chaplain_orthodox_duchy_possessive:1 "a püspök"
+ councillor_court_chaplain_orthodox_kingdom:0 "Pátriárka"
+ councillor_court_chaplain_orthodox_kingdom_female:0 "Matriarka"
+ councillor_court_chaplain_orthodox_kingdom_possessive:0 "a pátriárka"
+ councillor_court_chaplain_orthodox_kingdom_female_possessive:0 "a matriarka"
+ councillor_court_chaplain_orthodox_empire:0 "Pátriárka"
+ councillor_court_chaplain_orthodox_empire_female:0 "Matriarka"
+ councillor_court_chaplain_orthodox_empire_possessive:0 "a pátriárka"
+ councillor_court_chaplain_orthodox_empire_female_possessive:0 "a matriarka"
+
+#Islam
+ councillor_court_chaplain_islam_county:0 "Udvari imám"
+ councillor_court_chaplain_islam_county_possessive:0 "az udvari imám"
+ councillor_court_chaplain_islam_duchy:0 "Mufti"
+ councillor_court_chaplain_islam_duchy_possessive:0 "a mufti"
+ councillor_court_chaplain_islam_kingdom:0 "Allamah"
+ councillor_court_chaplain_islam_kingdom_possessive:0 "az allamah"
+ councillor_court_chaplain_islam_empire:0 "Allamah"
+ councillor_court_chaplain_islam_empire_possessive:0 "az allamah"
+
+#Shia
+ councillor_court_chaplain_ismaili_county:0 "Qadi"
+ councillor_court_chaplain_ismaili_county_possessive:0 "a qadi"
+ councillor_court_chaplain_ismaili_kingdom:0 "Ajatollah"
+ councillor_court_chaplain_ismaili_kingdom_possessive:0 "az ajatollah"
+ councillor_court_chaplain_ismaili_empire:0 "Ajatollah"
+ councillor_court_chaplain_ismaili_empire_possessive:0 "az ajatollah"
+
+# Yazidi
+ councillor_court_chaplain_yazidi_county:0 "Peshimam"
+ councillor_court_chaplain_yazidi_county_possessive:0 "a peshimam"
+ councillor_court_chaplain_yazidi_duchy:0 "Pir"
+ councillor_court_chaplain_yazidi_duchy_possessive:0 "a pir"
+ councillor_court_chaplain_yazidi_kingdom:0 "Sejk"
+ councillor_court_chaplain_yazidi_kingdom_possessive:0 "a sejk"
+ councillor_court_chaplain_yazidi_empire:0 "Baba Sejk"
+ councillor_court_chaplain_yazidi_empire_possessive:0 "a baba sejk"
+
+# Bon (Upadhyaya/Upadhyayani) (Purohit) (Banchenpo)
+ councillor_court_chaplain_bon_religion_kingdom:0 "Banchenpo"
+ councillor_court_chaplain_bon_religion_kingdom_possessive:0 "a banchenpo"
+
+# Buddhism/Hinduism/Jainism (Upadhyaya/Upadhyayani) (Purohit) (Rajpurohit) (Marajpurohit)
+ councillor_court_chaplain_buddhism_religion_county:0 "Upadhyaya"
+ councillor_court_chaplain_buddhism_religion_county_female:0 "Upadhyayani"
+ councillor_court_chaplain_buddhism_religion_county_possessive:0 "az upadhyaya"
+ councillor_court_chaplain_buddhism_religion_county_female_possessive:0 "az upadhyayani"
+ councillor_court_chaplain_buddhism_religion_duchy:0 "Purohit"
+ councillor_court_chaplain_buddhism_religion_duchy_possessive:0 "a purohit"
+ councillor_court_chaplain_buddhism_religion_kingdom:0 "Rajpurohit"
+ councillor_court_chaplain_buddhism_religion_kingdom_possessive:0 "a rajpurohit"
+ councillor_court_chaplain_buddhism_religion_empire:0 "Marajpurohit"
+ councillor_court_chaplain_buddhism_religion_empire_possessive:0 "a marajpurohit"
+
+# Dualism (Didaskalos) (Ecclesiarch) (Patriarch/Matriarch)
+ councillor_court_chaplain_dualism_religion_county:0 "Didaskalos"
+ councillor_court_chaplain_dualism_religion_county_female:0 "Didaskalos"
+ councillor_court_chaplain_dualism_religion_county_possessive:0 "a didaskalos"
+ councillor_court_chaplain_dualism_religion_county_female_possessive:0 "a didaskalos"
+
+# Germanic (Godi) (Hofgodi) (Riksgodi) (Kjarrgodi)
+ councillor_court_chaplain_germanic_religion_county:0 "Godi"
+ councillor_court_chaplain_germanic_religion_county_female:0 "Gydja"
+ councillor_court_chaplain_germanic_religion_county_possessive:0 "a godi"
+ councillor_court_chaplain_germanic_religion_county_female_possessive:0 "a gydja"
+ councillor_court_chaplain_germanic_religion_duchy:0 "Hofgoði"
+ councillor_court_chaplain_germanic_religion_duchy_possessive:0 "a hofgoði"
+ councillor_court_chaplain_germanic_religion_kingdom:0 "Riksgoði"
+ councillor_court_chaplain_germanic_religion_kingdom_possessive:0 "a riksgoði"
+ councillor_court_chaplain_germanic_religion_empire:0 "Kjárrgoði"
+ councillor_court_chaplain_germanic_religion_empire_possessive:0 "a kjárrgoði"
+
+# Hellenism (Augur/Seeress) (Flamen/Vestal) (Pontifex) (Oracle/Sybil)
+ councillor_court_chaplain_hellenism_religion_county:0 "Flamen"
+ councillor_court_chaplain_hellenism_religion_county_female:0 "Veszta"
+ councillor_court_chaplain_hellenism_religion_county_possessive:0 "a flamen"
+ councillor_court_chaplain_hellenism_religion_county_female_possessive:0 "a veszta"
+ councillor_court_chaplain_hellenism_religion_duchy:0 "Pontifex"
+ councillor_court_chaplain_hellenism_religion_duchy_possessive:0 "a pontifex"
+ councillor_court_chaplain_hellenism_religion_kingdom:0 "Orákulum"
+ councillor_court_chaplain_hellenism_religion_kingdom_female:0 "Szibulla"
+ councillor_court_chaplain_hellenism_religion_kingdom_possessive:0 "az orákulum"
+ councillor_court_chaplain_hellenism_religion_kingdom_female_possessive:0 "a szibulla"
+
+# Judaism (Court Rabbi) (Kohen) (Rabban) (Nasi) (Gadol)
+ councillor_court_chaplain_judaism_religion_county:0 "Kohen"
+ councillor_court_chaplain_judaism_religion_county_possessive:0 "a kohen"
+ councillor_court_chaplain_judaism_religion_duchy:0 "Rabban"
+ councillor_court_chaplain_judaism_religion_duchy_possessive:0 "a rabban"
+ councillor_court_chaplain_judaism_religion_kingdom:0 "Nasi"
+ councillor_court_chaplain_judaism_religion_kingdom_possessive:0 "a nasi"
+ councillor_court_chaplain_judaism_religion_empire:0 "Gadol"
+ councillor_court_chaplain_judaism_religion_empire_possessive:0 "a gadol"
+
+# Magyarism (Court Shaman) (Táltos) (High Táltos) (Grand Táltos)
+ councillor_court_chaplain_magyarism_religion_county:0 "Táltos"
+ councillor_court_chaplain_magyarism_religion_county_possessive:0 "a táltos'"
+
+# Paganism (Court Shaman) (Shaman) (High Shaman)
+ councillor_court_chaplain_paganism_religion_county:0 "Udvari sámán"
+ councillor_court_chaplain_paganism_religion_county_possessive:0 "az udvari sámán"
+ councillor_court_chaplain_paganism_religion_duchy:1 "Sámán"
+ councillor_court_chaplain_paganism_religion_duchy_possessive:1 "az udvari sámán"
+ councillor_court_chaplain_paganism_religion_kingdom:1 "Fősámán"
+ councillor_court_chaplain_paganism_religion_kingdom_female:1 "$councillor_court_chaplain_paganism_religion_kingdom$"
+ councillor_court_chaplain_paganism_religion_kingdom_possessive:1 "a fősámán"
+ councillor_court_chaplain_paganism_religion_kingdom_female_possessive:1 "$councillor_court_chaplain_paganism_religion_kingdom_possessive$"
+
+# Baltic (Court Seer) (Vaidilė/Vaidilutė)
+ councillor_court_chaplain_baltic_religion_county:0 "Udvari jós"
+ councillor_court_chaplain_baltic_religion_county_female:0 "Udvari jósnő"
+ councillor_court_chaplain_baltic_religion_county_possessive:0 "az udvari jós"
+ councillor_court_chaplain_baltic_religion_county_female_possessive:0 "az udvari jósnő"
+ councillor_court_chaplain_baltic_religion_duchy:0 "Vaidilé"
+ councillor_court_chaplain_baltic_religion_duchy_female:0 "Vaidiluté"
+ councillor_court_chaplain_baltic_religion_duchy_possessive:0 "a vaidilé"
+ councillor_court_chaplain_baltic_religion_duchy_female_possessive:0 "a vaidiluté"
+
+# Slavic (Court Seer) (Zhrets/Zhritsa) (Volkhv/Vedunya) (Grand Diviner)
+ councillor_court_chaplain_slavic_religion_duchy:0 "Zhrets"
+ councillor_court_chaplain_slavic_religion_duchy_female:0 "Zhritsa"
+ councillor_court_chaplain_slavic_religion_duchy_possessive:0 "a zhrets"
+ councillor_court_chaplain_slavic_religion_duchy_female_possessive:0 "a zhritsa"
+ councillor_court_chaplain_slavic_religion_kingdom:0 "Volkhv"
+ councillor_court_chaplain_slavic_religion_kingdom_female:0 "Vedunya"
+ councillor_court_chaplain_slavic_religion_kingdom_possessive:0 "a volkhv"
+ councillor_court_chaplain_slavic_religion_kingdom_female_possessive:0 "a vedunya"
+
+# Finno-Ugric (Court Seer) (Noaidi) (High Noaidi) (Grand Diviner)
+ councillor_court_chaplain_finno_ugric_religion_duchy:0 "Noaidi"
+ councillor_court_chaplain_finno_ugric_religion_duchy_possessive:0 "a noaidi"
+
+# Taoism (Libationer)
+ councillor_court_chaplain_taoism_religion_county:0 "Udvari pap"
+ councillor_court_chaplain_taoism_religion_county_female:0 "Udvari papnő"
+ councillor_court_chaplain_taoism_religion_county_possessive:0 "az udvari pap"
+ councillor_court_chaplain_taoism_religion_county_female_possessive:0 "az udvari papnő"
+ councillor_court_chaplain_taoism_religion_duchy:0 "Libation"
+ councillor_court_chaplain_taoism_religion_duchy_possessive:0 "a libation"
+ councillor_court_chaplain_taoism_religion_kingdom:0 "Libation"
+ councillor_court_chaplain_taoism_religion_kingdom_possessive:0 "a libation"
+
+# Tengrism (Shaman)
+ councillor_court_chaplain_tengrism_religion_duchy:0 "sámán"
+ councillor_court_chaplain_tengrism_religion_duchy_possessive:0 "a sámán"
+ councillor_court_chaplain_tengrism_religion_kingdom:0 "fősámán"
+ councillor_court_chaplain_tengrism_religion_kingdom_possessive:0 "a fősámán"
+
+# West African (Shaman)
+ councillor_court_chaplain_west_african_religion_duchy:0 "Hogon"
+ councillor_court_chaplain_west_african_religion_duchy_possessive:0 "a hogon"
+
+# West African Bori (Shaman)
+ councillor_court_chaplain_west_african_bori_religion_duchy:0 "Adjingi"
+ councillor_court_chaplain_west_african_bori_religion_duchy_female:0 "Magadja"
+ councillor_court_chaplain_west_african_bori_religion_duchy_possessive:0 "az adjingi"
+ councillor_court_chaplain_west_african_bori_religion_duchy_female_possessive:0 "a magadja"
+
+# West African Roog (Shaman)
+ councillor_court_chaplain_west_african_roog_religion_duchy:0 "Saltigue"
+ councillor_court_chaplain_west_african_roog_religion_duchy_possessive:0 "a saltigue"
+
+# Zoroastrianism (Mobed)
+ councillor_court_chaplain_zoroastrianism_religion_county:0 "Herbad"
+ councillor_court_chaplain_zoroastrianism_religion_county_possessive:0 "a herbad"
+ councillor_court_chaplain_zoroastrianism_religion_duchy:0 "Mobed"
+ councillor_court_chaplain_zoroastrianism_religion_duchy_female:0 "Mobedyar"
+ councillor_court_chaplain_zoroastrianism_religion_duchy_possessive:0 "a mobed"
+ councillor_court_chaplain_zoroastrianism_religion_duchy_female_possessive:0 "a mobedyar"
+ councillor_court_chaplain_zoroastrianism_religion_kingdom:0 "Dastur"
+ councillor_court_chaplain_zoroastrianism_religion_kingdom_female:0 "Dastuyar"
+ councillor_court_chaplain_zoroastrianism_religion_kingdom_possessive:0 "a dastur"
+ councillor_court_chaplain_zoroastrianism_religion_kingdom_female_possessive:0 "a dastuyar"
+
+# Zunism (Court Seer) (Diviner) (Grand Diviner)
+ councillor_court_chaplain_zunism_religion_duchy:0 "Jós"
+ councillor_court_chaplain_zunism_religion_duchy_possessive:0 "a jós"
+ councillor_court_chaplain_zunism_religion_kingdom:0 "Jós"
+ councillor_court_chaplain_zunism_religion_kingdom_possessive:0 "a jós"
+
+#Flavor localizaton for Spouse Councilor, sorted by Cultures/Governments.
+ councillor_spouse:0 "Házastárs"
+ councillor_spouse_prince_consort:0 "Herceg"
+ councillor_spouse_husband:0 "Férj"
+ councillor_spouse_empress:0 "Császárné"
+ councillor_spouse_queen:0 "Királyné"
+ councillor_spouse_duchess:0 "Hercegné"
+ councillor_spouse_countess:0 "Grófné"
+ councillor_spouse_baroness:0 "Báróné"
+
+ councillor_spouse_emperor:0 "Császár"
+ councillor_spouse_king:0 "Király"
+ councillor_spouse_duke:0 "Herceg"
+ councillor_spouse_count:0 "Gróf"
+ councillor_spouse_baron:0 "Báró"
+
+ councillor_spouse_possessive:0 "a házastárs"
+ councillor_spouse_prince_consort_possessive:0 "a herceg"
+ councillor_spouse_husband_possessive:0 "a férj"
+ councillor_spouse_empress_possessive:0 "a császárné"
+ councillor_spouse_queen_possessive:0 "a királyné"
+ councillor_spouse_duchess_possessive:0 "a hercegné"
+ councillor_spouse_countess_possessive:0 "a grófné"
+ councillor_spouse_baroness_possessive:0 "a báróné"
+
+ councillor_spouse_emperor_possessive:0 "a császár"
+ councillor_spouse_king_possessive:0 "a király"
+ councillor_spouse_duke_possessive:0 "a herceg"
+ councillor_spouse_count_possessive:0 "a gróf"
+ councillor_spouse_baron_possessive:0 "a báró"
+
+ councillor_leaving_court_message_title:0 "Tanácsos elhagyta az udvart"
+ councillor_leaving_court_marriage_notification:0 "[council_task.GetPositionNamePossesive|U], [councillor.GetShortUINameNoTooltip|U]#high [councillor.Custom(HU_SHORT_TIER_ENDING)|L]#!, lemondott a pozíciójáról a tanácsodban, mert egy házasságot kötött egy földet birtokló karakterrel."
+ councillor_leaving_court_landed_notification:0 "[council_task.GetPositionNamePossesive|U], [councillor.GetShortUINameNoTooltip|U]#high [councillor.Custom(HU_SHORT_TIER_ENDING)|L]#!, lemondott a pozíciójáról a tanácsodban, mert megörökölt egy nemesi címet."
+ councillor_leaving_court_generic_fallback_notification:0 "[council_task.GetPositionNamePossesive|U], [councillor.GetShortUINameNoTooltip|U]#high [councillor.Custom(HU_SHORT_TIER_ENDING)|L]#!, lemondott a pozíciójáról a tanácsodban."
+
+ #Druzsba fordítása 2020-2022

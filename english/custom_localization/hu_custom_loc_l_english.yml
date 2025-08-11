@@ -1,0 +1,38 @@
+﻿l_english:
+
+ #LocalAnimalArticle #Druzsba
+ animal_hart_article:0 "a szarvasbika"
+ animal_stag_article:0 "a szarvasbika"
+ animal_boar_article:0 "a vadkan"
+ animal_wolf_article:0 "a farkas"
+ animal_fox_article:0 "a róka"
+ animal_hare_article:0 "a nyúl"
+ animal_lion_article:0 "az oroszlán"
+ animal_tiger_article:0 "a tigris"
+ animal_bear_article:0 "a medve"
+ animal_unicorn_article:0 "az egyszarvú"
+ animal_dragon_article:0 "a sárkány"
+ animal_lynx_article:0 "a hiúz"
+
+  CustomLoc_HU_TEST:0 "TEST"
+  CustomLoc_HU_:0 ""
+  CustomLoc_HU_i:0 "i"
+  CustomLoc_HU_ig:0 "ig"
+
+  ########HU_TIER_ENDING########
+
+  CustomLoc_HU_e:0 "e"
+  CustomLoc_HU_a:0 "a"
+  CustomLoc_HU_je:0 "je"
+  CustomLoc_HU_ja:0 "ja"
+  CustomLoc_HU_jje:0 "-je"
+  CustomLoc_HU_ee:0 "e-je"
+
+  ########MISC########
+
+  CustomLoc_HU_allam:0 "állam"
+  CustomLoc_HU_huberes_allam:0 "hűbéres-állam"
+  CustomLoc_HU_religion_A:0 "a"
+  CustomLoc_HU_religion_Az:0 "az"
+
+ #Druzsba fordítása 2020-2022

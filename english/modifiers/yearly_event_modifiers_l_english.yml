@@ -1,0 +1,50 @@
+﻿l_english:
+ yearly_0001_improved_diplomacy:0 "Etikett órákat vesz"
+ yearly_0001_improved_martial:0 "Stratégiai órákat vesz"
+ yearly_0001_improved_stewardship:0 "Gazdasági órákat vesz"
+ yearly_0001_improved_intrigue:0 "Cselszövés órákat vesz"
+ yearly_0001_improved_learning:0 "Teológiai órákat vesz"
+ yearly_0003_protected_by_liege:0 "Megvédi a hűbérura"
+ yearly_0003_protected_by_liege_desc:0 "Ezt a karaktert a hűbérura tudatosan védi a kémektől és az összeesküvésektől."
+ vassal_distrust_modifier:0 "Bizalmatlan hűbéresek"
+ vassal_distrust_modifier_desc:1 "Ez a hűbérúr egyértelművé tette, hogy egyáltalán nincs bizadalma a hűbéresei szolgálatában.\nA [laws|El] megváltoztatása #N +10%#!-kal költségesebb."
+ protected_vassals_honor_modifier:0 "Megvédte egy hűbéres becsületét"
+ protected_vassals_honor_modifier_desc:0 "Ez a hűbérúr kiállt egy hűbérese mellett és megvédte a becsületét, amikor annak igazán szüksége van rá."
+ liege_looking_away_modifier:0 "Elnéző hűbérúr"
+ liege_looking_away_modifier_desc:0 "Ennek a karakternek a hűbérura tudatosan elnéz mindent, kivéve a nagyon komoly törvénysértéseket."
+ yearly_benevolent_forgiveness_modifier:0 "Jótékony cselekedet"
+ yearly_benevolent_forgiveness_modifier_desc:1 "Ez a karakter jót tett az egyik hűbéresének, és azt akarja, hogy erre mindenki emlékezzék.\nA [laws|El] megváltoztatása #P -10%#!-kal olcsóbb."
+ yearly_close_watch_modifier:0 "Szigorú felügyelet"
+ yearly_close_watch_modifier_desc:1 "Ezt a karaktert valaki szigorú felügyelet alatt tartja.\nNem hozhat létre és nem csatlakozhat [Concept('factions','pártokhoz')|E]."
+ yearly_improved_impressions_modifier:0 "Jobb benyomások"
+ yearly_improved_impressions_modifier_desc:0 "Ez a karakter nagyon figyel arra, hogy jó első benyomást tegyen az emberekre."
+ yearly_pious_liege_modifier:0 "Áhitatos hűbérúr"
+ yearly_pious_liege_modifier_desc:0 "A vallásos hűbéresek biztosak lehetnek benne, hogy a hűbéruruk a vallásuk tanításainak megfelelően fog uralkodni mindig."
+ yearly_befriending_fellow_vassals_modifier:0 "Összebarátkozott más hűbéresekkel"
+ yearly_befriending_fellow_vassals_modifier_desc:0 "Ez a karakter nagy hangsúlyt fektet arra, hogy jó kapcsolatot építsen ki a hűbérura többi hűbéresével."
+
+ yearly_reduced_theocracy_tax_modifier:0 "Csökkentett teokratikus adók"
+ yearly_reduced_theocracy_levies_modifier:0 "Ima a békéért"
+
+ yearly_0011_friends_in_high_places:0 "Befolyásos barátok"
+ yearly_0011_friends_in_high_places_desc:0 "Ez a karakter szerzett magának néhány meglehetősen befolyásos barátot..."
+
+ cagots_separated_modifier:0 "Kagó secernátus"
+ cagots_separated_modifier_desc:1 "A helyi kagók csak a saját, kijelölt területeiken mozoghatnak, elkülönítve a normális emberektől."
+
+ cagots_left_in_peace_modifier:0 "Békén hagyott kagók"
+ cagots_left_in_peace_modifier_desc:0 "A lakosság nagyobbik része, jobban örülne, ha valami történne a kagókkal..."
+
+ lunatic_accepting_of_others_modifier:0 "Túlműködő képzelet"
+ lunatic_accepting_of_others_modifier_desc:0 "Ez a karakter egy olyan világról álmodik, ahol mindenki békességben él."
+
+ all_work_no_play_persian_modifier:0 "Csak munka, semmi játék"
+
+ poisonous_plants:0 "Mérgező növényeket termeszt"
+ poisonous_plants_desc:0 "Ez a karakter rengetegféle növényt termeszt, néhányuk mérgező is lehet..."
+ impressive_flowers:0 "Lenyűgöző virágokat termeszt"
+ impressive_flowers_desc:0 "Ez a karakter rengetegféle színes, lenyűgöző virágot termeszt."
+ useful_herbs:0 "Gyógynövényeket termeszt"
+ useful_herbs_desc:0 "Ez a karakter rengetegféle gyógynövényt termeszt. Később még jó hasznát veheti nekik."
+
+ #Druzsba fordítása 2020-2022

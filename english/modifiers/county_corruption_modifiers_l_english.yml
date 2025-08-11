@@ -1,0 +1,32 @@
+﻿l_english:
+ county_corruption_inefficient_tax_collection_modifier:0 "Inkompetens adószedés"
+ county_corruption_inefficient_tax_collection_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban egyre kevésbé lehet beszedni az adókat"
+ county_corruption_deserting_levies_modifier:0 "Dezertáló katonák"
+ county_corruption_deserting_levies_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban rengeteg katona dezertál sikeresen a seregből"
+ county_corruption_smuggling_ring_modifier:0 "Csempészhálózat"
+ county_corruption_smuggling_ring_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban a csempészek szabadon garázdálkodnak"
+ county_corruption_bandits_rampant_modifier:0 "Féktelenül garázdálkodó banditák"
+ county_corruption_bandits_rampant_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban szabadon garázdálkodnak a banditák"
+ county_corruption_inefficient_census_modifier:0 "Hibás népszámlálás"
+ county_corruption_inefficient_census_modifier_desc:1 "A grófság urának fogalma sincs róla, hogy hány ember él itt"
+ county_corruption_lack_of_sheriffs_modifier:0 "Nincs elég rendfenntartó"
+ county_corruption_lack_of_sheriffs_modifier_desc:0 "[county_corruption|E]\nNincs elég rendfenntartó ebben a grófságban"
+ county_corruption_lack_of_courts_modifier:0 "Bizalmatlanság a bíróságokkal szemben"
+ county_corruption_lack_of_courts_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban nincs elég bíróság, hogy a parasztok ügyeiben ítélkezzenek"
+ county_corruption_thieves_guild_modifier:0 "Tolvajcéh"
+ county_corruption_thieves_guild_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban egy tolvajcéh szabadon tevékenykedik"
+ county_corruption_unsafe_highways_modifier:0 "Veszélyes utak"
+ county_corruption_unsafe_highways_modifier_desc:0 "[county_corruption|E]\nEbben a grófságban az utak még annyira sem biztonságosak, mint egy erdőben csatangolni éjszaka"
+ county_corruption_uncooperative_guilds_modifier:0 "Ellenséges céhek"
+ county_corruption_uncooperative_guilds_modifier_desc:1 "[county_corruption|E]\nA helyi céhek nem szívesen engedelmeskednek a grófság urának"
+ county_corruption_lackluster_administration_modifier:0 "Hiányos igazgatás"
+ county_corruption_lackluster_administration_modifier_desc:1 "[county_corruption|E]\nEnnek a grófságnak az ura már nem képes finanszírozni a megfelelő igazgatást itt!"
+
+ gain_county_corruption.message.low_control:0 "Alacsony fennhatóság"
+ gain_county_corruption.message.deficit:0 "Adósságban"
+ gain_county_corruption.message.county_corruption:0 "Züllöttség"
+ gain_county_corruption.message.desc:0 "[county_corruption|E]:\n$EFFECT$"
+ remove_county_corruption.message.marshal_removal:1 "Erősödő fennhatóság"
+ #remove_county_corruption.message:0 "" Delete This
+
+  #Druzsba fordítása 2020-2022

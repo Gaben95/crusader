@@ -1,0 +1,12 @@
+﻿l_english:
+ disinherited_opinion:0 "Kitagadott"
+ disinherited_house_member_opinion:0 "Kitagadta a [house|El] egyik tagját"
+ restored_inheritance_opinion:0 "Helyreállított örökösödés"
+ restored_house_member_inheritance_opinion:0 "Helyreállította a [house|El] egyik tagjának az örökösödését"
+ denounced_opinion:0 "Kitaszított"
+ denounced_house_member_opinion:0 "Kitaszította a [dynasty|El] egyik tagját"
+ denounced_trait_crime:1 "A dinasztia [Concept('dynast','feje')|E] kitaszította"
+ forgave_denounced_opinion:0 "Egykor ki volt taszítva"
+ forgave_house_member_opinion:0 "Megbocsátott a ház egy tagjának"
+
+ #Druzsba fordítása 2020-2022

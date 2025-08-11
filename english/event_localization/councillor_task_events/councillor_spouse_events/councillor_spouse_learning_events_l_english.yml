@@ -1,0 +1,87 @@
+﻿l_english:
+ #Different religion/culture notifications
+ councillor_spouse_learning.1001.religion.t:1 "Házastárs közbenjár egy [councillor.GetFaith.GetAdjectiveNoTooltip|l] hűbéresnél"
+ councillor_spouse_learning.1001.culture.t:1 "Házastárs közbenjár egy [councillor.GetCulture.GetNameNoTooltip|l] hűbéresnél"
+
+ councillor_spouse_learning.1002.religion.t:1 "Házastárs közbenjár [councillor.GetFaith.GetAdjectiveNoTooltip|l] [councillor.Custom2('RelationToMeShort' , SCOPE.sC('opinion_house_member'))] érdekében"
+ councillor_spouse_learning.1002.culture.t:1 "Házastárs közbenjár [councillor.GetCulture.GetNameNoTooltip|l] [councillor.Custom2('RelationToMeShort' , SCOPE.sC('opinion_house_member'))] érdekében"
+
+ #Same religion/culture notifications
+ councillor_spouse_learning.1003.religion.desc:1 "Házastárs közbenjár [councillor.GetFaith.GetAdjectiveNoTooltip|l] alattvalóknál"
+ councillor_spouse_learning.1003.culture.desc:1 "Házastárs közbenjár [councillor.GetCulture.GetNameNoTooltip|l] alattvalóknál"
+ councillor_spouse_learning.1301.t:1 "Házastárs — Hatással van a hittérítésre"
+ councillor_spouse_learning.1302.t:1 "Házastárs — Hatással van a betelepítésre"
+ councillor_spouse_learning.1303.desc:0 "Házastárs teológusok patrónusa"
+
+ #General learning notifications
+ councillor_spouse_learning.1601.desc:1 "Házastárs támogatja a tanulmányaidat"
+ councillor_spouse_learning.1602.t:1 "A [tutored_child.GetDaughterSon] szépen fejlődik a házastársam tanításai miatt"
+ councillor_spouse_learning.1603.root_guardian.t:0 "Növendékre jó hatással vannak a házastárs tanításai"
+ councillor_spouse_learning.1603.spouse_guardian.t:0 "Házastársa növendékére jó hatással vannak annak tanításai"
+ councillor_spouse_learning.1603.other_guardian.t:0 "Házastárs tanításai jó hatással vannak egy növendékre az udvarban"
+
+ add_patronage_spouse_education_points_effect.t:0 "Gyermek szépen fejlődik a házastárs tanításai miatt"
+ add_patronage_spouse_education_points_effect.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('patronage_student'))|U], [patronage_student.GetTitledFirstName][patronage_student.Custom('HU_SHORT_TIER_ENDING')|L] [Concept('education','neveltetése')|E] várhatóan eredményesebb lesz [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] tanításai miatt."
+ add_patronage_spouse_education_points_child_effect.desc:0 "A [patronage_student.Custom('GetDaughterSon')], [patronage_student.GetTitledFirstName][patronage_student.Custom('HU_SHORT_TIER_ENDING')|L] [Concept('education','neveltetése')|E] várhatóan eredményesebb lesz [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] tanításai miatt."
+
+ #Events
+ councillor_spouse_learning.2601.t:1 "Házastárs — További tanulmányok"
+ councillor_spouse_learning.2601.not_scholarly.desc:0 " — Igazán nem ártana néha kezedbe venni egy-egy könyvet — mondja nekem gyakran a sokat olvasott [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L]. Még azt is felajánlotta, hogy segít, ha nem tudok dönteni, hogy mivel kezdjek."
+ councillor_spouse_learning.2601.scholarly.desc:0 "Minden alkalommal, amikor [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] egy könyv fölé görnyedve talál rám, szemmel láthatóan izgatott lesz.\n\n — Esetleg segíthetek egy keveset a tanulmányaidban? Megoszthatod velem a gondolataidat, vagy adhatok néhány új könyvet. Nemrégiben szereztem egy új kötetet, mely [ROOT.Char.Custom('education_conversation_subject')] témakörét dolgozza fe!"
+ councillor_spouse_learning.2601.a:0 "Igen, hálás lennék, ha segítenél."
+ councillor_spouse_learning.2601.b:0 "[tutoring_student_1.GetTitledFirstNameNoTooltip][tutoring_student_1.Custom('HU_SHORT_TIER_ENDING')] számára fontosabb, hogy segíts neki."
+ councillor_spouse_learning.2601.c:0 "Jobb lenne, ha [tutoring_student_2.GetTitledFirstNameNoTooltip][tutoring_student_2.Custom('HU_SHORT_TIER_ENDING')] tanulmányait támogatnád."
+ councillor_spouse_learning.2601.d:0 "Inkább a saját tanulmányaidra koncentrálj."
+ councillor_spouse_learning_2601_tutoring_effect.critical_success:0 "[THIS.Char.GetTitledFirstNameOrMeNoTooltip|U] ismeretei jelentősen bővülnek a korábban kiválasztott [THIS.Char.Custom('education_focus')] témakörében"
+ councillor_spouse_learning_2601_tutoring_effect.success:0 "[THIS.Char.GetTitledFirstNameOrMeNoTooltip|U] ismeretei bővülnek a korábban kiválasztott [THIS.Char.Custom('education_focus')] témakörében"
+
+
+ councillor_spouse_learning.2001.faith.t:1 "Házastárs — [councillor.GetFaith.GetAdjectiveNoTooltip|l] szakadárok"
+ councillor_spouse_learning.2001.culture.t:1 "Házastárs — [councillor.GetCulture.GetNameNoTooltip|l] szakadárok"
+ councillor_spouse_learning.2001.start.desc:0 "[faction_leader.GetTitledFirstName][faction_leader.Custom('HU_SHORT_TIER_ENDING')|L] és"
+ councillor_spouse_learning.2001.faith.desc:0 "[councillor.GetFaith.GetAdjectiveNoTooltip|l]"
+ councillor_spouse_learning.2001.culture.desc:0 "[councillor.GetCulture.GetNameNoTooltip|l]"
+ councillor_spouse_learning.2001.middle.desc:0 "társai, az átkozott [different_culture_or_faith_faction.GetName] tagjai egy pillanatra sem hagynak nekem nyugtot!"
+ councillor_spouse_learning.2001.independence_faction.desc:0 "Ahelyett, hogy hűséges alattvalóim lennének, tudom, hogy a hátam mögött szövetkeznek ellenem."
+ councillor_spouse_learning.2001.liberty_faction.desc:0 "Megállás nélkül azon mesterkednek, hogy aláássák a tekintélyemet."
+ councillor_spouse_learning.2001.claimant_faction.desc:0 "Azok a becstelen tolvajok olyan földekre vágynak, melyek jog szerint engem illetnek."
+ councillor_spouse_learning.2001.end.desc:0 "\n\nSzerencsére [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))] [councillor.GetTitledFirstName] "egyikük" Fortunately, as "one of their own", my [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))] [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] "egy közülük" így képes hatást gyakorolni rájuk. Felajánlotta, hogy közbenjár az érdekemben és szeretné tudni, hogy mi legyen a következő lépés."
+ councillor_spouse_learning.2001.a.faith:0 "Békéltesd a párt [councillor.GetFaith.GetAdjectiveNoTooltip|l] tagjait."
+ councillor_spouse_learning.2001.a.culture:0 "Békéltesd a párt [councillor.GetCulture.GetNameNoTooltip|l] tagjait."
+ councillor_spouse_learning.2001.a.faction_members_faith:0 "Az átkozott [different_culture_or_faith_faction.GetName] minden [councillor.GetFaith.GetAdjective|l] tagja "
+ councillor_spouse_learning.2001.a.faction_members_culture:0 "Az átkozott [different_culture_or_faith_faction.GetName] minden [councillor.GetCulture.GetName|l] tagja "
+ councillor_spouse_learning.2001.b:0 "Érd el, hogy [faction_member_1.GetTitledFirstNameNoTooltip][councillor.Custom('HU_SHORT_TIER_ENDING')] elhagyja a pártot."
+ councillor_spouse_learning.2001.c:0 "Érd el, hogy [faction_member_2.GetTitledFirstNameNoTooltip][councillor.Custom('HU_SHORT_TIER_ENDING')] maradjon hűséges hozzám."
+
+ councillor_spouse_learning.2301.t:1 "Házastárs — Egy magasabb hatalom"
+ councillor_spouse_learning.2301.desc:0 "[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('councillor'))|U], [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] jól ismert tagja vallásunk közösségének. A tény, hogy rendszeresen támogatja [councillor.GetFaith.GetAdjectiveNoTooltip|l] tudósok és szerzetesrendek munkáját valamint új [councillor.GetFaith.HouseOfWorshipPlural] építétését, még maga a jámbor [religious_head.GetTitledFirstName][religious_head.Custom('HU_SHORT_TIER_ENDING')|L] figyelmét is felkeltette.\n\nA [religious_head.GetTitleAsNameNoTooltip] elnyert jóindulatából rengeteg előny származhat. [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))|U] felajánlotta, hogy közbenjár nála lép vele az érdekemben."
+ councillor_spouse_learning.2301.a:0 "Be tudnál mutatni neki?"
+ councillor_spouse_learning.2301.a.success:0 "A [religious_head.GetTitledFirstName][religious_head.Custom('HU_SHORT_TIER_ENDING')|L] a barátom lett."
+ councillor_spouse_learning.2301.b:0 "Mit kérhetnénk tőle cserébe mindezért?"
+ councillor_spouse_learning.2301.c:0 "Itt a lehetőség, hogy újra a szent közösség része legyek!"
+ councillor_spouse_learning.2301.d:0 "Tudja meg, hogy minden, amit teszünk, azt [councillor.GetFaith.HighGodName] érdekében tesszük."
+
+ councillor_spouse_learning.2602.t:1 "Házastárs — Szélesedő látómező"
+ councillor_spouse_learning.2602.not_root.desc:0 "Bár [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('student'))], [student.GetTitledFirstName][student.Custom('HU_SHORT_TIER_ENDING')|L] már elsajátított egy s mást [student.Custom('highest_skill_noun')] művészetéből, [councillor.GetTitledFirstName][councillor.Custom('HU_SHORT_TIER_ENDING')|L] mégis úgy véli, hogy itt az ideje, hogy szélesítse látómezejét.\n\n — Be tudnék szerezni néhány új kötetet, kaphatna néhány komolyabb feladatot és én magam is taníthatnám egy keveset. Mit gondolsz, mi lenne [student.GetFirstNameNoTooltip] számára a leghasznosabb?"
+ councillor_spouse_learning.2602.root.desc:0 " — Bár megtanultál már egy s mást [student.Custom('highest_skill_noun')] művészetéből, [student.GetPrimaryTitle.GetNameNoTierNoTooltip] [Select_CString(student.IsFemale, 'úrnőjének','urának')] fontos, hogy alapos és szerteágazó ismeretei legyenek — mondja [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('councillor'))] [ROOT.Char.Custom2('QuirkPPPosOrNeg', SCOPE.sC('councillor'))].\n\n — Be tudnék szerezni néhány új kötetet, kaphatnál néhány komolyabb feladatot és én magam is taníthatnálak egy keveset. Mi érdekel a legjobban?"
+ councillor_spouse_learning.2602.a:0 "A diplomácia tudománya."
+ councillor_spouse_learning.2602.b:0 "A hadviselés művészete."
+ councillor_spouse_learning.2602.c:0 "Az államigazgatás törvényei."
+ councillor_spouse_learning.2602.d:0 "A kémhálózatok irányítása."
+ councillor_spouse_learning.2602.e:0 "A teológia."
+
+ councillor_spouse_learning.1304.desc:0 "Házastárs [religious_vassal.GetTitledFirstNameNoTooltip][student.Custom('HU_SHORT_TIER_ENDING')] támogatója"
+ councillor_spouse_learning.1305.desc:0 "A [religious_head.GetTitleAsNameNoTooltip] nagyra értékeli a házastársad áhitatosságát"
+
+
+
+ councillor_spouse_learning.2603.t:1 "A hitvesem — Készen a feladatra"
+ councillor_spouse_learning.2603.desc:0 "Néhány tanácsosom úgy véli, hogy a pozíciójuk garantált pusztán a származásuk és befolyásuk miatt — oh, hogy mennyire tévednek! Elvárom tőlük, hogy jól végezzék a dolgukat, ám gyakran csalódást okoznak.\n\nEgy hosszú nap végén miután [councillor.GetFirstName] végighallgatta panaszaimat róluk, így szól hozzám. — Hadd segítsek, kedves [ROOT.Char.GetWifeHusband]em. Néhány lecke és tanács jót fog tenni nekik."
+ councillor_spouse_learning.2603.a:0 "[chancellor.GetFirstNameNoTooltip] [chancellor.GetCouncilTitle|l] tanulhatna tőled."
+ councillor_spouse_learning.2603.b:0 "[marshal.GetFirstNameNoTooltip] [marshal.GetCouncilTitle|l] számára hasznos lenne a segítséged."
+ councillor_spouse_learning.2603.c:0 "[steward.GetFirstNameNoTooltip] [steward.GetCouncilTitle|l] vehetne néhány órát tőled."
+ councillor_spouse_learning.2603.d:0 "Lennének tanácsaid [spymaster.GetFirstNameNoTooltip] [spymaster.GetCouncilTitle|l] számára?"
+ councillor_spouse_learning.2603.e:0 "[court_chaplain.GetFirstNameNoTooltip] [court_chaplain.GetCouncilTitle|l] valóban a segítségedre szorul."
+ councillor_spouse_learning.2603.f:0 "Maradj inkább itt velem..."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,72 @@
+﻿l_english:
+
+ diplomacy_lifestyle_rank_up_indication:1 "Lehetséges, hogy szerzek egy új [Concept('perk','készséget')|E] a [Concept('diplomacy_lifestyle','diplomácia-életstílusban')|E]"
+
+ ###################
+ # Standard Events #
+ ###################
+
+ #Social Manipulation (Put a vassal in their place by manipulating them), by Mathilda Bjarnehed
+ diplomacy_generic.0012.t:0 "Társasági csapda"
+ diplomacy_generic.0012.start.desc:0 "Amikor először megtörtént, nem is foglalkoztam a dologgal többet pár pillanatnál, de azóta [disobedient_subject.Custom2('MyCharacterIntroduction', ROOT.Char)] csak még pimaszabb lett. Tiszteletlen viselkedését már"
+ diplomacy_generic.0012.council.desc:0 "a tanács többi tagja is észrevette."
+ diplomacy_generic.0012.vassal.desc:0 "a többi hűbéres is észrevette."
+ diplomacy_generic.0012.end.desc:0 "\n\nPróbára teszi a türelmemet és figyel, hogy meddig hagyom magam. A többiek is hamarosan ezt fogják tenni — hacsak nem a saját fegyverét fordítom ellene..."
+ diplomacy_generic.0012.a:0 "Figyelmen kívül fogom hagyni és ellesem az ötleteit."
+ make_invisible_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] szerény, letargikus vagy nem becsvágyó"
+ diplomacy_generic.0012.b:0 "Ha kigúnyolom [disobedient_subject.Custom('PointOfRidicule')] miatt, majd elhallgat."
+ ridicule_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] gyakran érzi magát feszélyezve és fontos neki, hogy mások mit gondolnak róla"
+ diplomacy_generic.0012.c:0 "Ha 'elfelejtem' meghívni minden fontos eseményre, akkor majd kétségbe esik."
+ withhold_information_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] gyenge akaratú és magának való"
+ diplomacy_generic.0012.d:0 "Olyan feladatokat fog kapni, amiket lehetetlenség elvégezni."
+ impossible_task_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] mindent meg fog tenni, hogy mégis elvégezze a feladatokat"
+ diplomacy_generic.0012.e:0 "Mindenért őt fogom hibáztatni."
+ shame_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] kötelességtudó, vagy legalábbis azt szeretné, ha ezt gondolnák róla"
+ diplomacy_generic.0012.f:0 "Pár megjegyzés, melynek tárgya [disobedient_subject.Custom('ObjectifiedFeature')], biztosan helyre teszi."
+ objectification_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] gyakran kapott megjegyzéseket a külsejével kapcsolatban korábban"
+ diplomacy_generic.0012.g:0 "Egy 'kétértelmű' fenyegetés majd leállítja."
+ threat_option.tt:2 "Azt feltételezed, hogy [disobedient_subject.GetFirstName] alapvetően gyáva és bármit megtesz, hogy elkerülje a konfliktust"
+ diplomacy_generic.0012.h:0 " — Hogy mered megkérdőjelezni egy #EMP [ROOT.Char.GetTitleAsNameNoTooltip]#! akaratát!?""
+ diplomacy_generic.0012.tt:0 "Nem túl diplomatikus, de ettől függetlenül még hatékony..."
+
+ diplomacy_generic.0012.good_outcome.desc:1 "[disobedient_subject.GetTitledFirstNameNoTooltip][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] belesétál a csapdába"
+ diplomacy_generic.0012.bad_outcome.desc:0 "Nem sikerül túljárni [disobedient_subject.GetTitledFirstNameNoTooltip][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] eszén"
+ diplomacy_generic.0012.terrible_outcome.desc:1 "[disobedient_subject.GetTitledFirstNameNoTooltip][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] túljár az eszeden"
+ diplomacy_generic.0012.failure.desc:1 "Nem sikerült túljárni [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] eszén"
+
+ diplomacy_generic.0013.t:0 "A zsinóron rángatott báb"
+ diplomacy_generic.0013.make_invisible.desc:0 "Úgy tűnik, [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('suppressor'))], [suppressor.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] teljesen elvesztette az érdeklődését a véleményem iránt. Ha beszélni kezdek, általában félbeszakít vagy elkezd valami egészen másra figyelni. Azonban néha biztosan figyel, mert többször észre vettem, hogy elismételte mások előtt az ötleteimet és azt állította, hogy azok tőle származnak..."
+ diplomacy_generic.0013.ridicule.desc:0 "Mégis mit kellene tennem, hogy [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('suppressor'))|l] komolyan vegyen? Ha beszélek, folyton félbeszakít és nevetségessé tesz. A megjegyzéseinek tárgya az ötleteim és a személyemnek '[disobedient_subject.Custom('PointOfRidicule')].'"
+ diplomacy_generic.0013.withhold_information.desc:0 "Az utóbbi időben úgy érzem, mindenki többet tud nálam! Bárki azt gondolhatja, hogy egy igazi kretén vagyok, amiért folyton [suppressor.GetTitledFirstName][suppressor.Custom('HU_SHORT_TIER_ENDING')|L] segítségére szorulok, hogy tisztázzon egy-egy kérdést a megbeszéléseinken vagy amikor elavult hírekre alapozok egy tanácsot. Attól tartok, [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('suppressor'))|l] szándékosan nem mondd el nekem dolgokat."
+ diplomacy_generic.0013.impossible_task.desc:0 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('suppressor'))|U], [suppressor.GetTitledFirstName][suppressor.Custom('HU_SHORT_TIER_ENDING')|L], folyton olyan feladatokat oszt rám, melyeket lehetetlenség a kiszabott időre teljesíteni! Ha megpróbálnám rendesen elvégezni őket, akkor azt mondhatná, hogy lassú és lusta vagyok, ha sietnék, akkor meg felületes."
+ diplomacy_generic.0013.shame.desc:0 "Bármilyen probléma adódik, [suppressor.GetTitledFirstName][suppressor.Custom('HU_SHORT_TIER_ENDING')|L] azonnal engem okol érte. Azonban ha esetleg én hívnám fel a figyelmet valamire, ami nincs rendben, akkor azzal vádol, hogy túl nagy hangsúlyt fektetek jelentéktelen dolgokra!"
+ diplomacy_generic.0013.objectification.desc:0 "Mostanában, amikor [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('suppressor'))|l] megbeszélésre hív, mindig rossz érzés fog el. Az utóbbi időben több megjegyzést is kaptam, melynek tárgya '[disobedient_subject.Custom('MyObjectifiedFeature')]' volt, ráadásul mikor beszélek, látom, hogy több időt tölt azzal, hogy jól megbámuljon, mint hogy figyeljen a mondandómra. Miért fordít [suppressor.GetTitledFirstName][suppressor.Custom('HU_SHORT_TIER_ENDING')|L] nagyobb figyelmet a testemnek, mint a szavaimnak?"
+ diplomacy_generic.0013.threat.desc:0 "Az utóbbi időben gyakran vettem észre valami furcsát [suppressor.GetTitledFirstName][suppressor.Custom('HU_SHORT_TIER_ENDING')|L] arcán, miközben hozzá beszéltem. Egyszerre látszott csalódottnak és haragosnak. Ám egészen mostanáig nem tudtam biztosan, hogy valami nincs rendben vele. Azonban ma, mikor nézeteltérésbe keveredtünk az egyik megbeszélésen, megfenyegetett, hogy megkorbácsoltat!"
+ diplomacy_generic.0013.a:0 "Én is tudok így viselkedni."
+ diplomacy_generic.0013.a.success.tt:1 "[suppressor.GetTitledFirstNameNoTooltip][suppressor.Custom('HU_SHORT_TIER_ENDING')] belesétál a csapdádba"
+ diplomacy_generic.0013.a.failure.tt:1 "Belesétálsz [suppressor.GetTitledFirstNameNoTooltip][suppressor.Custom('HU_SHORT_TIER_ENDING')] csapdájába"
+ diplomacy_generic.0013.b:0 "Talán megérdemlem, hogy így bánjanak velem..."
+
+ diplomacy_generic.0014.t:1 "$diplomacy_generic.0012.t$ — Az elnyomás mestere"
+ diplomacy_generic.0014.make_invisible.desc:0 "Akárhányszor [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] szólni próbált, hangosan ásítottam, másra kezdtem figyelni vagy egyszerűen félbeszakítottam. Ahogy a többiek lassan követni kezdték a példámat, úgy vált [disobedient_subject.GetTitledFirstNameNoTooltip][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] egyre határozattlanabbá a társaságomban."
+ diplomacy_generic.0014.ridicule.desc:0 "A folyamatos aljas kis megjegyzéseim, melyek tárgya [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] és [disobedient_subject.Custom('PointOfRidicule')|l], úgy tűnik, elérték hatásukat! Mivel a többiek is elkezdték követni a példámat, [disobedient_subject.GetTitledFirstNameNoTooltip][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')] egyre határozattlanabbá vált a társaságomban."
+ diplomacy_generic.0014.withhold_information.desc:0 "Amióta úgy döntöttem, hogy néhány fontos dolgot nem mondok el [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING_NAK')|L], már számos alkalommal teljesen hülyét csinált magából mások előtt. Az elavult hírekre és információra alapozott állításait letörni könnyebb volt, mint becsapni egy ostoba kutyát."
+ diplomacy_generic.0014.impossible_task.desc:0 "Amikor [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] megpróbálta a feladatait alaposan elvégezni, leszidtam mindenki előtt a lassúsága miatt, ám amikor sietett, hogy időben kész legyen velük, akkor rámutattam minden elkapkodott részletre. Bár mindent megtett, hogy jó munkát végezzen és elégedett legyek vele, mégsem dicsértem meg egyszer sem a fáradozásaiért."
+ diplomacy_generic.0014.shame.desc:0 "Az ügyek, amikre [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] felhívta mindenki figyelmét, egy időben rossz fényt vetettek rám. De azóta fordult a kocka. Minden alkalommal, mikor rávilágít egy problémára, ügyesen rá terelem a felelősséget, vagy úgy állítom be az egészet, hogy kicsinyesség a részéről egyáltalán előhozakodnia az egésszel."
+ diplomacy_generic.0014.objectification.desc:0 "Nem kellett más, csak néhány illetlen tréfa, kétértelmű pillantások, mondandójának félbeszakítása váratlan 'bókokkal', melyek tárgya [disobedient_subject.Custom('ObjectifiedFeature')]. Apránként sikerült megtörni [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] tartását, ami miatt folyton ideges és bizonytalan lett a társaságomban."
+ diplomacy_generic.0014.threat.desc:0 "Időnként néhány erőszakos fenyegetés jelenti a megoldást."
+ diplomacy_generic.0014.end.desc:0 "Most már [disobedient_subject.GetFirstNameNoTooltip] legtöbbször csak lesütött szemmel hallgat, amikor együtt vagyunk."
+ diplomacy_generic.0014.a.cruel:0 "Legközelebb kétszer is meggondolja, mielőtt megkérdőjelezi a tekintélyemet!"
+ diplomacy_generic.0014.a.compassionate:0 "Igen, kegyetlen, de így kellett lennie."
+
+ diplomacy_generic.0015.t:1 "$diplomacy_generic.0012.t$ — Elnyomóból elnyomott"
+ diplomacy_generic.0015.make_invisible.desc:0 "Amikor [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] szólni próbált, hangosan ásítottam és figyelmemet az előttem heverő iratokra fordítottam. Arra számítottam, hogy a többiek követni fogják a példámat, de helyette élénk társalgásba kezdtek. Mikor végül büszkeségemet félre téve én is csatlakoztam a megbeszéléshez, [disobedient_subject.GetFirstName] már olyan előnyben volt, hogy a szavaim szinte semmit sem értek."
+ diplomacy_generic.0015.ridicule.desc:0 "Kiderült, hogy [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] sokkal gyorsabb észjárású, mint azt korábban gondoltam. Amikor tettem egy megjegyzést, melynek tárgya [disobedient_subject.Custom('PointOfRidicule')], azonnal úgy válaszolt, hogy engem hozott kellemetlen helyzetbe, hogy egy valódi problémára ilyen aljas megjegyzésekkel reagálok."
+ diplomacy_generic.0015.impossible_task.desc:0 "Legnagyobb meglepetésemre [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] sikeresen rávette az egyik társát, hogy segítsen neki megoldani a feladatot, amit rábíztam. Mivel ketten is alig voltak képesek időre elkészülni vele, így egyértelművé vált, hogy túl sokat kértem tőle. Az igazi gond az volt, hogy még csak bele se tudtam kötni a munka minőségébe."
+ diplomacy_generic.0015.shame.desc:0 "Mindenért [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] alkalmatlanságát hibáztatni nehezebb feladatnak bizonyult, mint gondoltam. Igen, tudok meggyőzően érvelni, de kiderült, hogy ő még nálam is ügyesebben játsza ezt a játékot. Egyetlen mondattal megsemmisítette az érveimet, ami miatt egyszerre látszottam hülyének és megbízhatatlannak. Nem is tudom, melyik a rosszabb a kettő közül."
+ diplomacy_generic.0015.objectification.desc:0 "Azt reméltem, hogy az illetlen megjegyzéseim befogják [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] száját, ám a válaszai egyszerre voltak kimértek és célzatosak. A többiek most azt gondolják róla, hogy ő a feddhetetlen szent, míg én közönséges és erkölcstelen hozzá képest."
+ diplomacy_generic.0015.threat.desc:0 "Azt hittem, hogy a fenyegetéseim majd befogják [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] száját, de ő egyszerűen csak nem vett róluk tudomást és ott folytatta, ahol félbeszakítottam. Mivel a félelemnek még csak a szikrája sem volt a viselkedésében, a szavaim inkább tűntek közönségesnek, mint fenyegetőnek."
+ diplomacy_generic.0015.withhold_information.desc:0 "Bár rendszeresen 'megfeledkeztem' arról, hogy [disobedient_subject.GetTitledFirstName][disobedient_subject.Custom('HU_SHORT_TIER_ENDING')|L] is megkapja a legfontosabb jelentéseket vagy meghívókat egy-egy megbeszélésre, valamiért mindig mindenről tudott. Így most kettőnk közül én látszom zavarodottnak és bizonytalannak"
+ diplomacy_generic.0015.a:0 "Ezúttal te nyertél, [disobedient_subject.GetFirstNameNoTooltip]."
+
+ #Druzsba fordítása 2020-2022

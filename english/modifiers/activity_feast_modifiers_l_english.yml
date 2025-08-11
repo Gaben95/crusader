@@ -1,0 +1,116 @@
+﻿l_english:
+ feast_strategy_discussions_modifier:0 "Beszélgetések a hadviselésről"
+ feast_strategy_discussions_modifier_desc:1 "Ez a karakter rengeteget tanult abból, hogy tapasztalt hadvezérekkel a hadviselés tudományáról beszélgetett."
+ feast_cavalry_insight_modifier:0 "Lovassági elméletek"
+ feast_cavalry_insight_modifier_desc:1 "Miközben katonai stratégiákon elmélkedett, ennek a karakternek több hasznos ötlete is támadt arról, hogy hogyan alkalmazza a lovasságot hatékonyabban a csatamezőn."
+ feast_heavy_infantry_insight_modifier:0 "Nehézgyalogság elméletek"
+ feast_heavy_infantry_insight_modifier_desc:1 "Miközben katonai stratégiákon elmélkedett, ennek a karakternek több hasznos ötlete is támadt arról, hogy hogyan alkalmazza a nehézgyalogságot hatékonyabban a csatamezőn."
+ feast_skirmishers_insight_modifier:0 "Előcsatározó elméletek"
+ feast_skirmishers_insight_modifier_desc:1 "Miközben katonai stratégiákon elmélkedett, ennek a karakternek több hasznos ötlete is támadt arról, hogy hogyan alkalmazza az előcsatározókat hatékonyabban a csatamezőn."
+ feast_archers_insight_modifier:0 "Íjász elméletek"
+ feast_archers_insight_modifier_desc:1 "Miközben katonai stratégiákon elmélkedett, ennek a karakternek több hasznos ötlete is támadt arról, hogy hogyan alkalmazza az íjászokat hatékonyabban a csatamezőn."
+ feast_pikemen_insight_modifier:0 "Lándzsás elméletek"
+ feast_pikemen_insight_modifier_desc:1 "Miközben katonai stratégiákon elmélkedett, ennek a karakternek több hasznos ötlete is támadt arról, hogy hogyan alkalmazza a lándzsásokat hatékonyabban a csatamezőn."
+ feast_better_safe_than_sorry_modifier:0 "Jobb félni, mint megijedni"
+ feast_better_safe_than_sorry_modifier_desc:1 "Ez a karakter jobb szereti alaposan felmérni a körülményeit és felkészülni minden eshetőségre."
+ feast_overly_safe_rather_than_sorry_modifier:0 "Jobb félni, mint megijedni"
+ feast_overly_safe_rather_than_sorry_modifier_desc:1 "Ez a karakter jobb szereti alaposan felmérni a körülményeit és felkészülni minden eshetőségre. #EMP Minden#! esethetőségre."
+ feast_silenced_a_disruptive_guest:0 "Elhallgattatott egy zavaró vendéget"
+ feast_bad_reaction_to_food:0 "Allergiás reakciók az ételre"
+ feast_had_good_fight_modifier:0 "Harcolt egy jót"
+ feast_loyal_servantry_modifier:0 "Hűséges szolgálat"
+
+ i_am_corteous_guest_modifier:0 "Udvarias vendég"
+ i_am_corteous_guest_modifier_desc:1 "Ez a karakter különlegesen udvarias és figyelmes a házigazdával, bárki is legyen az."
+
+ feast_higher_standards_modifier:0 "Előkellő viselkedési normák"
+ feast_higher_standards_modifier_desc:0 "Vannak dolgok, amikhez egy előkellőség egyszerűen nem alacsonyodik le."
+
+ feast_scholarly_confidence_modifier:0 "Tudományos önbizalom"
+ feast_scholarly_confidence_modifier_desc:0 "Nem számít önteltségnek, ha valóban igaz."
+
+ feast_gratifying_complaints_modifier:0 "Örömteli panaszok"
+ feast_gratifying_complaints_modifier_desc:0 "Hihetetlen élmény panaszkodni, amikor valami csak egy kicsit is hibádzik."
+
+ feast_life_reaffirmed_modifier:0 "Megerősített életkedv"
+ feast_life_reaffirmed_modifier_desc:1 "Egy véletlen találkozás egy remek étellel egy lakomán újra lángra lobbantotta ennek a karakternek az életkedvét."
+
+ feast_reinvigorated_by_friend_modifier:0 "Felpezsdítő barátság"
+ feast_reinvigorated_by_friend_modifier_desc:0 "Azokért a pillanatokért érdemes élni, amit az ember olyanok társaságában tölthet, akik számára fontos."
+
+ feast_practiced_secrecy_modifier:0 "Gyakorolta a titoktartást"
+ feast_practiced_secrecy_modifier_desc:0 "Bizonyos dolgokat csak nagy hozzáértéssel lehet elrejteni."
+
+ feast_showed_great_restraint_modifier:0 "Képes az önmegtartóztatásra"
+ feast_showed_great_restraint_modifier_desc:0 "Fontos, hogy az ember tudja, hogy mikor engedjen és mikor álljon ellen a csábításnak."
+
+ feast_bad_form_with_rival_modifier:0 "Lakomát tönkre tette egy rivális"
+ feast_bad_form_with_rival_modifier_desc:0 "A világ egy kiváló hely lehetne #EMP egy bizonyos valaki#! nélkül."
+
+ feast_had_interesting_conversation_modifier:0 "Érdekes beszélgetésben vett részt"
+ feast_had_interesting_conversation_modifier_desc:0 "Egy jó beszélgetés egy érdekes témáról mindig megmozgatja az ember elméjét."
+
+ feast_bought_more_drink_modifier:0 "Szomjat oltott"
+ feast_bought_more_drink_modifier_desc:0 "A házigazda dolga, hogy mindig elég ital álljon a vendégei rendelkezésére!"
+
+ feast_good_food_modifier:0 "Rendkívüli ételt evett"
+ feast_good_food_modifier_desc:0 "A nagyszerű étel jó hatással van az ember testére és lelkére egyaránt!"
+
+ feast_household_efforts_modifier:0 "Kivételes udvartartás"
+ feast_household_efforts_modifier_desc:1 "Aki ennek a karakternek az udvartartását vezeti, bámulatos munkát végez és nagyszerűen alakítja a vendégek és az udvar állandó tagjainak a kapcsolatát."
+
+ feast_raucous_entertainment_modifier:0 "Durva szórakozás"
+ feast_raucous_entertainment_modifier_desc:0 "Egy jó nevetés meghosszabbítja az ember életét, feltéve, hogy nem rajta csattan a poén."
+
+ feast_suspicious_of_food_modifier:0 "Gyanús étel"
+ feast_suspicious_of_food_modifier_desc:0 "Aki egyszer pórul jár, utána minden alkalommal kétszer is ellenőrzi, hogy alaposan meg lett-e sütve az étel."
+
+ feast_display_of_ruthlessness_modifier:0 "Nyilvános kegyetlenség"
+ feast_display_of_ruthlessness_modifier_desc:1 "Mikor kegyetlenül és határozottan viselkedett, ez a karakter nagy benyomást tett mindenkire."
+
+ feast_bird_based_exercise_modifier:0 "Madaras edzés"
+ feast_bird_based_exercise_modifier_desc:0 "Ez a karakter különleges új módját találta ki annak, hogy fejlessze az állóképességét."
+
+ feast_livestock_at_feast_modifier:0 "Állati lakoma"
+ feast_livestock_at_feast_modifier_desc:0 "Addig nem kezdődik el igazán egy lakoma sem, míg az állatok meg nem jelennek az asztalnál."
+
+ feast_blew_off_steam_modifier:0 "Kifújta a forró gőzt"
+ feast_blew_off_steam_modifier_desc:0 "Ez a karakter már nagyon rég nem volt ilyen felpezsdült és kipihent egyszerre!"
+
+ feast_hearty_diet_modifier:0 "Tápláló ételek"
+ feast_hearty_diet_modifier_desc:0 "Egy jó tál étel még a legnagyobb betegség ellen is hatásos."
+
+ feast_obsessed_with_garum_modifier:0 "A garum megszállottja"
+ feast_obsessed_with_garum_modifier_desc:0 "Minden ételt feldob!"
+
+ feast_moonlight_shadow_modifier:0 "A holdfény árnyéka"
+ feast_moonlight_shadow_modifier_desc:0 "Igazán gondoskodtál mindenről."
+
+ feast_observed_modifier:0 "Megyfigyelt"
+ feast_observed_modifier_desc:0 "A tarkódon meredező szőrszálaknak volt igazuk."
+
+ feast_honorable_soul_modifier:0 "Becsületes lélek"
+ feast_honorable_soul_modifier_desc:0 "Ellenálltál a késztetésnek és nem loptál."
+
+ feast_truth_bender_modifier:0 "Füllentő"
+ feast_truth_bender_modifier_desc:0 "Átszabtad a valóságot. Csak egy morzsányit."
+
+ feast_untruthful_modifier:0 "Hamis"
+ feast_untruthful_modifier_desc:0 "Az a hír járja, hogy folyton hamis dolgokat beszélsz."
+
+ feast_came_clean_modifier:0 "Beismerés"
+ feast_came_clean_modifier_desc:0 "Senki sem tökéletes – azzal, hogy beismerted ezt, a a gyengeségedből kovácsoltál erőt magadnak."
+
+ feast_admitted_to_theft_modifier:0 "Beismert lopás"
+ feast_admitted_to_theft_modifier_desc:0 "Micsoda viselkedés!"
+
+ feast_dutiful_ruler_modifier:0 "Szorgalmas méltóság"
+ feast_dutiful_ruler_modifier_desc:0 "Gondoskodtál róla, hogy az elkövetők törvény elő kerüljenek."
+
+ feast_benevolent_ruler_modifier:0 "Jóságos méltóság"
+ feast_benevolent_ruler_modifier_desc:0 "Könyörületes voltál."
+
+ feast_sneakily_defaced_artifact_modifier:0 "Bemocskolt kegytárgy"
+ feast_sneakily_defaced_artifact_modifier_desc:0 "Feltűnés nélkül bemocskoltál egy kegytárgyat."
+
+ #Druzsba fordítása 2020-2022

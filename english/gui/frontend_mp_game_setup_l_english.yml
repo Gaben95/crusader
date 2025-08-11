@@ -1,0 +1,11 @@
+﻿l_english:
+ FRONTEND_MP_GAME_SETUP_SELECT_BOOKMARK:0 "@warning_icon! #X Nincs évszám vagy korábbi mentet játék kiválasztva#!"
+ FRONTEND_MP_GAME_SETUP_HOST_HEADER:0 "Többszereplős játék szervezése"
+ FRONTEND_MP_GAME_SETUP_HOST_NEW_GAME:0 "Új játék"
+ FRONTEND_MP_GAME_SETUP_HOST_SAVED_GAME:0 "Mentett játék betöltése"
+ FRONTEND_MP_GAME_SETUP_GAME_SETTINGS:0 "Beállítások"
+ FRONTEND_MP_GAME_SETUP_VERSION:0 "Verzió: [GetGameVersionInfoShort]"
+ FRONTEND_MP_SERVER_NAME_TOOLTIP:0 "Legfeljebb 64 karakter"
+ FRONTEND_MP_SERVER_PASSWORD_TOOLTIP:0 "Legfeljebb 64 karakter"
+
+ #Druzsba fordítása 2020-2022

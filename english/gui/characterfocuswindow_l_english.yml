@@ -1,0 +1,19 @@
+﻿l_english:
+ EDUCATION_FOCUS_VIEW_TITLE:0 "Válassz neveltetési fókuszt."
+ LIFESTYLE_FOCUS_VIEW_TITLE:0 "Válassz kiemelt témát."
+ CHANGE_FOCUS:0 "Fókusz megváltoztatása"
+ CHOOSE_FOCUS:0 "Fókusz kiválasztása"
+ CHARACTER_ALREADY_HAVE_THIS_FOCUS:0 "@warning_icon!#X [CHARACTER.GetShortUINameNoTooltip]#high [CHARACTER.Custom('HU_SHORT_TIER_ENDING_NAK')]#! már kijelölted ezt a fókuszt!#!"
+ I_ALREADY_HAVE_THIS_FOCUS:1 "@warning_icon!#X Már kiválasztottad magadnak ezt a fókuszt!#!"
+ CHANGE_ADULT_FOCUS_COOLDOWN_INFO:1 "#weak Minden $COOLDOWN$ évben csak egyszer változtathatod meg a fókuszt#!"
+ CAN_ONLY_CHANGE_FOCUS_ONCE:0 "#weak A neveltetési fókuszt csak egyszer lehet kiválasztani!#!"
+ I_CAN_ONLY_CHANGE_FOCUS_ONCE:1 "#weak A neveltetési fókuszt csak egyszer lehet kiválasztani!#!"
+ FOCUS_BELOW_MIN_AGE:0 "#weak [GetDefine('NCharacter', 'FOCUS_CHILD_MIN_AGE')] éves korig bármikor szabadon meg lehet változtatni minden gyermek neveltetési fókuszát, ám azután már rögzül és elkezdi kifejteni hatásait!#!"
+ CHARACTER_HAS_THIS_LIFESTYLE_FOCUS_DESCRIPTION:1 "#TUT_KW Jelenlegi kiemelt téma#!"
+ I_HAVE_THIS_LIFESTYLE_FOCUS_DESCRIPTION:1 "#TUT_KW Jelenlegi kiemelt témám#!"
+ CHARACTER_HAS_THIS_EDUCATION_FOCUS_DESCRIPTION:1 "#TUT_KW [CHARACTER.GetShortUINameNoTooltip]#high [CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')]#! számára már kijelölted ezt a neveltetési fókuszt!#!"
+ I_HAVE_THIS_EDUCATION_FOCUS_DESCRIPTION:2 "#TUT_KW Már kiválasztottad magadnak ezt a neveltetési fókuszt!#!"
+ CHARACTER_CAN_CHOOSE_THIS_LIFESTYLE_FOCUS_DESCRIPTION:1 "#TUT_KW [CHARACTER.GetShortUINameNoTooltip]#high [CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')]#! számára ki lehet választani ezt a kiemelt témát.#!"
+ CHARACTER_CAN_CHOOSE_THIS_EDUCATION_FOCUS_DESCRIPTION:1 "#TUT_KW [CHARACTER.GetShortUINameNoTooltip]#high [CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')]#! számára ki lehet választani ezt a neveltetési fókuszt.#!"
+
+#Druzsba fordítása 2020-2022

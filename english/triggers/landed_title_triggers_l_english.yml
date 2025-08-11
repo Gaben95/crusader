@@ -1,0 +1,91 @@
+﻿l_english:
+
+ RECENT_HISTORY_TRIGGER:1 "Nemrégiben a következő történt: $HISTORY|V$ (az elmúlt $DURATION$ során)"
+ NOT_RECENT_HISTORY_TRIGGER:1 "Nemrégiben a következő #bold nem#! történt: $HISTORY|V$ (az elmúlt $DURATION$ során)"
+ RECENT_HISTORY_TRIGGER_THIRD:1 "#V [TITLE.GetNameNoTier]#! területén a következő történt nemrégiben: $HISTORY|V$ (az elmúlt $DURATION$ során)"
+ NOT_RECENT_HISTORY_TRIGGER_THIRD:1 "#V [TITLE.GetNameNoTier]#! területén a következő #bold nem#! történt nemrégiben: $HISTORY|V$ (az elmúlt $DURATION$ során)"
+
+ IS_CONTESTED_TRIGGER:0 "Egy [Concept('war','háborút')|E] vívnak érte."
+ NOT_IS_CONTESTED_TRIGGER:0 "#bold Nem#! vívnak [Concept('war','háborút')|E] érte."
+ IS_CONTESTED_TRIGGER_THIRD:0 "#V [TITLE.GetNameNoTier]#! címéért [Concept('war','háborút')|E] vívnak."
+ NOT_IS_CONTESTED_TRIGGER_THIRD:0 "#V [TITLE.GetNameNoTier]#! címéért #bold nem#! vívnak [Concept('war','háborút')|E]."
+
+ PLACE_IN_LINE_OF_SUCCESSION_TRIGGER:0 "Az örökösödési sorrendben a következő helyen áll: $OPERATOR$ $VALUE|V0$"
+ NOT_PLACE_IN_LINE_OF_SUCCESSION_TRIGGER:0 "Az örökösödési sorrendben #bold nem#! áll a következő helyen: $OPERATOR$ $VALUE|V0$"
+ PLACE_IN_LINE_OF_SUCCESSION_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|V] a következő helyen áll az örökösödési sorrendben: $OPERATOR$ $VALUE|V0$"
+ NOT_PLACE_IN_LINE_OF_SUCCESSION_TRIGGER_THIRD:0 "[CHARACTER.GetShortUIName|V] #bold nem#! a következő helyen áll az örökösödési sorrendben: $OPERATOR$ $VALUE|V0$"
+
+ PLACE_IN_LINE_OF_SUCCESSION_RANGE_TRIGGER:0 "Az örökösödési sorrendben a következő helyen áll: $MINVALUE|V0$ és $MAXVALUE|V0$ között"
+ NOT_PLACE_IN_LINE_OF_SUCCESSION_RANGE_TRIGGER:0 "Az örökösödési sorrendben #bold nem#! áll a következő helyen: $MINVALUE|V0$ és $MAXVALUE|V0$ között"
+ PLACE_IN_LINE_OF_SUCCESSION_RANGE_TRIGGER_THIRD:0 "[CHARACTER.GetShortUINamePossessive|V] az örökösödési sorrendben a következő helyen áll: $MINVALUE|V0$ és $MAXVALUE|V0$ között"
+ NOT_PLACE_IN_LINE_OF_SUCCESSION_RANGE_TRIGGER_THIRD:0 "[CHARACTER.GetShortUINamePossessive|V] az örökösödési sorrendben #bold nem#! áll a következő helyen: $MINVALUE|V0$ és $MAXVALUE|V0$ között"
+
+ TITLE_TIER_TRIGGER:0 "A rangja $COMPARATOR$, mint $TIER|V$"
+ TITLE_TIER_TRIGGER_THIRD:0 "[TITLE.GetNameNoTier] rangja $COMPARATOR$, mint $TIER|V$"
+
+
+
+
+ ROME_HOLDER_IS_CORRECT_FAITH:0 "Rómát egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+ ROME_HOLDER_IS_NOT_CORRECT_FAITH:0 "Rómát nem egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+
+ ALEXANDRIA_HOLDER_IS_CORRECT_FAITH:0 "Alexandriát egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+ ALEXANDRIA_HOLDER_IS_NOT_CORRECT_FAITH:0 "Alexandriát nem egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+
+ JERUSALEM_HOLDER_IS_CORRECT_FAITH:0 "Jeruzsálemet egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+ JERUSALEM_HOLDER_IS_NOT_CORRECT_FAITH:0 "Jeruzsálemet nem egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+
+ ANTIOCHEIA_HOLDER_IS_CORRECT_FAITH:0 "Antiókiát egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+ ANTIOCHEIA_HOLDER_IS_NOT_CORRECT_FAITH:0 "Antiókiát nem egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+
+ BYZANTION_HOLDER_IS_CORRECT_FAITH:0 "Konstantinápolyt egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+ BYZANTION_HOLDER_IS_NOT_CORRECT_FAITH:0 "Konstantinápolyt nem egy [CHARACTER.GetFaith.GetAdjective|l] méltóság uralja"
+
+
+ HRE_HOLDER_IS_OF_MY_DYNASTY:0 "A Német-római Birodalom császára a neves [CHARACTER.GetDynastyName]-dinasztia tagja"
+ HRE_HOLDER_IS_NOT_OF_MY_DYNASTY:0 "A Német-római Birodalom császára nem a neves [CHARACTER.GetDynastyName]-dinasztia tagja"
+
+ I_HAVE_THE_TITLE:1 "[TARGET_TITLE.GetNameNoTier] [Concept('title','címe')|E] a Tiéd"
+ I_DO_NOT_HAVE_THE_TITLE:1 "[TARGET_TITLE.GetNameNoTier] [Concept('title','címe')|E] #bold nem#! a Tiéd"
+ HAS_THE_TITLE:0 "[TARGET_TITLE.GetNameNoTier] [Concept('title','címét')|E] birtokolja"
+ DOES_NOT_HAVE_THE_TITLE:0 "#bold Nem#! birtokolja [TARGET_TITLE.GetNameNoTier] [Concept('title','címét')|E]"
+ CHARACTER_HAS_THE_TITLE:0 "[CHARACTER.GetShortUIName|U] birtokolja [TARGET_TITLE.GetNameNoTier] [Concept('title','címét')|E]"
+ CHARACTER_DOES_NOT_HAVE_THE_TITLE:0 "[CHARACTER.GetShortUIName|U] #bold nem#! birtokolja [TARGET_TITLE.GetNameNoTier] [Concept('title','címét')|E]"
+
+
+
+ MY_PRIMARY_TITLE_IS:1 "[TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')] az [Concept('primary_title','elsődleges címed')|E]"
+ MY_PRIMARY_TITLE_IS_NOT:1 "[TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')] #bold nem#! az [Concept('primary_title','elsődleges címed')|E]"
+ HAS_PRIMARY_TITLE:0 "[TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')] az [Concept('primary_title','elsődleges címe')|E]"
+ DOES_NOT_HAVE_PRIMARY_TITLE:0 "[TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')] #bold nem#! az [Concept('primary_title','elsődleges címe')|E]"
+ THEIR_PRIMARY_TITLE_IS:0 "[CHARACTER.GetShortUIName] [Concept('primary_title','elsődleges címe')|E] [TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')]"
+ THEIR_PRIMARY_TITLE_IS_NOT:0 "[CHARACTER.GetShortUIName] [Concept('primary_title','elsődleges címe')|E] #bold nem#! [TARGET_TITLE.GetName][TARGET_TITLE.Custom('﻿HU_TITLE_ENDING')]"
+
+ TITLE_IS_IN_REGION:0 "[PROVINCE.GetName] a következő régió része: $REGION$"
+ TITLE_IS_NOT_IN_REGION:0 "[PROVINCE.GetName] #bold nem#! a következő régió része: $REGION$"
+
+ JERUSALEM_IS_SAME_FAITH:0 "Jerusalem lakossága [CHARACTER.GetFaith.GetAdjective|l]"
+ JERUSALEM_IS_NOT_SAME_FAITH:0 "Jerusalem lakossága #bold nem#! [CHARACTER.GetFaith.GetAdjective|l]"
+
+ HIGH_PRIESTHOOD_ENOUGH_HOLY_SITES:1 "Három vagy több [CHARACTER.GetFaith.GetAdjective|l] [holy_site|El] áll az irányításod alatt"
+ HIGH_PRIESTHOOD_NOT_ENOUGH_HOLY_SITES:1 "Háromnál kevesebb [CHARACTER.GetFaith.GetAdjective|l] [holy_site|El] áll az irányításod alatt"
+
+ CONSECRATE_BLOODLINE_HIGH_RELIGIOUS_HEAD_OPINION:1 "[CHARACTER.GetFaith.GetReligiousHead.GetShortUIName] rólad alkotott [Concept('opinion','véleménye')|E] legalább 75 pont"
+ NOT_CONSECRATE_BLOODLINE_HIGH_RELIGIOUS_HEAD_OPINION:0 ""
+ CONSECRATE_BLOODLINE_TEMPORAL_RELIGIOUS_HEAD_OPINION:0 ""
+ NOT_CONSECRATE_BLOODLINE_TEMPORAL_RELIGIOUS_HEAD_OPINION:0 ""
+
+ CONSECRATE_BLOODLINE_ENOUGH_HOLY_SITES:1 "Legalább egy [CHARACTER.GetFaith.GetAdjective|l] [holy_site|El] az irányításod alatt áll"
+ CONSECRATE_BLOODLINE_NOT_ENOUGH_HOLY_SITES:1 "Egyetlen [CHARACTER.GetFaith.GetAdjective|l] [holy_site|El] #bold sem#! áll az irányításod alatt"
+
+ HAS_REVOCABLE_LEASE_TRIGGER:0 "Visszavonható haszonbérlet"
+ HAS_ORDER_OF_SUCCESSION_TRIGGER:0 "Örökösödési sorrend"
+ HAS_TITLE_LAW_FLAG_TRIGGER:0 "A következő cím-törvény van érvényben: $LAW$"
+ IS_TITULAR_TRIGGER:0 "Egy [titular_title|El]"
+ FORM_GERMANIA_CHRISTIAN_TRIGGER:0 "Mint [CHARACTER.GetFaith.GetAdjective|l] méltóság, Te a $e_hre$ megreformálására vagy képes"
+ FORM_HISPANIA_MUST_END_STRUGGLE_TRIGGER:0 "$e_spain$ nem jöhet létre addig, amíg a [Concept('iberian_struggle','küzdelem')|E] le nem zárult"
+ TITLE_HELD_YEARS:0 "$VALUE|V0$ éve viseli a következő címet: $TITLE$"
+ TITLE_NOT_HELD_YEARS:0 "$VALUE|V0$ éve #bold nem#! viseli a következő címet: $TITLE$"
+ LANDED_TITLE_THIS_EQUAL:0 "$TITLE$"
+
+ #Druzsba fordítása 2020-2022

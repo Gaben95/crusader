@@ -1,0 +1,15 @@
+﻿l_english:
+ POTENTIAL_COUNCILLOR_TITLE:0 "[CouncilPositionType.GetName] kinevezése"
+ CHARACTER_SORT_ALL_SKILLS:1 "Képességeinek összege"
+ POTENTIAL_COUNCILLOR_REASSIGN:0 "Áthelyezés"
+ POTENTIAL_COUNCILLOR_ASSIGN:0 "Kinevezés"
+ POTENTIAL_COUNCILLOR_SWAP:0 "Csere"
+ FIRE_COUNCILLOR_CONFIRMATION_DESCRIPTION:0 "[CHARACTER.GetShortUINameNoTooltip][CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')] el fogja veszíteni a pozícióját a tanácsomban."
+ FIRE_COUNCILLOR_CONFIRMATION_DESCRIPTION_WITH_EFFECT:1 "[CHARACTER.GetShortUINameNoTooltip][CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')] el fogja veszíteni a pozícióját a tanácsomban és ennek ezek lesznek a következményei:"
+ POTENTIAL_COUNCILLOR_ASSIGN_TT_TITLE:0 "#T Ő lesz az új $NAME$#!"
+ POTENTIAL_COUNCILLOR_REASSIGN_TT_TITLE:0 "#T Ő lesz az új $NAME$#!"
+ POTENTIAL_COUNCILLOR_SWAP_TT_TITLE:0 "#T Helyet cserélnek a tanácsban#!"
+ POTENTIAL_COUNCILLOR_SWAP_TT_DESC:0 "[CHARACTER.GetShortUINameNoTooltip][CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')], aki eddig $CHARACTER_POSITION$ volt, mostantól [TARGET_CHARACTER.GetShortUINameNoTooltip][TARGET_CHARACTER.Custom('﻿HU_SHORT_TIER_ENDING')] helyett $TARGET_POSITION$ lesz"
+ NO_POTENTIAL_COUNCILLORS:1 "Nincs olyan [vassal|El] vagy [courtier|El], aki alkalmas lenne a pozícióra"
+
+  #Druzsba fordítása 2020-2022

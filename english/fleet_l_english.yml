@@ -1,0 +1,8 @@
+﻿l_english:
+ FLEET_PREDICTION_HEADER:0 "#T Behajózás dátuma: $DATE|V$#!"
+ FLEET_PREDICTION_BREAKDOWN_ENTRY:0 "[ARMY.GetName]"
+ FLEET_PREDICTION_BASE_COST:0 "Eredeti"
+ EMBARK_COST:0 "#T [embark|E] költsége#!"
+ EMBARK_COST_EXPENSIVE:1 "@warning_icon! #X A behajózás költsége több lesz, mint a jelenlegi vagyonod!#!"
+
+ #Druzsba fordítása 2020-2022

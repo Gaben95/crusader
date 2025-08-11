@@ -1,0 +1,144 @@
+﻿l_english:
+ #Random Trait Acquisition Events
+ #Choose whether to become aggressive_attacker, unyielding_defender or flexible_leader
+ learn_commander_trait.0002.t:0 "A kényes egyensúly"
+ learn_commander_trait.0002.desc:0 "A harcok hevében gyakran egy határozott döntés választja el a vereséget a győzelemtől.\n\nHa majd ott leszek, tudom hogy fogok cselekedni."
+ learn_commander_trait.0002.a:0 "Fáradhatatlanul támadni fogok!"
+ learn_commander_trait.0002.b:0 "Egy lépést sem fogok hátrálni."
+ learn_commander_trait.0002.c:0 "Éber és figyelmes leszek, döntéseimet az adott helyzet fogja meghatározni."
+
+ #Choose whether to become a Logistician, a Military Engineer, or forder
+ learn_commander_trait.0003.t:0 "Ellenséges területen"
+ learn_commander_trait.0003.desc:0 "Minden háborút az ütközetek döntik el, míg magukat a csatákat az előkészületek.\n\nHa az ellenség felkészületlenül, tervek nélkül talál, akkor szinte biztos lehetsz a vereségben."
+ learn_commander_trait.0003.a:0 "A katonáimnak mindig legyen elég ellátmánya."
+ learn_commander_trait.0003.b:0 "Egyetlen erődítmény sem állhatja utamat sokáig."
+ learn_commander_trait.0003.c:0 "Mint pusztító áradat, seregeim a folyókon átkelve fognak támadni."
+
+ #Choose whether to become a Reaver or Reckless
+ learn_commander_trait.0004.t:0 "Az ütközet ritmusa"
+ learn_commander_trait.0004.desc:0 "Láttam már korábban is, tudom, hogy milyen az a kis szünet az ütközet közepén. Az a néhány pillanat, amikor egyik oldal sem támad, a kézitusa szétválik, akár a folyó víze egy nagy szikla körül."
+ learn_commander_trait.0004.b:0 "Én mindig támadni fogok!"
+ learn_commander_trait.0004.c:0 "Most megragadni a holttestekről, amit csak lehet!"
+
+ #Become a Sea Raider
+ learn_commander_trait.0005.t:0 "Akár a förgeteg"
+ learn_commander_trait.0005.desc:0 "Ahogy egyszerre többszáz csizma merül a sekély víz alá... a kíméletlen és villámgyors támadás... és a hátunk mögött égő épületek füstje..."
+ learn_commander_trait.0005.a:0 "Senki sem állhat a haragom útjába!"
+
+ #Become a Holy Warrior
+ learn_commander_trait.0006.t:0 "[ROOT.Char.GetFaith.WarGodName] kardja"
+ learn_commander_trait.0006.desc:1 "Láttam már, hogy a hitetlenek hogyan harcolnak. Tudom milyen kegyetlenséggel gyilkolják meg az igazhívőket.\n\n[ROOT.Char.GetFaith.WarGodName] nevére mondom, a tőle kapott bátorsággal fogok szembenézni velük!"
+ learn_commander_trait.0006.a:0 "Addig nem nyugszom, míg [ROOT.Char.GetFaith.PantheonTerm] minden ellenségét el nem pusztítottam!"
+
+ #Become a Desert Warrior
+ learn_commander_trait.0007.t:0 "A kegyetlenül tűző nap alatt"
+ learn_commander_trait.0007.desc:0 "Az ellenségeim nem érthetik, milyen áldás valójában a homok érdessége és a szomjúság.\n\nAhogy azt sem érthetik, hogy a katonáim hogyan képesek elviselni a hőséget, hogyan várnak türelmesen az ütközetre, mígy ők a kiszáradt torkukat kaparják csak."
+ learn_commander_trait.0007.a:0 "A sivatag a szövetségesem."
+
+ #Become a Jungle Stalker
+ learn_commander_trait.0008.t:0 "Halálos, akár az aljnövényzet"
+ learn_commander_trait.0008.desc:0 "A dzsungelben egyetlen ütközet sem egyszerű, de én tudom, hogyan fordítsam ezt az előnyömre. A katonáim olyan járatlan ösvényekre szorítják az ellenséget, ahol a sár és a bokrok megbénítják őket, hiszen a tüskék legalább annyi kárt tudnak okozni, mint az engem szolgáló kardok és lándzsák.\n\nAmikor az est leszál, a testek eltűnnek a lehullott falavelek közül."
+ learn_commander_trait.0008.a:0 "Az erdőben nincs helye kegyelemnek."
+
+ #Become a Winter Soldier
+ learn_commander_trait.0009.t:0 "Fagyos, akár az éjszaka"
+ learn_commander_trait.0009.desc:0 "A kegyetlen hideg már sokat életét követelte. De soha sem az enyémet, vagy az embereimét.\n\nMi tudjuk, hogyan találjunk élelemre a hó alatt; olyanok vagyunk, mint a prédáját üldöző farkasfalka és úgy harapunk, akár a leghidegebb téli éjszaka..."
+ learn_commander_trait.0009.a:0 "A hóvihar csap le úgy, mint mi."
+
+#Training offer
+ learn_commander_trait.11.opening:1 " — Ha jól tudom, méltóságod szeretné bővíteni az ismereteit a hadviselés művészetében — mondja [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] és [teacher.Custom('quirk_pos_present')] ahogy közelít hozzám. — Talán segíthetek, hogy úgy nézzen ezentúl a csatamezőre, ahogy korábban soha."
+
+#Generic:
+ #Offer:
+ learn_commander_trait.11.desc:1 "\n\nMindenki tudja, hogy [teacher.GetFirstName] [ROOT.Char.Custom('CommanderTraitSkillDescription')|l] szakértője. Ha van bárki, akitől tanulhatok, akkor az ő."
+ learn_commander_trait.11.a:0 "Meg akarom tanulni én is."
+ learn_commander_trait.11.b:0 "Majd a hadvezéreim."
+ learn_commander_trait.11.martial_tt:1 "[teacher.GetFirstName] meg fog próbálni megtanítani mindenre, amit egy [THIS.Char.Custom('CommanderTraitBeingTaught')|l] hadvezérnek tudnia kell.\n$EFFECT_LIST_BULLET$Ha magas a [Concept('martial_skill','hadviselési')|E] képességed, akkor jobb eredményeket fogsz elérni."
+ learn_commander_trait.11.b.tt:0 "#F Talán majd máskor.#!"
+ #Final Test:
+ learn_commander_trait.12.desc:0 "[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] megtanított mindenre, amit [ROOT.Char.Custom('CommanderTraitSkillDescription')|l] szakértőjeként tudnom kell. Az utolsó vizsgám, egy látszat ütközet ellene, hogy lássuk, mi mindent tanultam tőle."
+ learn_commander_trait.12.a:0 "Alakzatba rendeződni!"
+ learn_commander_trait.12.b:0 "Ne, még nem értettem meg mindent, amit [teacher.GetFirstName] tanítani akart."
+ learn_commander_trait.giving_up_tt:0 "#F Igazából nem kell ezt megtanulnom.#!"
+ learn_commander_trait_final_test_success:0 "Győzelem!"
+ learn_commander_trait_final_test_success_tt:0 "#F Bebizonyítom, mennyi mindent tanultam.#!"
+ learn_commander_trait_final_test_failure:0 "Vereség!"
+ learn_commander_trait_final_test_failure_tt:0 "#F Még nem tanultam eleget.#!"
+ #Success:
+ learn_commander_trait.13.desc:0 "[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] lóháton közelít. — Lenyűgöző! — kiáltja. Az "ellenség" katonái csodálattal tekintenek a csapataim hatékonyságára.\n\nNem férhet kétség hozzá, kiváló [ROOT.Char.Custom('CommanderTraitBeingTaught')|l] lett belőlem."
+ learn_commander_trait.13.a:0 "Rengeteget tanultam."
+ #Failure:
+ learn_commander_trait.14.desc:0 " — Talán van még egy pár dolog, amit méltóságodnak meg kell tanulnia... — [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] barátságosan lehajol, hogy felsegítsen a sárból.\n\nA csapataim nagyon gyengén szerepeltek. Be kell ismernem, hogy [teacher.GetFirstName] nem téved."
+ learn_commander_trait.14.a:0 "Mutasd újra, hogy Te hogy csinálod."
+ learn_commander_trait.14.a.tt:1 " — Megpróbálom még egyszer..."
+ learn_commander_trait.14.b:0 "Egyszerűen túl nehéz ez nekem!"
+ learn_commander_trait.14.b.tt:1 " — Feladom! Egyelőre."
+
+#Logistics
+ learn_commander_trait.01.t:0 "Jól szervezett tudás"
+ #Offer:
+ learn_commander_trait.1101.desc:0 "\n\nMindenki tudja, hogy [teacher.GetFirstName] a szervezés és a logisztika szakértője. Ha van bárki, akitől tanulhatok, akkor az ő."
+ #Final test
+ learn_commander_trait.1201.desc:0 "[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] mindenre megtanított, ami ahhoz kell, hogy a szükséges felszerelés és ellátmány hatékonyan eljusson a katonáimhoz. Ezen az utolsó vizsgán egy látszat ütközetben néhány élelmet szállító szekeret kell megvédenem a támadásaitól."
+ #Success
+ learn_commander_trait.1301.desc:0 "[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] felém lovagol. — Lenyűgöző! — kiáltja. — A katonáim a szekereknek még a közelébe sem tudtak menni."
+ #Failure
+ learn_commander_trait.1401.desc:0 "Minden nagyon jól ment, míg rá nem jöttem, hogy a lovasság rohama csak figyelemelterelés volt!\n\n[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] éppen egy a vagonokról ellopott almát emel a szájához, amikor odalovagolok hozzá. — Azt hiszem, tudom, hogy méltóságod hol rontotta el — mondja [teacher.Custom('quirk_pos_pp')]."
+
+#Military Engineer
+ learn_commander_trait.02.t:0 "Megerősített önbizalom"
+ #Offer:
+ learn_commander_trait.1102.desc:0 "\n\nMindenki tudja, hogy [teacher.GetFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] az ostromgépek és az erődítmények szakértője. Ha van bárki, aki segíthet jobban megérteni ezek működését, akkor az ő."
+ #Final test
+ learn_commander_trait.1202.desc:0 "[teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] mindenre megtanított, amit az ostrom-hadviselésről tudnom kell. Miközben egy kicsinyített erődítmény fölé hajolunk, utolsó vizsgám az, hogy elmagyarázzam, hogy tudnám a leghatékonyabban elfoglalni."
+ #Success
+ learn_commander_trait.1302.desc:0 " — Oh, erre nem is gondoltam — mondja [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] és [teacher.Custom('quirk_pos_present')]. Akárhogy keresi, egyetlen hibát sem talál a tervemben!"
+ #Failure
+ learn_commander_trait.1402.desc:0 " — Azt a tornyot jobb nem figyelmen kívül hagyni. [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] az oromzatra mutat pont a falnak azon a részén, amiről eddig beszéltem. Így már értem is, hogy mennyire hibás volt a tervem eredetileg."
+
+#aggressive_attacker
+ learn_commander_trait.03.t:0 "Romboló bölcsesség"
+
+#unyielding_defender
+ learn_commander_trait.04.t:0 "A tudás pajzsa"
+
+#forder
+ learn_commander_trait.05.t:0 "Tengernyi tudás"
+
+#flexible_leader
+ learn_commander_trait.06.t:0 "Válasz minden helyzetre"
+
+#Desert Warrior
+ learn_commander_trait.07.t:0 "A sivatag bölcsessége"
+
+#Jungle Stalker
+ learn_commander_trait.08.t:0 "A tudás dzsungele"
+
+#Winter Soldier
+ learn_commander_trait.09.t:0 "Jéghideg tanulság"
+
+#Reaver
+ learn_commander_trait.10.t:0 "A fosztogatás művészete"
+
+#Reckless
+ learn_commander_trait.12.t:0 "Foggal körömmel"
+
+#Holy Warrior
+ learn_commander_trait.13.t:0 "Fanatikus elszántság"
+
+#Sea Raider
+ learn_commander_trait.14.t:0 "Megérteni a fosztogatást"
+
+#Fallbacks in case your teacher is no longer with you
+ learn_commander_trait.91.t:0 "Magam maradtam"
+ learn_commander_trait.1291.desc:0 "Bár [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] már nem felügyel és támogat, mégis be tudom bizonyítani, hogy alaposan kitanultam [ROOT.Char.Custom('CommanderTraitSkillDescription')] mesterségét. Már csak egy utolsó vizsga, egy látszat ütközet van hátra, melyben próbára tehetem a tudásomat."
+ learn_commander_trait.1291.a:0 "Itt az idő."
+ learn_commander_trait.1291.b:0 "[teacher.GetFirstNameNoTooltip] nélkül egyszerűen csak azt mondhatom, hogy jól sikerült."
+
+ learn_commander_trait.1391.desc:0 "Büszke lennél rám, [teacher.GetFirstName]!\n\nA látszat ütközet hatalmas siker volt, bebizonyítottam, hogy mennyit tanultam tőled!"
+ learn_commander_trait.1391.a:0 "Most pedig itt az ideje, hogy egy igazi ütközetben is megmutassam, mit tudok!"
+
+ learn_commander_trait.1491.desc:0 "Talán jobb is, hogy [teacher.GetTitledFirstName][teacher.Custom('HU_SHORT_TIER_ENDING')|L] nem volt itt, hogy ezt lássa...\n\nAmit csak lehetett elrontottam a látszat ütközetben és egyetlen tervem sem működött!"
+ learn_commander_trait.1491.a:0 "Úgy tűnik, hogy van még mit tanulnom..."
+
+ #Druzsba fordítása 2020-2022

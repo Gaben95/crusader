@@ -1,0 +1,209 @@
+﻿l_english:
+ #A practice duel gone terribly wrong, Peter Vilberg
+ martial_chivalry.0001.t:0 "Egy hitvány kihívó"
+ martial_chivalry.0001.opening:0 "Mikor az egyszerű közkatona a gyakorlótérre lépet, először azt hittem, hogy csak egy ostoba őrült."
+ martial_chivalry.0001.hard_fight:0 "Azonban a párbaj sokkal nehezebb volt, mint azt eleinte gondoltam és lassan egyértelművé vált, hogy ellenfelem nem is lenne képes vad, elszánt támadásait úgy irányítani, hogy ne ártsanak nekem, ha esetleg én nem tudnám hárítani őket!"
+ martial_chivalry.0001.easy_fight:0 "\n\nBár [duel_opponent.GetTitledFirstName][duel_opponent.Custom('HU_SHORT_TIER_ENDING')|L] eleinte úgy tűnt, hogy nem jelent veszélyt, ám lassan egyértelművé vált, hogy ellenfelem nem is lenne képes vad, elszánt támadásait úgy irányítani, hogy ne ártsanak nekem, ha esetleg én nem tudnám hárítani őket!"
+ martial_chivalry.0001.conclusion:0 "Így hamarosan élet és halál kérdése lett, hogy lefegyverezzem.\n\nIgyekeztem nem kimutatni a megkönnyebbülésemet, mikor kardja végre a földre hullott."
+ martial_chivalry.0001.a:0 "Nagy hasznát venném egy hozzád hasonló embernek!"
+ martial_chivalry.0001.a.tt:1 "[duel_opponent.GetTitledFirstName][duel_opponent.Custom('HU_SHORT_TIER_ENDING')|L] remélhetőleg jól fog szolgálni."
+ martial_chivalry.0001.b:0 "Ez a paraszt - és a többi katona is - ma leckét kap a becsületről."
+ martial_chivalry.0001.b.tt:1 "A katonáidnak hasznára válhat, ha elmagyarázol néhány dolgot a párbajokról előttük."
+ martial_chivalry.0001.c:0 "Ott helyben lesúlytok rá."
+ martial_chivalry.0001.c.tt:0 "Ha egyetlen csapással levágom a fejét, minden bizonnyal nagy hatást fogok gyakorolni a katonákra — és a jelen lévő nemesekre is."
+
+
+ #Horse Riding Accident, by Petter Vilberg
+ martial_chivalry.0002.t:0 "Egy váratlan meglepetés"
+ martial_chivalry.0002.desc:0 "Korábban annyiszor céloztam és találtam telibe lovaglás közben, hogy azt hittem már semmi sem zökkenthet ki a rutinból. Azonban ahogy végigügetek a gyakorlópályán, valami, amit én nem is látok rendesen, megzavarja a lovat, aki ijedten a hátsó lábaira ágaskodik.\n\nEgy rövid pillanatig a lendület az állat hátához szorít miközben az egyre bizonytalanabbul mozog. Majd mintha az idő lelassult volna, érzem, hogy elmozdulok a nyereből."
+ martial_chivalry.0002.a:0 "Nyughass, [ROOT.Char.Custom('RandomGirlBoy')|l]! Nyughass!"
+ martial_chivalry.0002.a_success:0 "Sikerül nyeregben maradnod"
+ martial_chivalry.0002.a_failure:0 "Leesel az állat hátáról"
+ martial_chivalry.0002.increase_horse_mastery:1 "Új tapasztalatokat szerzek a lovaglás művészetében és ezzel együtt a [Concept('martial_lifestyle','hadviselés-életstílusban')|E] is."
+ martial_chivalry.0002.b:0 "Levetem magam a pályára — jobb félni, mint megijedni!"
+
+ martial_chivalry.0003.t:0 "Nyeregben"
+ martial_chivalry.0003.desc:0 "Az állat ide-oda hánykolódik alattam, de bármit is tesz, nem eresztem a kantárt és erősen tartom magam a nyeregben.\n\nIdővel nyugtató szavaim elérik hatásukat, a ló csillapodik és lassan újra irányíthatóvá válik. Patájával türelmetlenül dobbant a keményre döngölt földön, újra stabilan ülök rajta."
+ martial_chivalry.0003.a:0 "Micsoda erős állat!"
+ martial_chivalry.0003.b:0 "Személyesen fogok gondoskodni erről a lóról."
+ martial_chivalry.0003.a.tt:1 "Ha másra nem is volt jó ez az eset, fontos tapasztalatokat szereztél arról, hogy hogyan irányíts egy lovat."
+
+ martial_chivalry.0004.t:0 "Dicstelen látvány"
+ martial_chivalry.0004.desc:1 "Az állat levet a hátáról és a keményre döngölt földre zuhanok. Az esés okozta fájdalom szinte az egész testemet elborítja.\n\nA lovászinas szalad, hogy segítsen, de sajnos már elkésett."
+ martial_chivalry.0004.a:0 "Átkozott ló!"
+
+ martial_chivalry.0005.t:0 " — Micsoda átkozott nap a lovaglásra!"
+ martial_chivalry.0005.desc:1 "A lovászinas próbál felsegíteni a földről, de rákiáltok, hogy hagyja abba.\n\nAz eséstől a fájdalom az egész testemet átjárja, a régi sebesülésem még jobban fáj, mint amikor friss volt!"
+ martial_chivalry.0005.a:0 "Ki sem lett volna szabad kelnem az ágyból."
+
+ martial_chivalry.0006.t:0 "Mi történt?"
+ martial_chivalry.0006.desc:1 "Arra nem emlékszem, hogy hogyan értem földet, csak az egész testemet átjáró rettenetes fájdalom maradt meg. Elmosódott arcokat látok magam körül, ahogy fentről néznek le rám.\n\nLassan minden elsötétül."
+ martial_chivalry.0006.a:0 "Hogy kerültem ebbe az ágyba? Hol a lovam?"
+
+ martial_chivalry.0007.t:0 "Országomat egy lóért"
+ martial_chivalry.0007.desc:0 "Azt hittem, hogy majd a lovaglástól jobban fogom magam érezni, hogy a kis mozgás majd segíti a gyógyulásomat. Miközben lezuhanok a régi sebem okozta fájdalom egy súlytalan pillanatra megszűnik. Az elmúlt hetek alatt egyszer sem éreztem magam ilyen jól.\n\nAhogy a földhöz csapódok, érzem, hogy többé nem kell aggódnom a fájdalom — vagy bármi más földi probléma miatt."
+ martial_chivalry.0007.a:0 "Mi vár rám odaát?"
+
+ #Train with your signature weapon, by Linnéa Thimrén
+ martial_chivalry.0010.t:0 "A [ROOT.Char.Custom('signature_weapon')|U] mestere"
+ martial_chivalry.0010.desc:0 "Az egymásnak csapódó fegyverek fémes hangja, a páncél zörgése, az ember szemét csípő verejték érzése... ennek a kimerítő mulatságnak már jól ismerem ritmusát. [ROOT.Char.Custom('signature_weapon')|U] a kézben, támadás, kitérés, hárítás... majd előlről az egész újra.\n\nTalán érdemes lenne más fegyverekkel is gyakorolnom."
+ martial_chivalry.0010.a:0 "Én és ez a hűséges [ROOT.Char.Custom('signature_weapon')] sose válunk el egymástól."
+ martial_chivalry.0010.b:0 "Legyen vége az egyhangúságnak, ide nekem egy másik fegyvert!"
+ martial_chivalry.0010.b.tt1:1 "Megmutatod mindenkinek, hogy kell ezt csinálni"
+ martial_chivalry.0010.b.tt2:1 "Ügyetlenkedsz és megsérülsz"
+
+
+#Find an old castle, by Linnéa Thimrén
+ martial_chivalry.1011.t:0 "Pihenő a nap végén"
+ martial_chivalry.1011.desc:0 "Izzadt, kimerült és éhes vagyok. Az egész napos gyakorlatozás a csapatokkal a végéhez közeleg.\n\nMiközben táborhelyet keresünk estére, megpillantunk a távolban egy régi, elhagyatott várat. [ROOT.Char.Custom('quirk_pos_personal_pp')|U] kijelentem, hogy ott fogunk tábort verni.\n\nA nap már lemenőben van és minden lépéssel, ahogy közeledünk a rom felé, úgy lesz az egész egyre vészjóslóbb. Nem kell sokáig várnom, a katonák hamarosan szellemekről suttognak egymásnak."
+ martial_chivalry.1011.a:0 "Menjünk beljebb, biztos vagyok benne, hogy kincseket rejtenek a falak!"
+ martial_chivalry.1011.a.tt:0 "Ki tudja, mire bukkanhatsz a falak között?"
+ martial_chivalry.1011.b:0 "Verjünk tábort a falakon kívül, ideje pihenni."
+
+ martial_chivalry.1012.t:0 "Az ismeretlen keresése"
+ martial_chivalry.1012.desc:0 "A vár belsejében csak a kihalt, nyirkos sötétség fogad minket, az életnek semmi jelét nem látjuk.\n\nA korhadó lépcsőknél feltekintve régi festmények és egykori színes kárpitok maradványait vélem látni a falakon. Amikor lenézek a csiga alakzatban lefelé futó lépcsőfokokra, csak feketeséget látok, mely mélyen a föld alá vezet az építmény alatt."
+ martial_chivalry.1012.a:0 "A fenti rész nézzük át!"
+ martial_chivalry.1012.a.success:1 "Nagyszerű kincseket találunk"
+ martial_chivalry.1012.a.failure:1 "Csak olcsó díszeket találunk"
+ martial_chivalry.1012.b:0 "Mit rejthet odalent a sötétség?"
+ martial_chivalry.1012.b.tt1:1 "#F \"Esküszöm, az az árnyék megmozdult! Az ott... vér? Mi volt ez a hang?!#!"
+ martial_chivalry.1012.b.success:1 "Szembe nézel a félelmeiddel"
+ martial_chivalry.1012.b.failure:1 "Nagyon megijedsz a helytől"
+
+ martial_chivalry.1021.t:0 "Az ütközet zűrzavara"
+ martial_chivalry.1021.desc:1 "Egy kard végigvág a mellvértemen, egy könyök erősen a sisakomra csap, egy katona könnyedén hárítja az ügyetlen csapásaimat... A megtervezett látszat ütközet hevesen dúl körülöttem, én mégsem tudok erre koncentrálni.\n\nErős késztetést érzek, hogy feladjam a harcot, ahogy az összecsapás kissé elcsitul, de tudom, hogy hamarosan kezdődik a második roham."
+ martial_chivalry.1021.a:0 "Egy pillanatra visszavonulok."
+ martial_chivalry.1021.b:0 "Az első sorban fogadom a támadást!"
+ martial_chivalry.1021.b.success:0 "Lenyűgözően szerepelek"
+ martial_chivalry.1021.b.failure:0 "Hibázok és megsebesítem saját magam"
+
+
+#Practice duel (Prowess skill challenge), Petter Vilberg
+ martial_chivalry.2010.t:0 "A kihívó"
+ martial_chivalry.2010.start.desc:1 "Éppen az egyik katonámmal gyakorolunk, a megerőltetéstől a homlokom gyöngyödzik az izzadtság, amikor az a furcsa, megmagyarázhatatlan érzés fog el, hogy valaki figyel. Körbe nézek és látom, hogy [challenger.Custom2('MyCharacterIntroduction', ROOT.Char)],"
+ martial_chivalry.2010.like.desc:0 "áll nem messze tőlünk és felém int éppen. Közelebb megyek, hogy üdvözöljem.\n\nA különböző fegyverekről beszélgetünk egy ideig, trükköket és tanácsokat adnunk egymásnak. Már éppen indulnék vissza, hogy folytassam a gyakorlást, amikor [challenger.GetTitledFirstName][challenger.Custom('HU_SHORT_TIER_ENDING')] arcán lelkes mosoly jelenik meg és azt javasolja, hogy tegyünk egy kísérletet egymás ellen."
+ martial_chivalry.2010.dislike.desc:0 "áll nem messze tőlünk, tekintetét rám szegezi miközben hanyagul leng a kezében egy [challenger.Custom('signature_weapon')] előre-hátra.\n\n — Fenséges [ROOT.Char.GetTitleTierName]! — [challenger.GetFirstName] hangos szavai betöltik az udvart. — Méltóságod nem próbálná ki magát inkább ellenem?"
+ martial_chivalry.2010.a:0 "Kihívás elfogadva!"
+ martial_chivalry.2010.a.success.tt:1 "Megnyered a gyakorló párbajt"
+ martial_chivalry.2010.b:0 "Köszönöm, inkább nem..."
+ martial_chivalry.2010.a.failure1.tt:0 "[challenger.GetShortUINameNoTooltip][challenger.Custom('HU_SHORT_TIER_ENDING')|V] kerekedik felül a párbajban"
+ martial_chivalry.2010.a.failure2.tt:1 "Elveszíted a gyakorló párbajt"
+
+ martial_chivalry.2011.t:0 "Fölényben"
+ martial_chivalry.2011.start.desc:0 "Ahogy [ROOT.Char.Custom('signature_weapon')] és [challenger.Custom('signature_weapon')] egymásnak csapódik, a fémes zengés az egész udvart betölti. Minden szem ránk tapad; mindeki látni akarja, ahogy [ROOT.Char.GetTitleTierName] [ROOT.Char.Custom2('RelationToHimHer', SCOPE.sC('challenger'))] megküzdenek.\n\n"
+ martial_chivalry.2011.end.desc:0 "A tömeg éljenez miközben újabb támadást indítok. A biztatásuk felbátorít. Ahelyett, hogy visszakoznék, úgy döntök, kipróbálok egy új technikát, amit mostanában gyakoroltam. Minden porcikám tökéletes összhangban mozdul, én és a hűséges [ROOT.Char.Custom('signature_weapon')] szinte eggyé válunk közben. [challenger.GetTitledFirstName][challenger.Custom('HU_SHORT_TIER_ENDING')|L] képtelen ellenállni a támadásnak."
+ martial_chivalry.2011.a:0 "Itt hagyjuk abba! Kiváló harc volt."
+ martial_chivalry.2011.b:0 "Most megmutatom neki, hogy soha többet próbáljon harcba szállni velem!"
+
+ martial_chivalry.2012.t:2 "Egy [challenger.Custom('signature_weapon')] a torkomnál"
+ martial_chivalry.2012.end.desc:1 "Valószínűleg a korábbi gyakorlás jobban kifárasztott, mint gondoltam, mert a mozgásom lassú, alig tudok lépést tartani az ellenféllel. Amikor rajtam a sor, hogy támadják, ő már nincs is ott, és mikor ő támad, a hárításaim is mindig csak az utolsó pillanatban védik ki a csapásait. Nem sokkal később már a földön fekszem legyőzve."
+ martial_chivalry.2012.a:0 "Megadom magam! Kiváló harc volt."
+ martial_chivalry.2012.b:0 "Csak a gyávák adják meg magukat!"
+ martial_chivalry.2012.b.failure.tt:1 "#F Elveszíted a gyakorló párbajt.#!"
+
+ martial_chivalry.2013.t:0 "Véres megszégyenülés"
+ martial_chivalry.2013.end.desc:0 "Egy becstelen trükkel [challenger.GetFirstName] már a harc legelején előnyhöz jut. Nincs időm, hogy panaszkodjak miatta, és különben sem akarom, hogy azt higgye bárki, hogy egy nyafogós gyerek vagyok. Mégsem vagyok képes túllépni rajta, és a frusztráció idegessé tesz. Rossz ütemben, hibásan támadok és az ellenfél azonnal a földre küld."
+ martial_chivalry.2013.a:0 "Az az aljas [challenger.Custom('InsultNoun')]!"
+
+ martial_chivalry.2014.t:0 "Mindennek ellenére"
+ martial_chivalry.2014.desc:0 "A tömeg csodálkozó hangjaiból ítélve, azt hiszem maguk sem hittek a szemüknek, amikor egy gyors mozdulattal kitérek a támadó [challenger.GetFirstName] kezében tartott [challenger.Custom('signature_weapon')] útjából, majd egy gyors mozdulattal lefegyverezem. Tudom, hogy veszélyes volt a mozdulatsor, de időnként vállalni kell a kockázatot, ha igazán dicső győzelmet akarunk aratni."
+ martial_chivalry.2014.a:0 "Sokáig fogják emlegetni a mai győzelmemet!"
+
+ martial_chivalry.2015.t:0 "Nyilvános megszégyenülés"
+ martial_chivalry.2015.desc:0 "Kétségbeesett kísérletet teszek egy utolsó támadásra, de [challenger.GetFirstName] túl gyors. Ösztönösen hárítja a támadást, de mivel nem számított rá, így nem tudja rendesen irányítani a fegyverét. Bénító fájdalom járja át a karomat."
+ martial_chivalry.2015.a:0 "Miért csináltam ezt?!"
+
+ #Vassal struggling to train new recruits, Sean Hughes
+ martial_chivalry.3000.t:0 "Fegyelmezetlen újoncok"
+ martial_chivalry.3000.desc:0 "Egy ideje figyelem, ahogy [bad_commander.GetTitledFirstName][bad_commander.Custom('HU_SHORT_TIER_ENDING')] az újoncokat gyakorlatoztatja, de azok inkább tűnnek rendezetlen csürhének, mint katonáknak.\n\nNézem, ahogy [bad_commander.GetFirstName] próbál úrrá lenni a helyzeten, de látom rajta, hogy nem fog sikerrel járni."
+ martial_chivalry.3000.desc.callous:0 "Ez a tehetetlen alkalmatlanság az egész [ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip] számára megaláztatás és egy percig sem tűrhetem tovább!"
+ martial_chivalry.3000.desc.compassionate:0 "Mivel magam is voltam már hasonló helyzetben, tudom, hogy milyen nehéz friss katonákkal dolgozni."
+ martial_chivalry.3000.desc.fallback:1 "Bár soha nem egyszerű a friss katonákat betanítani, [bad_commander.GetFirstName] muszáj, hogy ennél jobban tegye a dolgát."
+ martial_chivalry.3000.a:0 "Megbünteted az alkalmatlansága miatt."
+ martial_chivalry.3000.b:0 "Megtanítod pár dologra arról, hogy hogyan vezessen katonákat."
+ martial_chivalry.3000.b.attempt:0 "[bad_commander.GetTitledFirstNameNoTooltip] a személyiségjegyei alapján dönteni fog, hogy mit tegyen"
+ martial_chivalry.3000.b.tt.s:1 "[bad_commander.GetTitledFirstNameNoTooltip] megfogadja a tanácsaidat"
+ martial_chivalry.3000.b.tt.f:0 "[bad_commander.GetTitledFirstNameNoTooltip] nem hajlandó hallgatni rád"
+ martial_chivalry.3000.c:0 "Felvidítod a kiképzés után."
+ martial_chivalry.3000.response.desc:0 "[my_liege.GetTitledFirstName][my_liege.Custom('HU_SHORT_TIER_ENDING')] ma egy ideig figyelemmel kísérte, ahogy az újoncokat gyakorlatoztattam.\n\nSzégyenszemre, az embereim teljesen összezavarodtak a gyakorlat közben és inkább emlékeztettek egy fegyelmezetlen csürhére, mint katonákra."
+
+ martial_chivalry.3001.t:0 "Micsoda szégyen!"
+ martial_chivalry.3001.desc:0 "Ami még rosszabb, hogy [my_liege.GetFirstName] személyesen engem tett felelőssé a történtek miatt."
+ martial_chivalry.3001.a:0 "Megbüntetem az újoncokat, akik miatt megszégyenültem!"
+ martial_chivalry.3001.b:0 "Jobban kell végeznem a dolgom, ez az egész állam érdeke."
+ martial_chivalry.3001.c:0 "Visszaéltem [my_liege.GetTitledFirstNameNoTooltip] belém vetett bizalmával."
+
+ martial_chivalry.3002.t:0 "Közbelépés"
+ martial_chivalry.3002.desc:0 "Most pedig [my_liege.GetFirstName] az újoncok gyakorlatoztatásának alapjairól tart nekem előadást!"
+ martial_chivalry.3002.a:0 "Méltósággal elfogadod [my_liege.GetFirstNameNoTooltip] tanácsaiat."
+ martial_chivalry.3002.b:0 "Legyen átkozott az a csürhe, akik miatt megszégyenültem!"
+
+ martial_chivalry.3003.t:0 "Tanács elfogadva"
+ martial_chivalry.3003.desc.1:0 "Intek neki, majd [bad_commander.GetTitledFirstName][bad_commander.Custom('HU_SHORT_TIER_ENDING')] és én félre vonolunk, míg az újoncok megpróbálják folytatni nélküle a gyakorlatot. — A friss katonáknál a legfontosabb, hogy fegyelmet tanuljanak! — mondom neki. — Enélkül soha nem lehetsz benne biztos, hogy követni fogják az utasításaidat..."
+ martial_chivalry.3003.desc.2:0 "\n\nMikor végeztem, [bad_commander.GetFirstName] megköszöni a szavaimat, majd visszasétál a gyakorlótérre és hamar úrrá lesz a helyzeten."
+ martial_chivalry.3003.a:0 "[bad_commander.GetFirstNameNoTooltip] emiatt jobb hadvezért lesz."
+
+ martial_chivalry.3004.t:0 "Tanács elutasítva"
+ martial_chivalry.3004.desc:0 "Mikor megérintem [bad_commander.GetTitledFirstName][bad_commander.Custom('HU_SHORT_TIER_ENDING')|L] vállát, ő ingerülten az ég felé emeli a kezét és azt kiáltja: — Ez nem az #EMP én#! hibám, [ROOT.Char.GetFirstNameNoTooltip]! Ezek az ostoba parasztok még azt sem tudják melyik a jobb vagy a bal kezük! Hogy várható el bárkitől is, hogy ebből a csürhéből sereget szervezzen!?"
+ martial_chivalry.3004.b:0 "[bad_commander.GetTitledFirstNameNoTooltip][bad_commander.Custom('HU_SHORT_TIER_ENDING')] még meg fogja bánni, hogy ilyen tiszteletlenül viselkedett."
+ martial_chivalry.3004.a:0 "[bad_commander.GetTitledFirstNameNoTooltip][bad_commander.Custom('HU_SHORT_TIER_ENDING')] családóst okozott."
+
+ martial_chivalry.3005.t:0 "Vigasz"
+ martial_chivalry.3005.desc:0 "Nagy megkönnyebbülésemre [my_liege.GetFirstName] odajön hozzám a gyakorlat után és mondd néhány bátorító szót."
+ martial_chivalry.3005.a:0 "Minden joga megvolt rá, hogy leszidjon, de mégsem tette."
+
+
+#Mounted Warrior Practice, by Petter Vilberg
+ martial_chivalry_special.1201.t:0 "[ROOT.Char.Custom('MountedWarriorAdjective')|U] gyakorlatok"
+ martial_chivalry_special.1201.desc:0 "Miközben letekintek a gyakorló [ROOT.Char.Custom('MountedWarriorTermPlural')] harcára, fülemben a vértek és a fegyverek fémes hangja cseng. Feszülten figyelem őket, megpróbálom megállapítani mindegyikük erősségeit és gyengeségeit.\n\nNem sok idejük marad a pihenésre, amint a gyakorló kézitusa végét jelző harang megszólal, az istálló ajtaja kinyílik. Itt az ideje, hogy kivigyük a hátasokat."
+ martial_chivalry_special.1201.a:0 "Ma a szabadban fogunk lovagolni!"
+ martial_chivalry_special.1201.a.tt:2 "Ha a [ROOT.Char.Custom('MountedWarriorTermPlural')] társaságában gyakorolod a különböző formációkat, akkor tapasztalatokat szerzel a [Concept('martial_lifestyle','hadviselés-életstílusban')|E]"
+ martial_chivalry_special.1201.b:0 "Ide a páncélomat! Túl régóta nem gyakoroltam!"
+ martial_chivalry_special.1201.b.tt:1 "\nHa napnyugtáig gyakorolsz, akkor nem lesz jobb a taktikai képességed, de #EMP erősebb#! leszel."
+
+ martial_chivalry_special.1202.t:1 "[ROOT.Char.Custom('MountedWarriorAdjective')|U] gyakorlatok — Magaslati kilátás"
+ martial_chivalry_special.1202.desc:0 "[soldier.GetTitledFirstName][soldier.Custom('HU_SHORT_TIER_ENDING')|L] végigtekint a sármezőkön a domb lábánál. — Tekinthetnénk azt ott egy ellenséges sereg frontvonalának — mondja.\n\nMiközben ellenőrzöm a körülöttem lévő [ROOT.Char.Custom('MountedWarriorTermPlural')] vonalát, megosztom velük a taktikát, amit a gyakorlat alatt használni fogunk."
+ martial_chivalry_special.1202.a:0 "Legjobb az lesz, ha átlósan kitérünk és a [ROOT.Char.Custom('MountedWarriorTermPlural')] segítségével 'oldalról' támadunk."
+ martial_chivalry_special.1202.b:0 "#EMP Rohaaaaam!#!"
+ martial_chivalry_special.1202.b_success:0 "A roham kiválóan sikerül"
+ martial_chivalry_special.1202.b_failure:0 "A roham egy katasztrófa"
+
+ martial_chivalry_special.1203.t:1 "[ROOT.Char.Custom('MountedWarriorAdjective')|U] gyakorlatok — Összehangolt kivitelezés"
+ martial_chivalry_special.1203.desc:0 "A paták mennydörgése körülöttem, a lovasok bátor kiáltásai és megállíthatatlan rohama... Mikor az élükön lovagolok, úgy érzem, mintha a természet zabolátlan erejét irányítanám. Ám ennek förgetegnek én parancsolok, minden utasításomnak engedelmeskedik, olyan akár a lényem meghosszabítása.\n\nMiközben az elképzelt ellenséget oldalról megrohamozzuk, a [ROOT.Char.Custom('MountedWarriorTermPlural')] tökéletesen hajtják végre a tervet — az ellenség teljes megsemmisítésének ez a módja."
+ martial_chivalry_special.1203.a:0 "Pont ilyen érzés a győzelem mámora."
+
+ martial_chivalry_special.1204.t:1 "[ROOT.Char.Custom('MountedWarriorAdjective')|U] gyakorlatok — A vadak haragja"
+ martial_chivalry_special.1204.desc:0 "A [ROOT.Char.Custom('signature_weapon')] a kezemben az ég felé lendül, majd a következő pillanatban már őrült tempóval vágtatok a katonáim élén le a domb oldalán. A csillogó páncélok, magasba tartott fegyverek és elszánt kiáltások kaotikus felfordulása mögött valójában egy terv valósul meg. Ahogy megrohamozzuk az ellenség elképzelt vonalait, minden katona pontosan tudja a helyét a sorban, a korábbi gyakorlatok szerint támad, vonul vissza, feszíti meg a kantárt majd tér vissza újra a harcba.\n\nÚgy fogjuk lerohanni a valódi ellenségeinket, mint a természet zabolátla ereje, ők pedig úgy fognak összeroppani előttünk, akár egy korhadt fa a legnagyobb viharban."
+ martial_chivalry_special.1204.a:0 "Mindekivel végezni fogunk, aki az utunkba áll!"
+
+
+#Train a warhorse, by Linnéa Thimrén
+ martial_chivalry_special.1601.t:0 "Egy csataló idomítása"
+ martial_chivalry_special.1601.desc:1 "Ahogy meglátogatom az istállót, tekintetem újra és újra visszatér egy [dummy_gender.Custom('HorseMareStallion')] alakjára, melyet a többi állattól elzárva tartanak. Miközben dühösen dobálja a fejét és dobbant a patájával, jó lehetőségem van megfigyelni erős hátsó lábait és szépen ívelt nyakát. Ennek a lónak tökéletes az alkata, ám borzasztó temperamentuma.\n\nSoha nem láttam még hozzá fogható csatalóvat, de a lovászmester szerint lehetetlenség idomítani."
+ martial_chivalry_special.1601.a:0 "Nem vagyok az a típus, aki meghátrál egy kihívás előtt!"
+ martial_chivalry_special.1601.b:0 "Sokan jó árat fizetnének egy ilyen szép hátasért."
+ martial_chivalry_special.1601.c:1 "A lovászmesterem számára jó tanulási lehetőség lesz."
+ martial_chivalry_special.1601.a.tt:1 "Lehet, a csatalovad lesz"
+ martial_chivalry_special.1601.d:0 "Úgy emlékszem, [m_horse.GetTitledFirstName] ért a lovakhoz?"
+ martial_chivalry_special.1601.d.tt:0 "A főlovászmestered megpróbálja megszelidíteni az állatot. Ha sikerrel jár, akkor a csatalovad lesz."
+
+ martial_chivalry_special.1603.desc:1 "A ló hátra csapja a füleit, ahogy közelítek hozzá, és látványosan semmibe vesz. Az első találkozás mindig különleges; fontos hogy az ember elnyerje a ló bizalmát és kivívja magának a tiszteletet, így most el kell döntenem, hogy hogyan szeretnék cselekedni."
+ martial_chivalry_special.1603.a:0 "Ezt az állatot csak egy határozott, erős kéz szelídítheti meg!"
+ martial_chivalry_special.1603.a.tt:0 "Bátor vagy jó [Concept('prowess','vitézséggel')|E] rendelkező karakterek számára kedvező eredményeket hozhat"
+ martial_chivalry_special.1603.b:0 "Ha csak szelíden és lassan mozgok, akkor bízni fog bennem."
+ martial_chivalry_special.1603.b.tt:0 "Szeretetteljes vagy jó [Concept('diplomacy','diplomáciai')|E] képességel rendelkező karakterek számára kedvező eredményeyket hozhat"
+ martial_chivalry_special.1603.c:0 "Mindenkinek megvan az ára — hozzátok az almákat!"
+ martial_chivalry_special.1603.c.tt:0 "Nagyvonalú vagy jó [intrigue|El] képességel rendelkező karakterek számára kedvező eredményeket hozhat"
+
+ martial_chivalry_special.1604.desc_success:0 "Nagyszerű érzés, ahogy a hatalmas ló minden utasításomat követi. Most hogy sikerült elnyernem a bizalmát, már-már úgy tűnik, hogy kedvel engem."
+ martial_chivalry_special.1604.desc_failure:0 "Nem számít, mivel próbálkozom, a ló nem hajlandó szót fogadni. A próbálkozásaim mindkettőnket fáradtá és dühössé teszik, így mikor késő este elhagyom az istállót, tudom hogy most egy jó ideig nem fogok visszajönni."
+ martial_chivalry_special.1604.a:1 "Megtartom és a csatalovam lesz!"
+ martial_chivalry_special.1604.a_2:0 "Nagyszerű feladat volt! Máskor is akarok ilyet csinálni."
+ martial_chivalry_special.1604.b:0 "Legalább megtanultam, hogy mit #EMP ne#! tegyek..."
+ martial_chivalry_special.1604.c:0 "Az uram boldog lesz."
+ martial_chivalry_special.1604.t:0 "Megszelidített ló"
+ martial_chivalry_special.1604.succcess:0 "A főlovászmesterednek sikerült megszelidíteni a lovat!"
+ martial_chivalry_special.1604.t.2:0 "Betörhetetlen ló"
+ martial_chivalry_special.1604.failure:0 "A főlovászmesterednek nem sikerült megszelidíteni a lovat."
+
+ #Druzsba fordítása 2020-2022

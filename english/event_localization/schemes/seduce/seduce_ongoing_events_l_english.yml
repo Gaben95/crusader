@@ -1,0 +1,681 @@
+﻿l_english:
+ seduce_ongoing.success.rejection:0 "Kellemes volt, de elég is."
+ seduce_ongoing.failure.rejection:0 "Nem, nem, soha, [owner.GetFirstNameNoTooltip]."
+ seduce_ongoing_decline_event.tt:0 "Lemondok a lehetőségről, hogy lenyűgözzem [target.GetTitledFirstName] karakterét"
+ seduce_ongoing_possible_outcomes_tooltip_effect.success.desc:0 "Minden a tervek szerint halad"
+ seduce_ongoing_possible_outcomes_tooltip_effect.failure.desc:0 "[target.GetFirstNameNoTooltip] nincs lenyűgözve"
+
+ seduce_ongoing.1001.t:0 "A táncmulatság"
+ seduce_ongoing.1001.distant_opening:0 "Még pont időben érkeztem a vidám udvarba [court_of_residence.GetNameNoTier] mellett, hogy részt vehessek a [court_owner.Custom('ResidenceBuilding')]ban tartott táncmulatságon. Csak azért hívattam meg magam, hogy [target.GetTitledFirstName] közelében lehessek."
+ seduce_ongoing.1001.close_opening:0 "Nem csak azért veszek részt a táncmulatságon, mert én vagyok a [court_owner.Custom('ResidenceBuilding')] [ROOT.Char.RandomHisHerLadyLord|l], hanem egyszerűen [target.GetTitledFirstName] közelében akarok lenni."
+ seduce_ongoing.1001.desc:0 "\n\n[target.GetFirstNameNoTooltip|U] csodálatosan néz ki. Mikor végre kettesben maradunk egy pillanatra, megpróbálok bizalmasan szóba elegyedni vele."
+ seduce_ongoing.1001.a:0 "[target.Custom('RandomInformalMyLadyLord')|U], kérem, csatlakozzék a következő tánckörhöz velem!"
+ seduce_ongoing.1001.a.tt:0 "#F [target.GetFirstNameNoTooltip] játékos természetére próbálsz hatni.#!"
+ seduce_ongoing.1001.b:0 "Egy séta a kertben, távol mindenkitől?"
+ seduce_ongoing.1001.b.tt:0 "#F [target.GetFirstNameNoTooltip] elmélkedő természetére próbálsz hatni.#!"
+ seduce_ongoing.1001.c:0 "Hozhatok még pár falatot esetleg?"
+ seduce_ongoing.1001.c.tt:0 "#F [target.GetFirstNameNoTooltip] falánk természetére próbálsz hatni.#!"
+ seduce_ongoing.1001.d:0 "Látta, hogy "táncolnak" ezek a népek?"
+ seduce_ongoing.1001.d.tt:0 "#F [target.GetFirstNameNoTooltip] kaján természetére próbálsz hatni.#!"
+
+ seduce_ongoing.1003.opening:0 "A [court_owner.Custom('ResidenceBuilding')]ban tartott táncmulatságon [owner.GetTitledFirstName] jött oda hozzám és szóba elegyedett velem."
+ seduce_ongoing.1003.dance:0 "\n\nNem sokkal később már a terem közepén voltunk. A táncunk bizonyára többek figyelmét felkeltette, én pedig egyre csak nevettem, mint egy kis[ROOT.Char.Custom('GirlBoy')|l]!"
+ seduce_ongoing.1003.walk:0 "\n\nNem sokkal később már a kertben sétáltunk és rengeteg mindenről beszélgettünk. Egészen addig míg észre nem vettük, hogy mennyire elszaladt az idő szinte észrevétlenül!"
+ seduce_ongoing.1003.food:0 "\n\nHamarosan utasította a cselédeket, hogy hozzanak még néhány tál ételt, majd evéssel töltöttük az este hátralévő részét együtt. Nagyszerű volt!"
+ seduce_ongoing.1003.mockery:0 "\n\nNem sokkal később már együtt nevettünk a többi vendégen, vicceket mondtunk egymásnak és remekül szórakoztunk. Teljesen lenyűgözött [owner.GetFirstNameNoTooltip] metsző, gyúnyos humora!"
+ seduce_ongoing.1003.fallback:0 "\n\nVégül szinte egész este együtt táncoltunk és remekül éreztem magam a társaságában!"
+ seduce_ongoing.1003.a:0 "Annyira jó volt ez az este!"
+
+ seduce_ongoing.1004.dance:0 "Sajnos azonban nem értette meg elsőre, hogy nem akarok táncolni, így néhány kelletlen forgás utána megkértem, hogy engedjen utamra."
+ seduce_ongoing.1004.walk:0 "Bár nem sokkal később a séta a kertben jól esett, [owner.GetFirstName] végtelen fecsegése rettenetesen untatott.\n\nNem sokkal később elköszöntem tőle és visszasitettem a mulatságra."
+ seduce_ongoing.1004.food:0 "Bár alapvetően nem zavart a társasága, annak nem örültem, hogy egész este arra utasította a szolgálókat, hogy újabb és újabb ételeket hozzanak. Mivel hamar jól laktam, így nem sokkal később elköszöntem tőle és mentem inkább táncolni."
+ seduce_ongoing.1004.mockery:0 "Mellém ült és egyre gúnynos megjegyzéseket tett a többi vendégre.\n\nAmit tett, az nem csak feleslegesen volt gonosz, de alapvetően ostoba és esetlen is egyben."
+ seduce_ongoing.1004.fallback:0 "Mindenféle ajánlatokkal untatott, hogy mivel töltsük az időnket a mulatságon, de sajnos bármit mondhatott, semmi nem segített azon, hogy alapvetően kellemetlen a társasága."
+ seduce_ongoing.1004.a:0 "Mégis mit gondolt?"
+
+ seduce_ongoing.1005.dance:0 "[target.GetTitledFirstName] és én a terem közepén voltunk. A táncunk bizonyára többek figyelmét is felkeltette, ő pedig megállás nélkül csak nevetett."
+ seduce_ongoing.1005.walk:0 "[target.GetTitledFirstName] és én a kertben sétáltunk és rengeteg mindenről beszélgettünk. Jóval később vettük csak észre, hogy mennyire elszaladt az idő, ám mikor visszatértünk a mulatságra, az már szinte véget is ért."
+ seduce_ongoing.1005.food:0 "Utasítottam a cselédeket, hogy hozzanak még ételt [target.GetTitledFirstName] számára, így az este folyamán együtt megízleltük az összes nagyszerű ételt, amit [court_of_residence.GetNameNoTier] szakács készíteni tudott. Ez a [target.GetWomanMan|l] tényleg tudja, mi a jó az életben."
+ seduce_ongoing.1005.mockery:0 "Egymás mellett ültünk és egyik csípős viccet mondtuk a többi vendégre a másik után. Nem is gondoltam volna, hogy [target.GetTitledFirstName] ennyire mestere a gúnyolódásnak!"
+ seduce_ongoing.1005.fallback:0 "[target.GetTitledFirstName] és én remekül szórakoztunk együtt, szinte egész este együtt táncoltunk!"
+ seduce_ongoing.1005.a:0 "Micsoda este volt!"
+
+ seduce_ongoing.1006.dance:0 "Már azt hittem, nyert ügyem van, amikor sikerült rávennem egy táncra. S bár annak ellenére, hogy ügyesen jártam, [target.GetTitledFirstName] rövidesen elköszönt és magamra hagyott a többi táncos mellett a terem közepén."
+ seduce_ongoing.1006.walk:0 "Én azt hittem, kellemes volt nem sokkal később a séta, de lehet, hogy túlságosan hideg volt hozzá, vagy én beszéltem túl sokat, mert [target.GetFirstNameNoTooltip] hamarosan elköszönt és indult is vissza a mulatságba. Még az sem érdekelte, hogy követem-e egyáltalán.\n\nMire én is visszatértem, már más vendégekkel táncolt és remekül szórakozott."
+ seduce_ongoing.1006.food:0 "Lehetséges, hogy valami nem volt rendben az étellel, amit a cselédekkel hozattam [target.GetTitledFirstName] számára? A tálak még az után is egyre csak érkeztek, hogy [target.GetFirstNameNoTooltip] már elköszönt tőlem, így egyre csak halmozódtak előttem én pedig egyedül voltam kénytelen válogatni belőlük."
+ seduce_ongoing.1006.mockery:0 "Nem számít, meddig próbálkoztam, [target.GetTitledFirstName] egyszerűen nem nevetett a vicceimen. Legvégül azzal vádolt meg, hogy ok nélkül vagyok gonosz másokkal, és magamra hagyott."
+ seduce_ongoing.1006.fallback:0 "Mindenféle ajánlatokat tettem neki, hogy mivel töltsük az időnket a mulatságon, de [target.GetTitledFirstName] végig teljesen érdektelen maradt. Mit csináltam rosszul vajon?"
+ seduce_ongoing.1006.a:0 "Ez nem sikerült túl jól."
+
+ seduce_ongoing.successful.target:0 "\n\nBár az ajándékot név nélkül küldték, [owner.GetTitledFirstName] mégis mindent megtett azért, hogy magamtól is rájöjjek, hogy tőle érkezett."
+ seduce_ongoing.unsuccessful.target:0 "\n\nBár az ajándékot név nélkül küldték, nehéz lenne bármi mást sejteni a háttérben, mint [owner.GetTitledFirstName] mesterkedéseit..."
+ seduce_ongoing.target_successful.option:0 "Jár neki ezért a fenntartások nélküli hálám!"
+ seduce_ongoing.target_unsuccessful.option:0 "Talán van #EMP valaki#!, aki örülne ennek..."
+
+ seduce_ongoing.target.opening:0 "[target.Custom2('AppropriateGreeting', ROOT.Char)]"
+ seduce_ongoing.successful.owner:0 "Hálásan köszönöm a küldeményt, ez [SCOPE.Custom('SeductionGiftType')] rendkívül boldoggá tett. Nem is emlékszem, mikor leptek meg utoljára ilyen fantasztikus ajándékkal!"
+ seduce_ongoing.unsuccessful.owner:0 "[SCOPE.Custom('SeductionGiftType')|U] megérkezett. Nem igazán értem, hogy... miért is kaptam ilyen ajándékot méltóságodtól, de azért köszönöm."
+ seduce_ongoing.owner_successful.option:0 "Neked bármit, [target.GetFirstNameNoTooltip]."
+ seduce_ongoing.owner_unsuccessful.option:0 "Mit rontottam el?"
+
+ seduce_ongoing.1101.t:0 "Valami drága"
+ seduce_ongoing.1101.desc:0 "Egy ajándék bizonyára felkelti majd [target.GetTitledFirstName] érdeklődését, hiszen annak mindenki örül, különösen, ha szemmel láthatóan értékes."
+ seduce_ongoing.gift_selection.tapestry:0 "Legyen egy kárpit rajta a családja címerével."
+ seduce_ongoing.gift_selection.tapestry_tt:0 "Úgy vélem, [target.GetTitledFirstName] egy olyan [target.GetWomanMan], akinek fontos a hűség a család és a dinasztia iránt."
+ seduce_ongoing.gift_selection.horse:0 "Egy fajtiszta paripa bárkit lenyűgöz."
+ seduce_ongoing.gift_selection.horse_tt:0 "Úgy vélem, [target.GetTitledFirstName] szereti tevékenyen a szabadban tölteni az idejét."
+ seduce_ongoing.gift_selection.tailor:0 "Küldök jó szabót, aki ruhakölteményeket készít neki!"
+ seduce_ongoing.gift_selection.tailor_tt:0 "Úgy vélem, [target.GetTitledFirstName] szeret divatosan öltözködni és másokra jó benyomást tenni."
+ seduce_ongoing.gift_selection.decline:0 "Inkább mégsem."
+
+ seduce_ongoing.1102.t:0 "Kemény munka gyümölcse"
+ seduce_ongoing.1102.desc:0 "Bár mindenki örül az ajándékoknak, ha őszintén szeretném felkelteni [target.GetTitledFirstName] érdeklődését, akkor jobb lenne, ha valami valóban lenyűgözőt találnék ki!"
+ seduce_ongoing.gift_selection.embroidery:0 "Legyen egy hímzés a családja címerével."
+ seduce_ongoing.gift_selection.embroidery_tt:0 "Úgy vélem, [target.GetTitledFirstName] számára fontos a családja rangja."
+ seduce_ongoing.gift_selection.poem:0 "Íratok egy verset az élet örömeiről és neki ajánlom."
+ seduce_ongoing.gift_selection.poem_tt:0 "Úgy vélem, [target.GetTitledFirstName] nagyra értékeli az élet testi örömeit, de legalábbis a költészetet."
+ seduce_ongoing.gift_selection.woodcarving:0 "Küldök egy mesteri fafaraványt rajta egy várral!"
+ seduce_ongoing.gift_selection.woodcarving_tt:0 "Úgy vélem, [target.GetTitledFirstName] sokat foglalkozik az építészettel."
+
+ seduce_ongoing.1103.t:0 "Kicsi, de jelentőségteljes"
+ seduce_ongoing.1103.desc:0 "Nem kell, hogy minden ajándék arról szóljon, hogy aki adja, az milyen vagyonos. Kisebb dolgok sokkal nagyobb hatást érhetnek el, ha megfelelően vannak kiválasztva. Vajon [target.GetTitledFirstName] minek örülne?"
+ seduce_ongoing.gift_selection.jewelry:0 "Legyen egy ezüst medál, ami mindig közel lesz a szívéhez."
+ seduce_ongoing.gift_selection.jewelry_tt:0 "Úgy vélem, [target.GetTitledFirstName] szereti, ha az embereknek megakad a szeme rajta - vagy legalábbis mindent, ami fénylik."
+ seduce_ongoing.gift_selection.stuffed_animal:0 "Egy kitömött róka biztos szokatlan ajándék lenne..."
+ seduce_ongoing.gift_selection.stuffed_animal_tt:0 "Úgy vélem, [target.GetTitledFirstName] sokra tartja a hatalom jelképeit - még az életnél is többre."
+ seduce_ongoing.gift_selection.flower_display:0 "Egy virágállvány [court_location.GetNameNoTierNoTooltip] kerjeibe."
+ seduce_ongoing.gift_selection.flower_display_tt:0 "Úgy vélem, [target.GetTitledFirstName] szeret gondoskodni másokról, vagy legalábbis szereti, ha valami szép."
+
+ seduce_ongoing.1104.t:0 "Valami szokatlan"
+ seduce_ongoing.1104.desc:0 "Egy kisebb vagy nagyobb kedves ajándékot bárki tud venni a másiknak. Ha igazán le akarom nyűgözni, akkor jobb lesz valami igazán különlegeset küldenem [target.GetTitledFirstName] számára."
+ seduce_ongoing.gift_selection.rare_book:0 "Szerezhetnék neki egy különösen ritka kódexet."
+ seduce_ongoing.gift_selection.rare_book_tt:0 "Úgy vélem, [target.GetTitledFirstName] sokra tartja a tudást, vagy legalábbis azokat a tárgyakat, melyek azt őrzik."
+ seduce_ongoing.gift_selection.handkerchief:0 "Egy keszkendő a címeremmel."
+ seduce_ongoing.gift_selection.handkerchief_tt:0 "Úgy vélem, [target.GetTitledFirstName] nagyon örülne egy olyan befolyásos ember jelképének, mint jómagam."
+ seduce_ongoing.gift_selection.object:0 "Legyen [SCOPE.Custom('SeductionObjectIndefinite')|l], hogy emlékeztesse az első találkozásunkra."
+ seduce_ongoing.gift_selection.object_tt:0 "Úgy vélem, már eleve fontos vagyok [target.GetTitledFirstName] számára."
+
+ seduce_ongoing.1201.t:0 "Egy jól kiválasztott ajándék"
+ seduce_ongoing.1201.desc:0 "Kaptam egy ajándékot, egy csodálatos kárpitot, mely a dinasztiám történetének fontos eseményeit ábrázolja és ügyesen szőtt címerek keretezik!"
+ seduce_ongoing.1201.a:0 "[owner.GetFirstNameNoTooltip|U] megérdemli a fenntartások nélküli köszönetemet!"
+
+ seduce_ongoing.1301.t:0 "Egy furcsa ajándék"
+ seduce_ongoing.1301.desc:0 "Kaptam egy kárpitot, ami a dinasztiám történetének legfontosabb eseményeit volt hivatott ábrázolni, de a figurák egyszerűen furcsán néznek ki rajta és senki sem képes értelmezni, hogy az egyes jelenetek mit is jelképznek."
+ seduce_ongoing.1301.a:0 "Adjátok el. Ha másra nem is jó, valaki majd takarózik vele."
+
+ seduce_ongoing.1202.opening:0 "Kaptam egy lovat, egy erős, egészséges telivért! A csodás állat lovaglásra termett, így nem csoda, hogy"
+ seduce_ongoing.1202.courtier:0 "még [courtier.GetTitledFirstName] is irigykedve nézett rá, mikor meglátta."
+ seduce_ongoing.1202.no_courtier:0 "már számos csodálója van az udvarban."
+
+ seduce_ongoing.1302.desc:0 "Kaptam egy lovat és ez elgondolkoztatott, hogy mit is gondolhatnak mások rólam. Tényleg azt hiszi valaki, hogy azon az öreg gebén fogok lovagolni?"
+ seduce_ongoing.1302.a:0 "Mihez kedjek ezzel az öszvérrel? Adjátok el!."
+
+ seduce_ongoing.1203.desc:0 "Egy szabó érkezet nemrégiben az udvarba azzal a határozott céllal, hogy új ruhákat készítsen nekem minden alkalomra. Most, hogy elkészült az első néhány munkája, kijelenthetem, hogy nagyon rátermett!"
+ seduce_ongoing.1203.a:0 "Pompásan érzem magam!"
+
+ seduce_ongoing.1303.desc:0 "Egy szabó érkezet nemrégiben az udvarba azzal a határozott céllal, hogy új ruhákat készítsen nekem minden alkalomra. Hamar megértette, mennyire megsértett, amikor megkérdeztem, mi is a gond a régi ruháimmal."
+ seduce_ongoing.1303.a:0 "Legalább el tudom adni azokat a ronda rongyokat, amiket rám akar adni."
+
+ seduce_ongoing.1204.desc:0 "Eleinte nem is akartam hinni a szememnek, amikor kibontottam a bőrbe csomagolt küldeményt. Az a kódex legalább száz éves! Ősi mesterek biztos kézzel írták lapjait és gondosan díszítették a kötését."
+ seduce_ongoing.1204.a:0 "Miféle csodákat rejthetnek ezek az oldalak?"
+
+ seduce_ongoing.1304.desc:0 "Eleinte nem is tudtam, mit gondoljak, amikor kibontottam a bőr csomagolásából azt a régi, poros almanachot. Ahogy átlapoztam, találtam néhány szép képet, de a betűket el sem tudtam olvasni."
+ seduce_ongoing.1304.a:0 "Mihez kezdjek ezzel a könyvvel? Adjátok el!"
+
+ seduce_ongoing.1205.desc:0 "Küldtek nekem egy gyönyörű szép, hatalmas hímzést, rajta házam címerével csupa élénk színnel ábrázolva! Tökéletes dísz lesz belőle a nagyterembe."
+ seduce_ongoing.1205.a:0 "Mindenkit le fog nyűgözni ez a mestermű."
+
+ seduce_ongoing.1305.desc:0 "Küldtek nekem egy hatalmas hímzést, mely a házam címerét volt hivatott ábrázolni. Nem tudom, hogy a művész, aki készítette, mit is használt referenciaként, de abban biztos vagyok, hogy nem lehet felismerni. Talán valaki más jobban örülne neki..."
+ seduce_ongoing.1305.a:0 "Ha a jó címer lenne rajta, akár szép is lehetne..."
+
+ seduce_ongoing.1206.desc:0 "Egy dalnok járult elém, hogy előadja nekem az egyik költeményét az élet örömeiről, melyet "[ROOT.Char.Custom('ComplimentAdjectiveArticle')|l] [ROOT.Char.GetTitledFirstName] személyének" ajánlottak."
+ seduce_ongoing.1206.a:0 "Micsoda üdítő, költői élmény!"
+
+ seduce_ongoing.1306.desc:0 "Egy dalnok járult elém, hogy előadja nekem az egyik hosszú művét az élet örömeiről, melyet "[ROOT.Char.Custom('ComplimentAdjectiveArticle')|l] [ROOT.Char.GetTitledFirstName] személyének" ajánlottak. Ez a vers hatázotottan nem tartozik az élet örömei közé."
+
+ seduce_ongoing.1207.desc:0 "Küldtek nekem egy fafaragványt rajta egy apró várral! Azóta minden vendégem megcsodálja a részleteket ezen a mestermunkán."
+ seduce_ongoing.1207.a:0 "Micsoda különlegesség!"
+
+ seduce_ongoing.1307.desc:0 "Küldtek nekem egy fafaragványt rajta... valami épülettel? Oh, hogy ez egy vár akar lenni? Hát, ha jó szögből nézem..."
+ seduce_ongoing.1307.a:0 "Vajon meddig égne tőle a tűz a nagyteremben."
+
+ seduce_ongoing.1208.desc:0 "[owner.GetTitledFirstName] egy rózsát küldött nekem a legelső találkozásunk emlékére."
+ seduce_ongoing.1208.a:0 "Talán azt hiszi, hogy valaha el fogom felejteni?"
+
+ seduce_ongoing.1308.desc:0 "[owner.GetTitledFirstName] egy rózsát küldött nekem a legelső találkozásunk emlékére. Valószínűleg számára ez egy kellemesebb emlék, mint nekem."
+
+ seduce_ongoing.1209.desc:0 "Kaptam egy apró medaliont, egy csodálatos kis ezüst ékszert. Természetesen nagyon kíváncsi vagyok, hogy mit rejthet, de ami még ennél is fontosabb, hogy mások is arról fognak pletykálni, hogy mi lehet benne."
+ seduce_ongoing.1209.a:0 "Talán valaki segít majd segít kinyitni egyszer?"
+
+ seduce_ongoing.1309.desc:0 "Kaptam egy apró medaliont, de eleinte nem is vettem észre, hogy a tompa fényű kis ékszer ezüstből készült. Ráadásul kinyitni sem lehet, szóval nem sok hasznát veszem."
+ seduce_ongoing.1309.a:0 "Miért gondolta bárki is, hogy erre van szükségem?"
+
+ seduce_ongoing.1210.desc:0 "Igen, tényleg szokatlan, de van valami vonzó abban a kitömött rókában, amit elém hoztak. Talán az örökre a pofájára fagyott, vagy vicsor lenne az?"
+ seduce_ongoing.1210.a:0 "Szokatlan, de nem kellemetlen."
+
+ seduce_ongoing.1310.desc:0 " — Vigyétek ezt a szörnyet innen! — A kitömött róka undorítóan vicsorogó pofájából rám villannak éles fogai."
+ seduce_ongoing.1310.a:0 "Mégis ki lenne képes örülni egy ilyen ajándéknak?!"
+
+ seduce_ongoing.1211.desc:0 "A virágállvány egyszerűen csodálatos, amióta a parasztok felépítették a kertben, mindenki sokkal szívesebben sétál arrafelé."
+ seduce_ongoing.1211.a:0 "Nem is gondoltam volna, hogy ez a szépség így megérint."
+
+ seduce_ongoing.1311.desc:0 " — [ROOT.Char.Custom('RandomMyLadyLord')|U], akkor nem akarja, hogy a helyére tegyük? — Az előttem álló parasztok kezükben ládákat tartanak, melyekben friss termőföldet cipelnek. A virágállvány, amit össze akarnak rakni, ütött-kopott és rozoga."
+ seduce_ongoing.1311.a:0 "Látni sem akarom a kertben."
+
+ seduce_ongoing.1212.desc:0 "[owner.GetTitledFirstName] ajándékot küldött nekem. Egy keszkendőt kaptam tőle, rajta az ősi [owner.GetDynasty.GetBaseName] címerrel.\n\nNagyon kíváncsi vagyok, mit fognak szólni hozzá, ha mindenki szeme láttára fogom viselni a büszke [owner.GetTitle] jelképét."
+ seduce_ongoing.1212.a:0 "Biztos vagyok benne, hogy erre fel fogja kapni a fejét mindenki."
+
+ seduce_ongoing.1312.desc:0 "[owner.GetTitledFirstName] ajándékot küldött nekem. Egy keszkendőt kaptam tőle a hitvány [owner.GetDynasty.GetBaseName] címerrel.\n\nHa azt hiszi, hogy valaha nyílvános helyen hordani fogom a jelképét, akkor nagyon téved!"
+
+ seduce_ongoing.1801.t:0 "A szavak [ROOT.Char.Custom('RandomHisHerLadyLord')|l]"
+ seduce_ongoing.1801.start.desc:0 "Mint a diplomácia művészetének szakavatott mestere, pontosan tudom, mennyire hatásos lehet, egy ékes bók. Ha tiszteletet tanusítunk egy [target.GetWomanMan] legjobb tulajdonságai iránt, azzal bizonyosan a kegyeibe tudunk férkőzni.\n\n"
+ seduce_ongoing.1801.close.desc:0 "Legközelebb, ha találkozunk, mindenképpen megdicsérem [target.GetFirstName]..."
+ seduce_ongoing.1801.distant.desc:0 "Írok egy levelet [target.GetFirstName] számára és megdicsérem..."
+
+ seduce_ongoing.1801.compassionate:0 "Kedves és nemes szívét."
+ seduce_ongoing.1801.bold:0 "Bátor, szabad lelkét."
+ seduce_ongoing.1801.honorable:0 "Nemes és hűséges természetét."
+ seduce_ongoing.1801.greed:0 "Céljait és életkedvét."
+ seduce_ongoing.1801.rational:0 "Éles, ragyogó elméjét."
+ seduce_ongoing.1801.zealous:0 "Rendíthetetlen, jámbor hitét."
+ seduce_ongoing.1801.energetic:0 "Lendületességét és életkedvét."
+ seduce_ongoing.1801.forgiving:0 "Megbocsátó természetét."
+ seduce_ongoing.1801.beautiful_male:0 "Feltűnően vonzó vonásait."
+ seduce_ongoing.1801.beautiful_female:0 "Páratlan, lélegzetelállító szépségét."
+ seduce_ongoing.1801.strong:0 "Lenyűgöző fizikumát."
+ seduce_ongoing.1801.extroverted:0 "Ellenállhatatlan személyes varázsát."
+ seduce_ongoing.1801.dominant:0 "Magabiztos, határozott fellépését."
+ seduce_ongoing.1801.compliment.tt:0 "#F Az, hogy [target.GetTitledFirstName] mennyire örül a bóknak, attól függ, hogy mennyire illik rá.#!"
+
+ seduce_ongoing.1802.t:0 "Szép szavak"
+ seduce_ongoing.1802.close.desc:0 "Miközben csendben elmélkedve sétálok a kertben, s gondolataim egy másik vidéken járnak, váratlanul [owner.GetTitledFirstName] terem közvetlenül előttem. Mielőtt bármit mondhatnék, sietve elnézést kér, és azt mondja, rettentően sajnálja, hogy megzavart, és kellemetlen helyzetbe került miatta egy [target.Custom('LadyLordWomanMan')], akire ennyire jellemző"
+ seduce_ongoing.1802.distant.desc:0 "Egy meglepően különös levelet kaptam ma. A szokásos udvarias érdeklődés és a furcsa anekdoták mellett [owner.GetTitledFirstName] sorai közt újra és újra megjelenik, hogy mennyire örül, hogy egy olyan embernek írhat, akire ennyire jellemző"
+ seduce_ongoing.1802.compassionate.desc:0 "a "gyengéd együttérzés.""
+ seduce_ongoing.1802.bold.desc:0 "a "rendíthetetlen bátorság.""
+ seduce_ongoing.1802.honorable.desc:0 "a "nemes tartás.""
+ seduce_ongoing.1802.greed.desc:0 "a "szárnyaló elszántság.""
+ seduce_ongoing.1802.rational.desc:0 "az "egyedülálló tisztánlátás.""
+ seduce_ongoing.1802.zealous.desc:0 "a "dicséretes buzgalom.""
+ seduce_ongoing.1802.energetic.desc:0 "a "buzgó életkedv.""
+ seduce_ongoing.1802.forgiving.desc:0 "a "nagylelkű irgalmasság.""
+ seduce_ongoing.1802.beautiful_male.desc:0 "a "vonzó külső.""
+ seduce_ongoing.1802.beautiful_female.desc:0 "a "gyönyörű külső.""
+ seduce_ongoing.1802.strong.desc:0 "a "nagyszerű fizikum.""
+ seduce_ongoing.1802.extroverted.desc:0 "az "ellenállhatatlan sárm.""
+ seduce_ongoing.1802.dominant.desc:0 "a "határozott fellépés.""
+ seduce_ongoing.1802.good.desc:0 "\n\n[owner.GetFirstNameNoTooltip|U] szavai olyan gyengéd figyelmességről árulkodnak, melyre korábban nem is számítottam."
+ seduce_ongoing.1802.neutral.desc:0 "\n\n[owner.GetFirstNameNoTooltip|U] szavai kiss érthetetlenek számomra, de feltétezem, kedves próbált lenni."
+ seduce_ongoing.1802.bad.desc:0 "\n\nFeltételezem, [owner.GetFirstNameNoTooltip] kedves próbált lenni, de szavai úgy hatnak, mintha valójában szarkazmus állna mögöttük."
+ seduce_ongoing.1802.a.good:0 "[owner.GetTitledFirstNameNoTooltip]... ez túlzás, de hálásan köszönöm!"
+ seduce_ongoing.1802.a.bad:0 "Egy kicsit ostoba, de azért kedves."
+ seduce_ongoing.1802.b.good:0 "Legközelebb valami jobbal próbálkozz."
+ seduce_ongoing.1802.b.bad:0 "Annyira kínos..."
+ seduce_ongoing.1802.c:0 "Nem vágyom ilyen figyelmességekre!"
+
+ seduce_ongoing.1601.t:0 "Felolvasás [location.GetNameNoTierNoTooltip] falai közt"
+ seduce_ongoing.1601.t_no_location:0 "A felolvasás"
+ seduce_ongoing.1601.desc:0 "Az ünnepség a végéhez közeledik, a mulatozásnak lassan vége, ám [target.GetTitledFirstName] azt javasolja a jelenlévőknek, hogy olvastassunk valamit.\n\nHamarosan egy írnok érkezik sietve és afelől érdeklődik, hogy mit hallgatnának szívesen a vendégek. Úgy érzem, ez egy remek lehetőség lenne [target.GetFirstName] lenyűgözésére."
+ seduce_ongoing.1601.a:0 "Legyen valami fennkölt, mint például [SCOPE.Custom('RandomReligiousTextName')]."
+ seduce_ongoing.1601.a.tt:0 "Azt hiszem, [target.GetFirstNameNoTooltip] szívesen hallgatna valami áhitatos szöveget."
+ seduce_ongoing.1601.b:0 "Hallgassunk valami izgalmasat! Legyen [SCOPE.Custom('RandomEntertainmentTextName')]!"
+ seduce_ongoing.1601.b.tt:0 "Azt hiszem, [target.GetFirstNameNoTooltip] szívesen hallgatna valami szórakoztatót."
+ seduce_ongoing.1601.c:0 "[SCOPE.Custom('RandomInformativeTextName')|U] jó lehetőség lenne, hogy tanuljunk ma valamit."
+ seduce_ongoing.1601.c.tt:0 "Azt hiszem, [target.GetFirstNameNoTooltip] szívesen hallgatna valamit, amiből tanulni is lehet."
+
+ seduce_ongoing.1603.desc:0 "Ahogy a lakoma és a mulatozás lassan a végéhez közeledett, úgy tűnt az este hátralévő része unalmas lesz, ám szerencsére [owner.GetTitledFirstName] azzal a remek ötlettel ált elő, hogy olvastassunk néhány fejezetet [SCOPE.Custom('BookInQuestion')] lapjairól!"
+ seduce_ongoing.1603.a:0 "Azt én is imádom!"
+
+ seduce_ongoing.1604.desc:0 "Ahogy az írnok olvas, látom, hogy [target.GetFirstName] teljesen belefeledkezik a szövegbe.\n\nNem sokkal később, odalép hozzám és így szól. — Jó választás volt, [ROOT.Char.GetFirstName] — mondja majd [target.Custom('quirk_pos_present')]."
+ seduce_ongoing.1604.a:0 "Nagyon jó volt, nem igaz?"
+
+ seduce_ongoing.1605.desc_1:0 "Az amúgy is borzasztóan unalmas lakoma csak rosszabbra fordult, amikor [owner.GetTitledFirstName] azzal a rettenetes ötlettel ált elő, hogy olvastassunk néhány fejezetet [SCOPE.Custom('BookInQuestion')] lapjairól."
+ seduce_ongoing.1605.desc_2:0 "Szerencsére, [other_guest.GetTitledFirstName] javaslatára hamarosan inkább [SCOPE.Custom('GoodBookSuggestion')] került terítékre!"
+ seduce_ongoing.1605.desc_no_other_guest:0 "Szerencsére, az egyik vendég javaslatára hamarosan inkább [SCOPE.Custom('GoodBookSuggestion')] került terítékre!"
+ seduce_ongoing.1605.a:0 "Sokkal jobb választás!"
+
+ seduce_ongoing.1606.desc_1:0 "Ahogy az írnok unalmas, monoton hangon olvas, látom, hogy [target.GetFirstName] figyelme másfelé jár."
+ seduce_ongoing.1606.desc_2:0 "\n\nMiközben gondolkozom, hogy hogyan mentsem meg a helyzetet, [other_guest.Custom2('MyCharacterIntroduction', ROOT.Char)] közbeszól. — Esetleg javasolhatnám, hogy váltsunk olvasmányt? Lehetne inkább [SCOPE.Custom('GoodBookSuggestion')]? —"
+ seduce_ongoing.1606.desc_3:0 "Ennek hallatán [target.GetFirstName] azonnal jobb kedvre derül."
+ seduce_ongoing.1606.desc_no_other_guest:0 "Váratlanul az egyik vendég közbeszól. — Esetleg javasolhatnám, hogy váltsunk olvasmányt? Lehetne inkább [SCOPE.Custom('GoodBookSuggestion')]? —"
+ seduce_ongoing.1606.a:0 "Én erre miért nem gondoltam?"
+
+ seduce_ongoing.1701.t:0 "A torna"
+ seduce_ongoing.1701.desc:0 "Úgy intézem, hogy a gyakorló torna napján mindenképpen [court_of_residence.GetNameNoTier] közelében járjak. [target.GetTitledFirstName] seregének tisztjei irányítják az eseményt, s a fiatal [target.Custom('MountedWarriorTermPlural')|l] számára adnak utasításokat. [target.GetFirstName] elvegyül az emberei között.\n\nBármi legyen is a célom ma, az ő figyelmét lekötik a feladatai és kötelezettségei, mint ezeknek a katonáknak az [target.Custom('RandomHisHerLadyLord')]."
+ seduce_ongoing.1701.a:0 "Mi lenne, ha megmutatnánk az ifjaknak, milyen egy párviadal?"
+ seduce_ongoing.1701.a.tt:0 "#F [target.GetFirstNamePossessiveNoTooltip] játékos természetére próbálsz hatni.#!"
+ seduce_ongoing.1701.b:0 "Járjunk egyet a falakon és beszéljünk a taktikákról."
+ seduce_ongoing.1701.b.tt:0 "#F [target.GetFirstNameNoTooltip] elmélkedő természetére próbálsz hatni.#!"
+ seduce_ongoing.1701.c:0 "Szeretném hallani, mik a terveid az idei adóztatásra."
+ seduce_ongoing.1701.c.tt:0 "#F [target.GetFirstNameNoTooltip] anyagias természetére próbálsz hatni.#!"
+ seduce_ongoing.1701.d:0 "Az egyik ifjú "[target.Custom('MountedWarriorTermPlural')]" könnyen nevetségessé tehetné magát..."
+ seduce_ongoing.1701.d.tt:0 "#F [target.GetFirstNamePossessiveNoTooltip] kaján természetére próbálsz hatni.#!"
+
+ seduce_ongoing.1703.opening:0 "Legnagyobb meglepetésemre [owner.GetTitledFirstName] jelent meg a gyakorló tornán, amit az ifjú [target.Custom('MountedWarriorTermPlural')|l] számára szerveztem [court_of_residence.GetNameNoTier] közelében."
+ seduce_ongoing.1703.duel:0 "\n\nBaráti párbajra hívott és rendesen meg is adtuk a módját a fiatal harcosok előtt. A küzdelem hamar komoly harccá vált, de a végén mégis megöleltük egymást és mindketten örültünk a testmozgásnak."
+ seduce_ongoing.1703.strategy:0 "\n\nKérésére jártunk egyet a falakon és katonai taktikákról beszélgettünk hosszasan miközben a fiatal harcosokat néztük magunk alatt az udvaron. [owner.GetFirstName] bölcs megjegyzéseket tett, s így megköszöntem neki, hogy tanácsai arra késztettek, hogy újra átgondoljam a terveimet az ifjú katonákkal. Ráadásul a rengeteg kitérő a beszélgetésünkben, ugyancsak nagyon érdekes volt..."
+ seduce_ongoing.1703.tax_season:0 "\n\nBár magára a tornára valóban szükség volt, mégis sokkal jobban éreztem magam bent, ahol [owner.GetFirstName] és én az ide évre tervezett adóztatásról beszélgettünk. — Mi értelme van egy hadsereg fenntartásának, ha az embernek nincs jószága, amivel etesse őket? — jegyezte meg [owner.GetFirstName] helyesen."
+ seduce_ongoing.1703.trap:0 "\n\nBár az ifjú harcosok felvonulása szükséges volt, de alapvetően unalmas. Kifejezetten örültem, amikor [owner.GetFirstName] azt tanácsolta, hogy vicceljük meg a jelenlévőket. Utasításunkra az egyik apród disznóvért öntött egy tálcáról a földre, ami miatt a kevésbé jól idomított lovak teljesen megvadultak, több közülük a földre vetette lovasát, míg a többi kétségbeesetten igyekezett nyeregben maradni!"
+ seduce_ongoing.1703.fallback:0 "\n\nBár az ifjú harcosok felvonulása általában meglehetősen unalmas, [owner.GetFirstName] jelenléte miatt a nap mégis remekül telt és hamar véget ért."
+ seduce_ongoing.1703.a:1 "Jó, hogy itt volt [owner.GetFirstName], meg kell köszönnöm neki."
+
+ seduce_ongoing.1704.duel:0 "\n\nBaráti párbajra hívott az fiatal harcosok előtt, de nem volt kedvem ily módon kellemetlen helyzetbe hozni magam. [owner.GetFirstName] csalódottnak látszott, de jobb dolgom is volt, mint hogy vele foglalkozzak."
+ seduce_ongoing.1704.strategy:0 "\n\nAzt javasolta, hogy járjunk egyet a falakon és beszélgessünk katonai taktikákról. Hamarosan azon kaptam magam, hogy egyik rossz ötletet kell elutasítanom a másik után. Talán jobb lenne, ha [owner.GetFirstName] olyan dolgokba ártaná bele magát, amihez ért legalább egy keveset..."
+ seduce_ongoing.1704.tax_season:0 "\n\nAnnak ellenére, hogy szemmel láthatóan a fiatal katonák körül lett volna dolgom, mégis ragaszkodott hozzá, hogy az idei adóztatás terveiről beszélgessünk. Nem sokkal később magára kellett hagynom, hogy valóban fontos dolgok felé fordíthassam a figyelmemet."
+ seduce_ongoing.1704.trap:0 "\n\nEleinte nem is akartam hinni a fülemnek, amikor azt javasolta, hogy egy gondosan kidolgozott, ravasz trükkel okozzunk felfordulást a fiatal [target.Custom('MountedWarriorTermPlural')] között. Nem gondolta, hogy ez lenne az utolsó dolog, amit szeretnék, hogy megtörténjen?"
+ seduce_ongoing.1704.fallback:0 "\n\n[owner.GetFirstName] azzal akarta tölteni a látogatását, hogy velem beszélget, mert valamiért egyszerűen nem értette meg, hogy rettenetesen el voltam foglalva aznap."
+ seduce_ongoing.1704.a:0 "Mégis mit gondolhatott [owner.GetTitledFirstNameNoTooltip]?"
+
+ seduce_ongoing.1705.duel:0 "A baráti párbaj hatalmas sikert aratott a fiatal [target.Custom('MountedWarriorTermPlural')] között!\n\n[target.GetTitledFirstName] is látszólag jól érezte magát és a "viadal" végeztével jó hangulatban öleltük meg egymást, mindkettőnknek jól esett a mozgás."
+ seduce_ongoing.1705.strategy:0 "Miközben a falakon jártunk, [target.GetTitledFirstName] és én megosztottuk egymással a gondolatainkat, hogy hogyan lehet az olyan fiatal harcosokat bevetni, mint azokat, akik alattunk az udvaron gyakorlatoztak.\n\nA nap végére úgy láttam, hogy legalább annyira örömét lelte a beszélgetésünkben, mint én, a rengeteg kitérő és szokatlan téma ellenére - vagy talán pont azok miatt."
+ seduce_ongoing.1705.tax_season:0 "[target.GetFirstName] és én a nap nagy részét azzal töltöttük, hogy az idei azótatásról beszélgettünk. Végeredményében, mi haszna van egy hadseregnek, ha nincs elég jószág, hogy amivel etetheti őket az ember? [target.GetFirstName|U] őszintén nevetett ezen a kijelentésen.\n\nKésőbb még ennél is többet nevettünk, ahogy mindkettőnket teljesen lekötötte a sok téma, amit megvitattunk."
+ seduce_ongoing.1705.trap:0 "Ahogy a fiatal harcosokat figyeltük, azt javasoltam, hogy vicceljük meg őket egy kicsit. Az egyik apród disznóvért öntött az itatóvályók mellé és a szagától a kevésbé jól idomított lovak rettenetesen megijedtek. Az ifjú [target.Custom('MountedWarriorTermPlural')] közül néhány a földre zuhant, míg mások kétségbeesetten próbáltak nyeregben maradni, ahogy a rémült lovak dobálni kezdtük magukat.\n\n[target.GetFirstName] hangosan nevetett a jelenten, amit én terveltem ki."
+ seduce_ongoing.1705.fallback:0 "A látogatásom végén [target.GetTitledFirstName] elégedettnek tűnik. — A fiatal harcosok felvonulása általában unalmas mulatság, de a mai nap csak úgy elrepült! — mondja boldogan."
+ seduce_ongoing.1705.a:0 "Biztosan sokáig emlékezni fog még erre a napra."
+
+ seduce_ongoing.1706.duel:0 "[target.GetTitledFirstName] nevetve utasította el a javaslatomat a baráti párviadalra. — Semmi szükség rá, hogy bárki kínos helyzetbe kerüljön az ifjú [target.Custom('MountedWarriorTermPlural')] előtt!\n\nA nap hátralévő részét azzal töltöm, hogy próbálok rájönni, hogy rám vagy talán magára gondolt, amikor ezt mondta."
+ seduce_ongoing.1706.strategy:0 "[target.GetTitledFirstName] és én a falakon sétáltunk és próbáltam neki katonai tanácsokat adni, de úgy tűnt nem volt olyan kedvében, hogy végighallgasson. Bármit mondtam, mindenben csak a hibát és a gyenge pontokat látta - egyértelmű volt, hogy [target.GetFirstName] a figyelmét alattunk, az udvaron gyakorlatozó harcosokra fordította és nem rám."
+ seduce_ongoing.1706.tax_season:0 "Megpróbáltam az idei év adóztatásáról beszélgetni vele, hogy képes legyen etetni is a seregeit, de sajnos [target.GetFirstName] gondolatai másfelé jártak és hamar magamra hagyott, hogy az ifjú harcosokra tudjunk koncentrálni."
+ seduce_ongoing.1706.trap:0 "Mikor azt javasoltam, hogy szervezzünk egy kis felfordulást az ifjú, gyakorlatozó [target.Custom('MountedWarriorTermPlural')] kárára, [target.GetFirstName] csak döbbenten meredt rám.\n\n — Disznóvér és őrjöngő lovak? [ROOT.Char.GetFirstNameNoTooltip], te #EMP megőrültél#!?"
+ seduce_ongoing.1706.fallback:0 "Egész nap igyekeztem szóba elegyedni vele, de torna miatt mindig volt valami fontosabb teendő [target.GetTitledFirstName] számára. Néhány pillanatnál hosszabb időre egyszer sem sikerült magamra vonni a figyelmét, és leginkább azt éreztem, hogy útban vagyok."
+ seduce_ongoing.1706.a:0 "Remélem, [target.GetFirstNameNoTooltip] hamar megfeledkezik erről a napról."
+
+ seduce_ongoing.2001.t:0 "A szerelmi bájital"
+ seduce_ongoing.2001.desc:0 "Az egyik cseléd vett egy különös bájitalt egy öreg [dummy_gender.GetWomanMan]től a vásáron, de azt állította, hogy nem hozott neki szerencsét.\n\nMiközben a kezemben tartom a kis üvegcsét, önkéntelenül [target.GetTitledFirstName] jut eszembe és arra gondolok, hogy talán érdemes lenne tennem nekem is egy próbát, hátha nálam másként alakulnak a dolgok."
+ seduce_ongoing.2001.a:0 "[target.GetFirstNameNoTooltip] biztos viccesnek találja majd!"
+ seduce_ongoing.2001.b:0 "[target.GetFirstNameNoTooltip] örömmel tréfálkozik efféle babonás dolgokkal."
+ seduce_ongoing.2001.c:0 "Nincs időm ostoba bájitalokra."
+ seduce_ongoing.2001.c.tt:0 "#F Ennél valami jobb módszerre van szükségem, hogy kifejezzem vonzalmamat felé!#!"
+
+
+ seduce_ongoing.2002.desc:0 "[owner.GetTitledFirstName] egy "szerelmi bájitallal" keresett meg, amit a vásáron vett. Öntöttünk belőle egy keveset a borunkba és úgy tettünk, mint ha hatással lenne ránk. Azonban idővel a határvonal a tettetés és a valóság között lassan elmosódott."
+ seduce_ongoing.2002.a:0 "Micsoda remek szórakozás!"
+
+ seduce_ongoing.2003.desc:0 "[target.GetFirstName] és én megittuk a "szerelmi bájitalt" egy kevés borral együtt és úgy tettünk egész este, mint ha hatással lenne ránk.\n\nAz egész csak ártatlan szórakozás volt, ám [target.GetFirstName] tekintetében a vonzalom egyértelmű volt, amikor végül elköszönt."
+ seduce_ongoing.2003.a:0 "Jól eltöltött közös idő volt!"
+
+ seduce_ongoing.2004.desc:0 "Egy kis móka kedvéért [owner.GetTitledFirstName] megpróbált rávenni, hogy igyuk meg a "szerelmi bájitalt" amit a vásáron vett. Amikor megmondtam neki, hogy nem vagyok hajlandó meginni bármit, amiben nem tudom, hogy mit tettek, úgy tűnt, kicsit elkeseredett! Hamarosan megkértem, hogy hagyjon magamra, hogy időben nyugovóra tudjak térni."
+ seduce_ongoing.2004.a:0 "Mégis mi ütött belé?"
+
+ seduce_ongoing.2005.desc:0 "[target.GetFirstName] elutasította a "szerelmi bájitalt" majd megpróbálta kideríteni, hogy mégis mik voltak a szándékaim vele. Megpróbáltam elmagyarázni neki, hogy az egészet csak tréfának szántam, de kicsit elragadtattam magam és végül megkért, hogy hagyjam magára."
+ seduce_ongoing.2005.a:0 "Sajnálatos."
+
+ seduce_ongoing.2006.t:0 "A "szerelmi bájital""
+ seduce_ongoing.2006.desc:0 "[owner.GetTitledFirstName] egy bájitallal keresett meg, amit a vásáron szerzett. Viccesnek találtam a dolgot és engedtem neki, amikor azt kérte, hogy próbáljuk ki.\n\n[owner.GetFirstName] gyorsan meggondolta magát és mégsem kóstolta meg, amikor látta, hogy én mennyire gyorsan lettem rosszul tőle!"
+ seduce_ongoing.2006.a:0 "Nem érzem túl jól magam..."
+ seduce_ongoing.2006.a.tt:0 "#F [owner.GetFirstNameNoTooltip], az ég büntessen meg az ostobaságodért... #EMP *broooooáf#!!#!"
+
+ seduce_ongoing.2007.desc:0 "Jaj, ne! [target.GetTitledFirstName] beleegyezett, hogy kipróbáljuk a bájitalt, s bár úgy terveztem, hogy az egész csak egy könnyen móka lesz, végül rettenetesen beteg lett tőle, hányt és ágynak dőlt napokra!"
+ seduce_ongoing.2007.a:0 "Hol van az a cseléd, akitől kaptam?"
+
+ seduce_ongoing.2008.desc:0 "[owner.GetTitledFirstName] egy "szerelmi bájitallal " keresett meg, amit az egyik cselédtől kapott, aki a vásáron szerezte. Természetesen nem ittuk meg az ismeretlen italt, helyette eltöltöttünk egy kellemes estét néhány jó bor társaságában és azon nevettünk, hogy mennyi babona és ostobaság kering az egyszerű emberek között.\n\nHa nem tudod megmondani, hogy egy orvosság melyik testnedvre hat, akkor ne is próbáld azt mondani nekem, hogy működik! Ah, a közemberek mindent elhisznek..."
+ seduce_ongoing.2008.a:0 "Annyira jó volt [owner.GetFirstNameNoTooltip] társaságában lenni!"
+
+ seduce_ongoing.2009.desc:0 "Amikor [target.GetTitledFirstName] meglátta a "szerelmi bájitalt" amivel megkerestem, egészen meglepődött a cseléd, sőt az én naivságomon is!\n\nAz este hátralévő részében a babonákról és más ostobaságokról beszélgettünk. A parasztok tényleg mindent elhisznek."
+ seduce_ongoing.2009.a:0 "Nagyszerű este volt!"
+
+ seduce_ongoing.2010.desc:0 "[owner.GetTitledFirstName] egy "szerelmi bájitallal" keresett meg, amit az egyik cseldéje szerzett. Bár engem különösebben nem érdekelt, [owner.GetFirstName] egyre csak erről beszélt, és azt bizonygatta, hogy mennyire babonásak és hiszékenyek az egyszerű közemberek."
+ seduce_ongoing.2010.a:0 "Ha nem hiszel benne, akkor ne is idegesíts vele!"
+
+ seduce_ongoing.2011.desc:0 "[target.GetFirstName] semmi érdeklődést nem tanusított a "szerelmi bájital" iránt, és arról sem akart velem beszélgetni, hogy milyen ostobán babonásak a közemberek. Azt hiszem, igazából az egész téma csak idegesítette."
+ seduce_ongoing.2011.a:0 "Azt hiszem, [target.GetFirstName|U] különösen közönyös volt aznap."
+
+ seduce_ongoing.3001.t:0 "Szívvel-lélekkel"
+ seduce_ongoing.3001.desc:0 "Mint megtudtam, [target.GetTitledFirstName] és [target.Custom2('RelationToHimHerPossessive', SCOPE.sC('close_character'))], [close_character.GetTitledFirstName] nagyon közel állnak egymáshoz. Ha sikerülne [close_character.GetFirstNameNoTooltip] kegyeibe férkőznöm, talán [target.GetFirstNameNoTooltip] érdeklődését is fel tudnám kelteni magam iránt."
+ seduce_ongoing.3001.a:0 "[close_character.GetFirstNameNoTooltip] bármit kérhet, elintézem."
+ seduce_ongoing.3001.b:0 "Egy nagyvonalú gesztus biztos elég lesz."
+ seduce_ongoing.3001.c:0 "Kifizethetném a tartozásait."
+ seduce_ongoing.3001.d:0 "Biztos őt is meghatná egy értékes ajándék."
+ seduce_ongoing.3001.e:0 "Mégsem jó ötlet ez az egész."
+ seduce_ongoing.3001.e.tt:0 "#F Másként fogom elnyerni [target.GetFirstNameNoTooltip] kegyeit.#!"
+
+ seduce_ongoing.3002.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('close_character'))|U], [close_character.GetTitledFirstName], az utóbbi időben többször említette, hogy mennyire lenyűgözi [owner.GetTitledFirstName] nagyvonalúsága.\n\nÁllítólag akkor segített neki, amikor igazán nagy szüksége volt rá."
+ seduce_ongoing.3002.a:0 "Talán félreismertem eddig [owner.GetHerHim] karakterét?"
+ seduce_ongoing.3002.b:1 "[owner.GetFirstName] segít [close_character.GetFirstName] problémáin? Lenyűgöző."
+
+ seduce_ongoing.3003.desc:0 "A következő találkozásunk alkalmával [target.GetFirstName] egy a szokásosnál nagyobb mosollyal üdvözöl.\n\n — [target.Custom2('RelationToMePossessive', SCOPE.sC('close_character'))|U], [close_character.GetFirstName] elmesélte, hogy méltóságod hogyan segített rajta és szerettem volna én is megköszönni a kedvességet."
+ seduce_ongoing.3003.a:0 "[target.GetFirstNameNoTooltip] [target.Custom2('RelationToHimHer', SCOPE.sC('close_character'))] bármit kérhet tőlem."
+
+ seduce_ongoing.3004.desc:0 "Úgy tűnik, hogy [target.GetFirstName] nem vett tudomást arról, hogy milyen gesztust tettem [target.Custom2('RelationToHimHerPossessive', SCOPE.sC('close_character'))] felé. De legalább [close_character.GetFirstName] hálás!"
+ seduce_ongoing.3004.a:0 "Mégis mit kellene tennem?"
+
+ seduce_ongoing.4001.t:0 "Egy [target.Custom('MusicalPerformer')|l] éneke"
+ seduce_ongoing.4001.desc:0 "Egy [target.Custom('MusicalPerformer')] fog előadást tartani [court_location.GetNameNoTier] teljes udvartartása előtt. Nem lenne nehéz rávenni, hogy az előadást változtassa meg és ajánlja [target.GetTitledFirstName] - rajongásom tárgya - számára."
+ seduce_ongoing.4001.desc.court_musician:0 "Egy [target.Custom('MusicalPerformer')] for előadást tartani [court_location.GetNameNoTier] teljes udvartartása előtt. Nem lenne nehéz rávenni, hogy az előadást változtassa meg és ajánlja [target.GetTitledFirstName] - rajongásom tárgya - számára.\n\nVagy megkérhetem az udvari zenészemet, hogy csatlakozzon hozzá és együtt olyan darabokat játszanak, mely jó színben tüntetne fel az egész közönség előtt."
+ seduce_ongoing.4001.a:0 "Bátor vallomás lenne az rajongott [target.GetLadyLord] számára!"
+ seduce_ongoing.4001.b:0 "Inkább rejtett utalásokkal fejezném ki érzéseimet felé."
+ seduce_ongoing.4001.b.failure:0 "Az ajánlásról a célpont nem vesz tudomást"
+ seduce_ongoing.4001.c:1 "[court_location.GetNameNoTierNoTooltip] udvarnépe a dicsőségemben fog sütkérezni!"
+ seduce_ongoing.4001.d:0 "Inkább nem ártom bele magam ilyesmibe."
+
+ seduce_ongoing.4002.desc.opening:0 "Különböző előadók gyakran jelennek meg az udvarban, hogy szórakoztassanak minket, de ezúttal azt mondták, hogy valami különlegesre számítsunk. Nos, így is lett."
+ seduce_ongoing.4002.desc:1 "\n\nMiközben a [ROOT.Char.Custom('MusicalPerformer')] egy újabb strófába kezd, igyekszem nem kimutatni, hogy mennyire nagy hatással volt rám az előző ajánlás. Ráadásul az egész udvar előtt."
+ seduce_ongoing.4002.desc.court_musician:0 "\n\nMiközben a [ROOT.Char.Custom('MusicalPerformer')] és [owner.GetTitledFirstName] udvari zenésze egy újabb strófába kezd, igyekszem nem kimutatni a csodálatomat, ahogy [owner.GetFirstNameNoTooltip] nagyszerű tetteit hallgatom."
+ seduce_ongoing.4002.a:0 "[owner.GetTitledFirstNameNoTooltip] igazán kitett magáért."
+
+ seduce_ongoing.4003.desc:1 "\n\nMiközben a [ROOT.Char.Custom('MusicalPerformer')] egy újabb strófába kezd, én szégyenkezve kisétálok a nagyteremből. [owner.GetTitledFirstName] utasítására az összes dalt nekem ajánlotta!"
+ seduce_ongoing.4003.desc.court_musician:0 "\n\nMiközben a [ROOT.Char.Custom('MusicalPerformer')] és [owner.GetTitledFirstName] udvari zenésze egy újabb strófába kezd, én szégyenkezve kisétálok a nagyteremből. Csak azért küldte [owner.GetFirstNameNoTooltip] az udvari zenészét, hogy saját magáról áradozzon mindenki előtt!?"
+ seduce_ongoing.4003.a:0 "Hogy merészeli!"
+
+ seduce_ongoing.4004.desc:1 "Hálásan köszönöm a művészi ajándékot! A [target.Custom('MusicalPerformer')] előadása fantasztikus volt! Mindig is tudtam, hogy méltóságodnak nagyszerű az ízlése."
+ seduce_ongoing.4004.a:0 "Tökéletes!"
+
+ seduce_ongoing.4005.opening:0 "[target.Custom2('AppropriateGreetingNegative', ROOT.Char)]"
+ seduce_ongoing.4005.desc.court_musician:0 "Azért írok, hogy tudassam méltóságodat, hogy mekkora ostoba volt, hogy az egész hallgatóságot arra kényszerítette, hogy az úgynevezett eredményeiről hallgasson dalokat. Valóban úgy véli, hogy ha önmagát dicsérgeti, azzal jól szórakozik egy udvar?"
+ seduce_ongoing.4005.desc:0 "Hogy volt méltóságodnak mersze így megalázni mindenki előtt?! Mégis hogyan #EMP magyarázzam el#! a [target.Custom('MusicalPerformer')] szavainak valódi jelentését"
+ seduce_ongoing.4005.spouse:0 "[target.Custom2('RelationToMe', SCOPE.sC('spouse'))] számára?"
+ seduce_ongoing.4005.court:0 "az egész udvarnak?"
+ seduce_ongoing.4005.a:0 "Nem ez volt a célom!"
+
+ seduce_ongoing.4006.desc:0 "Miközben [ROOT.Char.Custom('MusicalPerformer')] sorra zengi a szerelemről és a vágyról szóló strófákat, szinte alig tudom elrejteni az udvar többi tagja elől, hogy milyen óriási hatást gyakorolnak rám.\n\nBár hasonlatok és metaforák mögé bújtatva, de tudom, hogy ez valójában [owner.GetTitledFirstName] üzenete nekem."
+ seduce_ongoing.4006.a:0 "Tudod te, [owner.GetFirstName], hogy mi érint meg."
+
+ seduce_ongoing.4007.desc:0 "Tartok tőle, hogy az ajánlás [target.GetFirstName] [target.GetLadyLord] számára túlságosan rejtett volt... úgy tűnik, észre sem vette."
+ seduce_ongoing.4007.a:0 "Micsoda időpazarlás."
+
+ seduce_ongoing.4011.t:0 "Séta [court_location.GetNameNoTierNoTooltip] közelében"
+ seduce_ongoing.4011.desc:0 "Talán nem felel meg a szokásos illemszabályoknak, de arra gondoltam, hogy [target.GetTitledFirstName] nem venné rossz néven, ha meghívnám, hogy sétáljuk körbe [court_location.GetNameNoTier] közelében [court_location.Custom('BaronyTownType')] utcáit."
+ seduce_ongoing.4011.a:0 "Lovagoljunk a vásártérre, hadd lásson mindenki minket!"
+ seduce_ongoing.4011.b:0 "Maradjunk a kis utcákban. Nem kell nekünk mások figyelme?"
+ seduce_ongoing.4011.b.failure:0 "[target.GetFirstNameNoTooltip] nincs elragadtatva"
+ seduce_ongoing.4011.c:0 "Lehet, jobb lenne, ha mégsem tennénk."
+ seduce_ongoing.4011.c.tt:0 "#F Alig várom, hogy más lehetőségek adódjanak#!"
+
+ seduce_ongoing.4012.opening:0 "Egy kicsit meglepődtem, amikor [owner.GetTitledFirstName] hívott, hogy együtt sétáljuk körbe [court_location.Custom('BaronyTownType')] utcáit [court_location.GetNameNoTier] közelében."
+ seduce_ongoing.4012.end:0 "\n\nÁm végül remekül telt a nap! Miközben keresztül lovagoltunk a piactéren és mindenféle dolgokról beszélgettünk, a kufárok a csillogó páncélú kíséretünket tátott szájjal bámuló parasztokra próbálták rásózni csecsebecséiket."
+ seduce_ongoing.4012.a:0 "Nagy feltűnést keltettünk az már biztos!"
+
+ seduce_ongoing.4013.end:0 "\n\nCsak még gyanúsabbá vált az egész, amikor azt kérte, hogy lovaguljunk ki a piactérre. A díszes kíséretből és a közös témák teljes hiányából egyértelművé vált számomra, hogy csak az volt a célja, hogy feltűnést keltsen. Megfordult a fejemben, hogy magára hagyom és ellovagolok, de nem akartam jelenetet."
+ seduce_ongoing.4013.a:0 "Ilyet többet ne csináljunk."
+
+ seduce_ongoing.4014.desc:0 "Kedves [owner.GetTitledFirstName],\n\nNagyszerű élményt volt [court_location.GetNameNoTier] közelében [court_location.Custom('BaronyTownType')]t bejárni méltóságod társaságában és remélem, hamarosan újra találkozunk."
+ seduce_ongoing.4014.a:0 "Részemről a szerencse."
+
+ seduce_ongoing.4015.desc:0 "[target.GetTitledFirstName],\n\nAz volt tán méltóságod célja, hogy nyilvánosan megalázzon? Úgy hordozott körbe, mint valami trófeát... Tudja, hogy milyen pletykák terjednek az udvarban?"
+ seduce_ongoing.4015.a:0 "Nem ezt akartam!"
+
+ seduce_ongoing.4016.end:0 "\n\nSzámos kis sikátoron vágtunk keresztül és nevettünk a kíséretünktől látványosan meglepődő közemberek látványán. A nap végére jobban ismertem [court_location.Custom('BaronyTownType')]t, mint azt valaha gondoltam volna."
+ seduce_ongoing.4016.a:0 "[target.GetFirstNameNoTooltip] miatt másként látom a világot."
+
+ seduce_ongoing.4017.desc:0 "Kedves [ROOT.Char.GetTitledFirstName],\n\nKöszönöm, hogy együtt meglátogathattuk [court_location.Custom('BaronyTownType')]t [court_location.GetNameNoTier] közelében, ám nem igazán értem, miért ragaszkodott méltóságod ahhoz, hogy végig az eldugott sikátorokat járjuk. Talán valamikor elmagyarázhatná méltóságod az okokat."
+ seduce_ongoing.4017.a:0 "Ez csak... hogy mi... ketten—"
+
+ seduce_ongoing.4018.desc:0 "Kedves [owner.GetTitledFirstName],\n\nRemekül éreztem magam, amíg [court_location.GetNameNoTier] közelében jártunk. Úgy ismertem meg azt [court_location.Custom('BaronyTownType')]t, ahogy soha nem gondoltam volna, hogy látni fogom!"
+ seduce_ongoing.4018.a:0 "Részemről a szerencse."
+
+ seduce_ongoing.4101.t:0 "A kedvesen erkélye"
+ seduce_ongoing.4101.desc_opening:0 "[target.GetTitledFirstName] hálószobájának ablakai mögül meleg fény árad, még innen lentről is látom, hogy valaki mozog a helységben.\n\n"
+ seduce_ongoing.4101.desc_same_court:0 "Szivem a torkomban dobog; bár itthon vagyok, ez [ROOT.Char.Custom('ResidenceBuilding')] az enyém, mikor [target.GetFirstNameNoTooltip] kegyeiért kell küzdenem, mégis idegen, ismeretlen vidéken járok."
+ seduce_ongoing.4101.desc_other_court:0 "Szivem a torkomban dobog; nemcsak azzal vállaltam nagy kockázatot, hogy udvarolni kezdtem neki és megpróbálom ágyba vinni, de azzal is, hogy eljöttem erre az idegen vidékre, [court_location.GetNameNoTier] közelébe."
+ seduce_ongoing.4101.a:0 "[target.GetFirstNameNoTooltip]! Nézz ki és világítsd be az éjszakámat!"
+ seduce_ongoing.4101.a.tt:0 "#F Megpróbálom különösebb feltűnés nélkül magamra vonni a figyelmét.#!"
+ seduce_ongoing.4101.b:0 "Indulás felfelé!"
+ seduce_ongoing.4101.b.tt:0 "#F Biztos vagyok benne, hogy örülni fog, hogy láthat.#!"
+ seduce_ongoing.4101.c:0 "A legszebb [SCOPE.Custom('SeductionObjectIndefinite')|l] hagyom itt neki egy üzenettel."
+ seduce_ongoing.4101.c.tt:0 "#F Biztos vagyok benne, hogy értékelni fogja a visszafogott gesztust és hogy mit is jelent számomra.#!"
+ seduce_ongoing.4101.d:0 "Jobb ha indulok, mielőtt valaki meglát."
+ seduce_ongoing.4101.d.tt:0 "#F I Nem fogok úgy rátörni, mint egy tolvaj az éjszaka közepén!#!"
+
+ seduce_ongoing.4102.t:0 "Az erkélyem alatt"
+ seduce_ongoing.4102.desc:0 "Már visszahúzódtam a hálószobámba és készülök nyugovóra térni, amikor legnagyobb meglepetésemre hangokat hallok kintről. Gyanúsan [owner.GetTitledFirstName] hangjára emlékeztetnek.\n\n — [ROOT.Char.GetTitledFirstNameNoTooltip], könyörögve kérlek, hadd lássam elragadó szépséged!"
+ seduce_ongoing.4102.a:0 "Oh, akárcsak egy történetben, annyira romantikus!"
+ seduce_ongoing.4102.b:0 "Hogy nekem meg el kelljen viselnem elragadó ocsmányságod? Nem."
+
+ seduce_ongoing.4103.desc:0 "Ahogy [target.GetTitledFirstName] szobájának nyíló ajtaján keresztül a fény elönti az erkélyt, úgy járja át a szívemet is hirtelen a melegség.\n\nA sötétség, ami mindent beborít körlöttünk, szokatlan kötetlenséget kölcsönöz a beszélgetésünknek. S bár lent maradok, mégsem voltunk még soha ennyire közel egymáshoz."
+ seduce_ongoing.4103.a:0 "Oh, [target.GetFirstNameNoTooltip], Te vagy a fény az éjszakában!"
+
+ seduce_ongoing.4104.desc:0 "Ahogy [target.GetTitledFirstName] szobájának nyíló ajtaján keresztül a fény elönti az erkélyt, úgy járja át a szívemet is hirtelen a melegség.\n\nAzonban hamar hülni kezd, amikor kilép és meglátom arcán [target.Custom('quirk_neg_adjective')] fintorral, és teljesen meg is fagy, ahogy megszólal. — Mit keres itt, [ROOT.Char.GetTitledFirstNameNoTooltip]?! Kérem, hagyjon magamra."
+ seduce_ongoing.4104.a:0 "De... de, Te vagy a fény az éjszakában...!"
+
+ seduce_ongoing.4105.desc:1 "#EMP Huh!#!\n\nMár visszahúzódtam a hálószobámba és készülök nyugovóra térni, amikor váratlanul egy [owner.GetWomanMan]vel találom magam szemtől szemben, aki az erkélyajtó előtt áll... ráadásul ennek a [owner.GetWomanMan]nek a vonásai gyanúsan emlékeztetnek [owner.GetTitledFirstName] arcára."
+ seduce_ongoing.4105.a:0 "Oh, Te butus, hát kerülj beljebb!"
+ seduce_ongoing.4105.b:0 "Szerencsére jó vastagok a függönyök."
+ seduce_ongoing.4105.c:0 "Őrség! Segítség, őrség!"
+
+ seduce_ongoing.4106.desc:0 "Ahogy felérek [target.GetTitledFirstName] erkélyére, ő kilép az ajtón és nevetve szól hozzám. — Minek ez a sok fáradtság, [ROOT.Char.GetFirstNameNoTooltip]? Miért nem használta méltóságod a lépcsőt, mint bárki más. Talán méltóságod titokban kívánja tartani az ittlétét?\n\nAz arcán megjelenő huncut mosoly látványa már önmagában érdemessé tette az egész erőfeszítést."
+ seduce_ongoing.4106.a:0 "Semmi sem választhat el tőled!"
+
+ seduce_ongoing.4107.desc_paranoid:0 "Ahogy felérek [target.GetTitledFirstName] erkélyére, ő azonnal az őrökért kezd kiáltozni. — Segítség! Behatoló!\n\nA hangja végigkísér, ahogy kétségbeesetten mászok lefelé, majd félutón inkább leugrok és eltűnök az éjszakába."
+ seduce_ongoing.4107.desc:0 "Ahogy felérek [target.GetTitledFirstName] erkélyére, ő kilép az ajtón és [target.Custom('quirk_neg_adjective')] fintorral az arcán szól hozzám.\n\n — Miféle ostoba mutatvány ez, [ROOT.Char.GetFirstNameNoTooltip]? Ezt nem lehet... méltóságod egy [ROOT.Char.GetTitleTierName]! Ez teljesen helytelen."
+ seduce_ongoing.4107.a:0 "Ez alakulhatott volna jobban is..."
+ seduce_ongoing.4107.a.tt:0 "#F Tudhattam volna, hogy nem szabad rátörni egy ilyen paranoiás [target.GetWomanMan]re.#!"
+
+ seduce_ongoing.4108.desc:0 "Már visszahúzódtam a hálószobámba és készülök nyugovóra térni, amikor váratlanul valami furcsa hang ijeszt meg. Mint ha egy kaviccsal dobták volna meg az ablakomat. Ahogy kitekintek a sötét kertbe, egy rózsát pillantok meg, mellette egy rövid üzenettel a földön és egy [owner.GetWomanMan]t - aki pont úgy néz ki, mint [owner.GetTitledFirstName] - eltűnni az éjszakába.\n\n#EMP [ROOT.Char.Custom2('ComplimentAdjective', ROOT.Char)|U] [ROOT.Char.GetTitledFirstNameNoTooltip], kérlek fogadd el ezt tőlem érzéseim jeléül.#!"
+ seduce_ongoing.4108.a:0 "A legszebb [SCOPE.Custom('SeductionObjectIndefinite')] fogom itthagyni neki válaszul!"
+ seduce_ongoing.4108.b:0 "Mégis mit kezdjek ezzel? Adjam tán el?"
+
+ seduce_ongoing.4109.desc:1 "Két szál rózsa vár rám a hálószobámban. Sehol egy üzenet vagy egy levél, de meg mernék esküdni rá, hogy [ROOT.Char.Custom2('ComplimentAdjectiveArticle', SCOPE.sC('target'))] [target.GetTitledFirstName] illatát érzem a levegőben!"
+ seduce_ongoing.4109.a:0 "Oh, [target.GetFirstNameNoTooltip]!"
+
+ seduce_ongoing.4110.desc:0 "Ahogy a napok telnek és nem érkezik válasz, úgy döntök, teszek még egy próbát - talán [target.GetTitledFirstName] meg sem találta az ajándékomat?\n\nOh, milyen hamar veszett oda minden reményem, amikor megtaláltam a rózsát az ablaka alatt, körlötte még látszott a cipőjének a nyoma, amivel a sárba taposta."
+ seduce_ongoing.4110.a:0 "A szívem összetört, akár a rózsa!"
+
+ seduce_ongoing.5001.t_rival:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('target'))|U] riválisom"
+ seduce_ongoing.5001.t:0 "Az [ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('target'))|l] [target.GetWomanMan|l]"
+ seduce_ongoing.5001.desc_tier_up:0 " — Mégis minek köszönhetem ezt a nagy szerencsét, #EMP fenséges [ROOT.Char.GetTitleTierName]#!? — teszi fel a kérdést [target.GetTitledFirstName] arcán mosollyal, de tekintetében nyoma sincs az örömnek."
+ seduce_ongoing.5001.desc_tier_down:0 " — Ez [target.Custom2('RelationDescriptor', ROOT.Char)] [ROOT.Char.GetWomanMan] soha nem fog végre békét hagyni nekem... — morogja [target.GetTitledFirstName] az orra alatt ahogy meglátja, hogy közeledek hozzá. — Mit tehetek méltóságodért, [ROOT.Char.GetTitledFirstNameNoTooltip]?"
+ seduce_ongoing.5001.desc_ending:0 "\n\nSzokás szerint izzik a levegő köztünk, de ezóttal van egy ötletem, hogy hogyan szelidítsük meg az egymás iránt táplált ellenséges érzéseket..."
+ seduce_ongoing.5001.a:0 "Mi méltóságod álláspontja [ROOT.GetCharacter.Custom('education_conversation_subject')] kérdésében?"
+ seduce_ongoing.5001.a.tt:0 "#F [target.GetFirstNameNoTooltip] értelmére próbálsz hatni.#!"
+ seduce_ongoing.5001.b:0 "Az a [mocked_courtier.Custom('InsultNoun')] [mocked_courtier.GetFirstNameNoTooltip]..."
+ seduce_ongoing.5001.b.tt:0 "#F [target.GetFirstNameNoTooltip] rosszindulatú oldalára próbálsz hatni azzal, hogy együtt nevettek [mocked_courtier.GetTitledFirstNameNoTooltip] fonákságain.#!"
+ seduce_ongoing.5001.c_tier_down:0 "A kérdés, hogy #EMP én#! mit tehetek #EMP méltóságodért#!, [target.Custom('RandomInformalMyLadyLord')]."
+ seduce_ongoing.5001.c_tier_up:0 "Részemről a szerencse, [target.Custom('RandomInformalMyLadyLord')]. De talán lehet más."
+ seduce_ongoing.5001.c.tt:0 "#F [target.GetFirstNameNoTooltip] buja oldalára próbálsz hatni.#!"
+ seduce_ongoing.5001.d:0 "Elnézést a zavarásért, már megyek is."
+
+
+ seduce_ongoing.5003.t:0 "[ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('owner'))|U] riválisom"
+ seduce_ongoing.5003.opening:0 "Úgy érzem magam egyre kellemetlenebbül, ahogy [owner.GetTitledFirstName] közeledik hozzám. Mégis mit akar már megint ez a [owner.Custom('InsultNoun')]?\n\n"
+ seduce_ongoing.5003.conversation:0 "Legnagyobb meglepetésemre [ROOT.GetCharacter.Custom('education_conversation_subject')] kérdéséről kezdett el beszélgetni velem és a kezdeti fenntartásaim ellenére kifejezetten érdekes volt a vele töltött idő!"
+ seduce_ongoing.5003.mockery:0 " — [ROOT.Char.GetTitledFirstNameNoTooltip]! Méltóságod nem fogja elhinni, hogy az a [mocked_courtier.Custom('InsultNoun')] [mocked_courtier.GetFirstName] mit csinált ma!\nLegnagyobb meglepetésemre kifejezetten jót beszélgettünk [mocked_courtier.GetFirstName] karakterének számos hibájáról."
+ seduce_ongoing.5003.bodily:0 "Teljesen váratlanul ért a meztelen testének látványa és az ellenállhatatlan késztetés, amit az okozott, levette a ruháit, majd rólam kezdtel el lefejteni [owner.Custom('GetUpperClothingArticle')]."
+ seduce_ongoing.5003.fallback:0 "Legnagyobb meglepetésemre egy meglepően kellemes estét töltöttünk együtt, egészen hétköznapi témákról beszélgettünk, tréfálkoztunk és együtt sétáltunk a kertben."
+ seduce_ongoing.5003.a:0 "Soha nem is gondoltam volna, hogy ennyire #EMP barátságos#! is tud lenni!"
+
+ seduce_ongoing.5004.opening:0 "Úgy érzem magam egyre kellemetlenebbül, ahogy [owner.GetTitledFirstName] közeledik hozzám. Mégis mit akar már megint ez a [owner.Custom('InsultNoun')]?\n\n"
+ seduce_ongoing.5004.conversation:0 " — [owner.Custom('education_conversation_subject')|U] kérdése...\n\nFel nem foghatom, hogy miért gondolta, hogy engem érdekel ez a téma, de gyorsan egyértelművé tettem számára, hogy ilyesmiről szó sincs!"
+ seduce_ongoing.5004.mockery:0 " — [ROOT.Char.GetTitledFirstNameNoTooltip]! Méltóságod nem fogja elhinni, hogy az a [mocked_courtier.Custom('InsultNoun')] [mocked_courtier.GetFirstName] mit csinált ma!\n\nFel nem foghatom, mi ütött belé, hogy előttem próbálta besározni [mocked_courtier.GetTitledFirstName] viselkedését, de szerencsére, hamar feladta a próbálkozást."
+ seduce_ongoing.5004.bodily:0 "Majd kellemetlenül közel hajol hozzám, s elkezdi először a saját ruháit, majd [owner.Custom('GetUpperClothingArticle')] bontogatni, de én sietve magára hagyom."
+ seduce_ongoing.5004.fallback:0 "Úgy tűnik, azt vette a fejébe, hogy velem tölti a napját, s egészen addig nem volt hajlandó magamra hagyni, míg teljesen egyértelművé nem tettem számára, hogy a jelenléte miatt a rosszullét környékez."
+ seduce_ongoing.5004.a:0 "Ahogy eddig is, egy újabb kellemetlen találkozás."
+
+ seduce_ongoing.5005.conversation:0 "[target.GetTitledFirstName] mosolya az egész arcát megszépíti a hosszú beszélgetés végére, amit nagyrészt [target.Custom('herhis_subject_of_interest')] témájáról folytattunk. Ahogy valami békés és barátságos csend ereszkedik közénk, rájövök, hogy még soha nem álltunk ilyen közel egymáshoz. A kezével szinte [target.Custom('GetClothingArticle')] széléhez ér."
+ seduce_ongoing.5005.mockery:0 "... és ahogy [mocked_courtier.Custom('quirk_neg_present')] – soha nem láttam ilyet még korábban!\n\nA hangos nevetésünk [mocked_courtier.GetTitledFirstName] kárára őszintébb, mint azt korábban gondoltam volna. Majd ahogy valami békés és barátságos csend ereszkedik közénk, rájövök, hogy még soha nem álltunk ilyen közel egymáshoz; a kezével szinte [target.Custom('GetClothingArticle')] széléhez ér."
+ seduce_ongoing.5005.bodily:0 "Csak egy kis ízelítőt kapok [target.GetTitledFirstName] kegyeiből, de szinte éhezem a folytatásra. Ahogy valami békés és barátságos csend ereszkedik közénk, rájövök, hogy soha korábban nem volt ennyire nyugodt a társaságomban – hiába [target.Custom('GetUpperClothingArticle')] összes rendetlen gyűrődése."
+ seduce_ongoing.5005.fallback:0 "Az egész estét együtt töltjük, beszélgetünk és rengeteget nevetünk. Majd ahogy valami békés és barátságos csend ereszkedik közénk, rájövök, hogy még soha nem álltunk ilyen közel egymáshoz; a kezével szinte [target.Custom('GetClothingArticle')] széléhez ér."
+ seduce_ongoing.5005.ending:0 "\n\n"Soha nem gondoltam volna, hogy ilyen remek társaság vagy, [ROOT.Char.GetFirstNameNoTooltip]!""
+ seduce_ongoing.5005.a:0 "Majd meglátod, mennyire jó társaság tudok lenni!"
+
+ seduce_ongoing.5006.conversation:0 "Majd egy órányi kellemetlen beszélgetés után [target.GetFirstName] unottabbnak látszik, mint valaha korábban. Amikor a társalgást [target.Custom('herhis_subject_of_interest')] témájáról [ROOT.GetCharacter.Custom('education_conversation_subject')] kérdése felé terelem, [target.Custom('quirk_neg_present')] majd faképnél hagy."
+ seduce_ongoing.5006.mockery:0 " — [target.GetTitledFirstNameNoTooltip]! Méltóságod nem fogja elhinni, hogy az a [mocked_courtier.Custom('InsultNoun')] [mocked_courtier.GetFirstName] tényleg...\n\nHamar szedem a sátorfámat, mert [target.GetFirstName] arcán a megvetés egyre határozottabb felém."
+ seduce_ongoing.5006.bodily:0 "Ahogy [target.GetFirstName] felé közeledek, [ROOT.Char.Custom('quirk_pos_adverb')] mosolyogva és sokatmondóan megemelve [ROOT.Char.Custom('GetUpperClothingArticle')], ő sietve magamra hagy, arcán őszinte undorral."
+ seduce_ongoing.5006.fallback:0 "Miközben zavartan próbálok valami közös témát találni, [target.GetFirstName] arcán a megvetés felém egyre határozottabb.\n\nHamarosan szabadkozni kezd és sietve magamra hagy."
+ seduce_ongoing.5006.a:0 "Micsoda [target.Custom('InsultNounSexual')]! Minek is próbálok ágyba vinni egy ilyet?!"
+
+ seduce_ongoing.5011.t:0 "Őrjítő vonzalom"
+ seduce_ongoing.5011.desc:0 "Kevesen tudnak annyira felbosszantani, mint [target.GetTitledFirstName]. Amikor magunkra maradunk, szinte azonnal nekem esik - szavakkal és a testével egyaránt. Természetesen én sem hagyom magam.\n\nBe kell vallanom, a szócsata és az izzadt, fújtató testének közelsége egyszerre annyira izgató, hogy szinte lángol tőle a vérem. Hamarosan már magam sem tudom, hogy valóban le szeretném győzni, vagy csak a vitát akarom a lehető legtovább húzni..."
+ seduce_ongoing.5011.a:0 "Majd én letörlöm azt az átkozott, [target.Custom('quirk_neg_adjective')] mosolyt az arcáról!"
+ seduce_ongoing.5011.b:0 "Felsegíthetlek?"
+ seduce_ongoing.5011.c:0 "A következő ütése már csúnya nyomot fog hagyni."
+ seduce_ongoing.5011.c.tt:0 "#F Boldogan viselem a szerelem fájdalmát!#!\nEz a lehetőség azért adott, mert [target.GetFirstNameNoTooltip] szadista\n\n"
+ seduce_ongoing.5011.d:0 "Ez a gyermeki bírkózás nem lehet az út a szívéhez!"
+
+ seduce_ongoing.5012.desc:0 "Kevesen tudnak annyira felbosszantani, mint [owner.GetTitledFirstName], és mikor magunkra maradunk, szinte azonnal egymásnak esünk.\n\nBe kell vallanom, a szócsata és az izzadt, fújtató testének közelsége egyszerre annyira izgató, hogy szinte lángol tőle a vérem, és úgy tűnik, nem fogja egyhamar befejezni."
+ seduce_ongoing.5012.a:0 "Jobban teszi, ha nem hagyja magát!"
+ seduce_ongoing.5012.b:0 "Elég ebből! Hagyj magamra!"
+
+ seduce_ongoing.5013.desc:0 "[target.GetTitledFirstName] és én a földre kerülünk, úgy bírkózunk, akár a kis[target.Custom('GirlsBoysChildren')]. Haragos arcunkon hamarosan mosoly jelenik meg, ütésre emelt kezünk idővel már simogat és szitkozódásaink lassan sóhajokká válnak...\n\nHa észre is veszi, hogy már nem próbálok szabadulni szoros öleléséből, az biztos, hogy nem teszi szóvá."
+ seduce_ongoing.5013.a:0 "Jó érzés időnként kiengedni a gőzt."
+
+ seduce_ongoing.5014.desc:0 "[target.GetTitledFirstName] és én a földre kerülünk, úgy bírkózunk, akár a kis[target.Custom('GirlsBoysChildren')]. Haragos arckifejezése idővel fájdalmas fintorba megy át.\n\n — Engedj el, Te barom!"
+ seduce_ongoing.5014.a:0 "Ez nem jól sikerült."
+
+ seduce_ongoing.5015.desc:0 "Kevesen tudnak annyira felbosszantani, mint [owner.GetTitledFirstName], és mikor magunkra maradunk, szinte azonnal egymásnak esünk.\n\nBe kell vallanom, egészen meglepődtem, mikor felém nyújtotta a kezét, hogy felsegítsen."
+ seduce_ongoing.5015.a:0 "Köszönöm, [owner.GetFirstNameNoTooltip]."
+ seduce_ongoing.5015.b:0 "Mégis mit képzel magáról?!"
+
+ seduce_ongoing.5016.desc:0 "[target.GetTitledFirstName] és én a földre kerülünk, úgy bírkózunk, akár a kis[target.Custom('GirlsBoysChildren')]. Haragos arcunkon hamarosan mosoly jelenik meg.\n\nMikor végül nyújtom neki a kezem, hogy felsegítsem, bólint és megköszöni."
+
+ seduce_ongoing.5017.desc:0 "[target.GetTitledFirstName] és én a földre kerülünk, úgy bírkózunk, akár a kis[target.Custom('GirlsBoysChildren')]. Haragos arckifejezése hamarosan dühös fintorba vált, ahogy felkelek előtte.\n\n — Fel sem segítesz... Nem is tudom, mit vártam egy ilyan [owner.Custom('InsultNoun')] [owner.GetWomanMan]től."
+
+ seduce_ongoing.5018.desc:0 "Kevesen tudnak annyira felbosszantani, mint [owner.GetTitledFirstName], és mikor magunkra maradunk, szinte azonnal egymásnak esünk.\n\nRövid dulakodás után végül én kerekedek felül, és kifejezetten élvezem, hogy kényemre-kedvemre bármit tehetek vele, miközben ő alávetetten lihegve fújtat csak."
+ seduce_ongoing.5018.a:0 "Alázkodj meg, az való neked!"
+ seduce_ongoing.5018.b:0 "Szánalmas. Hagyj magamra."
+
+ seduce_ongoing.5019.desc:0 "Ahogy [target.GetTitledFirstName] fölém magasodik nem tudok uralkodni magamon és elfog a remegés, s közben látom az önfeledt gyönyört a tekintetében. Úgy tűnik, ez legalább számára örömet jelentett..."
+ seduce_ongoing.5019.a:0 "Csak kirázott a hideg az izgatottságtól! T–tényleg!"
+
+ seduce_ongoing.5020.desc:0 "Ahogy [target.GetTitledFirstName] fölém magasodik nem tudok uralkodni magamon és elfog a remegés, s közben látom az önfeledt gyönyört a tekintetében. Mikor végül arcán undorodó fintorral elfordult tőlem, egyszerre érzek megkönnyebbülést és csalódottságot.\n\n — Soha nem tudsz boldoggá tenni. Hagyj magamra, [ROOT.Char.GetFirstNameNoTooltip]."
+ seduce_ongoing.5020.a:0 "Ez alakulhatott volna jobban is... vagy rosszabbul!"
+
+ seduce_ongoing.5101.t:0 "Kötelezettségek és vágyak"
+ seduce_ongoing.5101.desc:1 "[target.GetTitledFirstName] gyakran úgy beszél hozzám, hogy azzal egyértelművé teszi, hogy a szolgálat, amivel nekem tartozik egyúttal el is távolít minket egymástól.\n\nMeg kell értenie, hogy nem csak hűbéresemnek tekintem, hogy vágyom a teste melegére, az érintésére és azokra az érzéki ajkakra."
+ seduce_ongoing.5101.a:0 "[ROOT.Char.GetFaith.HighGodNameAlternate|U] előtt egyenlők vagyunk, [target.GetFirstNameNoTooltip]!"
+ seduce_ongoing.5101.a.tt:0 "#F I Hangsúlyozom a hasonlóságainkat.#!"
+ seduce_ongoing.5101.success_tt:0 "Ha [target.GetFirstNameNoTooltip] kedvezően reagál:"
+ seduce_ongoing.5101.b:0 "Nem csak egyféleképpen szolgálhatsz engem, [target.GetFirstNameNoTooltip]..."
+ seduce_ongoing.5101.b.tt:0 "#F I Hangsúlyozom a hatalmamat.#!"
+ seduce_ongoing.5101.c:0 "Egyelőre megtartom az érzéseimet magamnak."
+ seduce_ongoing.5101.c.tt:0 "#F Biztos lesz jobb módja annak, hogy tudatára hozzam, hogyan érzek íránta.#!"
+
+ seduce_ongoing.5102.desc:0 " — Bár én egy [owner.GetTitleTierName] vagyok, rád mindig úgy tekintettem, mint velem egyelőre — mondta [owner.Custom('RandomMyLadyLord')], [owner.GetFirstName] mikor legutóbb felkeresett. Eleinte nem értettem, miért hozta ezt szóba, de aztán világossá vált számomra az egész. — Nekünk... ennek... nem kell a címekről szólnia. Többek vagyunk, mint egyszerű családnevek. Sokkal többek!"
+ seduce_ongoing.5102.a:0 "[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))|U] figyelme rendkívül hízelgő."
+ seduce_ongoing.5102.b:0 "Nem kívánom, hogy apcsolatunk több legyen, mint eddig volt."
+
+ seduce_ongoing.5103.desc:0 "Kedves [target.Custom2('RelationToMe', ROOT.Char)], [ROOT.Char.GetTitledFirstName],\nRendkívül boldoggá tesz, hogy méltóságod nem csak a köztünk lévő hűbéri kötelékről, de más kapcsolatról is beszél, ahol mint egyenlők jelenhetünk meg. Hozzon a soros egyformán fényes jövőt mindkettőnknek!"
+ seduce_ongoing.5103.a:0 "[target.GetFirstNameNoTooltip], az enyém leszel!"
+
+ seduce_ongoing.5104.desc:0 "[owner.GetFirstName], [target.Custom2('RelationToMe', SCOPE.sC('owner'))]!\nAmire méltóságod céloz, amit méltóságod kér, az teljesen helytelen! Kötelességem az államot szolgálni, de ne gondolja, hogy a hűségem vágyat jelentene."
+ seduce_ongoing.5104.a:0 "Ah, de hát [target.GetFirstNameNoTooltip]..."
+
+ seduce_ongoing.5105.desc:0 " — Mindig is derekasan, hűségesen szolgáltál — kezdi [owner.Custom('RandomMyLadyLord')], [owner.GetFirstName], amikor megkeres. Eleinte nem értem az egészet, de aztán hamar világossá válik. — Nem csak a hűbéresemet, de a [target.GetWomanMan]t is látom benned! Szolgálj így is!"
+ seduce_ongoing.5105.a:0 "Úgy is eleget tehetek a kötelezettségeimnek, ahogy senki más."
+ seduce_ongoing.5105.b:0 "Teljesítem a kötelezettségeimet, de ennél többre ne számíts!"
+
+ seduce_ongoing.5106.desc:0 "Kedves [target.Custom2('RelationToMe', ROOT.Char)], [ROOT.Char.GetTitledFirstName],\nHízelgő hallani, hogy én, méltóságod szerény alattvalója íly módon felkeltettem érdeklődését. Lássuk, hogyan alakul a jövőnk."
+
+ seduce_ongoing.5201.t:0 "Több, mint barátság"
+ seduce_ongoing.5201.desc:0 "[target.GetFirstName] és én [court_location.Custom('BaronyTownType')] utcáin vágunk át [court_location.GetNameNoTier] közelében.\n\nAmikor egy térre érünk közepén egy bájos szökőkúttal, megállunk egy pillanatra, és a minket körbevevő sokaságot figyeljük, miközben a kíséretünk átmenetileg a háttérbe húzódik."
+ seduce_ongoing.5201.a:0 "Hajítsunk be egy érmét és kívánjunk szerelmet!"
+ seduce_ongoing.5201.a.tt:0 "Azt hiszem, [target.GetTitledFirstName] már gondolt kettőnkre, mint párra vagy legalábbis társra vágyik."
+ seduce_ongoing.5201.b:0 "Emlékszel, amikor..."
+ seduce_ongoing.5201.b.tt:0 "Azt hiszem, [target.GetTitledFirstName] őszintén sokra tartja a barátságunk."
+ seduce_ongoing.5201.c:0 "Nem fogom elrontani ezt a pillanatot."
+
+
+ seduce_ongoing.5202.desc:0 "Ahogy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetFirstName] és én [court_location.Custom('BaronyTownType')] utcáit járjuk [court_location.GetNameNoTier] közelében, egy térre akadunk közepén egy bájos szökőkúttal.\n\n — Bedobjunk egy érmét együtt, [ROOT.Char.Custom('RandomInformalMyLadyLord')]? Úgy hírlik, szerelmet és szerencsét hoz..."
+ seduce_ongoing.5202.a:0 "Dobjunk hármat, hogy biztos legyen!"
+ seduce_ongoing.5202.b:0 "Az ilyesmit párok szokták csinálni, nem barátok."
+
+ seduce_ongoing.5203.desc:0 "[target.GetFirstName] vidáman áll mellettem és együtt dobjuk az érmét a vízbe miközben tekintetünk mosolyogva egymásra talál.\n\nA séta hátralévő részét valami boldog békesség szállja meg a közös kívánságunk miatt."
+ seduce_ongoing.5203.a:0 "[target.GetFirstName] tényleg egy [target.Custom2('ComplimentAdjective', ROOT.Char)] [target.GetWomanMan]!"
+
+ seduce_ongoing.5204.desc:0 " — Mi ez az ostobaság, [ROOT.Char.GetFirstNameNoTooltip]?\n\n[target.GetFirstName] nem hajlandó szerelmet kívánni. A sétát hamarosan feszült némaságban folytatjuk és nem sokkal később el is búcsúzunk egymástól."
+ seduce_ongoing.5204.a:0 "A szökőkút alján sincs olyan sötét, mint most a lelkemben..."
+
+ seduce_ongoing.5205.desc:0 "Ahogy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetFirstName] és én [court_location.Custom('BaronyTownType')] utcáit járjuk [court_location.GetNameNoTier] közelében, régi emlékekről beszélgetünk.\n\n — Emlékszel még, mikor egyszer késő estig együtt voltunk, a jövőt tervezgettük és arról beszélgettünk, hogy akár közös is lehetne...?"
+ seduce_ongoing.5205.a:0 "Hogy is tudnám elfelejteni?"
+ seduce_ongoing.5205.b:0 "Miért emlékeztet arra a kellemetlen estére most?!"
+
+ seduce_ongoing.5206.desc:0 "[target.GetFirstName] és én még órákon keresztül beszélgetünk a múlt eseményeiről és szórakozottan a közös jövő lehetőségét firtatjuk.\n\nA séta hátralévő részét valami boldog békesség szállja meg, én pedig titkon abban bízom, hogy a jövő legalább részben úgy fog alakulni, ahogy most megbeszéltük."
+
+ seduce_ongoing.5207.desc:0 " — Annyira jó barátom vagy [ROOT.Char.GetFirstNameNoTooltip], és én ezen soha nem akarok változtatni.\n\n[target.GetFirstName] teljesen egyértelművé teszi, hogy nincs kedve a múlt vagy a jövő lehetőségeit és kettőnk kapcsolatának alakulását firtatni. A sétát hamarosan feszült némaságban folytatjuk és nem sokkal később el is búcsúzunk egymástól."
+ seduce_ongoing.5207.a:0 "Hát, ez alakulhatott volna jobban is."
+
+ seduce_ongoing.5301.t:0 "Kettesben"
+ seduce_ongoing.5301.desc:0 "Nincs abban semmi különös, hogy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))] és én gyakran késő estig kettesben ülünk a kandallóval szemközt. Azonban ma is valami ideges feszültségtől nehéz a levegő.\n\nSemmi másra nem vágyom, mint hogy magamhoz vonjam és letépjem a ruhákat a testéről, de ha ő ezt tudná, bizonyára elborzadna. Vagyis... ?"
+ seduce_ongoing.5301.a:0 "Kezemet az ővére teszem, ez mindent elmond."
+ seduce_ongoing.5301.a.tt:0 "#F Remélem, jól reagál a visszafogott jelzésre.#!"
+ seduce_ongoing.5301.b:0 "Magunk vagyunk, nem mondok többé le az ajkairól."
+ seduce_ongoing.5301.b.tt:0 "#F Remélem, jól reagál a határozott közeledésemre.#!"
+ seduce_ongoing.5301.c:0 "Nagy kár lenne elrontani egy ilyen csodás estét."
+ seduce_ongoing.5301.c.tt:0 "#F Lesz még más alkalom. [THIS.Char.Custom2('RelationToMePossessive', SCOPE.sC('target'))|U] nem megy sehová.#!"
+ seduce_ongoing.5301.success_tt:0 "Ha [target.GetFirstName] jól fogadja a közeledésemet:"
+
+ seduce_ongoing.5302.desc:0 "Annyira jól esik, hogy eleinte észre sem veszem, hogy ahogy a kandallóval szemközt ülünk [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], [owner.GetFirstName] olyan bizalmasan fogja meg a kezem, ami túlmutat egy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))] lehetőségein.\n\nÉrzem, hogy egyre erősebben ver a szíve az éledező vágy miatt."
+ seduce_ongoing.5302.a:0 "Nem hiszem el, hogy amit érzek, helytelen!"
+ seduce_ongoing.5302.b:0 "Hízelgő, kedves [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('owner'))], de nem."
+
+ seduce_ongoing.5303.desc:0 "[target.GetFirstName] össze sem rezzen, amikor finoman megfogom a kezét, bár mindketten tudjuk, hogy ez mit jelent. Érzem, hogy egyre erősebben ver a szíve, miközben folytatjuk a beszélgetésünket. A tenyerem izzad és nehezen veszem a levegőt, amikor-\n#EMP Mi volt az?#! Oh, csak az egyik cseléd.\n\n[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('target'))|U] elköszönünk egymástól, majd nyugovóra térünk. Külön."
+ seduce_ongoing.5303.a:0 "Tudom, hogy te is érezted, [target.GetFirstNameNoTooltip]."
+
+ seduce_ongoing.5304.desc:0 "Próbálom elütni egy viccel, de [target.GetFirstName] pontosan megértette, hogy mik voltak a szándékaim.\n\n — Egy [target.Custom2('RelationToMe', SCOPE.sC('owner'))] ilyet soha... ez soha nem történhet meg! Magamra hagy a tűzzel szemközt."
+ seduce_ongoing.5304.a:0 "Tudom, kedves [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))], de mégis..."
+
+ seduce_ongoing.5305.desc:0 "Az egész váratlanul történik, de mégsem vagyok teljesen meglepve. Egyik pillanatban még a kandallóval szemközt ülünk, a következőben már [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('owner'))|l] hajol felém. Aztán az ajkai az enyémre tapadnak, kezével cirógatja a nyakam, a vállam, a combom, az ágyékom-\n\nEgy közeledő cseléd zajára sietve elválunk egymástól, és a gondolataim hamar beérik a vágyaimat."
+ seduce_ongoing.5305.a:0 "Úgy érzem, végre úgy volt, ahogy már rég kellett volna lennie."
+
+ seduce_ongoing.5306.desc:0 "[target.GetFirstName] nem ellenkezik, viszonozza a csókomat, s néhány szívverésnyi pillanatig minden rendben van a világon. Ez persze nem tarthat örökké, sietve elválunk egymástól még az előtt, hogy egy erre járó cseléd megláthatna minket.\n\nMikor búcsúzunk, [target.GetFirstName] mélyen a szemembe néz. — Bár eddig csak sejtettem, most már értem az egészet, [target.Custom2('RelationToMe', SCOPE.sC('owner'))]."
+ seduce_ongoing.5306.a:0 "Ahogy én is, legkedvesebb [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))]."
+
+ seduce_ongoing.5307.desc:0 "[target.GetFirstName] látszólag átadja magát a csók a varázsának miközben kezeim éhesen végigfutnak a testén. Aztán hirtelen ellök magától. — Mégis mit művelsz?! [target.Custom2('RelationToYouPossessive', SCOPE.sC('owner'))|U] vagyok!\n\nNem tudok mit válaszolni neki. Mire megpróbálok magyarázkodni, már ki is viharzott a helységből."
+ seduce_ongoing.5307.a:0 "[target.GetFirstNameNoTooltip], én tényleg azt hittem, hogy..."
+
+ seduce_ongoing.6001.t:0 "Csak kíváncsi"
+ seduce_ongoing.6001.desc:0 "Mikor idegen udvarokba látogatok, mindig szívesen töltök időt egy-egy ottani udvaronccal. Úgy vélem, hogy rajtuk keresztül még jobban megismerhetem urukat. Ha az udvaronc ráadásul [target.GetTitledFirstName] csak annál jobb.\n\n[target.GetFirstNameNoTooltip|U] szorgalmasan válaszol a kérdéseimre és úgy érzem, egész nap tudnám hallgatni, ő pedig látszólag, szívesen beszél."
+ seduce_ongoing.6001.a:0 "[target.Custom2('RelationToYouPossessive', SCOPE.sC('court_owner'))|U] nagyon érdekes, de inkább mesélj most #EMP magadról#!!"
+ seduce_ongoing.6001.b:0 "[court_owner.GetFirstNameNoTooltip] hallani fog róla, hogy érdeklődtem, igaz?"
+
+ seduce_ongoing.6011.t:0 "Erődemonstráció"
+ seduce_ongoing.6011.desc:0 "Az udvaron gyakorlatozó katonákat nézem, ahogy az általam kiadott mozdulatsort ismételgetik újra meg újra. Annyira figyelem őket, hogy először észre sem veszem, amikor [target.GetTitledFirstName] jelenik meg mellettem.\n\n — Jól mozognak, de az a [dummy_gender.GetWomanMan] ott folyamatosan le van maradva egy lépéssel a többitől."
+ seduce_ongoing.6011.a:0 "Kiváló! Nem is gondoltam volna, hogy ennyire hasonlóan látjuk ezt."
+ seduce_ongoing.6011.b:0 "Helyes meglátás!"
+ seduce_ongoing.6011.c:0 "Elterelő taktika. Nézd, hogy hogyan folytatják..."
+
+ seduce_ongoing.6021.t:0 "Rokonlelkek találkozása"
+ seduce_ongoing.6021.desc:0 "Nem is gondoltam volna, hogy [target.GetTitledFirstName] és én egyszer katonai kérdésekről fogunk eszmét cserélni, de látszólag ő legalább annyira rajong ezért, mint én. Ráadásul kifejezetten jártas is a témában!"
+ seduce_ongoing.6021.a:0 "[target.GetFirstNameNoTooltip], soha korábban ilyesmit nem hallottam!"
+ seduce_ongoing.6021.b:0 "Nem is gondoltam volna [target.GetFirstNameNoTooltip], ennyire hasonlítunk."
+ seduce_ongoing.6021.c:0 "Mit gondolsz a lovassági formációkról..."
+
+ seduce_ongoing.6031.t:0 "A hálózat"
+ seduce_ongoing.6031.desc:0 "Ahogy az enyém is, [target.GetTitledFirstName] kémeinek hálózata az állam minden szegletét figyeli és rejtett dolgok után kutatnak. Ha úgy akarom, hagyhatom, hogy kiderítsék szándékaimat [target.GetFirstName] iránt, s így azt hiheti, hogy előnyben van velem szemben."
+ seduce_ongoing.6031.a:0 "De azt is tudni fogják, hogy tudom, hogy tudják..."
+ seduce_ongoing.6031.b:0 "Gondoskodok róla, hogy a kémek #EMP valami érdekeset#! találnak."
+ seduce_ongoing.6031.c:0 "Micsoda remek lehetőség egy kis gyakorlásra!"
+
+ seduce_ongoing.6041.t:0 "Romantikus megértés"
+ seduce_ongoing.6041.desc:0 "Hogy elnyerhessem [target.GetTitledFirstName] szívét, nagyon sokat segítene, ha tudnám, hogy pontosan mit is szeret és mi a fontos számára..."
+ seduce_ongoing.6041.a:0 "#EMP Hah#!, így nincs is benne kihívás!"
+ seduce_ongoing.6041.b:0 "Biztos vagyok benne, hogy rá tudom venni, hogy elárulja."
+ seduce_ongoing.6041.b.success:0 "Kiderítem, mi érdekes [target.GetFirstName] számára"
+ seduce_ongoing.6041.b.failure:0 "[target.GetFirstName] kitér a válasz elől"
+ seduce_ongoing.6041.c:0 "A kémeim egy pillanat alatt kiderítik."
+ seduce_ongoing.6041.c.success:0 "A kémeim sikerrel járnak"
+ seduce_ongoing.6041.c.failure:0 "[target.GetFirstName] túljár a kémek eszén"
+ seduce_ongoing.6041.d:0 "Tudod mit? Egyszerűen megkérdezem."
+
+ seduce_ongoing.6042.desc:0 "Nagyon érdekes... Úgy tűnik, [target.GetFirstName] ízlése igazán kiváló."
+ seduce_ongoing.6042.a:0 "Ezzel majd elnyerem a szívét."
+
+ seduce_ongoing.6043.desc:0 "Úgy tűnik, egy [target.GetFirstName] udvariatlanságnak vette a közeledésemet. Most azon töri fejét, miért is érdekeltek engem annyira az értékei!"
+ seduce_ongoing.6043.a:0 "Rosszat sejtek."
+
+ seduce_ongoing.6051.t:0 "Az udvariasság leple alatt"
+ seduce_ongoing.6051.close:0 "Az egészet úgy állítottam be, mint valami udvariassági látogatás, ahol az ember próbára teheti diplomáciai készségeit. Biztos vagyok benne, hogy [target.GetTitledFirstName] átlátott a szitán, de ennek ellenére beleegyezett az alkalomba."
+ seduce_ongoing.6051.far:0 "Egy másik udvar meglátogatása mindig remek alkalom a diplomáciai készségek fejlesztésére. Szerencsére [target.GetTitledFirstName] készségesen támogatta az ötletet."
+ seduce_ongoing.6051.end:0 "\n\nEgy kívülálló számára a társalgásaink tán üres közhelyeknek tűnhettek, melyeket egyedül a hagyományok miatt tartottunk be. Ám számunkra a szenvedély lángja égett minden szavunk mögött."
+ seduce_ongoing.6051.a:0 "Ah, felüdítő!"
+ seduce_ongoing.6051.b:0 "Azok az utalások, [target.GetFirstNameNoTooltip]..."
+ seduce_ongoing.6051.c:0 "Többet kell ezt gyakorolnom."
+
+ seduce_ongoing.7001.t:0 "Az álarch mögött"
+ seduce_ongoing.7001.desc:0 "Mégis hogyan közeledjek [target.GetTitledFirstName] felé? Tartózkodó, visszafogott embernek tűnik, aki jobban érzi magát egyedül. legalábbis a felszín ezt mutatja. Ki tudja, milyen ember lehet valójában! Talán szelíd és alázatos, vagy vad és szenvedélyes?\n\nRá fogok jönni, ha egyszer sikerül áttörnöm nála a közönyösség falát. Egyelőre azt kell eldöntenem, hogy mivel érjem el, hogy akkor is eszébe jussak, ha éppen egyedül van."
+ seduce_ongoing.7001.a:0 "Gáláns és elbűvülő leszel."
+ seduce_ongoing.7001.a.tt:0 "#F Úgy véled, [target.GetFirstNameNoTooltip] titokban romantikus lélek és a lángoló szerelmet keresi.#!"
+ seduce_ongoing.7001.b:0 "Kedvesen közelítesz [target.GetFirstNameNoTooltip] felé – akár egy barát."
+ seduce_ongoing.7001.b.tt:0 "#F Úgy véled, hogy [target.GetFirstNameNoTooltip] az a típus, aki a gyengéd szerelmet keresi.#!"
+ seduce_ongoing.7001.c:0 "Egyszerűen megvárom a megfelelő pillanatot..."
+
+ seduce_ongoing.7101.desc_opening:0 "Sikerül elérnem, hogy [target.GetTitledFirstName] és én kettesben maradjunk. Nem kapkodok, csak időnként hízelgek neki a társalgás alatt. Aztán a megfelelő pillanatban"
+ seduce_ongoing.7101.desc_can_touch_arms:0 "kinyújtom a karom és két tenyerem közé fogom [target.GetFirstName] kezét."
+ seduce_ongoing.7101.desc_cannot_touch_arms:0 "kinyújtom a karom, hogy megfogjam [target.GetFirstName] kezét, de hamar vissza is rántom, mielőtt meglátná mit csinálok."
+ seduce_ongoing.7101.desc_closing:0 "feltárom neki a szívemet és örök szerelmet vallok neki.\n\n — Legvadabb álmomban sem gondoltam volna, hogy méltóságod, [owner.GetFirstNameNoTooltip], ennyire szenvedélyes! — mondja miközben kétségbeesetten legyezi próbálja magát.\n\nBár nem viszonozza a feltárulkozásomat, de biztos vagyok benne, hogy az a vöröses pír a fülein azért van, mert a bátor szavaim teljesen meghatották."
+ seduce_ongoing.7101.a:0 "Nemsokára viszonozni fogja az érzéseimet."
+ seduce_ongoing.7102.desc:0 "Megpróbálom megteremteni a megfelelő alkalmat, hogy [target.GetTitledFirstName] és én magunkra maradjunk, ám ő maga nehezen kerül romantikus hangulatba. A látszólagos sikertelenség ellenére teszek egy próbát még akkor is, ha a körülmények nem tökéletesek. Közel hajolok hozzá és édes semmiségeket készülök suttogni a fülébe, ám még mielőtt bármit mondhatnék visszahúzódik, mint ha valami megégette volna, majd mérgesen elrohan.\n\nNem tudom, hogy a reakciójának az okat a tapasztalatlanság, az ellenszenv vagy a szemérmesség. Amit viszont biztosan tudok, hogy ez jobban is sikerülhetett volna."
+ seduce_ongoing.7102.a:0 "Jobb lesz újra átgondolni, hogy mit csináljak..."
+ seduce_ongoing.7201.desc:0 " — Szeretnélek jobban megismerni.\n[target.GetTitledFirstName] eleinte feszült, ám idővel felenged, amikor lassan elfogadja, hogy nincs hátsó szándék a kérésem mögött.\n\nMielőtt búcsút intünk egymásnak, megköszönöm neki a nagyszerű társaságot, mire [target.GetFirstNameNoTooltip] megpróbál egy ügyetlen mosollyal felelni az enyémre. Bár az együtt töltött idő nem volt egy hősszerelmes költeménybe való, azt be kell vallanom, hogy soha korábban nem láttam [target.GetFirstNameNoTooltip] mosolyát ennyiszer egy napon. Biztos vagyok benne, hogy még sokáig fog rajtam járni az esze."
+ seduce_ongoing.7202.desc:1 "Nem is volt nehéz elintézni, hogy [target.GetTitledFirstName] és én kettesben maradjunk. Ami viszont egy valódi kihívás, az rendes párbeszédet folytatni vele. Ha kérdezek tőle valamit, a lehető legrövidebb választ adja, csak azért, hogy minél hamarabb lerázzon magáról. Úgy viselkedik, mint ha a fogát húznák!"
+ seduce_ongoing.7202.desc_animal:0 "\n\nNem tudok másra gondolni csak arra, hogy egy döglött [ROOT.Char.Custom('LocalAnimal')] jobb beszélgetőpartner lenne, mint [target.GetFirstNameNoTooltip]."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,21 @@
+﻿l_english:
+ SELECT_CHARACTER_ON_MAP:0 "Válassz egy karaktert a térképen!"
+ PICK_ANY_CHARACTER:4 "Válaszd bármelyik méltóságot az i. sz. #light_background;bold [GameSetup.GetSelectedBookmark.GetDate.GetYear].#! évből, vagy #bold hozd létre a sajátodat!#!"
+ BOOKMARK_DISABLED:0 "Ez a dátum nem elérhető"
+ BOOKMARK_NOT_PICKED_CHARACTER:0 "A játék elkezdéséhez válassz egy kiemelt karaktert az adott évszámból, vagy kattints a 'Bármelyik karakter' gombra, hogy szabadon választhass bárkit a térképről."
+ SINGLEPLAYER:0 "Egyjátékos"
+
+ GAMESETUP_TUTORIAL_PROMPT_HEADER:1 "Üdvözöllek a Crusader Kings III -ban"
+ GAMESETUP_TUTORIAL_PROMPT_INTRO:0 "A Crusader Kings III egy rendkívül összetett stratégiai játék, amiben kiemelten fontos szerepe van a karaktereknek, a dinasztiáknak és a cselszövéseknek!"
+ GAMESETUP_TUTORIAL_PROMPT_RECOMMEND:0 "Ha most először játszol a Crusader Kings bármelyik részével, akkor azt javaslom, először az oktató kampánnyal ismerkedj meg."
+ GAMESETUP_TUTORIAL_PROMPT_ABOUT_RULER:0 "Az oktató kampányban egy ír méltóság, $bookmark_rags_to_riches_petty_king_murchad$ kiskirály karakterével fogsz játszani. Válj a családod és a dinasztiád vezetőjévé, győzd le az ellenségeidet és légy Te Írország főkirálya!"
+ GAMESETUP_TUTORIAL_PROMPT_ASK:0 "Szeretnél $bookmark_rags_to_riches_petty_king_murchad$ szerepében megismerkedni a játékkal?"
+
+ GAMESETUP_TUTORIAL_PROMPT_DISABLE:0 "Majd máskor"
+ GAMESETUP_TUTORIAL_PROMPT_PLAY_TUTORIAL:0 "Kezdjük!"
+ GAMESETUP_PLAY_TUTORIAL:0 "Oktatóanyag"
+ GAMESETUP_GAME_INFO:0 "Részletek"
+
+ GAMESETUP_TUTORIAL_PROMPT_PLAY_BUTTON_TOOLTIP:0 "#T Játsz $bookmark_rags_to_riches_petty_king_murchad$ szerepében 1066-ban#!"
+
+  #Druzsba fordítása 2020-2022

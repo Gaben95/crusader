@@ -1,0 +1,80 @@
+﻿l_english:
+ held_hunt_modifier:0 "Nemrégiben vadászott"
+ held_hunt_modifier_desc:0 "Ez a karakter nemrégiben szervezett egy vadászatot és most egy meghatározott ideig nem teheti meg újra."
+
+ hunt_punished_locals_modifier:0 "Megbüntetett orvvadászok"
+ hunt_punished_locals_modifier_desc:0 "Ennek a grófságnak a népe kénytelen néhány rajtakapott orvvadász bűnei miatt további terheket elviselni."
+
+ hunt_poacher_training_modifier:0 "Orvvadász gyakorlatok"
+ hunt_poacher_training_modifier_desc:0 "Ezt a karaktert orvvadászok tanították vadászni."
+
+ hunt_upset_hunting_county_modifier:0 "Harag az orvvadászok miatt"
+ hunt_upset_hunting_county_modifier_desc:0 "Ennek a grófságnak a lakossága felháborodott azért, amilyen bütetést mértek rájuk néhány orvvadász tettei miatt."
+
+ modifier_hunt_hunting_trophy:0 "Vadásztrófea"
+ modifier_hunt_hunting_trophy_desc:0 "Egy bámulatos vadásztrófea van kiállítva ennek a karakternek a nagytermében, hogy mindenki számára tanubizonyságot tegyen nagyszerű képességeiről."
+
+ modifier_hunt_friend_of_animal:0 "Állatok barátja"
+ modifier_hunt_friend_of_animal_desc:0 "Ez a karakter valami megmagyarázhatatlan módon képes az állatokkal."
+
+ hunt_guide_local_madman_modifier:0 "Helyi vezető"
+
+ hunt_killed_local_madman_modifier:1 "Megölt egy helyit"
+
+ hunt_talked_to_madman_modifier:1 "Meghallgatta a helyiek panaszait"
+
+ hunt_peasants_denied_forest_modifier:0 "Kitiltott parasztok"
+ hunt_peasants_denied_forest_modifier_desc:0 "Ennek a grófságnak a parasztjaitól elvették a jogot, hogy a helyi erdőkben gyűjtögessenek."
+
+ hunt_peasants_hunted_modifier:0 "Üldözött parasztok"
+ hunt_peasants_hunted_modifier_desc:0 "Senki nem mer letelepedni ennek a grófságnak a területén a pletykák miatt, melyek szerint egészen elmondhatatlan dolgok történtek itt korábban."
+
+ hunt_aided_peasants_modifier:0 "Megsegített parasztok"
+ hunt_aided_peasants_modifier_desc:0 "A legszegényebb parasztok ebben a grófságnak igen jelentős adományban részesültek."
+
+ hunt_fresh_air_and_exercise_modifier:0 "Friss levegő és mozgás"
+ hunt_fresh_air_and_exercise_modifier_desc:0 "Ez a karakter szigorú testedzésben vett részt minden nap a vadászat során."
+
+ hunt_focused_attention_modifier:0 "Koncentrált figyelem"
+ hunt_focused_attention_modifier_desc:0 "Ez a karakter tudja, hogyan koncentráljon kizárólagosan azokra a dolgokra, amik azonnali figyelmet igényelnek."
+
+ modifier_hunt_dog_trophy_modifier:0 "Vadásztrófea"
+ modifier_hunt_dog_trophy_modifier_desc:0 "Egy bámulatos vadásztrófea van kiállítva ennek a karakternek a nagytermében, hogy mindenki számára tanubizonyságot tegyen nagyszerű képességeiről."
+
+ modifier_hunt_dog_fighting_modifier:0 "Javult vitézség"
+ modifier_hunt_dog_fighting_modifier_desc:0 "Ez a karakter bámulatos tanubizonyságát adta vitézségének a legutóbbi vadászat alatt."
+
+ modifier_hunt_resisted_advances:0 "Ellenállt a csábításnak"
+ modifier_hunt_resisted_advances_desc:0 "Ez a karakter képes volt nemet mondani a szirének csábító énekének."
+
+ hunt_mediated_fight_modifier:0 "Békéltető"
+ hunt_mediated_fight_modifier_desc:0 "Ez a karakter sikeresen közvetített két egymásnak szegülő ember között– nagyon hasznos lecke."
+
+ hunt_protected_peasants_modifier:0 "Védett parasztok"
+ hunt_protected_peasants_modifier_desc:0 "Ebben a grófságban a parasztok úgy érzik, hogy vigyáznak rájuk."
+
+ hunt_disturbed_locals_modifier:0 "Megzavart helyiek"
+ hunt_disturbed_locals_modifier_desc:0 "Ennek a grófságnak a lakossága nem vágyik másra, csak hogy hagyják őket magukra."
+
+ hunt_focused_effort_modifier:0 "Koncentrált vadászat"
+ hunt_focused_effort_modifier_desc:0 "Ez a karakter minden figyelmét a vadászat felé fordítja."
+
+ hunt_treated_injury_modifier:0 "Gyakorolta az elsősegélynyújtást"
+ hunt_treated_injury_modifier_desc:0 "Ez a karakter nemrégiben néhány erőt próbálió orvosi esettel szembesült és sokat tanult belőle."
+
+ hunt_tasted_the_belt_modifier:0 "Megismerte a szíjat"
+ hunt_tasted_the_belt_modifier_desc:0 "Ennek a karakternek a hátsó részét sérülések borítják."
+
+ hunt_treated_wound_modifier:0 "Ellátott sebek"
+ hunt_treated_wound_modifier_desc:0 "Ennek a karakternek a sebeit a lehetőségekhez mérten ellátták."
+
+ hunt_chose_truth_modifier:0 "Alázatos őszinteség"
+ hunt_chose_truth_modifier_desc:0 "Ez a karakter igazat mondott annak ellenére, hogy ezzel ártott magának."
+
+ hunt_mystical_animal_modifier:0 "Misztikus vadat ejtett"
+ hunt_mystical_animal_modifier_desc:0 "Ez a karakter egy misztikus, fehér állatra vadászot majd el is ejtette."
+
+ hunt_protected_their_secret_modifier:0 "Titkok védelmezője"
+ hunt_protected_their_secret_modifier_desc:0 "Ez a karakter résen van, elővigyázatos és nem bízik senkiben."
+
+  #Druzsba fordítása 2020-2022

@@ -1,0 +1,51 @@
+﻿l_english:
+
+ HAS_BULDING_TRIGGER:0 "[PROVINCE.GetName] területén korábban $BUILDING|V$ [Concept('building','épültek')|E]"
+
+ HAS_FREE_BUILDING_SLOT_TRIGGER_GLOBAL:0 "Van hely egy további épületnek"
+ HAS_NOT_FREE_BUILDING_SLOT_TRIGGER_GLOBAL:0 "#bold Nincs#! hely további épületeknek"
+ HAS_FREE_BUILDING_SLOT_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén van hely egy további épületnek"
+ HAS_NOT_FREE_BUILDING_SLOT_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nincs#! hely további épületeknek"
+
+ HAS_BUILDING_OR_HIGHER_TRIGGER_GLOBAL:0 "Korábban [Concept('building','épültek')|E] itt $BUILDING|V$ vagy azok fejlesztett változata"
+ NOT_HAS_BUILDING_OR_HIGHER_TRIGGER_GLOBAL:0 "Korábban #bold nem#! [Concept('building','épültek')|E] itt $BUILDING|V$ vagy azok fejlesztett változata"
+ HAS_BUILDING_OR_HIGHER_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén korábban [Concept('building','épültek')|E] itt $BUILDING|V$ vagy azok fejlesztett változata"
+ NOT_HAS_BUILDING_OR_HIGHER_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén korábban #bold nem#! [Concept('building','épültek')|E] itt $BUILDING|V$ vagy azok fejlesztett változata"
+
+ HAS_ONGOING_CONSTRUCTION_TRIGGER_GLOBAL:0 "Épül itt egy [building|E]"
+ NOT_HAS_ONGOING_CONSTRUCTION_TRIGGER_GLOBAL:0 "#bold Nem#! épül itt egy [building|El]"
+ HAS_ONGOING_CONSTRUCTION_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén épül egy [building|El]"
+ NOT_HAS_ONGOING_CONSTRUCTION_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nem#! épül egy [building|El]"
+
+ HAS_HOLDING_TYPE_TRIGGER_THIRD:0 "[PROVINCE.GetName] egy $HOLDING$ [holding|El]"
+ NOT_HAS_HOLDING_TYPE_TRIGGER_THIRD:0 "[PROVINCE.GetName] #bold nem#! egy $HOLDING$ [holding|El]"
+
+ BUILDING_SLOTS_TRIGGER_GLOBAL:0 "$NUM|V$ épületnek van hely"
+ NOT_BUILDING_SLOTS_TRIGGER_GLOBAL:0 "#bold Nincs#! $NUM|V$ épületnek hely"
+ BUILDING_SLOTS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén $NUM|V$ épületnek van hely"
+ NOT_BUILDING_SLOTS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nincs#! $NUM|V$ épületnek hely"
+
+ FREE_BUILDING_SLOTS_TRIGGER_GLOBAL:0 "További $NUM|V$ épületnek vagy hely"
+ NOT_FREE_BUILDING_SLOTS_TRIGGER_GLOBAL:0 "#bold Nincs#! további $NUM|V$ épületnek hely"
+ FREE_BUILDING_SLOTS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén további $NUM|V$ épületnek van hely"
+ NOT_FREE_BUILDING_SLOTS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nincs#! további $NUM|V$ épületnek hely"
+
+ NUM_BUILDINGS_TRIGGER_GLOBAL:0 "$NUM|V$ épület épült itt"
+ NOT_NUM_BUILDINGS_TRIGGER_GLOBAL:0 "#bold Nem#! épült $NUM|V$ épület itt"
+ NUM_BUILDINGS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén $NUM|V$ épület épült"
+ NOT_NUM_BUILDINGS_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nem#! épült $NUM|V$ épület"
+
+ HAS_SPECIAL_BUILDING_SLOT_TRIGGER_GLOBAL:0 "Van hely egy [Concept('special_building','különleges építménynek')|E]"
+ NOT_HAS_SPECIAL_BUILDING_SLOT_TRIGGER_GLOBAL:0 "#bold Nincs#! hely egy [Concept('special_building','különleges építménynek')|E]"
+ HAS_SPECIAL_BUILDING_SLOT_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén van hely egy [Concept('special_building','különleges építménynek')|E]"
+ NOT_HAS_SPECIAL_BUILDING_SLOT_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén nincs #bold nincs#! hely egy [Concept('special_building','különleges építménynek')|E]"
+
+ HAS_SPECIAL_BUILDING_TRIGGER_GLOBAL:0 "Korábban épült egy [special_building|El]"
+ NOT_HAS_SPECIAL_BUILDING_TRIGGER_GLOBAL:0 "Korábban #bold nem#! épült egy [special_building|El]"
+ HAS_SPECIAL_BUILDING_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén van egy [special_building|El]"
+ NOT_HAS_SPECIAL_BUILDING_TRIGGER_THIRD:0 "[PROVINCE.GetName] területén #bold nincs#! [special_building|El]"
+
+ HAS_HOLDING_DESC:0 "[PROVINCE.GetName] területén van egy [holding|El]"
+ NOT_HAS_HOLDING_DESC:0 "[PROVINCE.GetName] területén #bold nincs#! [holding|El]"
+
+ #Druzsba fordítása 2020-2022

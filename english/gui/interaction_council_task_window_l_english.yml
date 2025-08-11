@@ -1,0 +1,12 @@
+﻿l_english:
+ select_council_task_header:1 "Pozíció követelése a tanácsban"
+ COUNCIL_TASK_INTERACTION_NO_SELECTED_TASK:0 "@warning_icon!#X Nem választottál ki feladatot!#!"
+ COUNCIL_TASK_INTERACTION_AUTO_FILLED:0 "@warning_icon!#X A kijelölt [ACTIVE_COUNCIL_TASK.GetPositionName] pozíció autómatikusan betöltődik!#!"
+ COUNCIL_TASK_INTERACTION_WINDOW_SELECT_TASK:1 "Válassz egy pozíciót a tanácsban"
+ COUNCIL_TASK_INTERACTION_WINDOW_SELECTED_TASK:0 "Kiválasztott pozíció: [CouncilTaskInteractionWindow.GetSelectedTask.GetPositionName]"
+ COUNCIL_TASK_INTERACTION_WINDOW_PLAYER_SKILLS_LABEL:0 "[GetPlayer.GetShortUIName|U][GetPlayer.Custom('HU_SHORT_TIER_ENDING')|L] [Concpet('skills','képességei')|E]"
+ COUNCIL_TASK_INTERACTION_CURRENT:0 "Jelenlegi tanácsos: [Character.GetUIName]#high [Character.Custom('HU_TIER_ENDING')|L]#!"
+ COUNCIL_TASK_INTERACTION_CURRENT_YOU:0 "Jelenlegi pozíciód"
+ COUNCIL_TASK_INTERACTION_VACANT:0 "Jelenlegi tanácsos: Betöltetlen"
+
+ #Druzsba fordítása 2020-2022

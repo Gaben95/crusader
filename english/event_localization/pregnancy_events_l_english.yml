@@ -1,0 +1,175 @@
+﻿l_english:
+ pregnancy.1001.t:0 "Gyermekáldás!"
+ pregnancy.1001.d:0 "Gyermeket hordok a szívem alatt. [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('real_father'))|U], [real_father.GetTitledFirstName][real_father.Custom('HU_SHORT_TIER_ENDING')|L] nagyon boldog lesz!"
+ pregnancy.1001.a:0 "Nagyszerű!"
+
+ pregnancy.1002.t:0 "Gyermekáldás!"
+ pregnancy.1002.d:0 "Örömhír! [spouse.Custom2('RelationToMe', SCOPE.sC('mother'))|U], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] gyermeket hordoz a szíve alatt!"
+ pregnancy.1002.a:0 "Már alig várom, hogy a kezemben tartsam a kicsit!"
+
+ pregnancy.1101.t.dead:0 "Az élet nem áll meg"
+ pregnancy.1101.t.divorced:0 "Rendkívüli körülmények"
+ pregnancy.1101.desc.start:0 "Gyermeket hordok a szívem alatt, és semmi kétség, hogy az apa "
+ pregnancy.1101.desc.dead:0 "az egykori férjem, [ex_spouse.GetTitledFirstName][ex_spouse.Custom('HU_SHORT_TIER_ENDING')|L]."
+ pregnancy.1101.desc.divorced:0 "az egykori férjem, [ex_spouse.GetTitledFirstName][ex_spouse.Custom('HU_SHORT_TIER_ENDING')|L]."
+ pregnancy.1101.desc.end:0 "\n\nBár a terhesség körülményei kifejezetten szerencsétlenek, legalább annak örülhetek, hogy a születendő gyermek törvényes lesz és nem egy fattyú."
+ pregnancy.1101.a.dead:0 "Bárcsak [ex_spouse.GetFirstNameNoTooltip] itt lehetne most..."
+ pregnancy.1101.a.divorced:0 "Azt hiszem kénytelen leszek [ex_spouse.GetFirstNameNoTooltip] tudtára hozni a történteket."
+
+ pregnancy.1102.t:0 "$pregnancy.1101.t.divorced$"
+ pregnancy.1102.desc:0 "Semmi kétség nem férhet ahhoz, hogy [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('mother'))] [mother.GetTitledFirstName][ex_spouse.Custom('HU_SHORT_TIER_ENDING')|L] gyermeket vár, ám az időzítés miatt nem gondolom, hogy én lennék az apja.\n\nA legvalószínűbb, hogy az igazi apa [mother.GetTitledFirstNameNoTooltip][ex_spouse.Custom('HU_SHORT_TIER_ENDING')|L] korábbi férje, [ex_spouse.GetTitledFirstName][ex_spouse.Custom('HU_SHORT_TIER_ENDING')|L]."
+ pregnancy.1102.a:0 "Szomorú."
+
+ pregnancy.1103.opening:0 "[mother.Custom2('RelationDescriptor', ROOT.Char)|U] egykori férjemnek,"
+ pregnancy.1103.opening_concubine:0 "[mother.Custom2('RelationDescriptor', ROOT.Char)|U] egykori emberemnek,"
+ pregnancy.1103.desc:0 "Azért írok, hogy tájékoztassalak, gyermeket hordok a szívem alatt és egészen biztos vagyok benne, hogy a Tiéd.\n\nMivel a fogantatásakor még házasok voltunk, így szó sem lehet arról, hogy esetleg fattyú lenne; amikor megszületik a Te törvényes udódod lesz."
+ pregnancy.1103.desc_concubine:0 "Azért írok, hogy tájékoztassalak, gyermeket hordok a szívem alatt és egészen biztos vagyok benne, hogy a Tiéd.\n\nMivel a fogantatáskor még együtt voltunk, így szó sem lehet arról, hog esetleg fattyú lenne; amikor megszületik a Te törvényes utódod lesz."
+ pregnancy.1103.a:0 "Rendben."
+
+ pregnancy_not_first_child_message:1 "[spouse.Custom2('RelationToMePossessive', SCOPE.sC('mother'))|U], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L], a gyermekemet várja"
+
+ pregnancy.2001.t:0 "Házasságon kívül"
+ pregnancy.2001.opening:0 "Egy ideje gyötör a kétség, de a jelek most már egyértelműek. Várandós vagyok!"
+ pregnancy.2001.father_is_married:0 "\n\nAz apa minden kétséget kizáróan [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)][real_father.Custom('HU_TIER_ENDING')|L], aki házas férfiként soha nem fogja elismerni a gyermeket sajátjaként!"
+ pregnancy.2001.father_is_unmarried:0 "\n\nAz apa minden kétséget kizáróan [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('real_father'))], [real_father.GetTitledFirstName][real_father.Custom('HU_TIER_ENDING')|L]. Félek mit fognak szólni az emberek, hiszen nem köt minket össze a házasság köteléke."
+ pregnancy.2001.a:0 "Mindenki tudni fogja, hogy ki a gyermek apja!"
+ pregnancy.2001.b:0 "[real_father.GetFirstNameNoTooltip] kell hogy tudja, de csak Ő!"
+ pregnancy.2001.c:0 "Nem mondhatom el #EMP senkinek#!..."
+ pregnancy.2001.c.tt:0 "Reménykedsz benne, hogy senki nem jön rá az igazságra!"
+ pregnancy.2001.d:0 "Egy javasasszony főzetére lesz szükségem."
+
+ pregnancy.2002.t:0 "Egy másik férfi!"
+ pregnancy.2002.desc:0 "Egy ideje gyötör a kétség, de a jelek most már egyértelműek. Várandós vagyok!\n\nSajnos nincs okom a boldogságra, ugyanis biztos vagyok benne, hogy az igazi apa [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)], nem pedig [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('spouse'))], [spouse.GetFirstName]!"
+ pregnancy.2002.desc.polyamorous:0 "Egy ideje gyötör a kétség, de a jelek most már egyértelműek. Várandós vagyok!\n\nSajnos nincs okom a boldogságra, ugyanis biztos vagyok benne, hogy az igazi apa [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)], nem pedig [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('spouse'))], [spouse.GetFirstName]."
+ pregnancy.2002.a:0 "Bevallom hűtlenségemet!"
+ pregnancy.2002.b:0 "[real_father.GetFirstNameNoTooltip] tudni fogja az igazságot."
+ pregnancy.2002.c:0 "Senki sem tudhatja meg."
+ pregnancy.2002.c.tt:1 "#F Reménykedsz benne, hogy titok marad#!"
+ reveal_illegitimate_pregnancy_to_real_father_tt:0 "[real_father.GetFirstName] megtudta az igazságot"
+ pregnancy.2002.d:0 "Egy javasasszony főzetére van szükségem"
+ search_for_real_father_tt:0 "#F Meg kell keresnem!#!"
+
+ pregnancy_treatment_fails_tt:0 "A főzet nem éri el a várt hatást"
+
+ pregnancy.2003.t:0 "A várakozás"
+ pregnancy.2003.desc_no_notice:0 "Sokáig aggódtam, hogy [ROOT.Char.Custom('Abortifacient')] főzet nem éri el a várt hatást, de most már biztos vagyok benne, hogy működött.\n\nMár nem vagyok várandós."
+ pregnancy.2003.desc_pain:0 "[ROOT.Char.Custom('Abortifacient')|U] főzet miatt görcsölt a gyomrom és többször hánytam. De inkább ez, mint hogy ne működjön.\n\nMár nem vagyok várandós."
+ pregnancy.2003.a:0 "Azt tettem, amit tennem kellett."
+
+ pregnancy.2004.t:0 "A betegség"
+ pregnancy.2004.desc:0 "[ROOT.Char.Custom('Abortifacient')|U] főzet megszakította a terhességemet, de még utána is többször hánytam és belázasodtam. A javasasszony figyelmeztetett a lázra, de a fájdalom nem akar elmúlni, ahogy ígérte."
+ pregnancy.2004.a:0 "Túl fogom ezt is élni."
+
+ pregnancy.2005.t:0 "A várakozás"
+ pregnancy.2005.desc:0 "Reménykedtem benne, hogy [ROOT.Char.Custom('Abortifacient')] főzet megszabadít a gondjaimtól, de a javasasszony előre figyelmeztetett, hogy nem biztos a siker.\n\nAttól tartok, hogy az aggodalmai nem voltak alaptalanok, egészen biztos vagyok benne, hogy a gyermek még mindig növekedik a hasamban."
+ pregnancy.2005.a:0 "Nincs mit tenni."
+
+ pregnancy.2007.t:0 "Az átkelés"
+ pregnancy.2007.desc:0 "Amióta megittam [ROOT.Char.Custom('Abortifacient')] főzetet, minden nagyon zavaros lett. Sötét, elmosódott, suttogó alakok mozognak az ágyam mellett, minden homályos, szürke. Ahogy a suttogás egyre izgatottabb, úgy érzem egyre erősebben, hogy valami égeti a mellkasom."
+ pregnancy.2007.a:0 "Ki fog várni odaát?"
+
+ pregnancy.2050.t:0 "Valaki más"
+ pregnancy.2050.desc.polyamorous:0 "Sokáig rágódtam rajta, de a jelek egyértelműek. Gyermeket várok!\n\nSemmi kétség sincs bennem afelől, hogy [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)] a valódi apja."
+ pregnancy.2050.desc:0 "Sokáig rágódtam rajta, de a jelek egyértelműek. Gyermeket várok!\n\nSajnos nincs okom örülni, mert mindenki tudja, hogy [spouse.Custom2('MyCharacterIntroduction', ROOT.Char)] és én nem voltunk hűségesek egymáshoz. Semmi kétség sincs bennem afelől, hogy [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)] a gyermek apja..."
+
+ pregnancy.2101.t:0 "Idő előtt"
+ pregnancy.2101.desc_other_children:0 "A hasammal együtt növekedik a bizonytalanságom is. Nem most hordok először gyermeket a szívem alatt, de ez a baljós érzés új; valami nincs rendben.\n\nA görcsök az éjszaka közepén leptek meg és mikor reggel felkeltem, hogy megnézzem, az ágyneműm csupa vér volt."
+ pregnancy.2101.desc_pain:0 "A hasammal együtt növekedik a bizonytalanságom is. Most hordok először gyermeket a szívem alatt, de ez a baljós érzés biztos, hogy nem normális ilyenkor; valami nincs rendben.\n\nA görcsök az éjszaka közepén leptek meg és mikor reggel felkeltem, hogy megnézzem, az ágyneműm csupa vér volt."
+ pregnancy.2101.desc:0 "A napok múlásával csak az izgatottságom növekedik, a hasam nem. Már biztosan látszódnia kellene. Ennyi idő után már éreznem kellene a babát, nem?\n\nValami baj van, mert nem érzem az élet szikráját magamban."
+ pregnancy.2101.a:0 "Már nem vagyok várandós."
+
+ pregnancy.2102.desc:0 " — A baba mégsem akart megszületni.\n\n[mother.Custom2('MyCharacterIntroduction', ROOT.Char)|U] azt állítja, hogy ez az élet rendje, de keze még mindig gyakran szomorúan elidőzik a hasa felett."
+ pregnancy.2102.a:0 "[mother.Custom2('MyCharacterIntroduction', ROOT.Char)|U] már nem várandós."
+
+ pregnancy.3001.t:0 "Kiváncsiság"
+ pregnancy.3001.opening:0 "Ahogy [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] hasa egyre növekszik, nem lehet semmi kétség; gyermeket hord a szíve alatt!"
+ pregnancy.3001.lovers_love:0 "Bár nem mondott semmit eddig, lehetséges, hogy szerelműnk gyümölcse nő a hasában?"
+ pregnancy.3001.lovers_not_love:0 "Bár nem mondott semmit eddig, lehetséges, hogy érzéki kapcsolatunk eredménye nő a hasában?"
+ pregnancy.3001.not_lovers:0 "Bár nem mondott semmit eddig, lehetséges, hogy legutóbbi kalandunk eredménye nő a hasában?"
+ pregnancy.3001.a:0 "Muszáj személyesen feltennem neki a kérdést."
+ pregnancy.3001.a.tt:1 "[mother.GetFirstNameNoTooltip] kénytelen lesz válaszolni a kérdéseidre a gyermekről"
+ pregnancy.3001.b:0 "Soha nem fogom megtudni, de örökké gyötörni fog a kétely..."
+ pregnancy.3001.b.tt:0 "Nem próbálod kideríteni, hogy alaptalan volt-e a gyanúd"
+
+ pregnancy.3002.t:0 "Kiváncsiság"
+ pregnancy.3002.lovers:1 "Természetesen rögtön gyanakodni kezdtem, amikor [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('mother'))], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] a várandósság jeleit kezdte mutatni. Azonban az előbb értesített, hogy nincs kétsége, a gyermek az enyém."
+ pregnancy.3002.not_lovers:1 "[mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] gyermeket vár és az előbb értesített, hogy a gyermek törvénytelen kalandunk gyümölcse."
+ pregnancy.3002.spouse_exists:0 "\n\nSzerencsére [mother.Custom('WifeHusband')]m, [spouse.GetTitledFirstName][spouse.Custom('HU_SHORT_TIER_ENDING')|L] azt hiszi, hogy Ő az apa."
+ pregnancy.3002.a:0 "Oh [mother.GetFirstNameNoTooltip], bárcsak senki más nem lenne, csak mi és a gyermek..."
+ pregnancy.3002.b.not_again:0 "Hogy történhetet ez meg újra?!"
+ pregnancy.3002.b:0 "Ennek titokban kell maradnia!"
+ pregnancy.3002.a.tt:0 "[mother.GetShortUINameNoTooltip][mother.Custom('HU_SHORT_TIER_ENDING')] gyermeke apa nélkül fog születni"
+ pregnancy.3002.c:0 "Mindenki meg fogja tudni az igazságot!"
+
+
+ pregnancy.3003.t:0 "Egy gömbölyödő has"
+ pregnancy.3003.desc:1 "Mikor [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] megkeresett, azonnal tudtam, hogy miről van szó. Gyermeket hord a szíve alatt és szilárd meggyőződése, ahogy nekem is, hogy én vagyok az apa. Egy a házasság szent kötelékén kívül született gyermek sorsa, hogy örökre fattyú legyen. Valóban ezt akarom az utódomnak?"
+ pregnancy.3003.desc_no_bastards:0 "Mikor [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')] megkeresett, azonnal tudtam, hogy miről van szó. Gyermeket hord a szíve alatt és szilárd meggyőződése, ahogy nekem is, hogy én vagyok az apa. Mégis milyen élet vár egy gyermekre, aki a házasság kötelékén kívül fogant?"
+ pregnancy.3003.a:0 "Ennek titoknak kell maradnia!"
+ pregnancy.3003.a.tt:0 "Egyelőre titok marad a gyermek származása"
+ pregnancy.3003.b:0 "Oh, nagyszerű hír!"
+
+ pregnancy.3004.t:0 "Egy gömbölyödő has"
+ pregnancy.3004.desc:1 "Mikor [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] megkeresett, azonnal tudtam, hogy miről van szó. Gyermeket hord a szíve alatt és szilárd meggyőződése, ahogy nekem is, hogy én vagyok az apa. Azonban [spouse.GetFirstName] és a vele kötött házasságom miatt nem sokat tehetek, csak reménykedhetek, hogy soha nem derül fény a kapcsolatunkra."
+ pregnancy.3004.a:0 "Soha nem gondoltam volna, hogy ez lesz a vége."
+
+ pregnancy.5001.t:0 "Tudnom kell!"
+ pregnancy.5001.desc:0 "[real_father_inquirer.GetTitledFirstName][real_father_inquirer.Custom('HU_SHORT_TIER_ENDING')|L] megkeresett ma. Ahogy kezét kerekedő hasamra tette aggódó arckifejezéssel nézett rám."
+ pregnancy.5001.real_father:0 "\n\n — Tudom, hogy az enyém, de a Te szádból akarom hallani."
+ pregnancy.5001.not_father:0 "\n\n — Kérlek, mondd meg őszintén az igazat.\n\nSzemeimmel a mögötte lévő folyosót fürkészem aggódva, hogy valaki meglát minket együtt."
+ pregnancy.5001.a:0 " — A gyermek a Tiéd, [real_father.GetFirstNameNoTooltip][real_father_inquirer.Custom('HU_TIER_ENDING')]."
+ pregnancy.5001.b:0 " — Nem Te vagy a gyermekem apja."
+
+ pregnancy.5002.t:0 "A mi vérünk"
+ pregnancy.5002.love:0 " — Persze, hogy a Tiéd, [ROOT.Char.GetFirstNameNoTooltip]!\n\nMár az sem érdekel, hogy valaki esetleg meghall minket. Egyszerre önt el az öröm és a zavarodottság érzése. Mintha csak az imáim találtak volna meghallgatásra, a kapcsolatunknak gyümölcse fog születni... igaz lesznek problémák"
+ pregnancy.5002.not_love:0 " — Persze, hogy a Tiéd, [ROOT.Char.GetFirstNameNoTooltip]!\n\nFeleslegesen aggódom, hogy valaki kihallgatja a beszélgetésünket, egyedül vagyunk a síri csendben. Jobb is, mert hirtelen nagyon sok mindent kell végiggondolnom."
+ pregnancy.5002.a:0 "A kettőnknek... gyermeke... lesz..."
+ pregnancy.5002.b:0 "Nagyszerű hír, mindenkinek meg kell tudnia!"
+
+ pregnancy.5003.t:0 "Rosszul gondolod"
+ pregnancy.5003.desc:1 "Hiába teszem fel újra és újra a kérdést [mother.GetTitledFirstName][ROOT.Char.Custom('HU_SHORT_TIER_ENDING')|L] hajthatatlan. — Nem a Tiéd a gyermek, [ROOT.Char.GetFirstNameNoTooltip].\n\nTényleg ennyire ostoba lennék?"
+ pregnancy.5003.a:1 "Vajon igazat mondd nekem?"
+ pregnancy.5003.a.tt:0 " — Csak idővel derülhet ki, hogy igazam volt vagy sem..."
+
+ pregnancy_announcement_my_child_will_be_a_bastard:0 "A gyermekem [bastard|El] lesz, hiszen [real_father.GetTitledFirstNameNoTooltip][real_father.Custom('HU_SHORT_TIER_ENDING')|L] az apja"
+ pregnancy_announcement_the_child_will_be_a_bastard_real_father:0 "[mother.GetTitledFirstNameNoTooltip][mother.Custom('HU_SHORT_TIER_ENDING')] gyermeke [bastard|El] lesz, hiszen én vagyok az apja"
+ pregnancy_announcement_the_child_will_be_a_bastard:0 "[mother.GetTitledFirstNameNoTooltip][mother.Custom('HU_SHORT_TIER_ENDING')] gyermeke [bastard|El] lesz, hiszen [real_father.GetTitledFirstNameNoTooltip][real_father.Custom('HU_SHORT_TIER_ENDING')] az apja"
+
+ pregnancy.6001.t:0 "Minden kétséget kizáróan"
+ pregnancy.6001.desc:0 "Bár a gyermek, akit a szívem alatt hordozok törvénytelen, mégis tudni fogja, hogy ki az apja, akkor is, ha [real_father.GetTitledFirstName][real_father.Custom('HU_SHORT_TIER_ENDING')|L] ezt nem szeretné."
+ pregnancy.6001.a:0 "Mindig azt fogom tenni, ami a legjobb a gyermeknek."
+
+ pregnancy.6002.t:0 "Minden kétséget kizáróan"
+ pregnancy.6002.desc:1 "[mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] azt a hírt terjeszti, hogy én vagyok a még meg nem született gyermekének az apja!"
+ pregnancy.6002.married:0 "\n\n — Hogy tehetted ezt?! Most [spouse.GetFirstName] tekintete követ mindenfelé és süt belőle [spouse.Custom('GeneralTemperament')]."
+ pregnancy.6002.unmarried_sympathetic:1 "\n\nMivel a házasság szent kötelékén kívül fogant, így a gyermeknek nehéz élete lesz. De legalább tudni fogja, hogy ki az apja."
+ pregnancy.6002.unmarried_unsympathetic:1 "\n\nNem elég, hogy neki meg kell küzdenie ezzel a csapással, még engem is magával kellett rángatnia?"
+ pregnancy.6002.a:0 "Mit fognak mondani az emberek?"
+
+ pregnancy.6003.t:0 "Minden kétséget kizáróan"
+ pregnancy.6003.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('mother'))|U], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] ma bevallotta, hogy terhessége egy törvénytelen kapcsolat eredménye, sőt azt is elárulta, hogy a gyermek apja nem más mint [real_father.GetTitledFirstName][real_father.Custom('HU_TIER_ENDING')|L]!\n\nHogy hozhatott ekkora szégyent a házamra?! Hogy tehette ezt velem? Velünk!"
+ pregnancy.6003.a:0 "[real_father.GetFirstNameNoTooltip][real_father.Custom('HU_SHORT_TIER_ENDING')]?!"
+
+ pregnancy.6004.t:0 "Minden kétséget kizáróan"
+ pregnancy.6004.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('mother'))|U], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L], ma bevallotta, hogy terhessége egy tiltott kapcsolat gyümölcse, sőt azt is elárulta, hogy a gyermek apja nem más mint [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)]!"
+ pregnancy.6004.incest:0 "\n\nMi lesz a sorsa a gyermeknek, aki egy ilyen rettenetes bűnben fogant?"
+ pregnancy.6004.mother_married:1 "\n\nMit fog erre mondani a házastársa, [spouse.GetTitledFirstName][real_father.Custom('HU_SHORT_TIER_ENDING')|L]?"
+ pregnancy.6004.mother_unmarried:1 "\n\nMi lesz így a gyermekkel, most hogy az egész világ tudja az igazat?"
+ pregnancy.6004.a:1 "[mother.GetTitledFirstNameNoTooltip][mother.Custom('HU_SHORT_TIER_ENDING')] ostobasága az egész házat veszélybe sodorja!"
+
+ pregnancy.6005.t:0 "Minden kétséget kizáróan"
+ pregnancy.6005.desc:0 "[mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L] világgá kürtölte, hogy ki a tiltott kapcsolatban fogant gyermekének apja. Egy ideig próbáltam úgy tenni, mintha nem lenne igaz, de tudtam, hogy sajnos nem hazugság. [ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('real_father'))|U], [real_father.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L], valóban a még meg nem született gyermek apja!"
+ pregnancy.6005.a:0 "[real_father.GetFirstNameNoTooltip][mother.Custom('HU_SHORT_TIER_ENDING')], hogy tehetted ezt?"
+
+ pregnancy.6006.t:0 "Minden kétséget kizáróan"
+ pregnancy.6006.desc:1 "Az a hír járja, hogy [mother.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)] meg nem született gyermekének az apja [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)]!"
+ pregnancy.6006.real_father_married:1 "\n\nNem jutott eszébe [spouse.Custom2('HerHisCharacterIntroduction', SCOPE.sC('real_father'))] és a vele kötött házassága?"
+ pregnancy.6006.real_father_unmarried:1 "Nem gondolt a családjának a becsületére?"
+ pregnancy.6006.a:0 "Mit fog jelenteni számunkra ez a fattyú?"
+
+ # For polyamorous faith reveal
+ pregnancy.6999.t:0 "Egy másik férfi!"
+ pregnancy.6999.desc:1 "[ROOT.Char.Custom2('RelationToMePossessive', SCOPE.sC('mother'))|U], [mother.GetTitledFirstName][mother.Custom('HU_SHORT_TIER_ENDING')|L], ma elárulta, hogy [real_father.Custom2('MyCharacterIntroduction', ROOT.Char)] gyermekét hordja a szíve alatt. Bár a gyermek nem az enyém, én mégis [ROOT.Char.Custom('WifeHusbandPossessive')]e vagyok, így kötelességem, hogy gondoskodjak róla a most következő nehéz időszakban."
+ pregnancy.6999.a:1 "Eleget fogok tenni a kötelességemnek."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,44 @@
+﻿l_english:
+ #Generic Lines
+ historical_commander_trait.reject.tt:1 "#F Máshol keresek maganak ösztönzést. #!"
+
+ #Hannibal
+ historical_commander_trait.0001.t:0 ""Róma ellensége""
+ historical_commander_trait.0001.desc:1 "Miközben a régi korok nagy hadvezéreinek tetteit tanulmányoztam, [ROOT.Char.Custom('surprised_reaction')] akadtam rá a második pun háború hősének, Hannibál Barkasznak a történetére:\n\n#F Az egyszerűen csak 'Róma ellenségeként' ismert Hannibál katonai pályafutásának megkoronázása a cannaei csata volt, ahol a körülbelül 50 000 fős seregével sikeresen körülvett egy nagyobb, 86 000 fős római sereget. A bekerített és menekülni képtelen rómaiak közül alig 3 000 élte túl a mészárlást.#!"
+ historical_commander_trait.0001.a:0 "Akárcsak Hannibál, én is el fogom pusztítani az ellenségeimet!"
+ historical_commander_trait.0001.b:0 "Hannibál a fábiáni taktikák nagymestere volt."
+ historical_commander_trait.0001.c:0 "A sokoldalúság volt Hannibál legnagyobb erőssége."
+ historical_commander_trait.0001.d:0 "Bah! Ostoba volt, egy elve vesztes háborút próbált megnyerni."
+ historical_commander_trait.0001.d.good:0 "A kegyetlenség soha nem erény, még egy háborúban sem."
+ #Caesar
+ historical_commander_trait.0002.t:0 "Cézár diadala"
+ historical_commander_trait.0002.desc:0 "Miközben a régi korok nagy hadvezéreinek tetteit tanulmányoztam, meglepődve akadtam rá Julius Caesar egyik történetére, mely Gallia elfoglalása során esett meg.\n\n#F Alesia ostroma során Caesar belátta, hogy az alaposan megerősített települést csak óriási áldozatok árán tudná egy nyílt rohammal bevenni. Így azt az utasítást adta a katonáinak, hogy építsenek egy saját erődítmény-gyűrűt az oppidum köré, mely egyszerre tartotta csapdában a város védőit, akik hamarosan kifogytak az élelemből, és ezzel egy időben azt is megakadályozta, hogy az ellenség felmentő seregei elérhessél települést.#!"
+ historical_commander_trait.0002.a:0 "Egy kis találékonyság nagyon sokat segíthet egy ostrom során.."
+ historical_commander_trait.0002.b:0 "Hadd támadjon az ellenség! Nagyszerű taktika!"
+ historical_commander_trait.0002.c:0 "Caesar terve kockázatos volt, de végül sikerrel járt!"
+ historical_commander_trait.0002.d:0 "Manapság már egyszerűen nem így vívják a háborúkat..."
+ #Alexander
+ historical_commander_trait.0003.t:0 "A megállíthatatlan Nagy Sándor"
+ historical_commander_trait.0003.desc:0 "Miközben a régi korok nagy hadvezéreinek tetteit tanulmányoztam, [ROOT.Char.Custom('surprised_reaction')] akadtam rá Nagy Sándor egyik történetére, mely Mezopotámia leigázása során esett meg.\n\n#F Tyre ostroma során Nagy Sándor úgy foglalta el a település erődítményét, mely egy szigetre épült, hogy a környező épületeket leromboltatta és a törmelékből széles hidat épített a falakig. Ennek a hála az ostromfegyvereivel hatékonyan, megfelelő távolságból tudta támadni a várost, bár a legnagyobb segítséget a csatában részt vevő flottája nyújtotta.#!"
+ historical_commander_trait.0003.a:0 "Egyetlen folyó vagy tenger sem állhat a seregeim útjába!"
+ historical_commander_trait.0003.b:0 "A törmelék-híd rendkívüli ötlet volt."
+ historical_commander_trait.0003.c:0 "Az ellenség saját eszközeit fordítani ellene? Zseniális!"
+ historical_commander_trait.0003.d:0 "Minek pazaroljam az időmet olyan témára, mely nem biztos, hogy működik?"
+
+ #Constantine
+ historical_commander_trait.0004.t:0 "A Khí-Ró látomása"
+ historical_commander_trait.0004.desc:0 "Miközben a régi korok nagy hadvezéreinek tetteit tanulmányoztam, nagy hatást gyakorolt rám Nagy Konstantin győzelme a Milvius-hídi csatában.\n\n#F Az ütközet előtti éjszakán Konstantin azt álmodta, hogy ha a katonáinak a pajzsára a khí-ró jelet, Krisztus keresztjét festeti, akkor biztos lehet a győzelemben. Így is tett, és másnap a seregei lerohanták a trónbitorló Maxentius csapatait, a hamis császár pedig a Tiber folyóba zuhant és megfulladt.#!"
+ historical_commander_trait.0004.a:0 "A bűnösök soha nem veheti fel a harcot Isten seregeivel!"
+ historical_commander_trait.0004.b:0 "Az én győzelmem útjába sem állhat egyetlen folyó sem!"
+ historical_commander_trait.0004.c:0 "Ha logikusan belegondolok, valójában a rugalmassága miatt győzött."
+ historical_commander_trait.0004.d:0 "Néhány trükk, ami megerősíti a harci kedvet, nem elég egy háború megnyeréséhez!"
+
+ #Khalid ibn al-Walid
+ historical_commander_trait.0005.t:0 "Allah kardja"
+ historical_commander_trait.0005.desc:0 "Miközben a régi korok nagy hadvezéreinek tetteit tanulmányoztam, nagyon elgondolkodtatott Khalid ibn al-Walid első ütközete azután, hogy áttért a muzulmán vallásra.\n\n#F Mikor a mu'tahi csata során a háromszoros bizánci túlerővel szembesült, képes volt összetartani hátráló egységeit, akik így elég ideig vissza tudták tartani az ellenséget. Bátor kitartásának hála csapatai rendezetten tudtak visszavonulni Medinába, ezzel katonáit a biztos pusztulástól mentette meg. Később Khalid a seregeivel az egész Arab-félszigetet elfoglalta Allah nevében!#!"
+ historical_commander_trait.0005.a:0 "Azok, akik Allah nevében harcolnak, végül mindig győzedelmeskednek!"
+ historical_commander_trait.0005.b:0 "Az alázatosság erőt ad akkor is, ha az ellenség túlerőben van."
+ historical_commander_trait.0005.c:0 "Tudni, hogy #EMP mikor#! érdemes harcolni, legalább olyan fontos, mint hogy #EMP hogyan#!."
+ historical_commander_trait.0005.d:0 "Minek ünnepelni egy magalázó vereséget?"
+
+ #Druzsba fordítása 2020-2022

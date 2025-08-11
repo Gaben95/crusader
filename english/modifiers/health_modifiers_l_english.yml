@@ -1,0 +1,64 @@
+﻿l_english:
+ infected_wound_modifier:0 "Elfertőződött seb"
+ gangrene_modifier:0 "Üszkösödés"
+ rejected_from_marriage_bed_modifier:0 "Elűzve a hitvesi ágyból"
+ rejected_from_marriage_bed_modifier_desc:0 "Ennek a karakternek nem lesz a házastársával közös gyermeke."
+
+ safe_disease_treatment_success_high_modifier:0 "Mérsékelt tünetek"
+ safe_disease_treatment_success_high_modifier_desc:0 "Egy sikeres kezelésnek hála ennek a karakternek mérséklődtek a tünetei."
+ safe_disease_treatment_success_low_modifier:0 "Mérsékelt tünetek"
+ safe_disease_treatment_success_low_modifier_desc:0 "Egy sikeres kezelésnek hála ennek a karakternek mérséklődtek a tünetei."
+ safe_disease_treatment_failure_modifier:0 "Romló tünetek"
+ safe_disease_treatment_failure_modifier_desc:0 "Ennek a karakternek egy sikertelen kezelés miatt romlottak a tünetei."
+ risky_disease_treatment_success_high_modifier:0 "Jelentősen mérsékelt tünetek"
+ risky_disease_treatment_success_high_modifier_desc:0 "Egy nagyon sikeres kezelésnek hála ennek a karakternek mérséklődtek a tünetei."
+ risky_disease_treatment_success_low_modifier:0 "Jelentősen mérsékelt tünetek"
+ risky_disease_treatment_success_low_modifier_desc:0 "Egy nagyon sikeres kezelésnek hála ennek a karakternek mérséklődtek a tünetei."
+ risky_disease_treatment_failure_modifier:0 "Elrontott kezelés"
+ risky_disease_treatment_failure_modifier_desc:0 "Ennek a karakternek egy katasztrofális félrekezelés miatt romlottak a tünetei."
+
+ safe_wound_treatment_success_high_modifier:0 "Sikeres sebkezelés"
+ safe_wound_treatment_success_high_modifier_desc:0 "Egy sikeres kezelésnek hála ennek a karakternek a sebesülése már nem olyan veszélyes."
+ safe_wound_treatment_success_low_modifier:0 "Sikeres sebkezelés"
+ safe_wound_treatment_success_low_modifier_desc:0 "Egy sikeres kezelésnek hála ennek a karakternek a sebesülése már nem olyan veszélyes."
+ safe_wound_treatment_failure_modifier:0 "Sikertelen sebkezelés"
+ safe_wound_treatment_failure_modifier_desc:0 "Egy sikeretelen kezelés miatt ennek a karakternek a sebesülése még a megszokottnál is veszélyesebb lett."
+ risky_wound_treatment_success_modifier:0 "Rendkívül sikeres sebkezelés"
+ risky_wound_treatment_success_modifier_desc:0 "Egy redkívül sikeres kezelésnek hála ennek a karakternek a sebesülése már nem olyan veszélyes."
+ risky_wound_treatment_failure_modifier:0 "Elrontott sebkezelés"
+ risky_wound_treatment_failure_modifier_desc:0 "Egy katasztrofális kezelés miatt ennek a karakternek a sebesülése még a megszokottnál is veszélyesebb lett."
+
+ chastised_physician_modifier:0 "Megfenyegetett orvos"
+ chastised_physician_modifier_desc:0 "Ez az orvos legközelebb kétszer is meggondolja, hogy milyen kezelést alkalmaz."
+
+ exhausted_modifier:0 "Kimerült"
+ exhausted_modifier_desc:0 "A kimerültség nehéz súlyként nehezedik erre a karakterre."
+
+ low_social_energy_modifier:0 "Kevés társasági energia"
+ low_social_energy_modifier_desc:0 "Ez a karakter valahol máshol használta fel a társasági energiáit."
+
+ lunatic_made_of_glass_modifier:0 "Üvegből való"
+ lunatic_made_of_glass_modifier_desc:0 "Ennek a karakternek meggyőződése, hogy a teste törékeny üvegből készült."
+
+ lunatic_bat_ravings_modifier:0 "Félrebeszélés"
+ lunatic_bat_ravings_modifier_desc:0 "Ez a karakter rendszeresen figyelmezteti a környezetét a deverék veszélyeire és állítja, hogy mindig készen áll, hogy megvédje magát tőlük."
+
+ wounds_quickly_tended_to_modifier:0 "Ellátott sebek"
+ wounds_quickly_tended_to_modifier_desc:0 "Ennek a karakternek a sebeit sietve ellátták."
+
+ drank_water_modifier:0 "Vizet ivott"
+ drank_water_modifier_desc:0 "Ez a karakter boldogan itta a hűs vizet egy meleg napon."
+
+ almost_drowned_modifier:0 "Majdnem megfulladt"
+ almost_drowned_modifier_desc:0 "Ez a karakter majdnem megfulladt és még most is a megrázó esemény hatása alatt áll."
+
+ malnourished_modifier:0 "Alultáplált"
+ malnourished_modifier_desc:0 "Ez a karakter gyenge, fáradt és rosszkedvű."
+ obese_modifier:0 "Elhízott"
+ obese_modifier_desc:0 "Ez a karakter fáradt, gyakran fájnak az izületei és a legkisebb erőfeszítés után is levegő után kapkod."
+ gaining_weight_modifier:0 "Súlyt gyarapít"
+ gaining_weight_modifier_desc:0 "Ez a karakter igyekszik gyarapítani a súlyát."
+ losing_weight_modifier:0 "Súlyt csökkent"
+ losing_weight_modifier_desc:0 "Ez a karakter igyekszik csökkenteni a súlyát."
+
+ #Druzsba fordítása 2020-2022

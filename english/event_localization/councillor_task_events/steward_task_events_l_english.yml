@@ -1,0 +1,113 @@
+﻿l_english:
+
+ steward_task.0001.t:0 "De jure grófság elveszett"
+ steward_task.0001.desc:0 "Rettenetes híreket kaptam ma! [county.GetNameNoTier] nép egyértelművé tette, hogy a sokkal tekintélyesebb [councillor_liege.GetPrimaryTitle.GetNameNoTierNoTooltip] része kíván lenni!\n\n[councillor.GetTitledFirstName] mézesmázos hazugságai és [councillor_liege.GetTitledFirstName] pompás udvara meggyőzte őket, s most arra számítanak, hogy egyszerűen átengedem az egész területet a kotnyeles szomszédomnak!\n\nAlaposan meg kell fontolnom, hogy mit teszek most. Földet elveszíteni soha nem jó, de a helyiek borzasztóan elégedetlenek lesznek, ha nem engedem el őket."
+ steward_task.0001.a:0 "Nincs választásom. El kell engednem őket."
+ steward_task.0001.b:0 "Felháborító! Megtiltom!"
+ steward_task.0001.liege_changed:0 "De jure hűbérúrhoz került"
+ steward_task.0001.liege_changed.tt:0 "Hűbérurad, [ROOT.Char.GetTitledFirstName] engedett az alattvalóid tiltakozásának és hagyta, hogy [county.GetNameNoTooltip] visszakerüljön de jure urához, így mostantól [councillor_liege.GetTitledFirstName] államához tartozol."
+ steward_task.0001.county_loss.tt:0 "Hűbérurad, [ROOT.Char.GetTitledFirstName] engedett az alattvalóid tiltakozásának és hagyta, hogy [county.GetNameNoTooltip] visszakerüljön de jure urához, így az mostantól [councillor_liege.GetTitledFirstName] államának része. Többé nem Te irányítod a grófságot!"
+
+ steward_task.0002.t:0 "De jure grófság visszatért!"
+ steward_task.0002.desc:0 "Úgy tűnik, a szolgálatomban álló [councillor.GetCouncilTitle|l] [county.GetNameNoTier] vidékén végzett munkájának végre beérett a gyümölcse!\n\nA helyieket meggyőzték [councillor.GetTitledFirstName] szép szavai valamint az udvarom tekintélyének és pompájának híre. Látva, hogy mennyire elégedetlen az egész grófság lakossága, [previous_owner.GetTitledFirstName] a kevesebb ellenállás útják választotta és elengedte [county.GetNameNoTierNoTooltip] földjeit.\n\nA grófság végre újra de jure urához, hozzám tartozik!"
+ steward_task.0002.a:0 "Szép munka, [councillor.GetFirstNameNoTooltip]!"
+
+ steward_task.0003.t:0 "De jure grófság visszaszerzése elbukott!"
+ steward_task.0003.desc:0 "Úgy tűnik, a szolgálatomban álló [councillor.GetCouncilTitle|l] [county.GetNameNoTier] vidékén végzett munkája teljesen hiábavaló volt.\n\nA helyieket meggyőzték [councillor.GetTitledFirstName] szép szavai valamint az udvarom tekintélyének és pompájának híre, így határozottan ellenezni kezdték [previous_owner.GetTitledFirstName] törvénytelen uralkodását maguk felett. Ám mindez kevésnek bizonyult.\n\nBár a lakosság rossz hangulata miatt könnyű célpontot jelentenének, azt kénytelen vagyok beismerni, hogy a diplomáciai kísérletem kudarcot vallott. Egyelőre."
+ steward_task.0003.a:0 "Légy átkozott, [previous_owner.GetFirstNameNoTooltip]!"
+
+ steward_task.1101.t:0 "Hatékonyabb adóztatás"
+ steward_task.1101.desc:0 "Ahogy [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('councillor'))|l] sorra veszi a birtokaimat, azok értékét és az ott beszedett adókat, az egyik tételnél önkéntelenül is megállítom, mert olyan összeget mond, ami #EMP egyszerűen nem lehet#! igaz.\n — Hogy pontosan MENNYIT fizettek [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')]?!\n\n[councillor.GetFirstName] elmosolyodik, majd csak ennyit mondd — Számítottam rá, hogy ezt örömmel fogja hallani [ROOT.Char.Custom('RandomMyLadyLord')|U]."
+ steward_task.1101.a:2 "[ROOT.Char.GetFaith.WealthGodName] nevére mondom! De még mennyire!"
+ steward_task.1101.b:0 "Ahaha! Nagyszerű!"
+ steward_task.1101.notification:0 "További adók"
+
+ steward_task.1001.t:0 "A saját terheik könnyítése"
+ steward_task.1001.opening:0 "Úgy tűnik, hogy a szolgálatomban álló [councillor.GetCouncilTitle|l] munkája, hogy hatékonyabbá tegye az adóztatást, néhány kellemetlen és nem várt következményt is maga után vont."
+ steward_task.1001.end:0 "\n\n[county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')] banditák ütötték fel a fejüket azt állítva, hogy az új adók miatt, csak törvénytelen eszközökkel képesek megteremteni a napi betevő falatot a családjaik számára."
+ steward_task.1001.a:0 "Hamarosan nem az étel lesz a legnagyobb problémájuk!"
+ steward_task.1001.notification:0 "Túladóztatás miatt banditák jelentek meg"
+
+ steward_task.1002.end:0 "\n\n[county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')] az ott élők mostanában megpróbálják elrejteni a családtagjaikat és a jószáguk egy részét [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] és az adóbecslőim elől!"
+ steward_task.1002.a:0 "Ismernünk kell a körülményeiket, hogy megadóztathassuk őket, [councillor.GetFirstNameNoTooltip]!"
+ steward_task.1002.notification:0 "Haszontalan népszámlálás"
+
+ steward_task.1003.end:0 "\n\nAz új adók miatt [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')] a lakosok többé nem hajlandóak a nevemben bíráskodó tisztviselőkhöz fordulni!"
+ steward_task.1003.a:0 "Nem tudod már irányítani őket, [councillor.GetFirstNameNoTooltip]?"
+ steward_task.1003.notification:0 "Nincsenek kinevezett járásbírák"
+
+ steward_task.1004.end:0 "\n\n[county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')] az új vámok miatt egyre több ember foglalkozik csempészettel a törvényes kereskedés helyett!"
+ steward_task.1004.a:0 "Gyakorlatilag a jó [ROOT.Char.GetTitleTierName|l] zsebéből lopnak ezzel!"
+ steward_task.1004.notification:0 "Eltúlzott vámok"
+
+ steward_task.2001.t:0 "Nincs elég munkás"
+ steward_task.2001.desc:0 "A parasztok panaszkodnak a lelkes [councillor.GetCouncilTitle|l] munkája miatt [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')]! [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] az állam egész területéről ide írányítja a munkásokat, így mindenhol másutt az egész [county.GetTitleTierName] területén a már elkezdett építkezések csak késve vagy soha nem készülnek el."
+ steward_task.2001.a:0 "Nem állíthatsz le minden más csak ezért a feladatért, [councillor.GetFirstNameNoTooltip]!"
+ steward_task.2001.notification:0 "Rosszul felügyelt építkezések"
+
+ steward_task.2002.desc:0 "Nagyságos [councillor.Custom2('RelationToMe', ROOT.Char)],\nErőfeszítéseim, hogy [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] fejlődését támogassuk és gyorsítsuk sajnos nem nyerte el a helyiek tetszését. Nos, akár azt is mondhatjuk, hogy a helyi parasztok, hogy úgy mondjam a "fejemet egy lándzsára tűzve" szeretnék látni. Továbbá a harag egy része úgy tűnik, méltóságodnak is szól, bár mindketten tudjuk, hogy valójában teljesen alaptalan."
+ steward_task.2002.a:0 "[councillor.GetFirstNameNoTooltip]! Mégis mit tettél?!"
+ steward_task.2002.notification:0 "Rosszul felügyelt lakosság"
+
+ steward_task.2003.t:0 "Fennhatóság csökkenése"
+ steward_task.2003.desc:0 "Úgy tűnik, hogy a derék [councillor.GetCouncilTitle|l] szorgalmas munkája, hogy új birtokokat hozzon létre [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')], végül nem jártak sikerrel, sőt az irányítás teljesen kicsúszott a kezéből. A rengeteg ember betelepítése miatt [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] talán már azt sem tudja, hogy a [county.GetTitleTierName] melyik részére költöztek már be az új lakosok és melyik részén tervezik csak a termőföldek kialakítását. Sajnos úgy tűnik, hogy valójában senki sem tudja!"
+ steward_task.2003.a:0 "[councillor.GetFirstNameNoTooltip], rendezd a helyzetet azonnal!"
+ steward_task.2003.notification:0 "Fennhatóság csökkenése"
+
+ steward_task.2101.t:0 "Hatékony adóztatás"
+ steward_task.2101.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a derék [councillor.GetCouncilTitle|l] a szolgálatomban, az utóbbi időben rengeteget dolgozott, hogy [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] területére új családokat telepítsenek be és új területeket vonjanak megművelés alá. Munkájának hála nem csak az új birtokokról van pontos számadásunk, de azokról is, melyek korábban már ott voltak.\n\nÁllítása szerint a könyvelésünk soha nem volt ennyire részletes erről a vidékről!"
+ steward_task.2101.a:0 "Tedd a dolgod, [councillor.GetFirstNameNoTooltip]!"
+ steward_task.2101.notification:0 "Hatékony adóztatás egy grófságban"
+
+ steward_task.2102.t:0 "Javuló fennhatóság"
+ steward_task.2102.desc:0 "[county.GetName][county.Custom('﻿HU_TITLE_ENDING_ANAK')] területén az újonnan kilakított birtokok több odafigyelést igényelnek, így a szolgálatomban álló [councillor.GetCouncilTitle|l] kénytelen a hagyományosnál több időt szánni rájuk, ezzel javítva a fennhatóságot.\n\nSzerencsére a derék [councillor.GetTitledFirstName|l] kivívta már a helyiek tiszteletét, így a fokozott felügyelet a [county.GetTitleTierName] területén a vártnál még több előnyt biztosít számomra."
+ steward_task.2102.a:0 "Emlékeztesd őket, hogy ki uralkodik felettük!"
+ steward_task.2102.notification:0 "Javuló fennhatóság"
+
+ steward_task.3001.t:0 "Ellenállás a telepesekkel szemben"
+ steward_task.3001.desc:0 "Az új [ROOT.Char.GetCulture.GetName|l] telepesek közül sokan komoly gondokkal küzdenek [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')]. Sokat közülük a helyi közösségek egyáltalán nem támogatnak, sőt néhány esetben még meg is támadták otthonaikat!"
+ steward_task.3001.a:0 "Az új [ROOT.Char.GetCulture.GetName|l] telepeseket el kell fogadnia mindenkinek!"
+ steward_task.3001.notification:0 "Ellenállás a telepesekkel szemben"
+
+ steward_task.3002.t:0 "Ellenállás az új vezetéssel szemben"
+ steward_task.3002.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] váratlan akadályokba ütközött [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')]. A helyik nem hajlandóak együttműködni az új, [ROOT.Char.GetCulture.GetName|l] államigazgatással. Panaszaik szerint a derék [councillor.GetCouncilTitle|l] tevénykesége több kárt okoz, mint amit használ."
+ steward_task.3002.a:0 "Sajnos mégis szükség van erre."
+ steward_task.3002.notification:0 "Az új [ROOT.Char.GetCulture|l] vezetés sikertelen"
+
+ steward_task.3101.t:0 "Örömmel fogadott új vezetés"
+ steward_task.3101.desc:0 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a derék [councillor.GetCouncilTitle|l] a szolgálatomban, keményen dolgozott, hogy egy [ROOT.Char.GetCulture.GetName|l] elveknek és értékeknek megfelelő helyi vezetést hozzon létre [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')].\n\nÚgy tűnik, a helyik örömmel fogadták a munkáját, hiszen az életüket egyszerűbbé és biztonságosabbá tette."
+ steward_task.3101.a:0 "[councillor.GetTitledFirstName] nagyszerű munkát végzett! Jó döntés volt őt választani erre a feladatra!"
+ steward_task.3101.notification:0 "Az új [ROOT.Char.GetCulture|l] vezetés sikeres"
+
+ steward_task.3102.t:0 "Örömmel fogadott új irányítás"
+ steward_task.3102.desc:1 "[councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L], a derék [councillor.GetCouncilTitle|l] a szolgálatomban, keményen dolgozott, hogy egy [ROOT.Char.GetCulture.GetName|l] elveknek és értékeknek megfelelő helyi vezetést hozzon létre [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')].\n\nA [county.GetTitleTierName] okos irányítása mellett a helyi földbirtokosok látszólag még azt sem bánják, ha egy kicsit több adót kell fizetniük."
+ steward_task.3102.a:0 "Több arany a kincstárban mindig jó hír!"
+ steward_task.3102.notification:0 "[ROOT.Char.GetCulture] államigazgatás"
+
+ steward_task.3103.t:0 "Megerősített katonai egységek"
+ steward_task.3103.desc:0 "Valami egészen váratlan és különös dolog történt miközben [councillor.GetTitledFirstName][councillor.Custom('﻿HU_SHORT_TIER_ENDING')|L] azon dolgozott, hogy [county.GetName][county.Custom('﻿HU_TITLE_ENDING_ABAN')] az új [ROOT.Char.GetCulture.GetName|l] telepesek beilleszkedését elősegítse.\n\nÚgy tűnik a helyik rájöttek, milyen fontos a szerepük az állam területén belül, így amikor harcolniuk kell érte, minden falu a legerősebb, legrátermettebb embereket küldi a seregbe. Sőt, a parasztok egy része önként jelentkezik a szolgálatra!"
+ steward_task.3103.a:0 "Ennél többet nem is kívánhatok."
+ steward_task.3103.notification:0 "[ROOT.Char.GetCulture] önkéntesek"
+
+ steward_task.3201.notification:0 "Több autonómia"
+ steward_task.3202.notification:0 "Kulturális adómentesség"
+ steward_task.3203.notification:0 "Megvédett ősi hagyományok"
+ steward_task.3301.notification:0 "Kultúrák közötti egyetértés"
+ steward_task.3302.notification:0 "Értékelt barátságos diplomácia"
+ steward_task.3303.notification:0 "Ébredező kulturális érdeklődés"
+
+ steward_task.4001.opening:0 "[county_liege.Custom2('AppropriateGreeting', ROOT.Char)]"
+ steward_task.4001.desc:0 "Egyértelművé vált számomra, hogy az az átkozott [councillor.GetCouncilTitle|l] méltóságod szolgálatában azon dolgozik, hogy [county.GetNameNoTier] népét ellenem fordítsa. Ne gondolja méltóságod, hogy egy ilyen becstelen tettnek nem lesznek következményei később."
+ steward_task.4001.a:0 "Dehát #EMP jogos#! követelést formálok rá!"
+
+ steward_task.4002.t:0 "Csökkenő tekintély"
+ steward_task.4002.desc:0 "[councillor.GetTitledFirstName] váratlan akadályokba ütközött [county.GetNameNoTier] vidékén. A helyik kifejezetten rossz szemmel tekintenek a próbálkozásainkra, hogy megnyerjük őket magunknak."
+ steward_task.4002.a:0 "Előbb-utóbb meg fogják érteni."
+ steward_task.4002.notification:0 "Csökkenő tekintély"
+
+ steward_task.4101.t:0 "Növekvő tekintély"
+ steward_task.4101.desc:0 "[councillor.GetTitledFirstName] munkájának [county.GetNameNoTier] vidékén már kezdenek látszóni az eredményei. A helyiek jó szemmel tekintenek a tevékenységre és kedvezően fogadják azt."
+ steward_task.4101.a:0 "Kiváló eredmény!"
+ steward_task.4101.notification:0 "Növekvő tekintély"
+
+ #Druzsba fordítása 2020-2022

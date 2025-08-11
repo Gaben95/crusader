@@ -1,0 +1,62 @@
+﻿l_english:
+ scholarship_bird_automaton_modifier:0 "Mechanikus madár"
+ scholarship_bird_automaton_modifier_desc:0 "Ennek a karakterne egy bámulatos mechanikus madár van a birtokában, mely úgy énekel, mintha élne."
+ scholarship_bird_dissection_modifier:0 "A mechanikus madár tanulmányozása"
+ scholarship_bird_dissection_modifier_desc:0 "Ez a karakter egy összetett gépezet müködését tanulmányozza."
+ book_translation_excellent_modifier:0 "Sikeres fordító"
+ book_translation_excellent_modifier_desc:0 "Ez a karakter egy klasszikus mű jól hírben álló fordításának szerzője."
+ book_translation_mediocre_modifier:0 "Feltörekvő fordító"
+ book_translation_mediocre_modifier_desc:0 "Ez a karakter egy klasszikus mű fordításának szerzője."
+ terrified_courtiers_modifier:0 "Rettegő udvaroncok"
+ terrified_courtiers_modifier_desc:0 "Ennek a karakternek az udvaroncai rettegnek az általa tartott szigor és fegyelem miatt."
+ book_translation_ongoing_modifier:0 "Egy könyvet fordít"
+ book_translation_ongoing_modifier_desc:0 "Ez a karakter jelenleg egy könyv fordításán dolgozik."
+ scholarship_astrological_insights_modifier:0 "Megérti a Mennyeket"
+ scholarship_astrological_insights_modifier_desc:0 "Ez a karakter sok mindent ért az ég mozgásából."
+ scholarship_down_to_earth_modifier:0 "Evilági figyelem"
+ scholarship_down_to_earth_modifier_desc:0 "Ez a karakter a földi dolgokra koncentrál, míg a papság megoldja a túlvilági kérdéseket."
+ logical_thinking_modifier:0 "Logikus gondolkozás"
+ logical_thinking_modifier_desc:0 "Ez a karakter tudja, hogyan támaszkodjon a józan logikára, hogy ezzel idő spóroljon meg tanulmányai során."
+ chronic_headaches_modifier:0 "Krónikus fejfájás"
+ chronic_headaches_modifier_desc:0 "Ennek a karakternek rendszeresen fáj a feje, ami miatt gyakran ingerlékeny."
+ rich_fertilizer_modifier:0 "Remek trágya"
+ rich_fertilizer_modifier_desc:0 "Ebben a grófságban a termőföldek idén remek trágyát kaptak."
+ tomb_defiler_modifier:0 "Sírrabló"
+ tomb_defiler_modifier_desc:0 "Rettenetes pletykák keringenek ezeknek a földeknek az uráról."
+ wide_vocabulary_modifier:0 "Gazdag szókincs"
+ exercise_modifier:0 "Testmozgás"
+
+ introspective_rest_modifier:0 "Befelé forduló pihenés"
+ introspective_rest_modifier_desc:0 "Ez a karakter gyakran zárkózik el valahova, hogy az égiekkel léphessen kapcsolatba — egyáltalán senki nem zavarhatja ilyenkor!"
+
+ theology_dangerous_habits_modifier:0 "Veszélyes szokások"
+ theology_dangerous_habits_modifier_desc:0 "Erre a karakterre rossz hatással van a küldetése, melyben "víziókat" hajszol."
+
+ mystic_suspicious_reputation_modifier:0 "Gyanús hírnév"
+ mystic_suspicious_reputation_modifier_desc:0 "Ez a karakter csinál... #EMP valamitg#! ott a zárt ajtók mögött."
+
+ mystic_great_openness_modifier:0 "Nagy nyitottság"
+ mystic_great_openness_modifier_desc:0 "Ez a karakter igyekszik mindenkit közel engedni."
+
+ mystic_dangerous_to_know_modifier:0 "Veszélyes tudás"
+ mystic_dangerous_to_know_modifier_desc:0 "Ez a karakter valami különös, szokatlan dologra készül. Mindenki tudja, hogy súlyos következményei lehetnek annak, ha valakire megharagszik. Valószínűleg."
+
+ mystic_devout_protector_modifier:0 "Elszánt védelmező"
+ mystic_devout_protector_modifier_desc:0 "Ez a karakter mindenki tudomására hozta, hogy legfőbb célja, hogy gondoskodjon és védelmezzen másokat."
+
+ divine_guidance_modifier:0 "Égi útmutatás"
+ divine_guidance_modifier_desc:0 "Túlvilági hangok támogatják ezt a karaktert. legalábbis ő így magyarázza meg."
+
+ welcoming_inclusivist_modifier:0 "Barátságos inkluzivitsa"
+ welcoming_inclusivist_modifier_desc:0 "Ez a karakter szilárdan hiszi, hogy a különböző emberek kiegészítik s így megerősítik egymást. Szerinte ahol mindenki egyforma, az a gyengeség forrása."
+
+ consorting_with_muslims_modifier:0 "Muzulmánokkal érintkezik"
+ consorting_with_muslims_modifier_desc:0 "Erről a karakterről mindenki tudja, hogy kapcsolatot tart fenn a hitetlenekkel."
+
+ rebuked_the_heathen_modifier:0 "Elítéli a hitetleneket"
+ rebuked_the_heathen_modifier_desc:0 "Ez a karakter semmilyen kapcsolatot nem tart fenn hitetlenekkel, eretnekekkel, hitehagyottakkal és más #EMP gusztustalan#! népségekkel."
+
+ refused_heathen_knowledge_modifier:0 "Elítéli a hitetlenek tudását"
+ refused_heathen_knowledge_modifier_desc:0 "Ez a karakter azt szereti, ha az olvasmányai áhitatosak és tiszták."
+
+ #Druzsba fordítása 2020-2022

@@ -1,0 +1,10 @@
+﻿l_english:
+ KILL_LIST:1 "[KillListWindow.GetCharacter.GetUIName|U]#high [Select_CString(KillListWindow.GetCharacter.IsLocalPlayer, '', KillListWindow.GetCharacter.Custom('HU_TIER_ENDING_ANAK'))|L]#! áldozatai"
+ OPEN_KILL_LIST_TOOLTIP:4 "#T Áldozatok megtekintése\n#!Itt tudod megnézni [Select_CString(Character.IsLocalPlayer, 'a karaktered', Character.GetShortUINameNoTooltip)][Select_CString(Character.IsLocalPlayer, '', Character.Custom('HU_SHORT_TIER_ENDING'))|V] áldozatainak listáját [Character.LocalPlayerString( 'ha szeretnél egy kicsit nosztalgiázni...', 'akikről Te is tudsz...' )]"
+ ARTIFACT_KILL_LIST:0 "[ArtifactKillListWindow.GetArtifact.GetName|U] áldozatai"
+ OPEN_ARTIFACT_KILL_LIST_TOOLTIP:0 "#T Áldozatok megtekintése\n#!Itt tudod megnézni az összes karaktert, akinek a halálát a csodás [Artifact.GetName] okozta"
+ ARTIFACT_FORGOTTEN_SOLDIER_KILLS:0 "#S Elfeledett katonák#!: [Artifact.GetForgottenSoldiersCount|V]"
+ DEATH_DATE:0 "Halálának dátuma"
+ DEATH_REASON:0 "Halálának oka"
+
+ #Druzsba fordítása 2020-2022

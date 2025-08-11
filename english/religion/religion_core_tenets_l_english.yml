@@ -1,0 +1,358 @@
+﻿l_english:
+ doctrine_core_tenets_name:1 "Tanok"
+ tenets_name:0 "Tanok"
+
+ #Abrahamic Tenets
+ tenet_communion_name:0 "Szentmisék"
+ tenet_communion_desc:0 "A szertartásaink nem csak szimbolikus jelentőségűek, rajtuk keresztük magával az isteni lényeggel kapcsolódunk. Azok akik nem tudnak vagy nem akarnak részt venni ezeken a rituálékon, bizonyára nem igazi hívők."
+ doctrine_parameter_seek_indulgences_active:1 "A karakterek #V Bűnbocsánat kérésé#!vel fordulhatnak az [Concept('head_of_faith','egyházfőhöz')|E], mely során [Concept('piety','áhitatosságban')|E] részesülnek némi [Concept('gold','aranyért')|E] cserébe"
+ doctrine_parameter_seek_indulgences_active_2:0 "Azok a karakterek, akik valamilyen [Concept('criminal','bűncselekményt')|E] hajtottak végre, #V Bűnbocsánat kérésé#!vel feloldozást nyerhetnek"
+ doctrine_parameter_excommunication_active:0 "A spirituális [Concept('heads_of_faith','egyházfők')|E] a [Concept('faith','felekezetük')|E] bármely tagját [Concept('excommunicate','kiátkozhatják')|E]"
+ tenet_excommunicated:0 "[GetTrait('excommunicated').GetName( GetNullCharacter )]"
+
+ tenet_armed_pilgrimages_name:0 "Fegyveres zarándoklatok"
+ tenet_armed_pilgrimages_desc:0 "Felekezetünk zarándokai gyakran hosszú utakra indulnak, hogy ellátogassanak vallásunk szent helyeire. Mi pedig örömmel ragadunk fegyvert, hogy megvédjük őket mindenkitől, aki ártani próbálna nekik."
+ doctrine_parameter_cheaper_holy_wars_active:0 "Ennek a [Concept('faith','felekezetnek')|E] a [Concept('rulers','méltóságai')|E] #P -20%#!-kal kevesebb [Concept('piety','áhitatossággal')|E] fizetnek a [Concept('holy_wars','szent hadjáratok')|E] megindításáért"
+ doctrine_parameter_great_holy_wars_active:1 "Ha létezik, akkor az [Concept('head_of_faith','egyházfő')|E] kikálthat [Concept('great_holy_war','vallásháborúkat')|E] feltéve, hogy a [Concept('faith','felekezet')|E] [Concept('fervor','buzgalma')|E] elég magas"
+ doctrine_parameter_ghw_no_hof_conversion_buffs_active:0 "Ha nem létezik kijelölt [Concept('head_of_faith','egyházfő')|E], akkor a felekezet követői minden általuk irányított [Concept('holy_site','szent hely')|E] megszerzése után, egyre hatékonyabban tudják az [Concept('convert_county','erőszakos hittérítés')|E] [Concept('councillor_task','tanácsosi feladatot')|E] használni"
+ doctrine_parameter_pilgrimage_decision_active:1 "Ennek a [Concept('faith','felekezetnek')|E] a tagjai a szokásosnál is több jutalomban részesülnek egy sikeres [Concept('pilgrimage','zarándoklat')|E] után"
+
+ tenet_monasticism_name:0 "Szerzetesrendek"
+ tenet_monasticism_desc:0 "A finom ételek és italok csak elterelik a figyelmünket a szent szolgálattól. A kísértésnek a legkönnyebben a világtól elzárt kolostorokban lehet ellenállni."
+ doctrine_parameter_take_vows_active:0 "Minden [Concept('courtiers','udvaronc')|E], aki ehhez a felekezethez tartozik, szerzetesi fogadalmat tehet, melynek hatására [GetTrait('devoted').GetName( GetNullCharacter )|l] lesz"
+
+ tenet_divine_marriage_name:0 "Szent házasságok"
+ tenet_divine_marriage_desc:0 "Királyaink és királynőink ereiben szentséges vér csörgedezik. Ha sikerül tisztán tartani ezt a vérvonalat, akkor évszázadokra biztosíthatjuk családunk számára a hatalmat."
+ doctrine_parameter_divine_marriage_opinion:0 "Azokról a karakterekről, akik a [Concept('close_family','közeli rokonságuk')|E] valamelyik tagjával házasodnak, az azonos [Concept('faith','felekezethez')|E] tartozó [Concept('vassals','hűbéreseik')|E] [Concept('opinion','véleménye')|E] $VALUE|0+=$ ponttal jobb"
+ doctrine_parameter_divine_marriage_piety_gain_active:2 "A [GetFaithDoctrine('doctrine_monogamy').GetBaseName|l] házasságokból származó jutalmak mellé még további [Concept('piety','áhitatosságban')|E] is részesül az a karakter, aki egy [Concept('close_family','közeli rokonát')|E] veszi el"
+
+ tenet_pacifism_name:0 "Pacifizmus"
+ tenet_pacifism_desc:0 "Az erőszak minden formája gyűlöletes és csak további szenvedésekhez, fájdalomhoz és megbánáshoz vezet. Ha azon munkálkodunk, hogy minden lehetséges esetben elkerüljük, akkor egy erősebb és biztonságosabb társadalmat teremthetünk a hívők számára."
+ doctrine_parameter_holy_wars_forbidden:0 "A felekezet tagjai nem indíthatnak [Concept('holy_wars','szent hadjáratokat')|E] és nem [Concept('raid','fosztogathatnak')|E]"
+ doctrine_parameter_pacifist_opinion_active:0 ""
+ pacifist_opinion_active_opinion_name:0 "Ugyancsak pacifista"
+ pacifist_opinion_active_county_opinion_name:0 "Pacifista grófság"
+ doctrine_parameter_opinion_of_pacifist_opinion_active:0 "A felekezet tagjainak más pacifistákról a [Concept('opinion','vélemény')|E] $VALUE|+=0$ ponttal jobb"
+ doctrine_parameter_piety_from_long_peace:0 "Azok a méltóságok, akik legalább két évig nem vesznek részt egyetlen háborúban sem, havonta $VALUE|+$ ponttal több [Concept('piety','áhitatosságban')|E] részesülnek"
+ PIETY_LONG_PEACE:0 "Hosszú béke"
+
+ tenet_vows_of_poverty_name:0 "Szegénységi fogadalmak"
+ tenet_vows_of_poverty_desc:0 "A pénz megrontja az emberek lelkét és eltávolítja őket az igaz úttól. Muszáj megvetéssel tekintenünk a földi javak felhalmozására, ha arra akarunk koncentrálni, ami valóban fontos."
+ doctrine_parameter_vows_of_poverty_active:0 "Az egyes [Concept('rulers','méltóságok')|E] [Concept('decide','dönthetnek')|E] úgy, hogy szegénységi fogadalmat tesznek, ezzel csökken a havi [Concept('tax','adóbevételük')|E] ám több [Concept('piety','áhitatosságra')|E] tehetnek szert"
+
+ tenet_human_sacrifice_name:0 "Emberáldozatok"
+ tenet_human_sacrifice_desc:0 "Elhivatottságuk kifejezésének leghatározottabb módja, ha áldozatokat mutatunk be. És mi lehetne nagyobb áldozat, mint az emberi élet?"
+ doctrine_parameter_human_sacrifice_active:0 "A [Concept('executions','kivégzések')|E] többé nem csökkentik a méltóság [Concept('piety','áhitatosságát')|E], hanem növelik"
+ doctrine_parameter_flower_war_cb_active:0 "A felekezethez tartozó méltóságok számára [Concept('casus_belli','Casus bellit')|E] teremt [Concept('flowery_war','fogolygyűjtő portyákra')|E] a szomszédos államokkal szemben"
+
+ tenet_gruesome_festivals_blot_name:0 "Blót"
+ tenet_gruesome_festivals_name:0 "Véráldozó ünnepségek"
+ tenet_gruesome_festivals_desc:0 "Mindannyian vérben láttuk meg a napvilágot. Mindannyain mások kiontott vére miatt élhetünk - a jószágaink vére miatt, az őseink vére miatt és az ellenségeink vére miatt. Nincs abban semmi meglepő, hogy [ROOT.Faith.PantheonTerm] tiszteletére is véráldozatot mutatunk be."
+ gruesome_festivals_active_name:0 "véráldozó ünnepségek szervezése"
+ doctrine_parameter_gruesome_festivals_active:0 "A [Concept('faith','felekezethez')|E] tartozó méltóságoknak lehetőséget teremt, hogy nagyszabású áldozati ünnepségeket szervezzenek, ezzel javítva az azonos vallású alattvalók és grófságok lakosságának [Concept('county_opinion','véleményét')|E]"
+
+ tenet_volcanic_veneration_name:0 "Vulkánok tisztelete"
+ tenet_volcanic_veneration_desc:0 "Kevés dolog magasztosabb, mint az otthonunk tüzes gödreiből kilövelő újszülött föld látványa. Egész életünket csak egy hajszál választja el a katasztrófáktól, mindvégig [ROOT.Faith.PantheonTerm] kegyelmére vagyunk bízva."
+ tenet_cthonic_redoubts_name:0 "Khthonikus erődítmények"
+ tenet_cthonic_redoubts_desc:0 "Nincs jobb menedék, mint a Földnek gyökerei, nincs szilárdabb erődítmény, mint meredező gerincei, nincs szentebb zarándoklat, mint a rejtett ösvényeinek feltárása. E magas csúcsokról tekintünk le a Teremtésre, és érezzük az istenség valódi súlyát."
+ doctrine_parameter_easier_to_convert_faith_in_mountains:0 "[convert_county|E] sebessége hegyvidéki [Concept('terrain','terepen')|E]: #P +[EmptyScope.ScriptValue('easier_to_convert_faith_in_mountains_bonus_loc_control')|0]%#!"
+ doctrine_parameter_easier_to_convert_culture_in_same_faith_mountains:0 "[Concept('promote_culture','Helyi kultúra megváltoztatásának')|E] sebessége az azonos [Concept('faith','felekezethez')|E] tartozó hegyvidéki [Concept('terrain','terepen')|E]: #P +[EmptyScope.ScriptValue('promote_culture_easier_to_convert_culture_in_same_faith_mountains_bonus_loc_control')|0]%#!"
+ doctrine_parameter_harder_to_convert_faith_away_in_mountains:0 "Ellenséges [convert_county|El] sebessége hegyvidéki [Concept('terrain','terepen')|E]: #P [EmptyScope.ScriptValue('harder_to_convert_faith_away_in_mountains_malus_loc_control')|0]%#!"
+
+ tenet_consolamentum_name:1 "Endura"
+ tenet_consolamentum_name_alternate:0 "Rituális öngyilkosság"
+ tenet_consolamentum_desc:0 "Mikor nagyon öregek vagy betegek leszünk, egy különleges szertartás keretei között megtisztítjuk majd a lelkünket. Annak végeztével gyorsan és határozottan véget vetünk az életünknek, hogy a bűnöknek ne legyen lehetősége újra beszennyezni minket."
+ doctrine_parameter_consolamentum_active:1 "A felekezet azon tagjai, akik öregek, bénultak vagy közel állnak a halálhoz, [Concept('decide','dönthetnek')|E] úgy, hogy véget vetnek az életüknek. Az öngyilkosságból fakadó szokásos hátrányok ilyenkor nem érvényesülnek"
+
+ tenet_gnosticism_name:0 "Gnoszticizmus"
+ tenet_gnosticism_desc:0 "A tudományok megismerése során a minden emberben ott rejlő isteni szikra felszabadulhat és visszatérhet mennyei forrásához a szellemvilágban."
+ doctrine_parameter_hostility_override_tenet_gnosticism:3 "A felekezet tagjai minden más $hostility_hostile_tooltippable$ vagy $hostility_evil_tooltippable$ gnosztikus vagy dualista [Concept('faiths','felekezetet')|E] [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]#high #l nak#!#! tekintenek"
+ doctrine_parameter_hostility_override_special_doctrine_is_gnostic_faith:0 ""
+ doctrine_parameter_granting_titles_gives_stress:0 "[Concept('titles','Címek')|E] eladományozása csökkenti a karakterre nehezedő [Concept('stress','stressz')|E] szintjét."
+
+ tenet_mendicant_preachers_name:0 "Koldulórendek"
+ tenet_mendicant_preachers_desc:0 "A misszionáriusaink az egész ismert világot bejárják miközben minden tulajdonuk a ruhájuk, amit hordanak. Idegenek adományiaból és nagylelkűségén élnek, cserébe viszont megmutatják nekik az egy igaz hitet."
+ doctrine_parameter_mendicant_preachers_conversion_active:0 "Grófságok lakosságának megtérítése #P +33#!-kal gyorsabb"
+
+ tenet_communal_identity_name:0 "Közösségtudat"
+ tenet_communal_identity_desc:0 "Hitünk és kultúránk szétválaszhatatlanul összetartozik. Hála ennek a közösségeinken belül sokkal erősebb kötelékek alakulnak ki, bár ezzel együtt hajlamosak vagyunk az idegeneket bizalmatlanabbul kezelni."
+ doctrine_parameter_same_communal_identity_opinion_active:0 "Az azonos [Concept('faith','felekezethez')|E] tartozó karakterek [Concept('opinion','véleménye')|E] #P +10#! ponttal jobb egymásról"
+ doctrine_parameter_same_culture_conversion_bonus_active:1 "A hittérítés sebessége #P +50%#!-kal gyorsabb azokban a [Concept('counties','grófságokban')|E], melyek az én [Concept('culture','kultúrámhoz')|E] tartoznak"
+ doctrine_parameter_same_faith_promote_culture_bonus_active:1 "A kultúra megváltoztatása #P +50%#!-kal gyorsabb azokban a [Concept('counties','grófságokban')|E], melyek az én [Concept('faith','felekezetemhez')|E] tartoznak"
+ doctrine_parameter_other_culture_conversion_penalty_active:1 "A hittérítés sebessége #N -50%#!-kal lassabb azokban a [Concept('counties','grófságokban')|E], melyek nem az én [Concept('culture','kultúrámhoz')|E] tartoznak"
+
+ tenet_pentarchy_name:0 "Szakrális székhelyek"
+ tenet_pentarchy_alternate_name:0 "Pentarchia"
+ tenet_pentarchy_desc:0 "Szent helyeink nem csak különleges területek, hanem vallásunk vezetőinek székhelyei."
+
+ tenet_aniconism_name:0 "Anikonizmus"
+ tenet_aniconism_desc:0 "A különböző vallásos tárgyak, szobrok és képek imádása túl sokáig terelte el a figyelmünket az igaz útról. Szent helyeinken semmiféle ikont nem fogunk megtűrni mostantól, hogy a hívőket többet ne fenyegesse ez a veszély."
+
+ tenet_alexandrian_catechism_name:0 "Alexandriai katekizmus"
+ tenet_alexandrian_catechism_desc:0 "Az alexandriai katekéta iskola régi hagyományainak megfelelően arra bíztatja teológusait, hogy kritikusan gondolkozzanak és mindig kérdőjelezzék meg a status quót.\n\nBár az iskola épületét elpusztították, a hagyományok és módszerek tovább élnek."
+
+ tenet_hedonistic_name:0 "Hedonizmus"
+ tenet_hedonistic_desc:0 "A teremtő a világot úgy hozta létre, annak minden bőségével, hogy örömünket leljük benne. Aki nem haljandó ezt tudomásul venni, az magát a teremtést utasítja vissza."
+ doctrine_parameter_piety_from_feasts_active:1 "[Concept('feast','Lakomák')|E] rendezése növeli a házigazda [Concept('piety','áhítatosságát')|E] "
+
+ tenet_carnal_exaltation_name:0 "Túlfűtött testiség"
+ tenet_carnal_exaltation_desc:0 "A testi örömök minden más világi tapasztalást felülmúlnak, így rajtuk keresztül közelebb kerülhetünk a teremtőhöz. Szexuális vágyainkat dicsőíteni fogjuk és minden alkalmat meg fogunk ragani a kielégítésükre."
+
+ tenet_polyamory_name:0 "Poliamoria"
+ tenet_polyamory_desc:0 "Ugyanúgy fenntartások nélkül kell szeretnünk egymást, ahogyan [ROOT.Faith.FertilityGodName] szeret mindnyájunkat. Muszáj megszabadulnunk azoktól az elavult nézetektől, hogy egy ember teljesen kisajátja egy másik ember minden szeretetét."
+ doctrine_parameter_no_unfaithfulness_penalty_active:0 "A tan követőinek nem romlik a [Concept('opinion','véleménye')|E] a házastársukról és annak szeretőjéről, ha kiderül a házasságtörés, valamint [Concept('imprisonment_reasons','indokot')|E] sem kapnak bebörtönzésükre."
+
+ tenet_unrelenting_faith_name:0 "Elszánt meggyőződés"
+ tenet_unrelenting_faith_desc:0 "A vallásos meggyőződésünk annyira erős, hogy örömmel harcolunk, és ha kell meghalunk érte. Nem számít, mennyire reménytelen a küzdemel, soha nem adjuk fel, amiben hiszünk."
+
+ tenet_rite_name:0 "Liturgia"
+ tenet_rite_desc:0 "A hitünk nem is különbözik annyira az anya-felekezetünk követőiétől... minek a felesleges szócséplés a részletekről, ha a tanok legfontosabb elemeiben egyetértünk és ami még ennél is fontosabb, elismerjük a legfőbb bíra tekintélyét?"
+ doctrine_parameter_maintains_head_of_faith_on_creation:0 "Az új [faiths|El] továbbra is elismerik a régi [Concept('head_of_faith','egyházfőt')|E]"
+ doctrine_parameter_ecumenical_christians_keep_ecumenism:0 "[GetPlayer.Custom('GetRiteEcumenismFullOrEmpty')]"
+ GetRiteEcumenismFullOrEmpty_full:0 "Azok a keresztény [faiths|El], melyek az [GetFaithDoctrine('special_doctrine_ecumenical_christian').GetBaseName|l] dogmát követik, megtartják"
+ GetRiteEcumenismFullOrEmpty_empty:0 ""
+
+ #Muslim Tenets
+ tenet_struggle_submission_name:0 "Küzdelem és engedelmesség"
+ tenet_struggle_submission_desc:0 "A szent akarat minden jónak a forrása a világon, így a létezés egyetlen helyes formája, ha az ember alázatosan engedelmeskedik ennek az akartanak és ha kell, megküzd azért, hogy ezt megtehesse."
+ doctrine_parameter_bonus_holy_war_piety_active:0 "A győztes [Concept('holy_wars','szent hadjáratok')|E] #P 50%#!-kal több [Concept('piety','áhitatosságot')|E] eredményeznek, valamint az [Concept('piety_experience','áhitatosság növekedése')|E] is ugyanennyivel több."
+
+ tenet_religious_legal_pronouncements_name:0 "Szakrális törvénykezés"
+ tenet_religious_legal_pronouncements_fatwa:0 "Fatva"
+ tenet_religious_legal_pronouncements_halakha:0 "Halakha"
+ tenet_religious_legal_pronouncements_desc:0 "A teológiai és a jogi érvek között csak egy vékony határ húzódik, így a spirituális tényezőket figyelembe lehet és figyelembe is kell venni egy-egy világi megállapodás értékelésénél."
+ doctrine_parameter_temporal_condemnation_enabled:0 "Kellően [Concept('learning','művelt')|E] méltóságok elítélhetik [Concept('sinful','vétkes')|E] hűbéreseiket. Minél több a vétkes tulajdonsága egy hűbéresnek, annál kevesebb műveltség szükséges az elítéléséhez.\n$EFFECT_LIST_BULLET$Az elítélt hűbéresek jogilag is [Concept('criminals','bűnösnek')|E] számítanak, címeiket szabadon el lehet kobozni"
+ doctrine_parameter_religious_legal_pronouncements_law_cost_reduction:0 "Törvények megváltoztatása #P -10%#!-kal olcsóbb"
+ tenet_religious_legal_pronouncements_cost_tooltip:0 "Vallási törvények megváltoztatása #P -10%#!-kal olcsóbb"
+ tenet_religious_fatwa_cost_tooltip:0 "Fatva: #P -10%#!"
+ tenet_religious_halakha_cost_tooltip:0 "Halakha: #P -10%#!"
+
+ tenet_false_conversion_sanction_name:0 "Szentesített hamis megtérés"
+ tenet_temporal_condemnation_taqiya:0 "Taqiya"
+ tenet_false_conversion_sanction_desc:0 "Ha az életed múlik rajta, akkor nem bűn látszólag egy másik vallásra áttérni, feltéve, hogy a szíved mélyén az igaz úton maradsz."
+ doctrine_parameter_sanctioned_false_conversion:0 "A megtérítéssel szembeni ellenállás #P +30%#!-kal erősebb\n$EFFECT_LIST_BULLET$Az egyes [Concept('characters','karakterek')|E] és [Concept('counties','grófságok')|E] lakossága időnként visszatérhet ennek a [Concept('faith','felekezetnek')|E] a hitére, ha korábban áttérítették őket egy másikra"
+
+ tenet_tax_nonbelievers_name:0 "Hitetlenek adója"
+ tenet_tax_nonbelievers_desc:0 "A katonai szolgálat csak az igazhitűek kiváltsága lehet, a hitetlenek fizetessék meg arannyal a védelmet, amit biztosítunk nekik."
+ tenet_tax_nonbelievers_jizya_name:0 "Jizya"
+
+ tenet_literalism_name:0 "Literalizmus"
+ tenet_literalism_desc:0 "A szent szövegeink világosan kifejezik az isteni akaratot, a további emberi értelmezések kevés jelentőséggel bírnak."
+ doctrine_parameter_literalist_debate_enabled:0 "A felekezethez tartozó méltóságok teológiai vitákba bocsátkozhat más méltóságokkal az állam területéről, mely bár ront a [Concept('opinion','véleményükön')|E], de lehetőséget teremt némi [Concept('piety','áhitatosság')|E] elnyerésére"
+
+ tenet_legalism_name:0 "Legalizmus"
+ tenet_legalism_desc:0 "A törvényeink sok generáció bölcsességének és jábor elhivatottságának az eredményei, azok betartása már önmagában áhitatos tevékenység. Aki bűnös, legyen az bárki is, soha nem állhat a törvények felett."
+ doctrine_parameter_legalism_reduced_faction_virtues:0 "A [Concept('vassals','hűbéresek')|E] és a [Concept('counties','grófságok')|E] lakossága kevesebb hajlandóságot mutat, hogy [Concept('factions','pártokhoz')|E] csatlakozzanak egy [Concept('virtuous','erényes')|E] méltósággal szemben"
+ doctrine_parameter_legalism_increased_faction_sins:0 "A [Concept('vassals','hűbéresek')|E] és a [Concept('counties','grófságok')|E] lakossága nagyobb hajlandóságot mutat, hogy [Concept('factions','pártokhoz')|E] csatlakozzanak egy [Concept('sinful','vétkes')|E] méltósággal szemben"
+ doctrine_parameter_legalism_modified_law_costs:1 "Az egyes méltóságok minden [Concept('virtue','erénye')|E] #P -10%#!-kal olcsóbbá teszi a törvények megváltoztatását"
+ doctrine_parameter_legalism_modified_law_costs_2:0 "Az egyes méltóságok minden [Concept('sin','vétke')|E] #N 10%#!-kal drágábbá teszi a törvények megváltoztatását"
+ doctrine_parameter_legalism_trust_just_leader_active:1 "A szabadválasztásos [Concept('succession','örökösödésnél')|E] a [Concept('electors','választófejedelmek')|E] gyakrabban szavaznak együtt azzal a [Concept('liege','hűbérúrral')|E], aki az $trait_just$ jellemzővel rendelkezik"
+ tenet_legalism_law_cost_tooltip:0 "[legalism|E]:\n   A vétkeim és az erényeim hatására [SCOPE.ScriptValue('legalism_law_cost_modifier')|-0%]kal változik"
+
+ tenet_reincarnation_name:0 "Reinkarnáció"
+ tenet_reincarnation_desc:0 "Már rengeteg életet leéltünk ez előtt és még rengeteget fogunk ez után. Minden halál csak valami újnak a kezdete."
+ doctrine_parameter_reincarnation_resistance_to_conversion:0 "Az erőszakos hittérítéssel szembeni ellenállás #P +20%#!-kal erősebb"
+ doctrine_parameter_reincarnation_events_active:1 "Minden gyermeknél megvan az esélye annak, hogy egy felmenője reinkarnációjának tekintsék, mely miatt [Concept('piety','áhitatosságban')|E] részesül és mindenkinek jobb lesz a [Concept('opinion','véleménye')|E] róla"
+
+ tenet_esotericism_name:0 "Ezoterika"
+ tenet_esotericism_desc:0 "Az istenséget övező nagy titkok talán felfoghatatlanok az egyszerű halandók számára, ám ez még nem mentség a tudatlanságra. Az ismeretlen puszta létezése arra késztet minket, hogy igyekezzünk megismerni és megérteni a világot magunk körül."
+ doctrine_parameter_tenet_esotericism_mystic_education:1 "Azok a gyermekek, akiknek a [Concept('education_focus','neveltetése')|E] a [Concept('learning','műveltségük')|E] szélesítésére koncentrál, ha elég jól végeznek a tanulmányaikkal, akkor megszerezhetik a [GetTrait('mystic_1').GetName( GetNullCharacter )|l] jellemzőt."
+
+ #Eastern Tenets
+ tenet_adaptive_name:0 "Rugalmasság"
+ tenet_adaptive_desc:0 "A dogmatikus ragaszkodás az ősi korlátozásokhoz csak árt a hívőknek. Ameddig hitünk központi elemeihez hűségesek vagyunk, addig rugalmasan alkalmazkodhatunk a világhoz magunk körül."
+ doctrine_parameter_tenet_adaptive_conversion_resistance:0 "Az erőszakos hittérítéssel szembeni ellenállás #P +30%#!-kal erősebb"
+ doctrine_parameter_reduced_vassal_religion_discontent:1 "A felekezethez tartozó méltóság hitetlen [Concept('vassals','hűbéresei')|E] kevésbé hajlamosak szabadság-[Concept('factions','pártokhoz')|E] és népfelkelésekhez csatlakozni"
+
+ tenet_inner_journey_name:0 "Belső út"
+ tenet_inner_journey_desc:0 "A világot csak akkor érthetjük meg, ha magunkat megértettük. Önmagunk megismerése egy fontos, fáradtságos és nehéz feladat."
+ doctrine_parameter_meditation_mechanics_active:0 "A felekezethez tartozó méltóságok [Concept('decide','dönthetnek')|E] úgy, hogy elvonulnak meditálni, ami csökkenti a rájuk nehezedő [Concept('stress','stresszt')|E], sőt akár fontos teológiai ráismerésekhez is vezethet."
+
+ tenet_dharmic_pacifism_name:0 "Dharmatikus pacifizmus"
+ tenet_dharmic_pacifism_desc:0 "Mindnyájan egy kozmukis rend részei vagyunk. Az erőszak bármi ellen, valójában erőszak minden ellen - beleértve saját magunkat is."
+
+ tenet_bhakti_name:0 "Bhakti"
+ tenet_bhakti_patron_god_name:0 "Pártfogó istenségek"
+ tenet_bhakti_desc:0 "A halandók soha nem érhetnek fel a teremtő dicsőségével, ám ha az istenségnek kiválasztjuk egy vonatkozását és csak annak szenteljük magunkat, azt utánozzuk, azt imádjuk, akkor közelebb kerülhetünk hozzá, mint egyébként tudnánk."
+ doctrine_parameter_select_personal_god_active:1 "A felekezethez tartozó méltóságok [Concept('decide','dönthetnek')|E] úgy, hogy választanak egy saját avatárt, akit kiemelt tiszteletben részesítenek és így megkapják a kapcsolódó előnyöket"
+
+ tenet_asceticism_name:0 "Aszkézis"
+ tenet_asceticism_desc:0 "Földi vágyaink elvakítanak minket és elterelik a figyelmünket a szent igazságokról. Csak úgy juthatunk el a spirituális megvilágosultság állapotába, ha egyszerű, mindenfajta fényűzéstől mentes életet élünk."
+
+ tenet_ritual_hospitality_name:0 "Szertartásos vendéglátás"
+ tenet_ritual_hospitality_alternate_name:0 "Pudzsa"
+ tenet_ritual_hospitality_desc:0 "Másokról való alázatos gondoskodás a legerényesebb tevékenység, amit egy ember tehet. Otthonaink vendégei - legyenek azok akár halandó akár isteni lények - mindig a legnagyobb megbecsülést és tiszteletet érdemlik."
+ doctrine_parameter_host_honored_guests_active:0 "A felekezethez tartozó [Concept('rulers','méltóságok')|E] 'Kitüntetett látogatóként' vendégül láthatnak másokat, mellyel némi [Concept('piety','áhitatosságért')|E] cserébe javíthatnak a vendég róluk kialakult [Concept('opinion','véleményén')|E]"
+
+ #Pagan tenets
+ tenet_warmonger_name:0 "Militáns hevület"
+ tenet_warmonger_desc:0 "Hitünk elválaszhatatlan része a háború. Aki nem hajlandó az égiek nevében fegyvert ragadni, azt nem is tekinthetjük igazi hívőnek."
+ doctrine_parameter_conquest_cb_enabled:0 "A felekezethet tartozó [Concept('rulers','méltóságok')|E] számára [Concept('casus_belli','casus bellit')|E] teremt hódító háborúkra a szomszédos államokkal szemben"
+ doctrine_parameter_faith_can_raid:0 "Lehetővé teszi a [Concept('raiding','fosztogatást')|E] az idegen [Concept('counties','grófságok')|E] területén."
+ doctrine_parameter_invasion_cb_enabled:0 "A felekezethet tartozó tekintélyes [Concept('rulers','méltóságok')|E] számára [Concept('casus_belli','casus bellit')|E] teremt inváziók indítására egyszer az életük folyamán"
+ doctrine_parameter_great_holy_wars_active_if_reformed:1 "Ha létezik, akkor az [Concept('head_of_faith','egyházfő')|E] kikálthat [Concept('great_holy_wars','vallásháborúkat')|E] feltéve, hogy egy [Concept('organized','szervezet')|E] [Concept('faith','felekezetről')|E] van szó"
+
+ tenet_ancestor_worship_name:0 "Ősök tisztelete"
+ tenet_ancestor_worship_desc:0 "Őseink a másvilágról figyelnek minket, vigyáznak ránk és egyengetik előttünk a helyes utat, ezért nagy tisztelettel és megbecsüléssel kell megemlékezünk róluk."
+
+ tenet_adorcism_name:0 "Adorcizmus"
+ tenet_adorcism_desc:0 "Az anyagi világ szellemei fantasztikus dolgokra képesek, jó és rossz értelemben egyaránt. Ha kellő megbecsüléssel és tisztelettel bánunk velük, akkor méltán remélhetjük, hogy segíteni fognak minket és ártani fognak ellenségeinknek."
+ doctrine_parameter_spirit_possession_active:1 "A felekezethez tartozó méltóságoknak lehetőségük van a 'Szellemek támogatását kérni' a megfelelő [Concept('decision','döntésen')|E] keresztül"
+
+ tenet_ritual_celebrations_name:0 "Szertartásos ünnepségek"
+ tenet_ritual_celebrations_desc:1 "A teremtő lelkes tisztelete mindnyájuk feladata, ahogy az is, hogy ezt a közösség részeként tegyük. Az istenség dicsőségére szervezett ünnepségek megerősítik a kapcsolatainkat a felekezeten belül."
+ doctrine_parameter_mandatory_feast_attendance:0 "A felekezethez tartozó méltóságok [Concept('vassals','hűbéresei')|E] hajlamosabbak elfogani a meghívásokat a lakomákra. Azok, akik mégis elutasítják az alkalmat, veszítenek az [Concept('piety','áhítatosságukból')|E]"
+
+ tenet_sky_burials_name:0 "Égi temetések"
+ tenet_sky_burials_desc:1 "A halottakat nem szabad a föld alá zárni. Sokkal helyesebb, ha testüket a vadállatok és a madarak fogyasztják el. Ezzel az utolsó, nagyvonalú tettel táplálhatják a világot, mely előtte őket táplálta."
+ doctrine_parameter_sky_burials_active:2 "A felekezethet tartozó [rulers|El] égi temetéssel búcsúzhatnak el felmenőiktől. Ezért mindig némi [Concept('piety','áhitatosság')|E] szereznek, valamint a [Concept('vassals','hűbéreseik')|E] véleménye is javul róluk"
+
+ tenet_sacred_childbirth_name:0 "Megszentelt születés"
+ tenet_sacred_childbirth_alternate_name:0 "Kudikis Lemti"
+ tenet_sacred_childbirth_desc:0 "Azokat a fürdőket, ahol az asszonyok életet adnak a következő generációnak, rendszeresen meg kell tisztítani és megfelelő szertartásokkal kell előkészíteni, így méltán kérhetjük az égiek áldását a szülés nehéz pillantában."
+ doctrine_parameter_safer_childbirths_active:0 "A felekezethez tartozó asszonyok #P kevésbé gyakran#! halnak bele a gyerekszülésbe"
+ doctrine_parameter_healthier_children_active:0 "A felekezethez tartozó gyermekek #P kevésbé gyakran#! születnek halva vagy betegesnek"
+ doctrine_parameter_piety_from_childbirth_active:0 "A szülők [Concept('piety','áhitatosságban')|E] részesülnek gyermekük születésekor"
+ piety_from_childbirth_toast:0 "Szent gyermekszületés"
+
+ tenet_sanctity_of_nature_name:0 "A természet szentsége"
+ tenet_sanctity_of_nature_desc:1 "A világ körlöttünk a teremtő munkája és mi csak egyszerű vendégek vagyunk benne. Tisztelettel kell bánnunk minden növénnyel, állattal, de még magával a földdel is."
+ # This parameter does nothing; it's just here to flag the tenet's nature silently so we can reference it without directly tagging the tenet.
+ doctrine_parameter_believes_in_harmony_with_nature_invisible:0 ""
+
+ tenet_mystical_birthright_name:0 "Különleges gyermekek"
+ tenet_mystical_birthright_alternate:0 "Táltos gyermekek"
+ tenet_mystical_birthright_desc:0 "Mindnyájan egy sorsra születünk, és a legfontosabb ezek közül a táltos sorsa - akiket születésüktől fogva arra készülnek, hogy egy napon mágikus erővel bírjanak és fontos spirituális vezetői legyenek a közösségnek."
+ doctrine_parameter_mystic_birthright_active:0 "A felekezethez tartozó gyermekek néhány esetben a [GetTrait('mystic_3').GetName( GetNullCharacter )|l] jellemzővel születnek"
+
+ tenet_astrology_name:0 "Asztrológia"
+ tenet_astrology_desc:0 "Az éjszakai égbolt valójában egy ablak az égiek világára. A nagy titkok és a teremtés misztikuma mind ott van a fejünk felett, és bárki kiolvashatja a válaszokat, ha megtanulja hol kell keresni."
+ doctrine_parameter_divine_the_stars_active:0 "A felekezet tagjai képesek olvasni a csillagokban és megpróbálhatják megjósolni a jövőt"
+
+ tenet_sun_worship_name:0 "Napkultusz"
+ tenet_sun_worship_desc:0 "A fényhozó, az életadó, az örökkön égő láng - égi trónján uralkodik felettünk a világ igazi ura."
+ doctrine_parameter_summer_festivals_active:0 "A nyári hónapokban szervezett lakomák növelik a házigazda [Concept('piety','áhitatosságát')|E]"
+ doctrine_parameter_trial_by_sun_active:0 "A bebörtönzött [Concept('criminals','bűnözőket')|E] Nap-próbára lehet ítélni"
+
+ # Syncretic Tenets
+ #Not referenced in-game anywhere by itself, but used to control other opinion title copy:
+ faith_syncretic_opinion_active_control:0 "Szinkretikus kapcsolat a vallással"
+ faith_syncretic_popular_opinion_active_control:0 "A cím [Concept('holder','birtokosának')|E] [Concept('faith','felekezete')|E] szinkretikus kapcsolatban áll a helyi vallásal"
+ unreformed_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ unreformed_syncretic_actor_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ christian_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ christian_syncretic_actor_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ islamic_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ islamic_syncretic_actor_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ jewish_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ jewish_syncretic_actor_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ eastern_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ eastern_syncretic_actor_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ unreformed_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ unreformed_syncretic_actor_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ jewish_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ jewish_syncretic_actor_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ christian_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ christian_syncretic_actor_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ islamic_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ islamic_syncretic_actor_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ eastern_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+ eastern_syncretic_actor_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
+
+ tenet_eastern_syncretism_name:0 "Keleti szinkretizmus"
+ tenet_eastern_syncretism_desc:0 "Van mit tanulnunk abból, ahogyan a különböző keleti vallások képesek egymás mellett élni. Attól, hogy nem az igaz utat követik, még nem feltétlenül az ellenségeink."
+ doctrine_parameter_hostility_override_eastern_hostility_doctrine:1 "A keleti [Concept('faiths','felekezeteket')|E] csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]nek tekintjük $hostility_evil_tooltippable$ helyett"
+ #Instead, add these doctrine parameters to appropriate tenets (presently Eastern Syncretism).
+ doctrine_parameter_is_eastern_faith_bilateral_loc_override:0 "A keleti [faiths|El] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_hostility_override_special_doctrine_is_eastern_faith:0 "A keleti [faiths|El] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_eastern_syncretic_actor_opinion_active:0 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] a keleti [faiths|E] tagjairól és azoknak rólunk"
+ doctrine_parameter_opinion_of_eastern_syncretic_recipient_opinion_active:0 ""
+ doctrine_parameter_eastern_syncretic_recipient_opinion_active:0 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] azoknak a [Concept('faiths','felekezeteknek')|E] a tagjairól, akik a $tenet_eastern_syncretism_name$ [Concept('core_tenet','központi tant')|E] követik és azoknak is rólunk"
+ doctrine_parameter_opinion_of_eastern_syncretic_actor_opinion_active:0 ""
+
+ tenet_unreformed_syncretism_name:0 "Szinkretikus népszokások"
+ tenet_unreformed_syncretism_desc:0 "Kik vagyunk mi ahhoz, hogy azt mondjuk másoknak, hogy a tradícióik és a szokásaik helytelenek? Nem a mi dolgunk, hogy kioktassuk őket a hagyományaikról, amiket évszázadok óta követnek. Helyette jobban tesszük, ha csendben megpróbálunk tanulni tőlük."
+ doctrine_parameter_hostility_override_unreformed_faith_doctrine:2 "A [GetFaithDoctrine('unreformed_faith_doctrine').GetBaseName|l] [Concept('faiths','felekezetek')|E] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_unreformed_syncretic_actor_opinion_active:2 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] a [GetFaithDoctrine('unreformed_faith_doctrine').GetBaseName|l] [Concept('faiths','felekezetek')|E] tagjairól és azoknak rólunk"
+ doctrine_parameter_opinion_of_unreformed_syncretic_recipient_opinion_active:0 ""
+ doctrine_parameter_unreformed_syncretic_recipient_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] azoknak a [Concept('faiths','felekezetnek')|E] a tagjairól, akik a szinkretikus népszokások [Concept('core_tenet','központi tant')|E] követik és azoknak is rólunk"
+ doctrine_parameter_opinion_of_unreformed_syncretic_actor_opinion_active:0 ""
+ doctrine_parameter_unreformed_syncretic_conversion_malus_active:0 "A szinkretizált vallást követő felekezetek tagjainak megétrítése [EmptyScope.ScriptValue('conversion_syncretic_with_religion_malus_efficancy_procentage')|-0%]-kal gyorsabb"
+
+ tenet_christian_syncretism_name:0 "Keresztény szinkretizmus"
+ tenet_christian_syncretism_desc:0 "Még ha a Jézus Krisztus nem is valódi isteni lény, ettől még egy figyelemreméltó és erényes ember volt. A tanításai méltók arra, hogy tiszteletben tartsuk őket."
+ #This is deliberately left blank. It should not be deleted or filled in: such will break the loc.
+ doctrine_parameter_hostility_override_special_doctrine_is_christian_faith:1 ""
+ #Instead, add these doctrine parameters to appropriate tenets (presently Christian Syncretism & Pastoral Isolation).
+ doctrine_parameter_is_christian_faith_bilateral_loc_override:2 "A keresztény [Concept('faiths','felekezetek')|E] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_is_christian_faith_pastoral_isolation_loc_override:1 "Az összes többi keresztény [Concept('faiths','felekezet')|E] tagjait minden körülmények között [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]#L #V nak#!#! tekintjük a dogmákból fakadó különbségektől függetlenül"
+ doctrine_parameter_can_use_christian_artefacts:0 "Használhat keresztény [Concept('artifacts','kegytárgyakat')|E] azok minden előnyével"
+ doctrine_parameter_christian_syncretic_actor_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] a keresztény [Concept('faiths','felekezetek')|E] tagjairól és azoknak is rólunk"
+ doctrine_parameter_opinion_of_christian_syncretic_recipient_opinion_active:0 ""
+ doctrine_parameter_christian_syncretic_recipient_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] azoknak a [Concept('faiths','felekezeteknek')|E] a tagjairól, akik a keresztény szinkretizmus [Concept('core_tenet','központi tant')|E] követik és azoknak is rólunk"
+ doctrine_parameter_opinion_of_christian_syncretic_actor_opinion_active:0 ""
+ doctrine_parameter_hostility_override_special_doctrine_adoptionist_school_felicitous_doctrine:0 ""
+ doctrine_parameter_hostility_override_special_doctrine_adoptionist_school_radical_doctrine:0 ""
+ doctrine_parameter_adoptionists_like_ecumenism:0 "Azoknak a $christianity_religion_adherent$ [Concept('faiths','felekezeteknek')|El] a tagjait, akik az [GetFaithDoctrine('special_doctrine_ecumenical_christian').GetBaseName|l] dogmát követik, csak $hostility_astray_tooltippable$nek tekinti, $hostility_hostile_tooltippable$ helyett"
+ doctrine_parameter_adoptionists_are_unilateral_hostile:0 "A többi $christianity_religion_adherent$ [faith|El] tagjai csak $hostility_hostile_tooltippable$nek tekintik őket, míg más, kevésbé művelt adopcianistákat $hostility_evil_tooltippable$nak"
+ doctrine_parameter_adoptionists_are_unilateral_evil:0 "A többi $christianity_religion_adherent$ [faith|El] tagjai $hostility_evil_tooltippable$nak tekintik őket"
+ doctrine_parameter_adoptionists_are_mutual_evil:0 "Minden más $christianity_religion_adherent$ [faith|El] tagjait gonosznak tartják, akik ugyanígy tekintenek rájuk"
+ doctrine_parameter_adoptionist_school_removed_on_reformation:0 "Az árnyalatnyi különlegességei ennek az iskolának #EMP örökre#! elvesznek, amikor [Concept('reformation','megreformálják')|E] azt"
+ doctrine_parameter_adoptionists_attractively_intuitive_theology:0 "[EmptyScope.ScriptValue('fp2_lyonese_monk_conversion_bonus_root_value')|=+%0] conversion speed against other [GetReligionByKey('christianity_religion').GetAdjective] [faiths|E]"
+
+ tenet_islamic_syncretism_name:0 "Muzulmán szinkretizmus"
+ tenet_islamic_syncretism_desc:0 "A Próféta igéjében vitathatatlan a bölcsesség és az igazság, még ha vannak is kétségei egyeseknek, jobban tesszük, ha tisztelettel meghallgatjuk tanításait és megismerjük tetteit."
+ doctrine_parameter_hostility_override_special_doctrine_is_islamic_faith:2 "A muzulmán [Concept('faiths','felekezetek')|E] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_can_use_islamic_artefacts:0 "Használhat muzulmán [Concept('artifacts','kegytárgyakat')|E] azok minden előnyével"
+ doctrine_parameter_islamic_syncretic_actor_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] a muzulmán [Concept('faiths','felekezetek')|E] tagjairól és azoknak is rólunk"
+ doctrine_parameter_opinion_of_islamic_syncretic_recipient_opinion_active:0 ""
+ doctrine_parameter_islamic_syncretic_recipient_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] azoknak a [Concept('faiths','felekezeteknek')|E] a tagjairól, akik a muzulmán szinkretizmus [Concept('core_tenet','központi tant')|E] követik és azoknak is rólunk"
+ doctrine_parameter_opinion_of_islamic_syncretic_actor_opinion_active:0 ""
+
+ tenet_jewish_syncretism_name:0 "Zsidó szinkretizmus"
+ tenet_jewish_syncretism_desc:0 "Bár nem értünk egyet abban, hogy valójában kik Isten kiválasztott népe, a zsidók szent könyve, a Tóra megkérdőjelezhetetlen bölcsességeket tartalmaz és sokat tanulhatunk belőle."
+ doctrine_parameter_hostility_override_special_doctrine_is_jewish_faith:2 "A zsidó [Concept('faiths','felekezetek')|E] tagjait csak [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|Vl]nek tekintjük $hostility_evil_tooltippable$ helyett, és azok is hasonló módon toleránsabbak velünk"
+ doctrine_parameter_can_use_jewish_artefacts:0 "Használhat zsidó [Concept('artifacts','kegytárgyakat')|E] azok minden előnyével"
+ doctrine_parameter_jewish_syncretic_actor_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményünk')|E] a zsidó [Concept('faiths','felekezetek')|E] tagjairól és azoknak is rólunk"
+ doctrine_parameter_opinion_of_jewish_syncretic_recipient_opinion_active:0 ""
+ doctrine_parameter_jewish_syncretic_recipient_opinion_active:1 "Kölcsönösen [EmptyScope.ScriptValue('syncretic_mutual_opinion_bonus_value')|=+0] ponttal jobb a [Concept('opinion','véleményük')|E] azoknak a [Concept('faiths','felekezeteknek')|E] a tagjairól, akik a zsidó szinkretizmus [Concept('core_tenet','központi tant')|E] követik és azoknak is rólunk"
+ doctrine_parameter_opinion_of_jewish_syncretic_actor_opinion_active:0 ""
+
+ # Additional Tenets
+ tenet_ritual_cannibalism_name:0 "Szertartásos emberevés"
+ tenet_ritual_cannibalism_desc:0 "Az emberiség magában hordozza a teremtés szikráját. Így az emberi test maga is szent, nem elásni vagy elégetni kell, hanem áhitattal megízlelni és elfogyasztani."
+ doctrine_parameter_cannibalism_legal:0 "A felekezet tagjai számára a [GetTrait('cannibal').GetName( GetNullCharacter )|l] jellemző többé nem számít [Concept('criminal','bűnnek')|E]"
+
+ tenet_exaltation_of_pain_name:0 "Magasztos fájdalom"
+ tenet_exaltation_of_pain_desc:0 "A fájdalom a legegyetemesebb érzés, az erőszak a legegyetemesebb nyelv. Fájdalmat okozni valakinek áldás, ahogy a nekünk okozott fájdalom is teremtő kegyelme valójában."
+ doctrine_parameter_torturing_prisoners_grants_piety:0 "#D A [Concept('prisoners','foglyok')|E] megkínzása nem csökkenti az [Concept('piety','áhitatosságot')|E], ellenkezőleg, növeli azt"
+ doctrine_parameter_reduced_stress_from_torture:0 "#D A felekezet tagjaira nincsenek hátrányos hatásai annak, hogy megkínozzák őket#!"
+ doctrine_parameter_self_mutilation_active:0 "#D A felekezet tagjai [Concept('decide','dönthetnek')|E] úgy, hogy öncsonkítást hajtanak végre, mely hatására némi [Concept('piety','áhitatosságban')|E] részesülnek, ám cserébe a [GetTrait('wounded_1').GetName( GetPlayer )|l] [Concept('trait,'jellemzőt')|E] is megkapják#!"
+
+ tenet_sacred_shadows_name:0 "Szent hazugságok"
+ tenet_sacred_shadows_desc:0 "A hazugság a létezés legelemibb művészete. Azok akik képesek másokat meggyőzni a hazugságaikról valójában szentek. Azok pedig akik képesek magukat meggyőzni a hazugságaik, megállíthatatlanok."
+ doctrine_parameter_piety_gain_from_successful_intrigue_schemes:0 "A felekezet tagjai némi áhitatosságban részesülnek minden alkalommal, mikor sikeresen lezárnak egy [Concept('intrigue','fondorlatos')|E] [Concept('schemes','cselszövést')|E]"
+ doctrine_parameter_adherents_more_likely_to_join_schemes:0 "A felekezet tagjai hajlamosabbak tettestársakká válni más karakterek [Concept('schemes','cselszövéseiben')|E]"
+
+ tenet_pursuit_of_power_name:0 "Hatalmi mámor"
+ tenet_pursuit_of_power_desc:0 "Hogy mi igaz és mi nem az, valójában változó, mindig attól függ, hogy kinek a kezében van az irányítás. Ez pedig annyit jelent, hogy a hatalom megszerzése és megtartása az egyetlen tényleg igaz út."
+
+ tenet_pastoral_isolation_name:0 "Bukolikus elszigetelődés"
+ tenet_pastoral_isolation_desc:0 "Semmi másra nem vágyunk, mint hogy magunkra hagyjanak minket. A szokásaink csak ránk tartoznak, és mindenkinek pont annyi köze van hozzájuk, mint nekünk az övéikhez."
+ doctrine_parameter_unattractive_for_character_conversions:0 "A felekezethet tartozó [Concept('characters','karakterek')|E] hajlamosabbak áttérni egy másik [Concept('faith','felekezet')|E] vallására - ugyanez nem igaz az egyes [Concept('counties','grófságok')|E] lakosságára"
+
+ tenet_natural_primitivism_name:0 "Természetes egyszerűség"
+ tenet_natural_primitivism_desc:0 "Az emberi civilizáció maga természetellenes, reménytelen és eretnek kísérlet arra, hogy rendet erőltessen egy eleve rendezetlen teremtésre. Mi örömmel válaljuk a természetességet és úgy élünk, ahogyan azt [ROOT.Faith.PantheonTerm] eredetileg kívánta, vadon és szabadon."
+ doctrine_parameter_naked_adherents_active:0 "A felekezet tagjai nem viselnek ruhákat"
+ doctrine_parameter_natural_primitivism_law_cost_increase:0 "Törvények megváltoztatása #N +50%#!-kal költségesebb"
+ doctrine_parameter_unlock_jizya_contract:0 "Elérhetővé teszi a Jizya [Concept('vassal_contract','hűbéri szerződést')|E]"
+
+ tenet_sacrificial_ceremonies_name:0 "Emberáldozás"
+ tenet_sacrificial_ceremonies_desc:0 "Mind az önkéntes, mind a kényszerített emberáldozat közelebb visz minket az égiekhez. Régi szokás és egyben nagy erény is, hogy valaki maga lép elő, hogy a szertartásos emberáldozat legyen, ahogy az is helyes, ha azokat helyezik az oltárra, akik megbocsáthatatlan bűnöket követtek el az istenekkel szemben."
+
+ tenet_megaliths_name:0 "Megalitikus építmények"
+ tenet_megaliths_desc:0 "Az istentiszteleteket nem szabad egyszerű templomok falai közé kényszeríteni, hiszen azok közönséges emberi építmények, melyek elterelik a figyelmünket a minket körülvevő isteni teremtés nagyszerűségéről. Mi a szabad eget és a szilárd köveket többre tartjuk, és úgy helyezzük el őket, hogy az égiek tetszésére legyenek s így közelebb kerülhessünk hozzájuk."
+ doctrine_parameter_can_build_megaliths:0 "Lehetővé teszi a megalitok építését a [temple|El] településeket és a nagymegalitok építését a hercegségek központjaiban."
+ province_is_of_a_megalith_faith_tt:0 "Ennek a [Concept('county','grófságnak')|E] a lakossága egy olyan [Concept('faith','felekezethez')|E] kell tartozzon, mely hisz a megalitok fontosságában."
+
+ #Druzsba fordítása 2020-2022
